@@ -1,7 +1,6 @@
 import { BadgeDollarSign, CalendarRange, Rocket } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { ServiceHero } from "@/components/service-hero";
-import { calendarUrl } from "@/lib/calendar";
 
 const factIcons = [CalendarRange, BadgeDollarSign, Rocket];
 
@@ -16,7 +15,7 @@ export async function HeroSection() {
       facts={t.raw("facts") as string[]}
       factIcons={factIcons}
       ctaPrimary={t("ctaPrimary")}
-      ctaPrimaryHref={calendarUrl}
+      ctaPrimaryHref="/contact?interes=ai-first-move"
       ctaSecondary={t("ctaSecondary")}
       ctaSecondaryHref="#incluye"
       image={{ src: "/services/hero/ai-first-move-roadmap.webp", alt: t("imageAlt"), fit: "contain" }}

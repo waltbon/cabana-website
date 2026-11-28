@@ -1,82 +1,97 @@
-import { NextRequest, NextResponse } from "next/server";
-import { z, ZodError } from "zod";
-import { createClickUpTask } from "./../../../lib/clickup";
+import { after, NextRequest } from "next/server";
+import { ZodError } from "zod";
+import { COOKIE_ATTRIBUTION, CONTACT_EMAIL, MIN_FILL_SECONDS } from "@/lib/contact/constants";
+import { decodeAttribution } from "@/lib/contact/attribution";
+import { respond, localePrefix } from "@/lib/contact/http";
+import { createLead } from "@/lib/contact/leads";
+import {
+  confirmationEmail,
+  internalNotice,
+  sendMail,
+} from "@/lib/contact/mail";
+import { clientIp, isRateLimited } from "@/lib/contact/rate-limit";
+import { formToObject, isPersonalEmail, paso1Schema, parseOrigen } from "@/lib/contact/schema";
+import { secondsSinceFormTime, signContactToken } from "@/lib/contact/token";
 
 export const maxDuration = 30;
 
-// ─── Inbound DTO ──────────────────────────────────────────────────────────────
-
-const leadContactSchema = z.object({
-  fullName: z.string().min(2),
-  corporateEmail: z.string().email(),
-  company: z.string().min(2),
-  role: z.string().min(2),
-  industry: z.string().min(1),
-  decisionMaker: z.string().optional(),
-  stage: z.string().optional(),
-});
-
 /**
- * POST /api/contact
- * Creates a new lead task in ClickUp from the contact form submission.
+ * POST /api/contact — step 1. Saves the contact, queues the emails and sends
+ * the visitor to /contact/gracias with a signed cookie. Works as a plain form
+ * post (303) and as fetch() (JSON).
  */
-export async function POST(request: NextRequest) {
+export async function POST(req: NextRequest) {
+  const form = await req.formData();
+  const raw = formToObject(form);
+  const prefix = localePrefix(raw.locale);
+  const next = `${prefix}/contact/gracias`;
+  const back = (extra: string) => `${prefix}/contact?${extra}#formulario`;
+
+  // Trap field and minimum fill time: bots get a silent "success".
+  const elapsed = secondsSinceFormTime(raw.ts as string | undefined);
+  if (raw.website || (elapsed !== null && elapsed < MIN_FILL_SECONDS)) {
+    return respond(req, { body: { ok: true }, redirect: next });
+  }
+  if (elapsed === null || isRateLimited(clientIp(req.headers))) {
+    return respond(req, {
+      status: elapsed === null ? 400 : 429,
+      body: { ok: false, general: true },
+      redirect: back("e=general"),
+    });
+  }
+
   try {
-    const body = await request.json();
-    const data = leadContactSchema.parse(body);
+    const data = paso1Schema.parse({ ...raw, marketing: raw.marketing === "on" || raw.marketing === "true" });
+    const origen = parseOrigen(raw.origen);
+    const attribution = decodeAttribution(req.cookies.get(COOKIE_ATTRIBUTION)?.value);
 
-    const [firstName, ...rest] = data.fullName.trim().split(" ");
+    const lead = await createLead(data, attribution, origen);
 
-    await createClickUpTask({
-      firstName: firstName ?? "",
-      lastName: rest.join(" ") || "-",
-      email: data.corporateEmail,
-      position: data.role,
-      referral: "website",
-      privacy: true,
-      industry: data.industry,
-      comments: [
-        data.decisionMaker && `Quién decide la inversión: ${data.decisionMaker}`,
-        data.stage && `En qué punto están: ${data.stage}`,
-      ]
-        .filter(Boolean)
-        .join("\n") || undefined,
+    after(async () => {
+      const confirmation = confirmationEmail({
+        nombre: data.nombre.split(" ")[0],
+        interes: data.interes,
+      });
+      const notice = internalNotice({
+        ...data,
+        correoPersonal: isPersonalEmail(data.correo),
+        origen,
+        landing: attribution.landing,
+        taskUrl: lead.url,
+      });
+      const results = await Promise.allSettled([
+        sendMail({ to: data.correo, ...confirmation, tag: "contacto-confirmacion" }),
+        sendMail({
+          to: process.env.CONTACT_NOTIFY_TO ?? CONTACT_EMAIL,
+          ...notice,
+          tag: "contacto-aviso-interno",
+        }),
+      ]);
+      for (const r of results) {
+        if (r.status === "rejected") console.error("Contact email failed", r.reason);
+      }
     });
 
-    return NextResponse.json({
-      success: true,
-      message: "Your request has been submitted successfully!",
-      timestamp: new Date().toISOString(),
+    const token = signContactToken({
+      id: lead.id,
+      n: data.nombre.split(" ")[0],
+      i: data.interes,
     });
+    return respond(req, { body: { ok: true }, redirect: next, token });
   } catch (error) {
-    console.error("Contact form submission error:", error);
-
     if (error instanceof ZodError) {
-      return NextResponse.json(
-        {
-          success: false,
-          message: "Validation error",
-          errors: error.errors.map((e) => ({
-            field: e.path.join("."),
-            message: e.message,
-          })),
-          timestamp: new Date().toISOString(),
-        },
-        { status: 400 }
-      );
+      const fields = [...new Set(error.issues.map((i) => String(i.path[0])))];
+      return respond(req, {
+        status: 400,
+        body: { ok: false, fields },
+        redirect: back(`e=${fields.join(".")}`),
+      });
     }
-
-    const errorMessage =
-      error instanceof Error ? error.message : "Unknown error occurred";
-
-    return NextResponse.json(
-      {
-        success: false,
-        message: "Failed to submit your request. Please try again later.",
-        error: process.env.NODE_ENV === "development" ? errorMessage : undefined,
-        timestamp: new Date().toISOString(),
-      },
-      { status: 500 }
-    );
+    console.error("Contact step 1 failed", error);
+    return respond(req, {
+      status: 500,
+      body: { ok: false, general: true },
+      redirect: back("e=general"),
+    });
   }
 }

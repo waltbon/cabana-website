@@ -1,10 +1,9 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { CircleCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { calendarUrl } from "@/lib/calendar";
 import { cn } from "@/lib/utils";
 import type { AreaConfig } from "./areas";
 
@@ -49,7 +48,7 @@ export async function AreaHero({ area }: { area: AreaConfig }) {
             ))}
           </ul>
           <Button asChild size="lg" className="mt-2 w-full sm:w-auto">
-            <Link href={calendarUrl} target="_blank" rel="noopener noreferrer">
+            <Link href="/contact?interes=area">
               {t("cta")}
             </Link>
           </Button>

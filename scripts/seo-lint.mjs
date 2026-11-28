@@ -402,6 +402,7 @@ function checkRoutes() {
   for (const { route, file } of routes) {
     if (route.includes("[") || listed.has(route)) continue;
     if (redirects.some((r) => r.origin === route)) continue; // page on its way out
+    if (/index:\s*false/.test(readFileSync(join(ROOT, file), "utf8"))) continue; // noindex page (e.g. /contact/gracias)
     report("routes", "warning", `${route} tiene página pero no está en el sitemap`, { file, rule: "sitemap-missing" });
   }
 

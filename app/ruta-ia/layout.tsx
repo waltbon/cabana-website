@@ -7,7 +7,6 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { Footer } from "@/components/footer";
 import { Nav } from "@/app/[locale]/_components/nav";
-import { ContactDrawerProvider } from "@/components/contact/contact-drawer-provider";
 import { LazyMotionProvider } from "@/components/animations/lazy-motion-provider";
 import { pickMessages, sharedClientNamespaces } from "@/lib/client-messages";
 import { getRutaIaTranslations, RUTA_IA_LOCALE } from "./lib/i18n";
@@ -136,12 +135,10 @@ export default async function RutaIALayout({
             disableTransitionOnChange
           >
             <LazyMotionProvider>
-              <ContactDrawerProvider>
-                <Nav />
+                              <Nav />
                 <main id="main-content">{children}</main>
                 <Footer />
-              </ContactDrawerProvider>
-            </LazyMotionProvider>
+                          </LazyMotionProvider>
           </ThemeProvider>
           <Analytics />
         </NextIntlClientProvider>

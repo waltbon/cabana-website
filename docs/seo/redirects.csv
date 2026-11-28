@@ -28,9 +28,6 @@ origen,destino,motivo
 /services/data-strategy,/lo-que-hacemos/modernizacion-de-datos,URL antigua (WordPress) con sesión orgánica en GA4; hoy 404
 /about,/como-trabajamos,No hay página Nosotros en la arquitectura objetivo; el método vive en Cómo trabajamos. Decidido en D-009; aplicado en B-012
 /en/about,/en/how-we-work,Igual que /about; aplicado en B-012 | slug en PROVISIONAL — pendiente keyword map en
-/contact,/agendar,Contacto pasa a Agendar
-/contact/,/agendar,Variante con slash (hoy 308 a /contact) — evitar cadena
-/en/contact,/en/book-a-call,Contacto pasa a Agendar | slug en PROVISIONAL — pendiente keyword map en
 /case-studies,/casos,Hoy 307 a /; pasa a Casos cuando haya casos aprobados
 /case-studies/:path*,/casos,Hoy 307 a /
 /en/case-studies,/en/case-studies,Hoy 307 a /en | slug en PROVISIONAL — pendiente keyword map en

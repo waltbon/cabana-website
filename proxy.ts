@@ -1,5 +1,10 @@
 import createMiddleware from "next-intl/middleware";
-import { NextRequest } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
+import {
+  attributionFromRequest,
+  encodeAttribution,
+} from "./lib/contact/attribution";
+import { COOKIE_ATTRIBUTION } from "./lib/contact/constants";
 import { routing } from "./i18n/routing";
 
 const intlMiddleware = createMiddleware(routing);
@@ -24,15 +29,31 @@ function withoutAcceptLanguage(request: NextRequest) {
   return new NextRequest(request, { headers });
 }
 
+// First-visit attribution (landing page, referrer and UTM) is kept for 30 days
+// in a first-party cookie so /api/contact can store where a contact came from.
+function withAttribution(request: NextRequest, response: NextResponse | undefined) {
+  const res = response ?? NextResponse.next();
+  if (request.method === "GET" && !request.cookies.has(COOKIE_ATTRIBUTION)) {
+    res.cookies.set(
+      COOKIE_ATTRIBUTION,
+      encodeAttribution(
+        attributionFromRequest(request.nextUrl, request.headers.get("referer")),
+      ),
+      { path: "/", maxAge: 60 * 60 * 24 * 30, sameSite: "lax" },
+    );
+  }
+  return res;
+}
+
 export function proxy(request: NextRequest) {
   if (request.nextUrl.pathname.startsWith("/ruta-ia")) {
-    return;
+    return withAttribution(request, undefined);
   }
   const intlRequest = withoutAcceptLanguage(request);
   if (SPANISH_ONLY.test(request.nextUrl.pathname)) {
-    return spanishOnlyMiddleware(intlRequest);
+    return withAttribution(request, spanishOnlyMiddleware(intlRequest));
   }
-  return intlMiddleware(intlRequest);
+  return withAttribution(request, intlMiddleware(intlRequest));
 }
 
 export const config = {

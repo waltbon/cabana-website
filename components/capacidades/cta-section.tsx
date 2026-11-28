@@ -1,7 +1,6 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { getTranslations } from "next-intl/server";
-import { calendarUrl } from "@/lib/calendar";
 import { cn } from "@/lib/utils";
 import { ServiceLink } from "@/components/service-link";
 
@@ -34,7 +33,7 @@ export async function CTASection({
             {href ? (
               <ServiceLink href={href}>{t("button")}</ServiceLink>
             ) : (
-              <Link href={calendarUrl} target="_blank" rel="noopener noreferrer">
+              <Link href="/contact?interes=area">
                 {t("button")}
               </Link>
             )}

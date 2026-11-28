@@ -121,7 +121,7 @@ export default async function Page({
         <div className="container max-w-6xl">
           <div className="grid lg:grid-cols-[minmax(0,720px)_340px] lg:justify-between gap-12 items-start">
             <MdxLayout><Post components={{ h1: MdxH1 }} /></MdxLayout>
-            <PostSidebar />
+            <PostSidebar slug={post.slug} interes={post.service} />
           </div>
         </div>
       </section>

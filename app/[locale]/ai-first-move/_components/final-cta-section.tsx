@@ -1,7 +1,6 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { getTranslations } from "next-intl/server";
-import { calendarUrl } from "@/lib/calendar";
 
 export async function FinalCTASection() {
   const t = await getTranslations("aiFirstMove.cta");
@@ -15,7 +14,7 @@ export async function FinalCTASection() {
           </h2>
           <p className="text-lg text-slate-300 max-w-2xl">{t("body")}</p>
           <Button asChild size="lg" className="w-full sm:w-auto">
-            <Link href={calendarUrl} target="_blank" rel="noopener noreferrer">
+            <Link href="/contact?interes=ai-first-move">
               {t("button")}
             </Link>
           </Button>

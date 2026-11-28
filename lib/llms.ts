@@ -21,7 +21,7 @@ type Messages = {
   loQueHacemos: { meta: Meta };
   areasImpacto: Record<AreaSlug, { meta: Meta }>;
   comoTrabajamos: { meta: Meta };
-  contact: { seo: { title: string } };
+  contacto: { meta: Meta };
 };
 
 const MESSAGES: Record<Locale, Messages> = { es, en };
@@ -54,7 +54,7 @@ function pages(locale: Locale) {
     ),
     entry("/como-trabajamos", locale, m.comoTrabajamos.meta),
     `- [Blog](${url("/posts", locale)})`,
-    `- [${m.contact.seo.title}](${url("/contact", locale)})`,
+    `- [${m.contacto.meta.title}](${url("/contact", locale)})`,
   ];
   return lines.join("\n");
 }
