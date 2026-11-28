@@ -110,6 +110,9 @@
     --color-cabana-navy: #16364d;
     --color-cabana-light: #e0e6f5;
     --color-cabana-slate: #f1f5f9;
+    --color-error-text: #b91c1c;
+    --color-error-bg: #fef2f2;
+    --color-field-border: #7b8798;
 
     /* ----------------------------------------
        BORDER RADIUS

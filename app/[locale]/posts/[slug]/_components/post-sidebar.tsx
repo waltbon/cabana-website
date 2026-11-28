@@ -2,15 +2,25 @@
 
 import { m } from "framer-motion";
 import { useTranslations } from "next-intl";
-import { LeadCaptureForm } from "@/components/contact/LeadFormCapture";
+import { Link } from "@/i18n/navigation";
+import { Button } from "@/components/ui/button";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
 };
 
-export function PostSidebar() {
+interface PostSidebarProps {
+  /** Article slug: becomes `?origen=` on /contact. */
+  slug: string;
+  /** Service the article belongs to (`ruta-ia`, `ai-first-move`), if any. */
+  interes?: string;
+}
+
+export function PostSidebar({ slug, interes }: PostSidebarProps) {
   const t = useTranslations("blog.postSidebar");
+  const query = new URLSearchParams({ origen: slug });
+  if (interes) query.set("interes", interes);
 
   return (
     <m.div
@@ -30,7 +40,9 @@ export function PostSidebar() {
           </p>
         </div>
 
-        <LeadCaptureForm submitLabel={t("submitLabel")} qualify />
+        <Button asChild size="lg" className="w-full">
+          <Link href={`/contact?${query.toString()}`}>{t("submitLabel")}</Link>
+        </Button>
 
         <p className="text-xs text-muted-foreground text-center">
           {t("disclaimer")}

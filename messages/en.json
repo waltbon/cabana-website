@@ -1662,65 +1662,6 @@
       "description": "We help companies in Latin America and the United States build scalable, professional-grade data pipelines"
     }
   },
-  "contact": {
-    "tagline": "The form.",
-    "headline": "Let's talk!",
-    "description": "Fill out this form to get a 30-minute session with one of our technical leaders.",
-    "form": {
-      "firstName": "First Name",
-      "lastName": "Last Name",
-      "email": "Work Email",
-      "phone": "Phone Number",
-      "position": "Position",
-      "referral": "How did you hear about us?",
-      "comments": "Additional comments for our team",
-      "commentsPlaceholder": "Space to tell us how we can help you, in your own words...",
-      "pleaseSelect": "Please select",
-      "privacy": "By submitting this form, you acknowledge that Cabana Data will process your personal information in accordance with its privacy policy",
-      "submit": "Send me scheduling options",
-      "submitting": "Submitting...",
-      "submitAnother": "Submit another request",
-      "title": "Book your session",
-      "timeEstimate": "Takes 1 minute",
-      "responseTime": "We respond within 24 business hours."
-    },
-    "positions": {
-      "ceo": "CEO / Founder",
-      "cto": "CTO / Technical Lead",
-      "cfo": "CFO / Finance",
-      "dataLead": "Data Lead / Manager",
-      "developer": "Developer / Engineer",
-      "analyst": "Data Analyst",
-      "other": "Other"
-    },
-    "referrals": {
-      "linkedin": "LinkedIn",
-      "google": "Google Search",
-      "referral": "Referral",
-      "event": "Event / Conference",
-      "other": "Other"
-    },
-    "success": {
-      "title": "Thanks for reaching out!",
-      "message": "We've received your request and will send you scheduling options shortly."
-    },
-    "error": {
-      "title": "Something went wrong",
-      "default": "Something went wrong. Please try again."
-    },
-    "sidebar": {
-      "paragraph1": "If becoming a data-driven company feels overwhelming, we can help.",
-      "paragraph2": "Connect with one of our experts, who will assess your specific challenges and map out the concrete steps to empower your team with data-driven decision-making.",
-      "notAboutData": "Not about data?",
-      "connectLinkedIn": "Connect with us on",
-      "linkedin": "LinkedIn.",
-      "calendarCta": "Book a virtual meeting"
-    },
-    "seo": {
-      "title": "Contact Us",
-      "description": "We offer a free session with our technology experts. Let's discuss how we can help transform your business with modern solutions."
-    }
-  },
   "blog": {
     "pretitle": "Blog",
     "heading": "Where to start with AI, and how to start right",
@@ -3681,6 +3622,142 @@
     },
     "common": {
       "faqTitle": "Frequently asked questions"
+    }
+  },
+  "contacto": {
+    "meta": {
+      "title": "Contacto | Converse 20 minutos con Cabana Data",
+      "description": "Cabana Data es una consultoría de IA en Costa Rica. Cuéntenos qué quiere resolver y reserve 20 minutos con nuestro equipo.",
+      "ogTitle": "Converse 20 minutos con Cabana Data sobre lo que quiere resolver con IA",
+      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos 20 minutos."
+    },
+    "hero": {
+      "eyebrow": "Contacto",
+      "title": "Conversemos 20 minutos sobre lo que quiere resolver con IA",
+      "body": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos una conversación de 20 minutos. Sin compromiso."
+    },
+    "confianza": {
+      "title": "Qué pasa después de enviar",
+      "items": [
+        "Recibe una confirmación en su correo en segundos.",
+        "Le responde una persona de nuestro equipo, no un sistema automático.",
+        "Si hay una oportunidad, reservamos 20 minutos. Conviene que participe quien decide la inversión.",
+        "Si no somos el aliado adecuado, se lo decimos."
+      ],
+      "plazo": "La respuesta llega en un día hábil."
+    },
+    "paso1": {
+      "progreso": "Paso 1 de 2",
+      "nombre": {
+        "label": "Nombre completo"
+      },
+      "correo": {
+        "label": "Correo de trabajo",
+        "ayuda": "Solo lo usamos para responderle. No lo compartimos ni lo agregamos a listas."
+      },
+      "empresa": {
+        "label": "Empresa"
+      },
+      "interes": {
+        "label": "¿Qué quiere resolver?",
+        "options": [
+          "Tenemos varias ideas de IA y no sabemos cuál elegir",
+          "La dirección ya eligió una idea y queremos llevarla a producción",
+          "Tenemos un tema concreto de datos, conocimiento, automatización o software",
+          "Otra cosa: prefiero explicarlo en la conversación"
+        ]
+      },
+      "mensaje": {
+        "label": "Cuéntenos en una o dos frases qué tiene en mente (opcional)",
+        "placeholder": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
+      },
+      "consentimiento": {
+        "texto": "Al continuar, acepta que Cabana Data use estos datos para responder esta solicitud. Puede pedir acceso, corrección o eliminación de sus datos en cualquier momento.",
+        "enlace": "Política de privacidad"
+      },
+      "marketing": {
+        "label": "Quiero recibir contenido ocasional de Cabana Data (opcional)"
+      },
+      "boton": {
+        "normal": "Quiero conversar 20 minutos",
+        "cargando": "Enviando…"
+      }
+    },
+    "error": {
+      "nombre": "Escriba su nombre completo.",
+      "correo": "Revise su correo: parece que falta algo.",
+      "empresa": "Escriba el nombre de su empresa.",
+      "interes": "Elija la opción que más se parece a su situación.",
+      "general": "No pudimos enviar su solicitud. Intente de nuevo en unos minutos.",
+      "alternativa": "Si el problema continúa, escríbanos a {correoContacto}."
+    },
+    "paso2": {
+      "progreso": "Paso 2 de 2",
+      "title": "Recibimos su solicitud, {nombre}",
+      "calendario": {
+        "title": "Elija un horario de 20 minutos",
+        "ayuda": "Si prefiere no reservar ahora, le enviamos el enlace por correo.",
+        "cargando": "Cargando el calendario…",
+        "alternativa": "¿No ve el calendario? Ábralo en una pestaña nueva."
+      },
+      "preguntas": {
+        "title": "Ayúdenos a prepararnos (opcional, un minuto)",
+        "boton": "Guardar respuestas",
+        "guardado": "Gracias. Esto nos ayuda a preparar la conversación."
+      },
+      "cargo": {
+        "label": "Su cargo",
+        "placeholder": "Por ejemplo: Gerente general"
+      },
+      "tecnologia": {
+        "label": "¿Participa su área de tecnología?",
+        "options": [
+          "Sí, ya está al tanto",
+          "Aún no la hemos involucrado",
+          "No tenemos un área de tecnología"
+        ]
+      },
+      "planta": {
+        "label": "¿Su tema es de planta industrial (PLC, SCADA)?",
+        "options": [
+          "Sí",
+          "No"
+        ],
+        "aviso": "Gracias por decírnoslo. En entornos de planta probablemente no somos el aliado más adecuado. Con gusto se lo explicamos en una conversación breve."
+      }
+    },
+    "reservado": {
+      "title": "Su conversación quedó reservada",
+      "body": "Le enviamos la invitación a su correo. Si necesita cambiar el horario, use el enlace de esa invitación.",
+      "enlace": "Mientras tanto, conozca cómo trabajamos"
+    },
+    "correoConfirmacion": {
+      "asunto": "Recibimos su solicitud, {nombre}",
+      "preheader": "Una persona de nuestro equipo le responde. Puede elegir ya un horario.",
+      "cuerpo": [
+        "Hola, {nombre}:",
+        "Recibimos su solicitud. Usted nos indicó: «{interes}».",
+        "Qué sigue. Una persona de nuestro equipo le responde. Si prefiere adelantarse, elija ya un horario de 20 minutos: {enlaceAgenda}",
+        "Cómo es la conversación. Dura 20 minutos y no necesita preparar nada. Nos cuenta qué quiere resolver y le decimos con franqueza si podemos ayudarle y por dónde empezaríamos. Si no somos el aliado adecuado, también se lo decimos.",
+        "Sobre sus datos. Los usamos solo para responder su solicitud. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
+        "Si algo es urgente, responda directamente a este mensaje."
+      ],
+      "plazo": "La respuesta llega en un día hábil.",
+      "firma": "{firmaNombre} Cabana Data"
+    },
+    "correoPreparacion": {
+      "asunto": "Su conversación con Cabana Data: {fecha}",
+      "preheader": "Qué haremos en los 20 minutos y qué puede traer, si quiere.",
+      "cuerpo": [
+        "Hola, {nombre}:",
+        "Su conversación de 20 minutos quedó reservada para el {fecha} a las {hora} ({zona}). Enlace de la videollamada: {enlaceVideollamada}",
+        "Qué haremos. Usted nos cuenta su situación. Le decimos si podemos ayudarle y por dónde empezaríamos. Si conviene, acordamos el siguiente paso, incluido el alcance, el plazo y la inversión.",
+        "Qué puede traer, si quiere. Una frase sobre el resultado que busca y, si ya existe, la lista de ideas que han considerado. No necesita preparar nada más.",
+        "Quién conviene que participe. Quien decide la inversión en este tema. Si su área de tecnología también puede unirse, mejor.",
+        "Si necesita cambiar el horario, use este enlace: {enlaceCambio}",
+        "Mientras tanto, puede conocer cómo trabajamos: https://cabanadata.com/como-trabajamos"
+      ],
+      "firma": "{firmaNombre} Cabana Data"
     }
   }
 }

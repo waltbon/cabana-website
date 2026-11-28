@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { calendarUrl, getRutaIaTranslations } from "../lib/i18n";
+import { getRutaIaTranslations } from "../lib/i18n";
 
 export async function FinalCTASection() {
   const t = await getRutaIaTranslations("cta");
@@ -14,7 +14,7 @@ export async function FinalCTASection() {
           </h2>
           <p className="text-lg text-slate-300 max-w-2xl">{t("body")}</p>
           <Button asChild size="lg" className="w-full sm:w-auto">
-            <Link href={calendarUrl} target="_blank" rel="noopener noreferrer">
+            <Link href="/contact?interes=ruta-ia">
               {t("button")}
             </Link>
           </Button>

@@ -12,7 +12,6 @@ import { locales, type Locale } from "@/i18n/config";
 import { Footer } from "@/components/footer";
 import { LanguageSuggestion } from "@/components/language-suggestion";
 import { Nav } from "./_components/nav";
-import { ContactDrawerProvider } from "@/components/contact/contact-drawer-provider";
 import { LazyMotionProvider } from "@/components/animations/lazy-motion-provider";
 import { pickMessages, sharedClientNamespaces } from "@/lib/client-messages";
 
@@ -290,8 +289,7 @@ export default async function LocaleLayout({
             disableTransitionOnChange
           >
             <LazyMotionProvider>
-              <ContactDrawerProvider>
-                <Nav />
+                              <Nav />
                 <main id="main-content">{children}</main>
                 <Footer />
                 <LanguageSuggestion
@@ -303,8 +301,7 @@ export default async function LocaleLayout({
                     close: suggestion("close"),
                   }}
                 />
-              </ContactDrawerProvider>
-            </LazyMotionProvider>
+                          </LazyMotionProvider>
           </ThemeProvider>
           <Analytics />
         </NextIntlClientProvider>

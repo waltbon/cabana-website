@@ -25,13 +25,11 @@ import { useLocale, useTranslations } from "next-intl";
 import { localizedHref } from "@/lib/localized-paths";
 import { ContactLink } from "@/components/contact-link";
 import { siteConfig } from "@/site.config";
-import { useContactDrawer } from "@/components/contact/contact-drawer-provider";
 
 export function MobileNav() {
   const [open, setOpen] = React.useState(false);
   const locale = useLocale();
   const t = useTranslations("nav");
-  const { openDrawer } = useContactDrawer();
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
@@ -63,22 +61,6 @@ export function MobileNav() {
             <Separator />
             {Object.entries(mainMenu).map(([key, item]) => {
               if (typeof item === "string") {
-                if (key === "contact") {
-                  return (
-                    <button
-                      key={key}
-                      type="button"
-                      className="text-lg text-left"
-                      onClick={() => {
-                        setOpen(false);
-                        openDrawer();
-                      }}
-                    >
-                      {t(key)}
-                    </button>
-                  );
-                }
-
                 return (
                   <MobileLink key={key} href={localizedHref(item, locale)} onOpenChange={setOpen}>
                     {t(key)}

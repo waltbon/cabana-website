@@ -1,8 +1,7 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { Button } from "@/components/ui/button";
-import { calendarUrl } from "@/lib/calendar";
 import { CAPABILITIES, type CapabilityKey } from "./config";
 
 export async function CapabilityHero({
@@ -44,9 +43,7 @@ export async function CapabilityHero({
           <div className="flex w-full flex-col gap-3 pt-2 sm:w-auto sm:flex-row">
             <Button asChild size="lg">
               <Link
-                href={calendarUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/contact?interes=area"
               >
                 {tHub("cta.button")}
               </Link>

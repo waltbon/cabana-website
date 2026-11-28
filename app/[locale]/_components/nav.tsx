@@ -12,7 +12,6 @@ import { siteConfig } from "@/site.config";
 import { mainMenu } from "@/menu.config";
 import { useLocale, useTranslations } from "next-intl";
 import { localizedHref } from "@/lib/localized-paths";
-import { useContactDrawer } from "@/components/contact/contact-drawer-provider";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -26,7 +25,6 @@ import {
 export const Nav = ({ className, children, id }: NavProps) => {
   const t = useTranslations("nav");
   const locale = useLocale();
-  const { openDrawer } = useContactDrawer();
 
   return (
     <nav
@@ -161,12 +159,8 @@ export const Nav = ({ className, children, id }: NavProps) => {
             </NavigationMenuList>
           </NavigationMenu>
           <LanguageSwitcher />
-          <Button
-            className="hidden sm:flex"
-            size={'sm'}
-            onClick={openDrawer}
-          >
-            {t("getStarted")}
+          <Button asChild className="hidden sm:flex" size={"sm"}>
+            <Link href="/contact">{t("getStarted")}</Link>
           </Button>
           <MobileNav />
         </div>

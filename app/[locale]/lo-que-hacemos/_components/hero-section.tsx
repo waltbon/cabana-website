@@ -1,9 +1,8 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { calendarUrl } from "@/lib/calendar";
 
 export async function HeroSection() {
   const t = await getTranslations("loQueHacemos");
@@ -27,7 +26,7 @@ export async function HeroSection() {
             {t("hero.subtitle")}
           </p>
           <Button asChild size="lg" className="w-full sm:w-auto">
-            <Link href={calendarUrl} target="_blank" rel="noopener noreferrer">
+            <Link href="/contact?interes=area">
               {t("hero.cta")}
             </Link>
           </Button>

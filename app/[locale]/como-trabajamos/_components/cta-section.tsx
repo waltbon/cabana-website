@@ -1,8 +1,7 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { Button } from "@/components/ui/button";
 import { ServiceLink } from "@/components/service-link";
-import { calendarUrl } from "@/lib/calendar";
 
 // Order matches `comoTrabajamos.cta.doors`
 const doorHrefs = ["/ruta-ia", "/ai-first-move", "/lo-que-hacemos"];
@@ -31,7 +30,7 @@ export async function CTASection() {
           </ul>
           <p className="max-w-2xl text-lg text-slate-300">{t("body")}</p>
           <Button asChild size="lg" className="w-full sm:w-auto">
-            <Link href={calendarUrl} target="_blank" rel="noopener noreferrer">
+            <Link href="/contact">
               {t("button")}
             </Link>
           </Button>

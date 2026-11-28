@@ -54,7 +54,7 @@ export function ServiceHero({
           <p className="text-[17px] text-slate-300 md:text-lg">{subtitle}</p>
           <div className="flex flex-col items-start gap-3 pt-2 sm:flex-row sm:items-center sm:gap-4">
             <Button asChild size="lg">
-              <Link href={ctaPrimaryHref} target="_blank" rel="noopener noreferrer">
+              <Link href={ctaPrimaryHref}>
                 {ctaPrimary}
               </Link>
             </Button>
