@@ -3678,6 +3678,7 @@
     "paso2": {
       "progreso": "Paso 2 de 2",
       "title": "Recibimos su solicitud, {nombre}",
+      "body": "Ya tiene una confirmación en su correo. Elija un horario para conversar 20 minutos, o ayúdenos a prepararnos con unas preguntas breves.",
       "calendario": {
         "title": "Elija un horario de 20 minutos",
         "ayuda": "Si prefiere no reservar ahora, le enviamos el enlace por correo.",

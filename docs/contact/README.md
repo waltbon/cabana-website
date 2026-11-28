@@ -43,6 +43,8 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 
 ## Webhook de agenda
 
+Decisión (opción A): no se automatiza la reserva. Google ya envía su confirmación con el enlace de Meet y de cambio de horario. Por eso el Correo 2, el estado `reservado` automático y la pantalla "Su conversación quedó reservada" no se activan; `/api/agenda` queda listo y sin uso. El estado se cambia a mano en ClickUp. Si más adelante se quiere automatizar: Apps Script, Zapier/Make o Cal.com.
+
 Google Calendar no avisa por webhook cuando alguien reserva una cita. Opciones: un Google Apps Script con un activador sobre el calendario que llame a `POST /api/agenda`, o cambiar de herramienta. Cuerpo esperado:
 
 ```json
@@ -61,4 +63,4 @@ Google Calendar no avisa por webhook cuando alguien reserva una cita. Opciones: 
 
 Límite de envíos por IP: el de `lib/contact/rate-limit.ts` es de memoria y en Vercel casi no actúa. Si aparece spam, agregar una regla de rate limit en Vercel Firewall sobre `/api/contact`.
 
-Texto de `contacto.paso2.body` (decía "tres preguntas"), texto de WhatsApp, banner de cookies, copy en inglés, revisión legal del consentimiento.
+Texto de WhatsApp, banner de cookies, copy en inglés, revisión legal del consentimiento.

@@ -74,7 +74,9 @@ export default async function GraciasPage({
           <h1 className="!text-[32px] !font-bold !leading-[1.15] lg:!text-4xl">
             {t("paso2.title", { nombre: token.n })}
           </h1>
-          {/* contacto.paso2.body is pending: the text is not published, so nothing renders. */}
+          <p className="text-base leading-relaxed text-muted-foreground lg:text-lg">
+            {t("paso2.body")}
+          </p>
         </header>
 
         <div className="grid items-start gap-6 lg:grid-cols-[1fr_480px] lg:gap-8">
