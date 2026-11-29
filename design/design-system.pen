@@ -4149,6 +4149,101 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "frame",
+              "id": "te1tc",
+              "name": "Cookie row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "oHHv6",
+                  "name": "Cookie Banner",
+                  "reusable": true,
+                  "width": 440,
+                  "fill": "$background",
+                  "cornerRadius": "$radius-xl",
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0F172A29",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 24
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "P1Dti",
+                      "name": "contacto.cookies.texto",
+                      "fill": "$foreground",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Usamos cookies propias y de terceros para medir cómo se usa el sitio y mejorarlo. Usted decide si las acepta.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i94sZn",
+                      "name": "Botones",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "Ja7Sb",
+                          "type": "ref",
+                          "ref": "QCuy5",
+                          "name": "Rechazar",
+                          "width": "fill_container",
+                          "height": 44,
+                          "stroke": "$field-border",
+                          "descendants": {
+                            "U4otP": {
+                              "content": "Rechazar",
+                              "name": "contacto.cookies.rechazar"
+                            }
+                          }
+                        },
+                        {
+                          "id": "xPT7k",
+                          "type": "ref",
+                          "ref": "BIJEs",
+                          "name": "Aceptar",
+                          "width": "fill_container",
+                          "descendants": {
+                            "biwyZ": {
+                              "content": "Aceptar",
+                              "name": "contacto.cookies.aceptar"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "B1mkc",
+                      "name": "contacto.cookies.enlace",
+                      "fill": "$primary",
+                      "content": "Política de privacidad",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -46064,7 +46159,7 @@
       "y": -858,
       "name": "CH-contacto: pantallas",
       "width": 7680,
-      "height": 5029,
+      "height": 6599,
       "fill": "$cabana-slate",
       "layout": "none",
       "children": [
@@ -51461,6 +51556,1033 @@
           "width": 300,
           "height": 200,
           "content": "Anotación · Idioma: solo español. /contact y /en/contact comparten estructura; falta el copy en inglés."
+        },
+        {
+          "type": "frame",
+          "id": "QwHUN",
+          "x": 80,
+          "y": 5100,
+          "name": "contacto/cookies/banner/1440",
+          "clip": true,
+          "width": 1440,
+          "fill": "$background",
+          "layout": "vertical",
+          "children": [
+            {
+              "id": "hatwu",
+              "type": "ref",
+              "ref": "T4uoY9",
+              "name": "Nav",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "ZtXwq",
+              "name": "Contacto",
+              "width": "fill_container",
+              "fill": "$cabana-dark",
+              "gap": 64,
+              "padding": [
+                32,
+                80
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "K1kmBv",
+                  "name": "Apertura",
+                  "width": 440,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "zEFHh",
+                      "type": "ref",
+                      "ref": "hn4I4",
+                      "name": "contacto.hero.eyebrow",
+                      "descendants": {
+                        "xmZiN": {
+                          "name": "contacto.hero.eyebrow",
+                          "content": "Contacto"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "TMm5y",
+                      "name": "contacto.hero.title",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Conversemos 20 minutos sobre lo que quiere resolver con IA",
+                      "lineHeight": 1.15,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CP602",
+                      "name": "contacto.hero.body",
+                      "fill": "#CBD5E1",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos una conversación de 20 minutos. Sin compromiso.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "id": "O01h5K",
+                      "type": "ref",
+                      "ref": "qgowj",
+                      "name": "Qué pasa después de enviar",
+                      "width": "fill_container",
+                      "variant": {
+                        "tone": "dark"
+                      },
+                      "descendants": {
+                        "S4IJQ1": {
+                          "name": "contacto.confianza.title",
+                          "content": "Qué pasa después de enviar"
+                        },
+                        "y4eELu": {
+                          "name": "contacto.confianza.items[0]",
+                          "content": "Recibe una confirmación en su correo en segundos."
+                        },
+                        "msaGz": {
+                          "name": "contacto.confianza.items[1]",
+                          "content": "Le responde una persona de nuestro equipo, no un sistema automático."
+                        },
+                        "W65CEO": {
+                          "name": "contacto.confianza.plazo",
+                          "content": "La respuesta llega en un día hábil."
+                        },
+                        "wY92e": {
+                          "name": "contacto.confianza.items[2]",
+                          "content": "Si hay una oportunidad, reservamos 20 minutos. Conviene que participe quien decide la inversión."
+                        },
+                        "GO9PF": {
+                          "name": "contacto.confianza.items[3]",
+                          "content": "Si no somos el aliado adecuado, se lo decimos."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GWsb9",
+                  "name": "Formulario paso 1",
+                  "width": "fill_container",
+                  "fill": "$background",
+                  "cornerRadius": "$radius-xl",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "id": "eQXIr",
+                      "type": "ref",
+                      "ref": "UAQNa",
+                      "name": "Progreso",
+                      "width": "fill_container",
+                      "variant": {
+                        "step": "1"
+                      },
+                      "descendants": {
+                        "zOvfs": {
+                          "name": "contacto.paso1.progreso"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W2H3j",
+                      "name": "Fila nombre y empresa",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "F0yWkW",
+                          "type": "ref",
+                          "ref": "jG4gE",
+                          "name": "contacto.paso1.nombre.label",
+                          "width": "fill_container",
+                          "variant": {
+                            "state": "default"
+                          },
+                          "descendants": {
+                            "YFdgg": {
+                              "name": "contacto.paso1.nombre.label",
+                              "content": "Nombre completo"
+                            },
+                            "ENZi1": {
+                              "enabled": false
+                            },
+                            "ipiDU": {
+                              "enabled": false
+                            },
+                            "mpMjO": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "kDnw7",
+                          "type": "ref",
+                          "ref": "jG4gE",
+                          "name": "contacto.paso1.empresa.label",
+                          "width": "fill_container",
+                          "variant": {
+                            "state": "default"
+                          },
+                          "descendants": {
+                            "YFdgg": {
+                              "name": "contacto.paso1.empresa.label",
+                              "content": "Empresa"
+                            },
+                            "ENZi1": {
+                              "enabled": false
+                            },
+                            "ipiDU": {
+                              "enabled": false
+                            },
+                            "mpMjO": {
+                              "enabled": false
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "PCrrP",
+                      "type": "ref",
+                      "ref": "jG4gE",
+                      "name": "contacto.paso1.correo.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "YFdgg": {
+                          "name": "contacto.paso1.correo.label",
+                          "content": "Correo de trabajo"
+                        },
+                        "ENZi1": {
+                          "enabled": false
+                        },
+                        "ipiDU": {
+                          "name": "contacto.paso1.correo.ayuda",
+                          "enabled": true,
+                          "content": "Solo lo usamos para responderle. No lo compartimos ni lo agregamos a listas."
+                        },
+                        "mpMjO": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "F2groF",
+                      "name": "Qué quiere resolver",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "O2wRh",
+                          "name": "contacto.paso1.interes.label",
+                          "fill": "$foreground",
+                          "content": "¿Qué quiere resolver?",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rNOba",
+                          "name": "Fila de opciones",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "id": "vorSE",
+                              "type": "ref",
+                              "ref": "ibzjw",
+                              "name": "contacto.paso1.interes.options[0]",
+                              "width": "fill_container",
+                              "variant": {
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "X4Nz4A": {
+                                  "name": "contacto.paso1.interes.options[0]",
+                                  "content": "Tenemos varias ideas de IA y no sabemos cuál elegir"
+                                }
+                              }
+                            },
+                            {
+                              "id": "RXitw",
+                              "type": "ref",
+                              "ref": "ibzjw",
+                              "name": "contacto.paso1.interes.options[1]",
+                              "width": "fill_container",
+                              "variant": {
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "X4Nz4A": {
+                                  "name": "contacto.paso1.interes.options[1]",
+                                  "content": "La dirección ya eligió una idea y queremos llevarla a producción"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "z166X6",
+                          "name": "Fila de opciones",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "id": "X4Vqz",
+                              "type": "ref",
+                              "ref": "ibzjw",
+                              "name": "contacto.paso1.interes.options[2]",
+                              "width": "fill_container",
+                              "variant": {
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "X4Nz4A": {
+                                  "name": "contacto.paso1.interes.options[2]",
+                                  "content": "Tenemos un tema concreto de datos, conocimiento, automatización o software"
+                                }
+                              }
+                            },
+                            {
+                              "id": "y9ojbE",
+                              "type": "ref",
+                              "ref": "ibzjw",
+                              "name": "contacto.paso1.interes.options[3]",
+                              "width": "fill_container",
+                              "variant": {
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "X4Nz4A": {
+                                  "name": "contacto.paso1.interes.options[3]",
+                                  "content": "Otra cosa: prefiero explicarlo en la conversación"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "trrWs",
+                      "type": "ref",
+                      "ref": "a0Qua",
+                      "name": "contacto.paso1.mensaje.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "GDAdI": {
+                          "name": "contacto.paso1.mensaje.label",
+                          "content": "Cuéntenos en una o dos frases qué tiene en mente (opcional)"
+                        },
+                        "GDFPy": {
+                          "height": 64
+                        },
+                        "evk8I": {
+                          "name": "contacto.paso1.mensaje.placeholder",
+                          "content": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
+                        },
+                        "sp7EA": {
+                          "enabled": false
+                        },
+                        "a1U5fO": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "amqw7",
+                      "type": "ref",
+                      "ref": "KP7Tq",
+                      "name": "contacto.paso1.marketing.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "unchecked"
+                      },
+                      "descendants": {
+                        "WwMcV": {
+                          "name": "contacto.paso1.marketing.label",
+                          "content": "Quiero recibir contenido ocasional de Cabana Data (opcional)"
+                        }
+                      }
+                    },
+                    {
+                      "id": "B3A80J",
+                      "type": "ref",
+                      "ref": "V3YXJD",
+                      "name": "Botón",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "normal"
+                      },
+                      "descendants": {
+                        "FZVRU": {
+                          "name": "contacto.paso1.boton",
+                          "content": "Quiero conversar 20 minutos"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "L4p1xR",
+                      "name": "contacto.paso1.consentimiento.texto",
+                      "fill": "$muted-foreground",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Al continuar, acepta que Cabana Data use estos datos para responder esta solicitud. Puede pedir acceso, corrección o eliminación de sus datos en cualquier momento.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m66kA",
+                      "name": "contacto.paso1.consentimiento.enlace",
+                      "fill": "$primary",
+                      "content": "Política de privacidad",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "MGWte",
+              "type": "ref",
+              "ref": "arSuf",
+              "name": "Footer",
+              "width": "fill_container"
+            },
+            {
+              "id": "ScAoS",
+              "type": "ref",
+              "ref": "oHHv6",
+              "name": "Banner de cookies",
+              "layoutPosition": "absolute",
+              "x": 24,
+              "y": 700
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fPHPM",
+          "x": 1600,
+          "y": 5100,
+          "name": "contacto/cookies/banner/390",
+          "clip": true,
+          "width": 390,
+          "fill": "$background",
+          "layout": "vertical",
+          "children": [
+            {
+              "id": "F6yPc",
+              "type": "ref",
+              "ref": "XAxjV",
+              "name": "Nav",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "tyg89",
+              "name": "Contacto",
+              "width": "fill_container",
+              "fill": "$cabana-dark",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                24,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aWn8T",
+                  "name": "Apertura",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "id": "p6K9Rx",
+                      "type": "ref",
+                      "ref": "hn4I4",
+                      "name": "contacto.hero.eyebrow",
+                      "descendants": {
+                        "xmZiN": {
+                          "name": "contacto.hero.eyebrow",
+                          "content": "Contacto"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "qW9fJ",
+                      "name": "contacto.hero.title",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Conversemos 20 minutos sobre lo que quiere resolver con IA",
+                      "lineHeight": 1.15,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QQwyY",
+                      "name": "contacto.hero.body",
+                      "fill": "#CBD5E1",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos una conversación de 20 minutos. Sin compromiso.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZeHuX",
+                  "name": "Formulario paso 1",
+                  "width": "fill_container",
+                  "fill": "$background",
+                  "cornerRadius": "$radius-xl",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "id": "hw4wc",
+                      "type": "ref",
+                      "ref": "UAQNa",
+                      "name": "Progreso",
+                      "width": "fill_container",
+                      "variant": {
+                        "step": "1"
+                      },
+                      "descendants": {
+                        "zOvfs": {
+                          "name": "contacto.paso1.progreso"
+                        }
+                      }
+                    },
+                    {
+                      "id": "QhnIz",
+                      "type": "ref",
+                      "ref": "jG4gE",
+                      "name": "contacto.paso1.nombre.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "YFdgg": {
+                          "name": "contacto.paso1.nombre.label",
+                          "content": "Nombre completo"
+                        },
+                        "ENZi1": {
+                          "enabled": false
+                        },
+                        "ipiDU": {
+                          "enabled": false
+                        },
+                        "mpMjO": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "a2Nsl",
+                      "type": "ref",
+                      "ref": "jG4gE",
+                      "name": "contacto.paso1.empresa.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "YFdgg": {
+                          "name": "contacto.paso1.empresa.label",
+                          "content": "Empresa"
+                        },
+                        "ENZi1": {
+                          "enabled": false
+                        },
+                        "ipiDU": {
+                          "enabled": false
+                        },
+                        "mpMjO": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "n03iin",
+                      "type": "ref",
+                      "ref": "jG4gE",
+                      "name": "contacto.paso1.correo.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "YFdgg": {
+                          "name": "contacto.paso1.correo.label",
+                          "content": "Correo de trabajo"
+                        },
+                        "ENZi1": {
+                          "enabled": false
+                        },
+                        "ipiDU": {
+                          "name": "contacto.paso1.correo.ayuda",
+                          "enabled": true,
+                          "content": "Solo lo usamos para responderle. No lo compartimos ni lo agregamos a listas."
+                        },
+                        "mpMjO": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qNvIl",
+                      "name": "Qué quiere resolver",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Wffsl",
+                          "name": "contacto.paso1.interes.label",
+                          "fill": "$foreground",
+                          "content": "¿Qué quiere resolver?",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "id": "zkMrN",
+                          "type": "ref",
+                          "ref": "ibzjw",
+                          "name": "contacto.paso1.interes.options[0]",
+                          "width": "fill_container",
+                          "variant": {
+                            "state": "default"
+                          },
+                          "descendants": {
+                            "X4Nz4A": {
+                              "name": "contacto.paso1.interes.options[0]",
+                              "content": "Tenemos varias ideas de IA y no sabemos cuál elegir"
+                            }
+                          }
+                        },
+                        {
+                          "id": "OWr3Y",
+                          "type": "ref",
+                          "ref": "ibzjw",
+                          "name": "contacto.paso1.interes.options[1]",
+                          "width": "fill_container",
+                          "variant": {
+                            "state": "default"
+                          },
+                          "descendants": {
+                            "X4Nz4A": {
+                              "name": "contacto.paso1.interes.options[1]",
+                              "content": "La dirección ya eligió una idea y queremos llevarla a producción"
+                            }
+                          }
+                        },
+                        {
+                          "id": "c4Eug",
+                          "type": "ref",
+                          "ref": "ibzjw",
+                          "name": "contacto.paso1.interes.options[2]",
+                          "width": "fill_container",
+                          "variant": {
+                            "state": "default"
+                          },
+                          "descendants": {
+                            "X4Nz4A": {
+                              "name": "contacto.paso1.interes.options[2]",
+                              "content": "Tenemos un tema concreto de datos, conocimiento, automatización o software"
+                            }
+                          }
+                        },
+                        {
+                          "id": "HnuDJ",
+                          "type": "ref",
+                          "ref": "ibzjw",
+                          "name": "contacto.paso1.interes.options[3]",
+                          "width": "fill_container",
+                          "variant": {
+                            "state": "default"
+                          },
+                          "descendants": {
+                            "X4Nz4A": {
+                              "name": "contacto.paso1.interes.options[3]",
+                              "content": "Otra cosa: prefiero explicarlo en la conversación"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "j0wJB",
+                      "type": "ref",
+                      "ref": "a0Qua",
+                      "name": "contacto.paso1.mensaje.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "GDAdI": {
+                          "name": "contacto.paso1.mensaje.label",
+                          "content": "Cuéntenos en una o dos frases qué tiene en mente (opcional)"
+                        },
+                        "GDFPy": {
+                          "height": 96
+                        },
+                        "evk8I": {
+                          "name": "contacto.paso1.mensaje.placeholder",
+                          "content": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
+                        },
+                        "sp7EA": {
+                          "enabled": false
+                        },
+                        "a1U5fO": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "mBcIV",
+                      "type": "ref",
+                      "ref": "KP7Tq",
+                      "name": "contacto.paso1.marketing.label",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "unchecked"
+                      },
+                      "descendants": {
+                        "WwMcV": {
+                          "name": "contacto.paso1.marketing.label",
+                          "content": "Quiero recibir contenido ocasional de Cabana Data (opcional)"
+                        }
+                      }
+                    },
+                    {
+                      "id": "d8gqu",
+                      "type": "ref",
+                      "ref": "qgowj",
+                      "name": "Qué pasa después de enviar",
+                      "width": "fill_container",
+                      "variant": {
+                        "tone": "light"
+                      },
+                      "descendants": {
+                        "cw4ah": {
+                          "name": "contacto.confianza.title",
+                          "content": "Qué pasa después de enviar"
+                        },
+                        "YY0wd": {
+                          "name": "contacto.confianza.items[0]",
+                          "content": "Recibe una confirmación en su correo en segundos."
+                        },
+                        "bjwSe": {
+                          "name": "contacto.confianza.items[1]",
+                          "content": "Le responde una persona de nuestro equipo, no un sistema automático."
+                        },
+                        "CKLUH": {
+                          "name": "contacto.confianza.plazo",
+                          "content": "La respuesta llega en un día hábil."
+                        },
+                        "omdGl": {
+                          "name": "contacto.confianza.items[2]",
+                          "content": "Si hay una oportunidad, reservamos 20 minutos. Conviene que participe quien decide la inversión."
+                        },
+                        "eBLmP": {
+                          "name": "contacto.confianza.items[3]",
+                          "content": "Si no somos el aliado adecuado, se lo decimos."
+                        }
+                      }
+                    },
+                    {
+                      "id": "tJVXu",
+                      "type": "ref",
+                      "ref": "V3YXJD",
+                      "name": "Botón",
+                      "width": "fill_container",
+                      "variant": {
+                        "state": "normal"
+                      },
+                      "descendants": {
+                        "FZVRU": {
+                          "name": "contacto.paso1.boton",
+                          "content": "Quiero conversar 20 minutos"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "EPTle",
+                      "name": "contacto.paso1.consentimiento.texto",
+                      "fill": "$muted-foreground",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Al continuar, acepta que Cabana Data use estos datos para responder esta solicitud. Puede pedir acceso, corrección o eliminación de sus datos en cualquier momento.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sjd4j",
+                      "name": "contacto.paso1.consentimiento.enlace",
+                      "fill": "$primary",
+                      "content": "Política de privacidad",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QaIkW",
+              "name": "Footer",
+              "clip": true,
+              "width": "fill_container",
+              "fill": "$cabana-dark",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                32,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "iBtjd",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "Cabana Data",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "St7Yh",
+                  "name": "Links",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wOzRw",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "U4wFy",
+                          "name": "Ruta IA",
+                          "fill": "#cbd5e1",
+                          "content": "Ruta IA",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Rvk6X",
+                          "fill": "#cbd5e1",
+                          "content": "Lo que hacemos",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "O7IwGu",
+                          "fill": "#cbd5e1",
+                          "content": "Cómo trabajamos",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kNu7Z",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SNzGO",
+                          "fill": "#cbd5e1",
+                          "content": "Blog",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bfeoB",
+                          "fill": "#cbd5e1",
+                          "content": "Contacto",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H9gEI",
+                  "name": "Contacto",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OF0Bi",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zkkpz",
+                          "fill": "#cbd5e1",
+                          "content": "service@cabanadata.com",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dCZpL",
+                          "fill": "#cbd5e1",
+                          "content": "+506 8511-5245",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon",
+                      "id": "B4DV1",
+                      "name": "linkedin",
+                      "width": 24,
+                      "height": 24,
+                      "icon": "linkedin",
+                      "library": "lucide",
+                      "fill": "#ffffff"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "bY1cx",
+                  "name": "Divider",
+                  "fill": "#ffffff1f",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "l3yil9",
+                  "name": "Franja legal",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xvRCR",
+                      "fill": "#94a3b8",
+                      "content": "© 2026 cabanadata.com · San José, Costa Rica 🇨🇷",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "b4N9n",
+                      "fill": "#94a3b8",
+                      "content": "Política de Privacidad",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "F9Vs82",
+              "type": "ref",
+              "ref": "oHHv6",
+              "name": "Banner de cookies",
+              "layoutPosition": "absolute",
+              "x": 12,
+              "y": 635,
+              "width": 366
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "id": "J7lKy",
+          "x": 2100,
+          "y": 5100,
+          "name": "Anotación cookies",
+          "width": 320,
+          "height": 260,
+          "content": "Anotación · Banner de cookies: el archivo de copy no tiene texto. Las claves contacto.cookies.texto, .aceptar, .rechazar y .enlace son una PROPUESTA y no se publican hasta que dirección las apruebe. Rechazar y Aceptar pesan igual. Aparece abajo a la izquierda en escritorio y abajo a todo el ancho en móvil; el aviso de idioma pasa arriba del banner cuando coinciden."
         }
       ]
     }

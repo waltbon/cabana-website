@@ -51,6 +51,7 @@ export async function POST(req: NextRequest) {
       const confirmation = confirmationEmail({
         nombre: data.nombre.split(" ")[0],
         interes: data.interes,
+        locale: raw.locale as string | undefined,
       });
       const notice = internalNotice({
         ...data,

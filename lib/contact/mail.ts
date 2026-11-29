@@ -1,8 +1,11 @@
 import es from "@/messages/es.json";
+import en from "@/messages/en.json";
 import { siteConfig } from "@/site.config";
 import { CONTACT_EMAIL, INTERES } from "./constants";
 
-const c = es.contacto;
+type Locale = "es" | "en";
+const CONTACTO = { es: es.contacto, en: en.contacto };
+const pick = (locale: string) => CONTACTO[locale === "en" ? "en" : "es"];
 
 export const FIRMA_NOMBRE = "Walter Bonilla";
 
@@ -15,7 +18,8 @@ export function fmt(text: string, vars: Record<string, string>) {
   return text.replace(/\{(\w+)\}/g, (m, k: string) => vars[k] ?? m);
 }
 
-export function interesLabel(interes: string) {
+export function interesLabel(interes: string, locale: Locale | string = "es") {
+  const c = pick(locale);
   const i = (INTERES as readonly string[]).indexOf(interes);
   return c.paso1.interes.options[i] ?? interes;
 }
@@ -50,10 +54,11 @@ ${m.paragraphs.map((p) => `<p style="margin:0 0 16px">${toHtml(p)}</p>`).join("\
   return { subject: m.subject, text, html };
 }
 
-export function confirmationEmail(p: { nombre: string; interes: string }) {
+export function confirmationEmail(p: { nombre: string; interes: string; locale?: string }) {
+  const c = pick(p.locale ?? "es");
   const vars = {
     nombre: p.nombre,
-    interes: interesLabel(p.interes),
+    interes: interesLabel(p.interes, p.locale),
     enlaceAgenda: agendaUrl(),
     firmaNombre: FIRMA_NOMBRE,
   };
@@ -67,6 +72,7 @@ export function confirmationEmail(p: { nombre: string; interes: string }) {
 }
 
 export function preparationEmail(p: {
+  locale?: string;
   nombre: string;
   fecha: string;
   hora: string;
@@ -74,7 +80,10 @@ export function preparationEmail(p: {
   enlaceVideollamada: string;
   enlaceCambio: string;
 }) {
-  const vars = { ...p, firmaNombre: FIRMA_NOMBRE };
+  const c = pick(p.locale ?? "es");
+  const { locale: _locale, ...rest } = p;
+  void _locale;
+  const vars = { ...rest, firmaNombre: FIRMA_NOMBRE };
   return render({
     subject: fmt(c.correoPreparacion.asunto, vars),
     preheader: c.correoPreparacion.preheader,
