@@ -1,0 +1,318 @@
+{
+  "property": "sc-domain:cabanadata.com",
+  "rows": [
+    {
+      "keys": [
+        "https://cabanadata.com/"
+      ],
+      "clicks": 4,
+      "impressions": 20,
+      "ctr": 20.0,
+      "position": 11.4,
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades/producto-digital"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 50.0,
+      "position": 5.5,
+      "page": "https://cabanadata.com/capacidades/producto-digital"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/services"
+      ],
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 4.9,
+      "page": "https://cabanadata.com/services"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/about"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 6.8,
+      "page": "https://cabanadata.com/about"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 72.9,
+      "page": "https://cabanadata.com/capacidades"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades/agentes-ia-a-medida"
+      ],
+      "clicks": 0,
+      "impressions": 54,
+      "ctr": 0,
+      "position": 52.1,
+      "page": "https://cabanadata.com/capacidades/agentes-ia-a-medida"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 103,
+      "ctr": 0,
+      "position": 41.2,
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades/ingenieria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 27.6,
+      "page": "https://cabanadata.com/capacidades/ingenieria-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en"
+      ],
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 7.8,
+      "page": "https://cabanadata.com/en"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/ai-first-move"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9,
+      "page": "https://cabanadata.com/en/ai-first-move"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/capacidades"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 5.1,
+      "page": "https://cabanadata.com/en/capacidades"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/capacidades/agentes-ia-a-medida"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "page": "https://cabanadata.com/en/capacidades/agentes-ia-a-medida"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 59.3,
+      "page": "https://cabanadata.com/en/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/capacidades/ingenieria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "page": "https://cabanadata.com/en/capacidades/ingenieria-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/how-we-work"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4.8,
+      "page": "https://cabanadata.com/en/how-we-work"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/posts?category=ai"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://cabanadata.com/en/posts?category=ai"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/services/dashboards-analytics-interfaces"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4.5,
+      "page": "https://cabanadata.com/en/services/dashboards-analytics-interfaces"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/agentes-de-ia-supervision-humana"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://cabanadata.com/posts/agentes-de-ia-supervision-humana"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/business-case-de-ia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://cabanadata.com/posts/business-case-de-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/casos-de-uso-de-ia"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 39,
+      "page": "https://cabanadata.com/posts/casos-de-uso-de-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/empresa-lista-para-ia-checklist"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 27.5,
+      "page": "https://cabanadata.com/posts/empresa-lista-para-ia-checklist"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/estrategia-de-ia-para-empresas"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 19,
+      "page": "https://cabanadata.com/posts/estrategia-de-ia-para-empresas"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/metodologia-aer"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://cabanadata.com/posts/metodologia-aer"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/piloto-vs-produccion-ia"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 3.9,
+      "page": "https://cabanadata.com/posts/piloto-vs-produccion-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.5,
+      "page": "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/roi-de-ia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 20.5,
+      "page": "https://cabanadata.com/posts/roi-de-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts?category=ai"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "page": "https://cabanadata.com/posts?category=ai"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/ruta-ia"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 9.3,
+      "page": "https://cabanadata.com/ruta-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/services/ai-readiness-assessment"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://cabanadata.com/services/ai-readiness-assessment"
+    },
+    {
+      "keys": [
+        "https://ruta-ai.cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6.3,
+      "page": "https://ruta-ai.cabanadata.com/"
+    }
+  ],
+  "totals": {
+    "clicks": 6,
+    "impressions": 337,
+    "ctr": 1.78,
+    "position": 0
+  },
+  "quick_wins": [],
+  "row_count": 30,
+  "error": null,
+  "date_range": {
+    "start": "2026-11-13",
+    "end": "2026-11-19"
+  }
+}
