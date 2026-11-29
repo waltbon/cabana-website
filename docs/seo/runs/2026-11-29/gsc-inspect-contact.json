@@ -1,0 +1,115 @@
+{
+  "property": "sc-domain:cabanadata.com",
+  "total": 3,
+  "results": [
+    {
+      "url": "https://cabanadata.com/contact",
+      "property": "sc-domain:cabanadata.com",
+      "index_status": {
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "INDEXING_ALLOWED",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-11-24T15:18:37Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://cabanadata.com/services/ai-readiness-assessment",
+          "https://cabanadata.com/en/",
+          "https://cabanadata.com/"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": "https://cabanadata.com/contact",
+        "user_canonical": "https://cabanadata.com/contact",
+        "match": true
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": {
+        "verdict": "PASS",
+        "detected_items": [
+          {
+            "type": "Breadcrumbs",
+            "items": [
+              {
+                "name": "Unnamed item",
+                "issues": []
+              }
+            ]
+          }
+        ]
+      },
+      "verdict": "PASS",
+      "error": null
+    },
+    {
+      "url": "https://cabanadata.com/en/contact",
+      "property": "sc-domain:cabanadata.com",
+      "index_status": {
+        "verdict": "NEUTRAL",
+        "coverage_state": "Crawled - currently not indexed",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-07-22T12:21:15Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://cabanadata.com/en/services/data-analytics-use-case",
+          "https://cabanadata.com/contact",
+          "https://cabanadata.com/sitemap.xml"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": null,
+        "user_canonical": null,
+        "match": null
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": null,
+      "verdict": "NEUTRAL",
+      "error": null
+    },
+    {
+      "url": "https://cabanadata.com/contact/gracias",
+      "property": "sc-domain:cabanadata.com",
+      "index_status": {
+        "verdict": "NEUTRAL",
+        "coverage_state": "URL is unknown to Google",
+        "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+        "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "last_crawl_time": null,
+        "crawled_as": null,
+        "referring_urls": []
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": null,
+        "user_canonical": null,
+        "match": null
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": null,
+      "verdict": "NEUTRAL",
+      "error": null
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "fail": 0,
+    "neutral": 2,
+    "error": 0
+  },
+  "error": null
+}

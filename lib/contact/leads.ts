@@ -117,6 +117,24 @@ export function leadTags(p: { interes: string; correoPersonal: boolean }) {
   ];
 }
 
+const SERVICIO_COMERCIAL: Record<string, string> = {
+  "ruta-ia": "Ruta IA",
+  "ai-first-move": "AI First Move",
+  area: "Sin definir",
+  otro: "Sin definir",
+};
+
+/** "Origen del Lead" (shared field): paid search, then blog, then plain form. */
+export function origenDelLead(attribution: Attribution, origen: string | undefined) {
+  if (
+    attribution.utm_source?.toLowerCase() === "google" &&
+    attribution.utm_medium?.toLowerCase() === "cpc"
+  ) {
+    return "Google Ads";
+  }
+  return origen ? "Blog" : "Formulario web";
+}
+
 export async function createLead(
   data: Paso1,
   attribution: Attribution,
@@ -142,13 +160,16 @@ export async function createLead(
     .join("\n");
 
   const custom_fields = await toCustomFields({
-    Correo: data.correo,
+    "Contacto principal": data.nombre,
+    "Correo del contacto": data.correo,
     Empresa: data.empresa,
     "Interés": data.interes,
     Mensaje: data.mensaje,
     "Ruta sugerida": data.interes,
     "Correo personal": correoPersonal,
-    Estado: "nuevo",
+    "Estado del formulario": "nuevo",
+    "Servicio Comercial": SERVICIO_COMERCIAL[data.interes],
+    "Campaña Origen": attribution.utm_campaign || origen,
     "Aceptó aviso de privacidad": new Date().toISOString(),
     "Versión del aviso": CONSENT_VERSION,
     "Acepta contenido": data.marketing,
@@ -158,7 +179,7 @@ export async function createLead(
     "UTM term": attribution.utm_term,
     "UTM content": attribution.utm_content,
     Origen: origen,
-    "Origen del Lead": "Website",
+    "Origen del Lead": origenDelLead(attribution, origen),
     "Página de aterrizaje": attribution.landing,
     Referrer: attribution.referrer,
   });
@@ -167,7 +188,7 @@ export async function createLead(
     clickup<Lead>(`/list/${listId}/task`, {
       method: "POST",
       body: JSON.stringify({
-        name: `Lead: ${data.nombre} - ${data.correo}`,
+        name: `${data.empresa} – ${data.nombre}`,
         markdown_description: description,
         tags: leadTags({ interes: data.interes, correoPersonal }),
         custom_fields: fields,
@@ -185,7 +206,7 @@ export async function updatePaso2(taskId: string, data: Paso2) {
   await setFields(taskId, {
     Cargo: data.cargo,
     "Tecnología": data.tecnologia,
-    Estado: "respondido",
+    "Estado del formulario": "respondido",
   });
   await addComment(
     taskId,
@@ -198,7 +219,7 @@ export async function updatePaso2(taskId: string, data: Paso2) {
 }
 
 export async function markReservado(taskId: string, when: string) {
-  await setFields(taskId, { Estado: "reservado" });
+  await setFields(taskId, { "Estado del formulario": "reservado" });
   await addComment(taskId, `Conversación reservada: ${when}`);
 }
 
@@ -209,22 +230,26 @@ export function addComment(taskId: string, text: string) {
   });
 }
 
-/** Newest lead whose task name contains the email (names are "Lead: name - email"). */
+/** Newest lead whose "Correo del contacto" matches (task names no longer carry the email). */
 export async function findLeadByEmail(email: string) {
   const { listId } = credentials();
   const needle = email.toLowerCase();
   for (let page = 0; page < 5; page++) {
-    const data = await clickup<{ tasks: { id: string; name: string }[] }>(
-      `/list/${listId}/task?page=${page}&order_by=created&reverse=true&include_closed=true`,
+    const data = await clickup<{
+      tasks: { id: string; name: string; custom_fields?: { name: string; value?: unknown }[] }[];
+    }>(`/list/${listId}/task?page=${page}&order_by=created&reverse=true&include_closed=true`);
+    const hit = data.tasks.find((t) =>
+      t.custom_fields?.some(
+        (f) => f.name.toLowerCase() === "correo del contacto" && String(f.value ?? "").toLowerCase() === needle,
+      ),
     );
-    const hit = data.tasks.find((t) => t.name.toLowerCase().endsWith(` - ${needle}`));
     if (hit) return hit;
     if (data.tasks.length < 100) break;
   }
   return null;
 }
 
-/** Current "Estado" option name of a contact (nuevo, respondido, reservado). */
+/** Current "Estado del formulario" option name of a contact (nuevo, respondido, reservado). */
 export async function getLeadEstado(taskId: string) {
   const task = await clickup<{
     custom_fields?: {
@@ -233,6 +258,6 @@ export async function getLeadEstado(taskId: string) {
       type_config?: { options?: { name: string; orderindex: number }[] };
     }[];
   }>(`/task/${taskId}`);
-  const field = task.custom_fields?.find((f) => f.name.toLowerCase() === "estado");
+  const field = task.custom_fields?.find((f) => f.name.toLowerCase() === "estado del formulario");
   return field?.type_config?.options?.find((o) => o.orderindex === Number(field.value))?.name;
 }
