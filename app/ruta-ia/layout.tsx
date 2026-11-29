@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Reddit_Sans } from "next/font/google";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { Analytics } from "@vercel/analytics/react";
+import { CookieBanner } from "@/components/consent/cookie-banner";
 import { cn } from "@/lib/utils";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
@@ -141,6 +142,7 @@ export default async function RutaIALayout({
                           </LazyMotionProvider>
           </ThemeProvider>
           <Analytics />
+          <CookieBanner copy={(messages.contacto as unknown as { cookies: { texto: string; aceptar: string; rechazar: string; enlace: string } }).cookies} />
         </NextIntlClientProvider>
       </body>
     </html>

@@ -92,14 +92,17 @@ export default async function ContactPage({
       "@type": "ContactPage",
       name: t("meta.title"),
       description: t("meta.description"),
-      url: `${siteConfig.site_domain}/contact`,
-      inLanguage: "es-CR",
+      url: `${siteConfig.site_domain}${locale === "en" ? "/en" : ""}/contact`,
+      inLanguage: locale === "en" ? "en" : "es-CR",
       isPartOf: { "@type": "WebSite", name: siteConfig.site_name, url: siteConfig.site_domain },
       about: {
         "@type": "Organization",
         name: siteConfig.site_name,
         url: siteConfig.site_domain,
-        description: "Cabana Data es una consultoría de IA en Costa Rica que lleva la IA a producción con método",
+        description:
+          locale === "en"
+            ? "Cabana Data is an AI consultancy in Costa Rica that takes AI to production with a method"
+            : "Cabana Data es una consultoría de IA en Costa Rica que lleva la IA a producción con método",
       },
     },
     {

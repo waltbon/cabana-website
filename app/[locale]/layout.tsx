@@ -10,6 +10,7 @@ import Script from "next/script";
 import { siteConfig } from "@/site.config";
 import { locales, type Locale } from "@/i18n/config";
 import { Footer } from "@/components/footer";
+import { CookieBanner } from "@/components/consent/cookie-banner";
 import { LanguageSuggestion } from "@/components/language-suggestion";
 import { Nav } from "./_components/nav";
 import { LazyMotionProvider } from "@/components/animations/lazy-motion-provider";
@@ -242,6 +243,11 @@ export default async function LocaleLayout({
   // Q22 (C): Spanish pages suggest the English version to English-preferring
   // browsers, so the suggestion is written in English.
   const suggestion = await getTranslations({ locale: "en", namespace: "languageSuggestion" });
+  const cookies = (
+    messages.contacto as unknown as {
+      cookies: { texto: string; aceptar: string; rechazar: string; enlace: string };
+    }
+  ).cookies;
 
   return (
     <html lang={locale} suppressHydrationWarning>
@@ -304,6 +310,7 @@ export default async function LocaleLayout({
                           </LazyMotionProvider>
           </ThemeProvider>
           <Analytics />
+          <CookieBanner copy={cookies} />
         </NextIntlClientProvider>
       </body>
     </html>

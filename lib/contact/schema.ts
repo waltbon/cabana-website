@@ -2,7 +2,6 @@ import { z } from "zod";
 import {
   INTERES,
   PERSONAL_EMAIL_DOMAINS,
-  PLANTA,
   TECNOLOGIA,
 } from "./constants";
 
@@ -33,7 +32,6 @@ export type Paso1 = z.infer<typeof paso1Schema>;
 export const paso2Schema = z.object({
   cargo: z.string().trim().max(120).optional(),
   tecnologia: z.enum(TECNOLOGIA).optional(),
-  planta: z.enum(PLANTA).optional(),
 });
 export type Paso2 = z.infer<typeof paso2Schema>;
 

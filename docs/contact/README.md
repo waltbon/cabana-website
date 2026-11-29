@@ -26,9 +26,7 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 | Mensaje | Texto largo | — |
 | Cargo | Texto corto | — |
 | Tecnología | Desplegable | al-tanto, no-involucrada, sin-area |
-| Planta | Desplegable | si, no |
 | Ruta sugerida | Desplegable | ruta-ia, ai-first-move, area, otro |
-| Fuera de perfil | Casilla | — |
 | Correo personal | Casilla | — |
 | Estado | Desplegable | nuevo, respondido, reservado |
 | Aceptó aviso de privacidad | Fecha | — |
@@ -54,6 +52,10 @@ Google Calendar no avisa por webhook cuando alguien reserva una cita. Opciones: 
   "enlaceVideollamada": "https://…", "enlaceCambio": "https://…"
 }
 ```
+
+## Cookies
+
+Banner (`components/consent/cookie-banner.tsx`, copy en `contacto.cookies.*`). GA4 se carga por defecto con Consent Mode v2: sin aceptar, `analytics_storage` está denegado (sin cookies, sin señales de publicidad); al aceptar pasa a `granted`. Apollo y la cookie de atribución `cabana_origen` solo existen tras aceptar. Aceptar guarda `cabana_consent=granted` y la atribución de esa visita; Rechazar guarda solo `cabana_consent=denied`, borra `cabana_origen` y las cookies `_ga*`. Vercel Analytics no usa cookies y sigue activo. Las cookies necesarias (`cabana_contacto`, `NEXT_LOCALE`) no dependen de la elección. Un contacto de quien rechazó se guarda sin UTM, referrer ni página de aterrizaje. GA4 sin consentimiento es debatible en la UE, Chile y Colombia: lo debe revisar el asesor legal.
 
 ## Eventos (GA4)
 

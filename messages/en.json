@@ -3626,139 +3626,137 @@
   },
   "contacto": {
     "meta": {
-      "title": "Contacto | Converse 20 minutos con Cabana Data",
-      "description": "Cabana Data es una consultoría de IA en Costa Rica. Cuéntenos qué quiere resolver y reserve 20 minutos con nuestro equipo.",
-      "ogTitle": "Converse 20 minutos con Cabana Data sobre lo que quiere resolver con IA",
-      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos 20 minutos."
+      "title": "Contact | Talk for 20 minutes with Cabana Data",
+      "description": "Cabana Data is an AI consultancy in Costa Rica. Tell us what you want to solve and book 20 minutes with our team.",
+      "ogTitle": "Talk for 20 minutes with Cabana Data about what you want to solve with AI",
+      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book 20 minutes."
     },
     "hero": {
-      "eyebrow": "Contacto",
-      "title": "Conversemos 20 minutos sobre lo que quiere resolver con IA",
-      "body": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos una conversación de 20 minutos. Sin compromiso."
+      "eyebrow": "Contact",
+      "title": "Let's talk for 20 minutes about what you want to solve with AI",
+      "body": "Tell us about your situation. Someone from our team will reply and, if there is an opportunity, we will book a 20-minute conversation. No commitment."
     },
     "confianza": {
-      "title": "Qué pasa después de enviar",
+      "title": "What happens after you send it",
       "items": [
-        "Recibe una confirmación en su correo en segundos.",
-        "Le responde una persona de nuestro equipo, no un sistema automático.",
-        "Si hay una oportunidad, reservamos 20 minutos. Conviene que participe quien decide la inversión.",
-        "Si no somos el aliado adecuado, se lo decimos."
+        "You get a confirmation by email within seconds.",
+        "A person from our team replies, not an automated system.",
+        "If there is an opportunity, we book 20 minutes. It helps if the person who decides on the investment joins.",
+        "If we are not the right partner, we will tell you."
       ],
-      "plazo": "La respuesta llega en un día hábil."
+      "plazo": "We reply within one business day."
     },
     "paso1": {
-      "progreso": "Paso 1 de 2",
+      "progreso": "Step 1 of 2",
       "nombre": {
-        "label": "Nombre completo"
+        "label": "Full name"
       },
       "correo": {
-        "label": "Correo de trabajo",
-        "ayuda": "Solo lo usamos para responderle. No lo compartimos ni lo agregamos a listas."
+        "label": "Work email",
+        "ayuda": "We only use it to reply to you. We do not share it or add it to lists."
       },
       "empresa": {
-        "label": "Empresa"
+        "label": "Company"
       },
       "interes": {
-        "label": "¿Qué quiere resolver?",
+        "label": "What do you want to solve?",
         "options": [
-          "Tenemos varias ideas de IA y no sabemos cuál elegir",
-          "La dirección ya eligió una idea y queremos llevarla a producción",
-          "Tenemos un tema concreto de datos, conocimiento, automatización o software",
-          "Otra cosa: prefiero explicarlo en la conversación"
+          "We have several AI ideas and don't know which to choose",
+          "Leadership has already chosen an idea and we want to take it to production",
+          "We have a specific topic in data, knowledge, automation or software",
+          "Something else: I prefer to explain it in the conversation"
         ]
       },
       "mensaje": {
-        "label": "Cuéntenos en una o dos frases qué tiene en mente (opcional)",
-        "placeholder": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
+        "label": "Tell us in a sentence or two what you have in mind (optional)",
+        "placeholder": "For example: we want an assistant to answer internal questions about our procedures."
       },
       "consentimiento": {
-        "texto": "Al continuar, acepta que Cabana Data use estos datos para responder esta solicitud. Puede pedir acceso, corrección o eliminación de sus datos en cualquier momento.",
-        "enlace": "Política de privacidad"
+        "texto": "By continuing, you agree that Cabana Data may use this data to respond to this request. You can ask for access, correction or deletion of your data at any time.",
+        "enlace": "Privacy policy"
       },
       "marketing": {
-        "label": "Quiero recibir contenido ocasional de Cabana Data (opcional)"
+        "label": "I would like to receive occasional content from Cabana Data (optional)"
       },
       "boton": {
-        "normal": "Quiero conversar 20 minutos",
-        "cargando": "Enviando…"
+        "normal": "I want to talk for 20 minutes",
+        "cargando": "Sending…"
       }
     },
     "error": {
-      "nombre": "Escriba su nombre completo.",
-      "correo": "Revise su correo: parece que falta algo.",
-      "empresa": "Escriba el nombre de su empresa.",
-      "interes": "Elija la opción que más se parece a su situación.",
-      "general": "No pudimos enviar su solicitud. Intente de nuevo en unos minutos.",
-      "alternativa": "Si el problema continúa, escríbanos a {correoContacto}."
+      "nombre": "Enter your full name.",
+      "correo": "Check your email: something seems to be missing.",
+      "empresa": "Enter your company name.",
+      "interes": "Choose the option that best matches your situation.",
+      "general": "We could not send your request. Please try again in a few minutes.",
+      "alternativa": "If the problem continues, write to us at {correoContacto}."
     },
     "paso2": {
-      "progreso": "Paso 2 de 2",
-      "title": "Recibimos su solicitud, {nombre}",
-      "body": "Ya tiene una confirmación en su correo. Elija un horario para conversar 20 minutos, o ayúdenos a prepararnos con unas preguntas breves.",
+      "progreso": "Step 2 of 2",
+      "title": "We received your request, {nombre}",
+      "body": "You already have a confirmation in your email. Choose a time to talk for 20 minutes, or help us prepare with a few short questions.",
       "calendario": {
-        "title": "Elija un horario de 20 minutos",
-        "ayuda": "Si prefiere no reservar ahora, le enviamos el enlace por correo.",
-        "cargando": "Cargando el calendario…",
-        "alternativa": "¿No ve el calendario? Ábralo en una pestaña nueva."
+        "title": "Choose a 20-minute time slot",
+        "ayuda": "If you prefer not to book now, we will email you the link.",
+        "cargando": "Loading the calendar…",
+        "alternativa": "Can't see the calendar? Open it in a new tab."
       },
       "preguntas": {
-        "title": "Ayúdenos a prepararnos (opcional, un minuto)",
-        "boton": "Guardar respuestas",
-        "guardado": "Gracias. Esto nos ayuda a preparar la conversación."
+        "title": "Help us prepare (optional, one minute)",
+        "boton": "Save answers",
+        "guardado": "Thank you. This helps us prepare for the conversation."
       },
       "cargo": {
-        "label": "Su cargo",
-        "placeholder": "Por ejemplo: Gerente general"
+        "label": "Your job title",
+        "placeholder": "For example: General Manager"
       },
       "tecnologia": {
-        "label": "¿Participa su área de tecnología?",
+        "label": "Is your technology team involved?",
         "options": [
-          "Sí, ya está al tanto",
-          "Aún no la hemos involucrado",
-          "No tenemos un área de tecnología"
+          "Yes, they are already aware",
+          "We have not involved them yet",
+          "We do not have a technology team"
         ]
-      },
-      "planta": {
-        "label": "¿Su tema es de planta industrial (PLC, SCADA)?",
-        "options": [
-          "Sí",
-          "No"
-        ],
-        "aviso": "Gracias por decírnoslo. En entornos de planta probablemente no somos el aliado más adecuado. Con gusto se lo explicamos en una conversación breve."
       }
     },
     "reservado": {
-      "title": "Su conversación quedó reservada",
-      "body": "Le enviamos la invitación a su correo. Si necesita cambiar el horario, use el enlace de esa invitación.",
-      "enlace": "Mientras tanto, conozca cómo trabajamos"
+      "title": "Your conversation is booked",
+      "body": "We sent the invitation to your email. If you need to change the time, use the link in that invitation.",
+      "enlace": "In the meantime, see how we work"
     },
     "correoConfirmacion": {
-      "asunto": "Recibimos su solicitud, {nombre}",
-      "preheader": "Una persona de nuestro equipo le responde. Puede elegir ya un horario.",
+      "asunto": "We received your request, {nombre}",
+      "preheader": "Someone from our team will reply. You can already choose a time.",
       "cuerpo": [
-        "Hola, {nombre}:",
-        "Recibimos su solicitud. Usted nos indicó: «{interes}».",
-        "Qué sigue. Una persona de nuestro equipo le responde. Si prefiere adelantarse, elija ya un horario de 20 minutos: {enlaceAgenda}",
-        "Cómo es la conversación. Dura 20 minutos y no necesita preparar nada. Nos cuenta qué quiere resolver y le decimos con franqueza si podemos ayudarle y por dónde empezaríamos. Si no somos el aliado adecuado, también se lo decimos.",
-        "Sobre sus datos. Los usamos solo para responder su solicitud. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
-        "Si algo es urgente, responda directamente a este mensaje."
+        "Hello, {nombre}:",
+        "We received your request. You told us: «{interes}».",
+        "What happens next. Someone from our team will reply. If you prefer to get ahead, choose a 20-minute time slot now: {enlaceAgenda}",
+        "What the conversation is like. It lasts 20 minutes and you do not need to prepare anything. You tell us what you want to solve and we tell you frankly whether we can help and where we would start. If we are not the right partner, we will tell you that too.",
+        "About your data. We use it only to respond to your request. You can ask us to correct or delete it by replying to this email.",
+        "If something is urgent, reply directly to this message."
       ],
-      "plazo": "La respuesta llega en un día hábil.",
+      "plazo": "We reply within one business day.",
       "firma": "{firmaNombre} Cabana Data"
     },
     "correoPreparacion": {
-      "asunto": "Su conversación con Cabana Data: {fecha}",
-      "preheader": "Qué haremos en los 20 minutos y qué puede traer, si quiere.",
+      "asunto": "Your conversation with Cabana Data: {fecha}",
+      "preheader": "What we will do in the 20 minutes and what you can bring, if you wish.",
       "cuerpo": [
-        "Hola, {nombre}:",
-        "Su conversación de 20 minutos quedó reservada para el {fecha} a las {hora} ({zona}). Enlace de la videollamada: {enlaceVideollamada}",
-        "Qué haremos. Usted nos cuenta su situación. Le decimos si podemos ayudarle y por dónde empezaríamos. Si conviene, acordamos el siguiente paso, incluido el alcance, el plazo y la inversión.",
-        "Qué puede traer, si quiere. Una frase sobre el resultado que busca y, si ya existe, la lista de ideas que han considerado. No necesita preparar nada más.",
-        "Quién conviene que participe. Quien decide la inversión en este tema. Si su área de tecnología también puede unirse, mejor.",
-        "Si necesita cambiar el horario, use este enlace: {enlaceCambio}",
-        "Mientras tanto, puede conocer cómo trabajamos: https://cabanadata.com/como-trabajamos"
+        "Hello, {nombre}:",
+        "Your 20-minute conversation is booked for {fecha} at {hora} ({zona}). Video call link: {enlaceVideollamada}",
+        "What we will do. You tell us about your situation. We tell you whether we can help and where we would start. If it makes sense, we agree on the next step, including scope, timeline and investment.",
+        "What you can bring, if you wish. A sentence about the result you are after and, if it exists, the list of ideas you have considered. You do not need to prepare anything else.",
+        "Who should join. The person who decides on the investment in this topic. If your technology team can also join, even better.",
+        "If you need to change the time, use this link: {enlaceCambio}",
+        "In the meantime, you can see how we work: https://cabanadata.com/en/how-we-work"
       ],
       "firma": "{firmaNombre} Cabana Data"
+    },
+    "cookies": {
+      "texto": "We use our own and third-party cookies to measure how the site is used and to improve it. You decide whether to accept them.",
+      "aceptar": "Accept",
+      "rechazar": "Reject",
+      "enlace": "Privacy policy"
     }
   }
 }

@@ -5,7 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CircleCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { localizedHref } from "@/lib/localized-paths";
-import { COOKIE_CONTACT, PLANTA, TECNOLOGIA } from "@/lib/contact/constants";
+import { COOKIE_CONTACT, TECNOLOGIA } from "@/lib/contact/constants";
 import { getLeadEstado } from "@/lib/contact/leads";
 import { agendaUrl } from "@/lib/contact/mail";
 import { verifyContactToken } from "@/lib/contact/token";
@@ -42,7 +42,6 @@ export default async function GraciasPage({
   const calendar = agendaUrl();
 
   const techLabels = t.raw("paso2.tecnologia.options") as string[];
-  const plantaLabels = t.raw("paso2.planta.options") as string[];
   const copy: PreguntasCopy = {
     title: t("paso2.preguntas.title"),
     cargo: t("paso2.cargo.label"),
@@ -50,11 +49,6 @@ export default async function GraciasPage({
     tecnologia: {
       label: t("paso2.tecnologia.label"),
       options: TECNOLOGIA.map((value, i) => ({ value, label: techLabels[i] })),
-    },
-    planta: {
-      label: t("paso2.planta.label"),
-      options: PLANTA.map((value, i) => ({ value, label: plantaLabels[i] })),
-      aviso: t("paso2.planta.aviso"),
     },
     boton: t("paso2.preguntas.boton"),
     guardado: t("paso2.preguntas.guardado"),

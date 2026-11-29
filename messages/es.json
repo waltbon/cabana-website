@@ -3701,14 +3701,6 @@
           "Aún no la hemos involucrado",
           "No tenemos un área de tecnología"
         ]
-      },
-      "planta": {
-        "label": "¿Su tema es de planta industrial (PLC, SCADA)?",
-        "options": [
-          "Sí",
-          "No"
-        ],
-        "aviso": "Gracias por decírnoslo. En entornos de planta probablemente no somos el aliado más adecuado. Con gusto se lo explicamos en una conversación breve."
       }
     },
     "reservado": {
@@ -3743,6 +3735,12 @@
         "Mientras tanto, puede conocer cómo trabajamos: https://cabanadata.com/como-trabajamos"
       ],
       "firma": "{firmaNombre} Cabana Data"
+    },
+    "cookies": {
+      "texto": "Usamos cookies propias y de terceros para medir cómo se usa el sitio y mejorarlo. Usted decide si las acepta.",
+      "aceptar": "Aceptar",
+      "rechazar": "Rechazar",
+      "enlace": "Política de privacidad"
     }
   }
 }

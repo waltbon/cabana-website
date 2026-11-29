@@ -30,10 +30,15 @@ function withoutAcceptLanguage(request: NextRequest) {
 }
 
 // First-visit attribution (landing page, referrer and UTM) is kept for 30 days
-// in a first-party cookie so /api/contact can store where a contact came from.
+// in a first-party cookie, only after the visitor accepted cookies; the cookie
+// banner (lib/consent.ts) sets it on the page where they accept.
 function withAttribution(request: NextRequest, response: NextResponse | undefined) {
   const res = response ?? NextResponse.next();
-  if (request.method === "GET" && !request.cookies.has(COOKIE_ATTRIBUTION)) {
+  if (
+    request.method === "GET" &&
+    request.cookies.get("cabana_consent")?.value === "granted" &&
+    !request.cookies.has(COOKIE_ATTRIBUTION)
+  ) {
     res.cookies.set(
       COOKIE_ATTRIBUTION,
       encodeAttribution(

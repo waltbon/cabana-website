@@ -2,7 +2,6 @@ export const INTERES = ["ruta-ia", "ai-first-move", "area", "otro"] as const;
 export type Interes = (typeof INTERES)[number];
 
 export const TECNOLOGIA = ["al-tanto", "no-involucrada", "sin-area"] as const;
-export const PLANTA = ["si", "no"] as const;
 export const ESTADO = ["nuevo", "respondido", "reservado"] as const;
 
 /** Version of contacto.paso1.consentimiento.texto stored with each contact. */
