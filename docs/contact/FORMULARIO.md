@@ -53,7 +53,7 @@ La persona no los ve ni los llena.
 
 | Dato | De dónde sale | Para qué sirve |
 |---|---|---|
-| `Estado` | El sistema: `nuevo` al crear, `respondido` al guardar el paso 2, `reservado` (se cambia a mano en ClickUp) | Seguimiento del contacto |
+| `Estado del formulario` | El sistema: `nuevo` al crear, `respondido` al guardar el paso 2, `reservado` (se cambia a mano en ClickUp) | Seguimiento del contacto |
 | `Ruta sugerida` | Igual a la opción elegida en "¿Qué quiere resolver?" | Saber con qué servicio responder |
 | `Correo personal` | Casilla marcada si el dominio es gmail, hotmail, outlook, yahoo u otro de uso personal | Priorizar. No se bloquea el envío |
 | UTM source, medium, campaign, term y content | La URL con la que llegó a su primera visita | Saber qué anuncio o campaña trajo el contacto |
@@ -61,7 +61,9 @@ La persona no los ve ni los llena.
 | `Página de aterrizaje` | Primera página que visitó | Saber qué página genera contactos |
 | `Referrer` | De qué sitio venía | Saber de dónde llegó |
 | `Aceptó aviso de privacidad` y `Versión del aviso` | Fecha y versión del texto que aceptó | Constancia del consentimiento |
-| `Origen del Lead` | Siempre `Website` | Clasificar el lead |
+| `Origen del Lead` | `Google Ads` si `utm_source=google` y `utm_medium=cpc`; `Blog` si llegó con `?origen=`; si no, `Formulario web` | Clasificar el lead |
+| `Servicio Comercial` | Según "¿Qué quiere resolver?": `ruta-ia` → Ruta IA, `ai-first-move` → AI First Move, `area` y `otro` → Sin definir | Servicio a proponer |
+| `Campaña Origen` | `utm_campaign`; si falta, el `origen` | Saber qué campaña o contenido trajo el contacto |
 
 La atribución (UTM, origen, página de aterrizaje y referrer) solo se guarda si la persona aceptó las cookies. Si las rechazó, el contacto se guarda sin esos datos.
 
@@ -71,14 +73,15 @@ Los nombres deben ser exactos. Si falta alguno, el dato se omite y queda en la d
 
 | Campo en ClickUp | Tipo | Qué recibe |
 |---|---|---|
-| Correo | Email | Correo de trabajo |
+| Contacto principal | Texto corto (compartido) | Nombre completo |
+| Correo del contacto | Email (compartido) | Correo de trabajo |
 | Empresa | Texto corto | Empresa |
 | Interés | Texto corto | Opción de "¿Qué quiere resolver?" |
 | Mensaje | Texto largo | Mensaje (si lo escribió) |
 | Cargo | Texto corto | Cargo (paso 2) |
 | Tecnología | Desplegable | `al-tanto`, `no-involucrada` o `sin-area` |
 | Ruta sugerida | Desplegable | `ruta-ia`, `ai-first-move`, `area` u `otro` |
-| Estado | Desplegable | `nuevo`, `respondido` o `reservado` |
+| Estado del formulario | Desplegable (compartido) | `nuevo`, `respondido` o `reservado` |
 | Correo personal | Casilla | Si el correo es personal |
 | Acepta contenido | Casilla | Si marcó el contenido ocasional |
 | Aceptó aviso de privacidad | Fecha | Cuándo aceptó |
@@ -87,9 +90,11 @@ Los nombres deben ser exactos. Si falta alguno, el dato se omite y queda en la d
 | Origen | Texto corto | Origen del enlace |
 | Página de aterrizaje | URL | Primera página visitada |
 | Referrer | URL | Sitio de procedencia |
-| Origen del Lead | Desplegable | `Website` |
+| Origen del Lead | Desplegable (compartido) | `Google Ads`, `Blog` o `Formulario web` |
+| Servicio Comercial | Desplegable (compartido) | `Ruta IA`, `AI First Move` o `Sin definir` |
+| Campaña Origen | Texto corto (compartido) | `utm_campaign` o, si falta, el origen |
 
-La tarea se llama `Lead: <nombre> - <correo>` y lleva etiquetas: `website-lead`, `interes-<valor>` y `correo-personal` (si aplica).
+La tarea se llama `<Empresa> – <nombre>` (el Asistente la ajusta a `<SIGLA> – <nombre corto>` al convertir el contacto) y lleva etiquetas: `website-lead`, `interes-<valor>` y `correo-personal` (si aplica).
 
 ## Enlaces que llevan al formulario
 

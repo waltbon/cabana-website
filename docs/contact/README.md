@@ -20,7 +20,8 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 
 | Campo | Tipo | Valores |
 |---|---|---|
-| Correo | Email | — |
+| Contacto principal | Texto corto (compartido) | — |
+| Correo del contacto | Email (compartido) | — |
 | Empresa | Texto corto | — |
 | Interés | Desplegable | ruta-ia, ai-first-move, area, otro |
 | Mensaje | Texto largo | — |
@@ -28,7 +29,7 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 | Tecnología | Desplegable | al-tanto, no-involucrada, sin-area |
 | Ruta sugerida | Desplegable | ruta-ia, ai-first-move, area, otro |
 | Correo personal | Casilla | — |
-| Estado | Desplegable | nuevo, respondido, reservado |
+| Estado del formulario | Desplegable (compartido) | nuevo, respondido, reservado |
 | Aceptó aviso de privacidad | Fecha | — |
 | Versión del aviso | Texto corto | — |
 | Acepta contenido | Casilla | — |
@@ -36,6 +37,9 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 | Origen | Texto corto | — |
 | Página de aterrizaje | URL | — |
 | Referrer | URL | — |
+| Origen del Lead | Desplegable (compartido) | Google Ads, Blog, Formulario web |
+| Servicio Comercial | Desplegable (compartido) | Ruta IA, AI First Move, Sin definir |
+| Campaña Origen | Texto corto (compartido) | utm_campaign u origen |
 
 `ruta_sugerida` es igual a la opción elegida: la pregunta "quién decide" se quitó del paso 2.
 
