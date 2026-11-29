@@ -3717,14 +3717,6 @@
           "We have not involved them yet",
           "We do not have a technology team"
         ]
-      },
-      "planta": {
-        "label": "Is your topic about an industrial plant (PLC, SCADA)?",
-        "options": [
-          "Yes",
-          "No"
-        ],
-        "aviso": "Thank you for letting us know. In plant environments we are probably not the best fit. We would be glad to explain in a short conversation."
       }
     },
     "reservado": {

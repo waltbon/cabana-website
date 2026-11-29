@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, CircleCheck, Info } from "lucide-react";
+import { Check, CircleCheck } from "lucide-react";
 import { track } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
@@ -10,16 +10,14 @@ export interface PreguntasCopy {
   cargo: string;
   cargoPlaceholder: string;
   tecnologia: { label: string; options: { value: string; label: string }[] };
-  planta: { label: string; options: { value: string; label: string }[]; aviso: string };
   boton: string;
   guardado: string;
 }
 
-function Pills({ name, label, options, onChange }: {
+function Pills({ name, label, options }: {
   name: string;
   label: string;
   options: { value: string; label: string }[];
-  onChange?: (value: string) => void;
 }) {
   return (
     <fieldset className="flex flex-col gap-2">
@@ -27,10 +25,7 @@ function Pills({ name, label, options, onChange }: {
       <div className="flex flex-wrap gap-2">
         {options.map((o) => (
           <label key={o.value} className="relative cursor-pointer">
-            <input
-              type="radio" name={name} value={o.value} className="peer sr-only"
-              onChange={() => onChange?.(o.value)}
-            />
+            <input type="radio" name={name} value={o.value} className="peer sr-only" />
             <span className="inline-flex h-11 items-center gap-2 rounded-full border border-field-border bg-background px-5 text-sm font-medium peer-checked:border-primary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-focus-visible:ring-offset-2 [&>svg]:hidden peer-checked:[&>svg]:block">
               <Check aria-hidden="true" className="size-4" />
               {o.label}
@@ -43,7 +38,6 @@ function Pills({ name, label, options, onChange }: {
 }
 
 export function PreguntasForm({ copy, locale, guardado }: { copy: PreguntasCopy; locale: string; guardado: boolean }) {
-  const [planta, setPlanta] = useState<string>();
   const [saved, setSaved] = useState(guardado);
   const [sending, setSending] = useState(false);
 
@@ -83,14 +77,7 @@ export function PreguntasForm({ copy, locale, guardado }: { copy: PreguntasCopy;
       </div>
 
       <Pills name="tecnologia" label={copy.tecnologia.label} options={copy.tecnologia.options} />
-      <Pills name="planta" label={copy.planta.label} options={copy.planta.options} onChange={setPlanta} />
 
-      {planta === "si" && (
-        <p role="status" className="flex items-start gap-3 rounded-md border border-border bg-section-light p-4 text-sm leading-relaxed">
-          <Info aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-primary" />
-          {copy.planta.aviso}
-        </p>
-      )}
 
       {saved ? (
         <p role="status" className="flex items-start gap-3 rounded-md border border-border bg-section-light p-4 text-sm leading-relaxed">

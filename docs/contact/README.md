@@ -26,9 +26,7 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 | Mensaje | Texto largo | — |
 | Cargo | Texto corto | — |
 | Tecnología | Desplegable | al-tanto, no-involucrada, sin-area |
-| Planta | Desplegable | si, no |
 | Ruta sugerida | Desplegable | ruta-ia, ai-first-move, area, otro |
-| Fuera de perfil | Casilla | — |
 | Correo personal | Casilla | — |
 | Estado | Desplegable | nuevo, respondido, reservado |
 | Aceptó aviso de privacidad | Fecha | — |

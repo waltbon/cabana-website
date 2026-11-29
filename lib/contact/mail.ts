@@ -147,7 +147,6 @@ export function internalNotice(p: {
     `Opción elegida: ${interesLabel(p.interes)}`,
     `Mensaje: ${p.mensaje ?? "-"}`,
     `Ruta sugerida: ${p.interes}`,
-    `Fuera de perfil: no (se actualiza si responde el paso 2)`,
     `Correo personal: ${p.correoPersonal ? "sí" : "no"}`,
     `Origen: ${p.origen ?? "-"} | Aterrizaje: ${p.landing ?? "-"}`,
     `ClickUp: ${p.taskUrl}`,

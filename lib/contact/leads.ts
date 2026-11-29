@@ -2,6 +2,7 @@ import { isPersonalEmail } from "./schema";
 import type { Paso1, Paso2 } from "./schema";
 import type { Attribution } from "./attribution";
 import { CONSENT_VERSION } from "./constants";
+import { siteConfig } from "@/site.config";
 
 const BASE = "https://api.clickup.com/api/v2";
 
@@ -59,7 +60,12 @@ async function toCustomFields(values: Record<string, Value>) {
   const out: { id: string; value: string | boolean | number }[] = [];
   for (const [name, raw] of Object.entries(values)) {
     if (raw === undefined || raw === "") continue;
-    const def = defs.find((f) => f.name.toLowerCase() === name.toLowerCase());
+    // Two fields can share a name (e.g. "Cargo" as dropdown and as text): use
+    // the dropdown only when the value is one of its options.
+    const same = defs.filter((f) => f.name.toLowerCase() === name.toLowerCase());
+    const def =
+      same.find((f) => f.type === "drop_down" && f.type_config?.options?.some((o) => o.name === raw)) ??
+      same.find((f) => f.type !== "drop_down");
     if (!def) {
       console.warn(`ClickUp custom field not found: ${name}`);
       continue;
@@ -71,6 +77,10 @@ async function toCustomFields(values: Record<string, Value>) {
         continue;
       }
       out.push({ id: def.id, value: option.id });
+    } else if (def.type === "url") {
+      // ClickUp rejects anything that is not an absolute URL.
+      const url = String(raw).startsWith("/") ? `${siteConfig.site_domain}${raw}` : String(raw);
+      if (/^https?:\/\//.test(url)) out.push({ id: def.id, value: url });
     } else if (def.type === "date") {
       out.push({ id: def.id, value: new Date(String(raw)).getTime() });
     } else {
@@ -99,12 +109,11 @@ export interface Lead {
   url: string;
 }
 
-export function leadTags(p: { interes: string; correoPersonal: boolean; fueraDePerfil?: boolean }) {
+export function leadTags(p: { interes: string; correoPersonal: boolean }) {
   return [
     "website-lead",
     `interes-${p.interes}`,
     ...(p.correoPersonal ? ["correo-personal"] : []),
-    ...(p.fueraDePerfil ? ["fuera-de-perfil"] : []),
   ];
 }
 
@@ -138,7 +147,6 @@ export async function createLead(
     "Interés": data.interes,
     Mensaje: data.mensaje,
     "Ruta sugerida": data.interes,
-    "Fuera de perfil": false,
     "Correo personal": correoPersonal,
     Estado: "nuevo",
     "Aceptó aviso de privacidad": new Date().toISOString(),
@@ -150,40 +158,41 @@ export async function createLead(
     "UTM term": attribution.utm_term,
     "UTM content": attribution.utm_content,
     Origen: origen,
+    "Origen del Lead": "Website",
     "Página de aterrizaje": attribution.landing,
     Referrer: attribution.referrer,
   });
 
-  return clickup<Lead>(`/list/${listId}/task`, {
-    method: "POST",
-    body: JSON.stringify({
-      name: `Lead: ${data.nombre} - ${data.correo}`,
-      markdown_description: description,
-      tags: leadTags({ interes: data.interes, correoPersonal }),
-      custom_fields,
-    }),
+  const create = (fields: typeof custom_fields) =>
+    clickup<Lead>(`/list/${listId}/task`, {
+      method: "POST",
+      body: JSON.stringify({
+        name: `Lead: ${data.nombre} - ${data.correo}`,
+        markdown_description: description,
+        tags: leadTags({ interes: data.interes, correoPersonal }),
+        custom_fields: fields,
+      }),
+    });
+  // A bad custom field must never lose the contact: retry without them (the
+  // description above already carries every value).
+  return create(custom_fields).catch((error) => {
+    console.warn("ClickUp create with custom fields failed, retrying without", error);
+    return create([]);
   });
 }
 
 export async function updatePaso2(taskId: string, data: Paso2) {
-  const fueraDePerfil = data.planta === "si";
   await setFields(taskId, {
     Cargo: data.cargo,
     "Tecnología": data.tecnologia,
-    Planta: data.planta,
-    "Fuera de perfil": fueraDePerfil,
     Estado: "respondido",
   });
-  if (fueraDePerfil) {
-    await clickup(`/task/${taskId}/tag/fuera-de-perfil`, { method: "POST" }).catch(() => {});
-  }
   await addComment(
     taskId,
     [
       "Respuestas del paso 2:",
       `- Cargo: ${data.cargo ?? "-"}`,
       `- Tecnología: ${data.tecnologia ?? "-"}`,
-      `- Planta: ${data.planta ?? "-"}${fueraDePerfil ? " (fuera de perfil)" : ""}`,
     ].join("\n"),
   );
 }
