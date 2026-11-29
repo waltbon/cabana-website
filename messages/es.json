@@ -3743,6 +3743,12 @@
         "Mientras tanto, puede conocer cómo trabajamos: https://cabanadata.com/como-trabajamos"
       ],
       "firma": "{firmaNombre} Cabana Data"
+    },
+    "cookies": {
+      "texto": "Usamos cookies propias y de terceros para medir cómo se usa el sitio y mejorarlo. Usted decide si las acepta.",
+      "aceptar": "Aceptar",
+      "rechazar": "Rechazar",
+      "enlace": "Política de privacidad"
     }
   }
 }

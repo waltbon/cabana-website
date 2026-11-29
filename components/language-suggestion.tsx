@@ -84,7 +84,7 @@ export function LanguageSuggestion({
     <aside
       lang={target}
       aria-label={labels.message}
-      className="fixed inset-x-4 bottom-4 z-50 flex flex-col gap-4 rounded-xl border bg-background p-5 shadow-lg sm:left-auto sm:right-6 sm:bottom-6 sm:w-100"
+      className="fixed inset-x-4 bottom-4 z-50 max-sm:[html[data-cookie-banner]_&]:bottom-60 flex flex-col gap-4 rounded-xl border bg-background p-5 shadow-lg sm:left-auto sm:right-6 sm:bottom-6 sm:w-100"
     >
       <div className="flex items-start gap-3">
         <Languages className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />

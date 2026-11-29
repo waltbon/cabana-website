@@ -55,6 +55,10 @@ Google Calendar no avisa por webhook cuando alguien reserva una cita. Opciones: 
 }
 ```
 
+## Cookies
+
+Banner (`components/consent/cookie-banner.tsx`, copy en `contacto.cookies.*`). Hasta que la persona acepta no se carga GA4 ni el tracker de Apollo, y no se guarda la cookie de atribución `cabana_origen`. Aceptar guarda `cabana_consent=granted` y la atribución de esa visita; Rechazar guarda solo `cabana_consent=denied`, borra `cabana_origen` y las cookies `_ga*`. Vercel Analytics no usa cookies y sigue activo. Las cookies necesarias (`cabana_contacto`, `NEXT_LOCALE`) no dependen de la elección. Un contacto de quien rechazó se guarda sin UTM, referrer ni página de aterrizaje.
+
 ## Eventos (GA4)
 
 `contacto_inicio`, `contacto_paso1_enviado` (parámetros `interes` y `origen`), `contacto_paso2_guardado`. Nunca llevan nombre, correo ni empresa. `contacto_reserva` queda pendiente: requiere el webhook de agenda y el Measurement Protocol de GA4.

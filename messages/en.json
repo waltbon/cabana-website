@@ -3759,6 +3759,12 @@
         "In the meantime, you can see how we work: https://cabanadata.com/en/how-we-work"
       ],
       "firma": "{firmaNombre} Cabana Data"
+    },
+    "cookies": {
+      "texto": "We use our own and third-party cookies to measure how the site is used and to improve it. You decide whether to accept them.",
+      "aceptar": "Accept",
+      "rechazar": "Reject",
+      "enlace": "Privacy policy"
     }
   }
 }
