@@ -2615,25 +2615,6 @@
     "clients": {
       "title": "Companies already working with us"
     },
-    "symptoms": {
-      "eyebrow": "Three blockers we see often",
-      "title": "The pressure for AI results arrives before clarity",
-      "intro": "Companies want to deliver value with AI, and soon. This is what usually holds them back.",
-      "items": [
-        {
-          "title": "The board wants results with AI",
-          "body": "And every area has a different idea, with no way to know which one should come first."
-        },
-        {
-          "title": "Every area has its own version of the numbers",
-          "body": "And in the meeting you argue about which figure is right instead of deciding."
-        },
-        {
-          "title": "AI trials never reach production",
-          "body": "And without a working use case, there is no evidence to approve the next one."
-        }
-      ]
-    },
     "journey": {
       "title": "Clarity first, results right after",
       "intro": "In 4 weeks you know what to do with AI. In 10 weeks you have the first use case working.",
@@ -2755,6 +2736,13 @@
         }
       ],
       "cta": "See what we do"
+    },
+    "team": {
+      "title": "The people who understand your operation are the ones who build",
+      "intro": "Data and development in one team in San José, Costa Rica. The person you talk to is the one who writes the code.",
+      "caption": "The Cabana Data team in San José, Costa Rica",
+      "imageAlt": "The Cabana Data team at its office in San José, Costa Rica",
+      "link": "Meet the team and see how we work"
     }
   },
   "comoTrabajamos": {
@@ -3753,7 +3741,7 @@
       "firma": "{firmaNombre} Cabana Data"
     },
     "cookies": {
-      "texto": "We use our own and third-party cookies to measure how the site is used and to improve it. You decide whether to accept them.",
+      "texto": "With your permission, we use Google Analytics cookies to learn which content is useful and improve it. Apollo tells us which company you are visiting from. If you reject them, the site works the same.",
       "aceptar": "Accept",
       "rechazar": "Reject",
       "enlace": "Privacy policy"

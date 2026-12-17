@@ -6,11 +6,11 @@ import { localePath } from "@/components/capacidades/config";
 import { CTASection } from "@/components/capacidades/cta-section";
 import { HeroSection } from "./_components/hero-section";
 import { ClientsSection } from "./_components/clients-section";
-import { SymptomsSection } from "./_components/symptoms-section";
 import { JourneySection } from "./_components/journey-section";
 import { ServicesSection } from "./_components/services-section";
 import { MethodSection } from "./_components/method-section";
 import { CasesSection } from "./_components/cases-section";
+import { TeamSection } from "./_components/team-section";
 import { WhatWeDoSection } from "./_components/what-we-do-section";
 
 export async function generateMetadata({
@@ -88,7 +88,7 @@ export default async function Home({
     <>
       <JsonLd schemas={[buildOrganizationSchema(tFooter("tagline"))]} />
       <HeroSection />
-      <SymptomsSection />
+      <TeamSection />
       <JourneySection />
       <ServicesSection />
       <WhatWeDoSection />

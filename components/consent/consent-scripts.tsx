@@ -20,6 +20,9 @@ export function ConsentScripts({ gaId }: { gaId?: string }) {
       window.gtag?.("consent", "update", {
         analytics_storage: value === "granted" ? "granted" : "denied",
       });
+      // The first page_view went out cookieless (not shown in GA4 reports);
+      // resend it so the visit that accepted is counted.
+      if (value === "granted") window.gtag?.("event", "page_view");
     };
     window.addEventListener(CONSENT_EVENT, onChange);
     return () => window.removeEventListener(CONSENT_EVENT, onChange);

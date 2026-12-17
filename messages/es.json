@@ -2599,25 +2599,6 @@
     "clients": {
       "title": "Empresas que ya trabajan con nosotros"
     },
-    "symptoms": {
-      "eyebrow": "Tres frenos que vemos a menudo",
-      "title": "La presión por resultados con IA llega antes que la claridad",
-      "intro": "Las empresas quieren aportar valor con IA, y pronto. Esto es lo que suele frenarlas.",
-      "items": [
-        {
-          "title": "La junta pide resultados con IA",
-          "body": "Y cada área tiene una idea distinta, sin forma de saber cuál conviene primero."
-        },
-        {
-          "title": "Cada área tiene su propia versión de los números",
-          "body": "Y en la reunión se discute cuál dato es el correcto en lugar de decidir."
-        },
-        {
-          "title": "Las pruebas de IA no llegan a producción",
-          "body": "Y sin un caso funcionando, no hay evidencia para aprobar el siguiente."
-        }
-      ]
-    },
     "journey": {
       "title": "Claridad primero, resultados enseguida",
       "intro": "En 4 semanas sabe qué hacer con IA. En 10 semanas tiene el primer caso funcionando.",
@@ -2739,6 +2720,13 @@
         }
       ],
       "cta": "Ver lo que hacemos"
+    },
+    "team": {
+      "title": "Las personas que entienden su operación son las que construyen",
+      "intro": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
+      "caption": "El equipo de Cabana Data en San José, Costa Rica",
+      "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
+      "link": "Conozca al equipo y cómo trabajamos"
     }
   },
   "comoTrabajamos": {
@@ -3737,7 +3725,7 @@
       "firma": "{firmaNombre} Cabana Data"
     },
     "cookies": {
-      "texto": "Usamos cookies propias y de terceros para medir cómo se usa el sitio y mejorarlo. Usted decide si las acepta.",
+      "texto": "Con su permiso, usamos cookies de Google Analytics para saber qué contenido resulta útil y mejorarlo. Apollo nos indica desde qué empresa nos visita. Si rechaza, el sitio funciona igual.",
       "aceptar": "Aceptar",
       "rechazar": "Rechazar",
       "enlace": "Política de privacidad"
