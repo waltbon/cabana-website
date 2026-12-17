@@ -4,7 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/i18n/navigation";
 
-/** Real team photo between Cases and Method (design: CH-equipo-home, option A). */
+/** Real team photo right after the hero (design: CH-equipo-home, option B). */
 export async function TeamSection() {
   const [t, tTeam] = await Promise.all([
     getTranslations("inicio.team"),

@@ -51957,7 +51957,7 @@
           "x": 0,
           "y": 50843,
           "name": "CH-equipo-home: pantallas",
-          "width": 5400,
+          "width": 6000,
           "height": 11200,
           "fill": "#ffffff00",
           "layout": "none",
@@ -54699,7 +54699,7 @@
               "id": "DIxOE",
               "x": 1640,
               "y": 0,
-              "name": "CH-equipo-home/Inicio (opción B)",
+              "name": "CH-equipo-home/Inicio (opción B, elegida)",
               "width": 1440,
               "fill": "$background",
               "layout": "vertical",
@@ -55317,7 +55317,7 @@
                   "id": "GhTgq",
                   "name": "Equipo (inicio)",
                   "width": 1440,
-                  "fill": "$section-slate",
+                  "fill": "$background",
                   "gap": 80,
                   "padding": [
                     96,
@@ -55531,400 +55531,6 @@
                               "fontSize": 16,
                               "fontWeight": "600",
                               "content": "Conozca al equipo y cómo trabajamos →"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "g84SI",
-                  "name": "Symptoms",
-                  "width": 1440,
-                  "fill": "$section-light",
-                  "layout": "vertical",
-                  "gap": 56,
-                  "padding": [
-                    96,
-                    120
-                  ],
-                  "clip": true,
-                  "children": [
-                    {
-                      "type": "frame",
-                      "id": "U9mOF",
-                      "name": "Encabezado",
-                      "width": "fill_container",
-                      "gap": 80,
-                      "justifyContent": "space_between",
-                      "alignItems": "end",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "Z8bDQ",
-                          "name": "Título y pretítulo",
-                          "width": 680,
-                          "layout": "vertical",
-                          "gap": 20,
-                          "children": [
-                            {
-                              "id": "EbrXF",
-                              "type": "ref",
-                              "ref": "hn4I4",
-                              "name": "Pretitle",
-                              "descendants": {
-                                "xmZiN": {
-                                  "content": "TRES FRENOS QUE VEMOS A MENUDO"
-                                }
-                              }
-                            },
-                            {
-                              "type": "text",
-                              "id": "d6wBe3",
-                              "name": "Título",
-                              "width": "fill_container",
-                              "fill": "$foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 48,
-                              "fontWeight": "700",
-                              "lineHeight": 1.1,
-                              "content": "La presión por resultados con IA llega antes que la claridad",
-                              "textGrowth": "fixed-width"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "AwF8S",
-                          "name": "Intro",
-                          "width": 400,
-                          "fill": "$muted-foreground",
-                          "fontFamily": "$font-sans",
-                          "fontSize": 18,
-                          "fontWeight": "normal",
-                          "lineHeight": 1.5,
-                          "content": "Las empresas quieren aportar valor con IA, y pronto. Esto es lo que suele frenarlas.",
-                          "textGrowth": "fixed-width"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "s8UiLc",
-                      "name": "Bento",
-                      "width": "fill_container",
-                      "gap": 24,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "qUWlm",
-                          "name": "Síntoma 01",
-                          "width": 600,
-                          "height": 460,
-                          "fill": "$cabana-blue",
-                          "cornerRadius": "$radius-xl",
-                          "layout": "vertical",
-                          "padding": 44,
-                          "justifyContent": "space_between",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "ellipse",
-                              "id": "DYs9v",
-                              "x": 340,
-                              "y": 220,
-                              "name": "Anillo",
-                              "layoutPosition": "absolute",
-                              "width": 380,
-                              "height": 380,
-                              "fill": "#57ff8f26",
-                              "innerRadius": 0.82
-                            },
-                            {
-                              "type": "frame",
-                              "id": "s1yKDo",
-                              "name": "Cabecera",
-                              "width": "fill_container",
-                              "justifyContent": "space_between",
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "hbm3n",
-                                  "name": "Icono",
-                                  "width": 64,
-                                  "height": 64,
-                                  "fill": "#ffffff26",
-                                  "cornerRadius": "$radius-full",
-                                  "justifyContent": "center",
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "icon",
-                                      "id": "G40KdU",
-                                      "name": "Icon",
-                                      "width": 28,
-                                      "height": 28,
-                                      "library": "lucide",
-                                      "icon": "server-crash",
-                                      "fill": "#ffffff"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "ENdXP",
-                                  "name": "Número",
-                                  "fill": "#ffffff40",
-                                  "fontFamily": "$font-sans",
-                                  "fontSize": 72,
-                                  "fontWeight": "700",
-                                  "lineHeight": 1,
-                                  "content": "01"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "ltuxj",
-                              "name": "Texto",
-                              "width": "fill_container",
-                              "layout": "vertical",
-                              "gap": 12,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "M0w5CI",
-                                  "name": "Título",
-                                  "width": "fill_container",
-                                  "fill": "#ffffff",
-                                  "fontFamily": "$font-sans",
-                                  "fontSize": 36,
-                                  "fontWeight": "700",
-                                  "lineHeight": 1.2,
-                                  "content": "La junta pide resultados con IA",
-                                  "textGrowth": "fixed-width"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "iX1IG",
-                                  "name": "Cuerpo",
-                                  "width": "fill_container",
-                                  "fill": "$cabana-light",
-                                  "fontFamily": "$font-sans",
-                                  "fontSize": 18,
-                                  "fontWeight": "normal",
-                                  "lineHeight": 1.5,
-                                  "content": "Y cada área tiene una idea distinta, sin forma de saber cuál conviene primero.",
-                                  "textGrowth": "fixed-width"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "sgZpQ",
-                          "name": "Columna",
-                          "width": "fill_container",
-                          "height": 460,
-                          "layout": "vertical",
-                          "gap": 24,
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "eMiNm",
-                              "name": "Síntoma 02",
-                              "width": "fill_container",
-                              "height": "fill_container",
-                              "stroke": "$border",
-                              "strokeWidth": 1,
-                              "strokeAlignment": "inner",
-                              "fill": "#ffffff",
-                              "cornerRadius": "$radius-xl",
-                              "layout": "vertical",
-                              "gap": 20,
-                              "padding": 32,
-                              "clip": true,
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "F4gjyE",
-                                  "name": "Cabecera",
-                                  "width": "fill_container",
-                                  "justifyContent": "space_between",
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "frame",
-                                      "id": "Dcgji",
-                                      "name": "Icono",
-                                      "width": 48,
-                                      "height": 48,
-                                      "fill": "$cabana-light",
-                                      "cornerRadius": "$radius-full",
-                                      "justifyContent": "center",
-                                      "alignItems": "center",
-                                      "children": [
-                                        {
-                                          "type": "icon",
-                                          "id": "eTVlM",
-                                          "name": "Icon",
-                                          "width": 22,
-                                          "height": 22,
-                                          "library": "lucide",
-                                          "icon": "database",
-                                          "fill": "$primary"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "nckK1",
-                                      "name": "Número",
-                                      "fill": "$cabana-light",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 40,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1,
-                                      "content": "02"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "XHCr1",
-                                  "name": "Texto",
-                                  "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 12,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "XNo5h",
-                                      "name": "Título",
-                                      "width": "fill_container",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 24,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.2,
-                                      "content": "Cada área tiene su propia versión de los números",
-                                      "textGrowth": "fixed-width"
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "tVO9a",
-                                      "name": "Cuerpo",
-                                      "width": "fill_container",
-                                      "fill": "$muted-foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "normal",
-                                      "lineHeight": 1.5,
-                                      "content": "Y en la reunión se discute cuál dato es el correcto en lugar de decidir.",
-                                      "textGrowth": "fixed-width"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "qm5SC",
-                              "name": "Síntoma 03",
-                              "width": "fill_container",
-                              "height": "fill_container",
-                              "fill": "$cabana-dark",
-                              "cornerRadius": "$radius-xl",
-                              "layout": "vertical",
-                              "gap": 20,
-                              "padding": 32,
-                              "clip": true,
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "t3VgEn",
-                                  "name": "Cabecera",
-                                  "width": "fill_container",
-                                  "justifyContent": "space_between",
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "frame",
-                                      "id": "rzFb2",
-                                      "name": "Icono",
-                                      "width": 48,
-                                      "height": 48,
-                                      "fill": "#57ff8f26",
-                                      "cornerRadius": "$radius-full",
-                                      "justifyContent": "center",
-                                      "alignItems": "center",
-                                      "children": [
-                                        {
-                                          "type": "icon",
-                                          "id": "y4mDe",
-                                          "name": "Icon",
-                                          "width": 22,
-                                          "height": 22,
-                                          "library": "lucide",
-                                          "icon": "sparkles",
-                                          "fill": "$cabana-green"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "s9nhSd",
-                                      "name": "Número",
-                                      "fill": "#ffffff33",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 40,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1,
-                                      "content": "03"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "hoKS3",
-                                  "name": "Texto",
-                                  "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 12,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "k1jCyB",
-                                      "name": "Título",
-                                      "width": "fill_container",
-                                      "fill": "#ffffff",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 24,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.2,
-                                      "content": "Las pruebas de IA no llegan a producción",
-                                      "textGrowth": "fixed-width"
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "HpDZa",
-                                      "name": "Cuerpo",
-                                      "width": "fill_container",
-                                      "fill": "$cabana-light",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "normal",
-                                      "lineHeight": 1.5,
-                                      "content": "Y sin un caso funcionando, no hay evidencia para aprobar el siguiente.",
-                                      "textGrowth": "fixed-width"
-                                    }
-                                  ]
-                                }
-                              ]
                             }
                           ]
                         }
@@ -60996,7 +60602,7 @@
                   "fontFamily": "$font-sans",
                   "fontSize": 40,
                   "fontWeight": "700",
-                  "content": "Opción B · justo después del hero"
+                  "content": "Opción B (elegida) · justo después del hero"
                 },
                 {
                   "type": "text",
@@ -61006,7 +60612,7 @@
                   "fontFamily": "$font-sans",
                   "fontSize": 22,
                   "fontWeight": "normal",
-                  "content": "La ve todo visitante; empuja Síntomas hacia abajo y rompe el arco problema → solución."
+                  "content": "La ve todo visitante. Síntomas se quitó del inicio (Tres frenos)."
                 }
               ]
             },
@@ -63809,6 +63415,2785 @@
                         {
                           "type": "text",
                           "id": "nwqDL",
+                          "fill": "#94a3b8",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "Política de Privacidad"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "p7s7fa",
+              "x": 5420,
+              "y": 0,
+              "name": "CH-equipo-home/Inicio (opción B, elegida, móvil)",
+              "width": 390,
+              "fill": "$background",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "Nb7LV",
+                  "type": "ref",
+                  "ref": "T4uoY9",
+                  "name": "Nav",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "XYNST",
+                  "name": "Hero",
+                  "width": 390,
+                  "fill": "#ffffff",
+                  "layout": "vertical",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rj8mx",
+                      "name": "Banda",
+                      "width": "fill_container",
+                      "fill": "$cabana-dark",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": [
+                        56,
+                        24,
+                        40,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "id": "zsmst",
+                          "type": "ref",
+                          "ref": "hn4I4",
+                          "name": "Eyebrow",
+                          "descendants": {
+                            "xmZiN": {
+                              "content": "ESTRATEGIA, IMPLEMENTACIÓN Y ACOMPAÑAMIENTO"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xXhDl",
+                          "name": "H1",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Fnanq",
+                              "name": "H1 línea 1",
+                              "width": "fill_container",
+                              "fill": "#ffffff",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 36,
+                              "fontWeight": "700",
+                              "lineHeight": 1.05,
+                              "content": "Consultoría de IA con método,",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KbnNs",
+                              "name": "H1 línea 2",
+                              "width": "fill_container",
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "rotation": 270,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$cabana-lime",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$cabana-green",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "fontFamily": "$font-sans",
+                              "fontSize": 36,
+                              "fontWeight": "700",
+                              "lineHeight": 1.05,
+                              "content": "que entrega resultados en producción.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "DS6er",
+                          "name": "Subtítulo",
+                          "width": "fill_container",
+                          "fill": "$cabana-light",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.55,
+                          "content": "Le ayudamos a elegir qué hacer con IA, la ponemos a funcionar en semanas y la dejamos operando con su equipo, documentada y bajo su control.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "btkZK",
+                          "name": "Puertas",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "LfumL",
+                              "name": "Puerta: Modernizar un sistema",
+                              "width": "fill_container",
+                              "effect": {
+                                "type": "background_blur",
+                                "radius": 12
+                              },
+                              "stroke": "#ffffff2e",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "#ffffff0f",
+                              "cornerRadius": "$radius-xl",
+                              "gap": 16,
+                              "padding": 20,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "p5AjS",
+                                  "name": "Icono",
+                                  "width": 44,
+                                  "height": 44,
+                                  "fill": "#57ff8f26",
+                                  "cornerRadius": "$radius-full",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "mCmcg",
+                                      "name": "Icon",
+                                      "width": 20,
+                                      "height": 20,
+                                      "library": "lucide",
+                                      "icon": "compass",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "QAm3C",
+                                  "name": "Texto",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 6,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "M6gTY",
+                                      "name": "Etiqueta",
+                                      "width": "fill_container",
+                                      "fill": "#ffffff",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 18,
+                                      "fontWeight": "700",
+                                      "lineHeight": 1.2,
+                                      "content": "Claridad",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "v7MoVx",
+                                      "name": "Pista",
+                                      "width": "fill_container",
+                                      "fill": "$cabana-light",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.4,
+                                      "content": "Sepa qué soluciones de IA implementar primero y con qué plan.",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "bkZAl",
+                              "name": "Puerta: Ordenar mis datos",
+                              "width": "fill_container",
+                              "effect": {
+                                "type": "background_blur",
+                                "radius": 12
+                              },
+                              "stroke": "#ffffff2e",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "#ffffff0f",
+                              "cornerRadius": "$radius-xl",
+                              "gap": 16,
+                              "padding": 20,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "mMsil",
+                                  "name": "Icono",
+                                  "width": 44,
+                                  "height": 44,
+                                  "fill": "#57ff8f26",
+                                  "cornerRadius": "$radius-full",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "m0mF8",
+                                      "name": "Icon",
+                                      "width": 20,
+                                      "height": 20,
+                                      "library": "lucide",
+                                      "icon": "rocket",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "N5meo",
+                                  "name": "Texto",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 6,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "KUhyQ",
+                                      "name": "Etiqueta",
+                                      "width": "fill_container",
+                                      "fill": "#ffffff",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 18,
+                                      "fontWeight": "700",
+                                      "lineHeight": 1.2,
+                                      "content": "Implementación inmediata",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "o0tTK",
+                                      "name": "Pista",
+                                      "width": "fill_container",
+                                      "fill": "$cabana-light",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.4,
+                                      "content": "Su primer caso de IA en producción en 10 semanas.",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pae2e",
+                              "name": "Puerta: Empezar con IA",
+                              "width": "fill_container",
+                              "effect": {
+                                "type": "background_blur",
+                                "radius": 12
+                              },
+                              "stroke": "#ffffff2e",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "#ffffff0f",
+                              "cornerRadius": "$radius-xl",
+                              "gap": 16,
+                              "padding": 20,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "DOZ5d",
+                                  "name": "Icono",
+                                  "width": 44,
+                                  "height": 44,
+                                  "fill": "#57ff8f26",
+                                  "cornerRadius": "$radius-full",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "n9FzYi",
+                                      "name": "Icon",
+                                      "width": 20,
+                                      "height": 20,
+                                      "library": "lucide",
+                                      "icon": "handshake",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "YCbFw",
+                                  "name": "Texto",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 6,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "YJxt1",
+                                      "name": "Etiqueta",
+                                      "width": "fill_container",
+                                      "fill": "#ffffff",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 18,
+                                      "fontWeight": "700",
+                                      "lineHeight": 1.2,
+                                      "content": "Un aliado para su equipo de tecnología",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Ii8D4",
+                                      "name": "Pista",
+                                      "width": "fill_container",
+                                      "fill": "$cabana-light",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.4,
+                                      "content": "Construimos con su equipo, con la arquitectura que usted aprueba.",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PLBTH",
+                      "name": "Hero photo",
+                      "width": 390,
+                      "height": 340,
+                      "fill": [
+                        "$cabana-dark",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/illustrations/home-hero-faro.webp",
+                          "mode": "cover"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mTlVM",
+                      "x": 0,
+                      "y": 1188,
+                      "name": "Stats wrap",
+                      "enabled": false,
+                      "width": "fill_container(390)",
+                      "layout": "vertical",
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nDfYY",
+                          "name": "Stats bar",
+                          "width": "fill_container",
+                          "fill": "$cabana-blue",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": [
+                            32,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "NAabt",
+                              "name": "Stat",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Afsv6",
+                                  "name": "Valor",
+                                  "fill": "#ffffff",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 40,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "50+"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "v1bwV",
+                                  "name": "Etiqueta",
+                                  "width": 260,
+                                  "fill": "$cabana-light",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4,
+                                  "textAlign": "center",
+                                  "content": "pipelines de BigQuery en producción",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "bYWiU",
+                              "name": "Stat",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "jebJr",
+                                  "name": "Valor",
+                                  "fill": "#ffffff",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 40,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "20→2 min"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hPbAi",
+                                  "name": "Etiqueta",
+                                  "width": 260,
+                                  "fill": "$cabana-light",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4,
+                                  "textAlign": "center",
+                                  "content": "para reunir el historial de campañas",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "KTECp",
+                              "name": "Stat",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "x3uhJc",
+                                  "name": "Valor",
+                                  "fill": "#ffffff",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 40,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "45"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hserN",
+                                  "name": "Etiqueta",
+                                  "width": 260,
+                                  "fill": "$cabana-light",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4,
+                                  "textAlign": "center",
+                                  "content": "entidades de 8 plataformas, automatizadas",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E61ma",
+                  "name": "Equipo (inicio)",
+                  "width": "fill_container",
+                  "fill": "$background",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    64,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LVbmr",
+                      "name": "Foto equipo",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "XN4wV",
+                          "name": "Foto equipo imagen",
+                          "width": "fill_container",
+                          "height": 240,
+                          "stroke": "$border",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/inicio/equipo-cabana.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wxsda",
+                          "name": "Pie de foto",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "El equipo de Cabana Data en San José, Costa Rica",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cjY5I",
+                      "name": "Texto",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "id": "eTTrt",
+                          "type": "ref",
+                          "ref": "hn4I4",
+                          "name": "Eyebrow",
+                          "descendants": {
+                            "xmZiN": {
+                              "content": "NUESTRO EQUIPO"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "y6oqN",
+                          "name": "H2",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 30,
+                          "fontWeight": "700",
+                          "lineHeight": 1.1,
+                          "content": "Las personas que entienden su operación son las que construyen",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "k18PVh",
+                          "name": "Intro",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "c1meOQ",
+                          "name": "Pruebas",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "i5qaS",
+                              "name": "Prueba",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "Lhbcp",
+                                  "name": "Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "library": "lucide",
+                                  "icon": "circle-check",
+                                  "fill": "$primary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "le2TA",
+                                  "name": "Texto",
+                                  "width": "fill_container",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.45,
+                                  "content": "Desde 2018 con empresas de Costa Rica y Latinoamérica.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "q5DGv",
+                              "name": "Prueba",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "QGEyu",
+                                  "name": "Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "library": "lucide",
+                                  "icon": "circle-check",
+                                  "fill": "$primary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "QCJZA",
+                                  "name": "Texto",
+                                  "width": "fill_container",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.45,
+                                  "content": "Más de 50 flujos de datos funcionando en producción.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nfV4G",
+                              "name": "Prueba",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "BPmBf",
+                                  "name": "Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "library": "lucide",
+                                  "icon": "circle-check",
+                                  "fill": "$primary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "X9aTMl",
+                                  "name": "Texto",
+                                  "width": "fill_container",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.45,
+                                  "content": "Datos y desarrollo en un solo equipo: nada se pierde entre proveedores.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q9J3Q3",
+                          "name": "Enlace equipo",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ovgkr",
+                              "name": "Enlace equipo texto",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "content": "Conozca al equipo y cómo trabajamos →"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ykv4g",
+                  "name": "Journey",
+                  "width": "fill_container",
+                  "fill": "$section-light",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "padding": [
+                    64,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AKVu9",
+                      "name": "Header",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "wAK06",
+                          "type": "ref",
+                          "ref": "hn4I4",
+                          "name": "Eyebrow",
+                          "descendants": {
+                            "xmZiN": {
+                              "content": "CONSULTORÍA DE IA"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "uYUyU",
+                          "name": "H2",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "lineHeight": 1.11,
+                          "content": "Claridad primero, resultados enseguida",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "pz07T",
+                          "name": "Intro",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "En 4 semanas sabe qué hacer con IA. En 10 semanas tiene el primer caso funcionando.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t9U2kN",
+                      "name": "Steps",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "M0Jlk",
+                          "name": "Step",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "fill": "$card",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "z3uv3D",
+                              "name": "Label",
+                              "width": "fill_container",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "PUNTO DE PARTIDA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "h74a3Z",
+                              "name": "H3",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Ideas sueltas",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "SdTjp",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Cada área tiene la suya y nadie las ha ordenado.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "icon",
+                          "id": "CCRpg",
+                          "name": "Arrow",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "arrow-down",
+                          "fill": "$muted-foreground"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hgUyQ",
+                          "name": "Step",
+                          "width": "fill_container",
+                          "fill": "$cabana-dark",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "K5iaSU",
+                              "name": "Label",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "4 SEMANAS",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "N34Exy",
+                              "name": "H3",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Ruta IA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Zw46d",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Sus 5 mejores oportunidades de IA, priorizadas, y el plan para arrancar.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "icon",
+                          "id": "PPinF",
+                          "name": "Arrow",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "arrow-down",
+                          "fill": "$muted-foreground"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O7faB",
+                          "name": "Step",
+                          "width": "fill_container",
+                          "fill": "$cabana-dark",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "i7Ydr5",
+                              "name": "Label",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "10 SEMANAS",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "NN5BD",
+                              "name": "H3",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "AI First Move",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DQ39X",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "El primer caso de uso en producción y el caso de inversión para la junta.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "icon",
+                          "id": "A60V2",
+                          "name": "Arrow",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "arrow-down",
+                          "fill": "$muted-foreground"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eIZoE",
+                          "name": "Step",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "fill": "$card",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "n5SGQR",
+                              "name": "Label",
+                              "width": "fill_container",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "DESPUÉS",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "djIjy",
+                              "name": "H3",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Proyecto de implementación",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "AhKfQ",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Los siguientes casos, con presupuesto aprobado sobre evidencia propia.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j5ROR",
+                      "name": "Direct entry",
+                      "width": "fill_container",
+                      "fill": "$cabana-light",
+                      "cornerRadius": 12,
+                      "gap": 12,
+                      "padding": [
+                        20,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "oKczC",
+                          "name": "Icon",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "corner-down-right",
+                          "fill": "$primary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vvRyx",
+                          "name": "Text",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "lineHeight": 1.5,
+                          "content": "Si quien decide ya eligió la idea, puede entrar directo a AI First Move. Ruta IA no es un paso obligatorio.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "T8ZkRs",
+                      "name": "Cards",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "De15E",
+                          "name": "Service card",
+                          "width": "fill_container",
+                          "fill": "$cabana-light",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": 28,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "XUPKw",
+                              "name": "Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tlL3O",
+                                  "name": "Door",
+                                  "fill": "$cabana-blue",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 1,
+                                  "content": "NO SÉ POR DÓNDE EMPEZAR"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "oXoBb",
+                                  "name": "Arrow",
+                                  "width": 28,
+                                  "height": 28,
+                                  "library": "lucide",
+                                  "icon": "arrow-up-right",
+                                  "fill": "$cabana-dark"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XPvnf",
+                              "name": "Illustration",
+                              "width": "fill_container",
+                              "height": 169,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/illustrations/ruta-ia-roadmap.webp",
+                                "mode": "contain"
+                              },
+                              "cornerRadius": 8
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EtvOl",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "AytDK",
+                                  "name": "H3",
+                                  "width": "fill_container",
+                                  "fill": "$cabana-dark",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 36,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1.05,
+                                  "content": "Ruta IA",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "P8nJM",
+                                  "name": "Summary",
+                                  "width": "fill_container",
+                                  "fill": "#334155",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5,
+                                  "content": "Sepa qué soluciones de IA implementar primero y con qué plan arrancar.",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Xy8lE",
+                                  "name": "Facts",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "padding": [
+                                    8,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "zDKgy",
+                                      "name": "Fact",
+                                      "width": "fill_container",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "l2vqgf",
+                                          "name": "Icon",
+                                          "width": 20,
+                                          "height": 20,
+                                          "library": "lucide",
+                                          "icon": "calendar-range",
+                                          "fill": "$cabana-blue"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "hluzd",
+                                          "name": "Text",
+                                          "width": "fill_container",
+                                          "fill": "$cabana-dark",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 16,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.5,
+                                          "content": "4 semanas + 30 días de seguimiento",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "m6yYz",
+                                      "name": "Fact",
+                                      "width": "fill_container",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "jPCXU",
+                                          "name": "Icon",
+                                          "width": 20,
+                                          "height": 20,
+                                          "library": "lucide",
+                                          "icon": "badge-dollar-sign",
+                                          "fill": "$cabana-blue"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "HlBMy",
+                                          "name": "Text",
+                                          "width": "fill_container",
+                                          "fill": "$cabana-dark",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 16,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.5,
+                                          "content": "Plazo y entregables definidos",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "XMv9V",
+                                  "name": "CTA link",
+                                  "layout": "vertical",
+                                  "gap": 6,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Qd9hS",
+                                      "name": "Label",
+                                      "fill": "$cabana-dark",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Ver Ruta IA"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "o1zwvR",
+                                      "name": "Underline",
+                                      "width": 100,
+                                      "height": 2,
+                                      "fill": "$cabana-blue"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Zu1wz",
+                          "name": "Service card",
+                          "width": "fill_container",
+                          "fill": "$cabana-blue",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": 28,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "g43aiO",
+                              "name": "Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "a6gB3W",
+                                  "name": "Door",
+                                  "fill": "$cabana-green",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 1,
+                                  "content": "YA TENGO LA IDEA"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "N2DU4",
+                                  "name": "Arrow",
+                                  "width": 28,
+                                  "height": 28,
+                                  "library": "lucide",
+                                  "icon": "arrow-up-right",
+                                  "fill": "#FFFFFF"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PtkMz",
+                              "name": "Illustration",
+                              "width": "fill_container",
+                              "height": 169,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/illustrations/ai-first-move-roadmap-on-blue.webp",
+                                "mode": "contain"
+                              },
+                              "cornerRadius": 8
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gsBQJ",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xdcRE",
+                                  "name": "H3",
+                                  "width": "fill_container",
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 36,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1.05,
+                                  "content": "AI First Move",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xS2PD",
+                                  "name": "Summary",
+                                  "width": "fill_container",
+                                  "fill": "#E0E6F5",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5,
+                                  "content": "El primer caso de IA en producción, con el caso de inversión que financia los siguientes.",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "O8dEmu",
+                                  "name": "Facts",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "padding": [
+                                    8,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Apg36",
+                                      "name": "Fact",
+                                      "width": "fill_container",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "toGq0",
+                                          "name": "Icon",
+                                          "width": 20,
+                                          "height": 20,
+                                          "library": "lucide",
+                                          "icon": "calendar-range",
+                                          "fill": "$cabana-green"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "WsIzH",
+                                          "name": "Text",
+                                          "width": "fill_container",
+                                          "fill": "#FFFFFF",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 16,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.5,
+                                          "content": "10 semanas, en dos ciclos",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "zaIRp",
+                                      "name": "Fact",
+                                      "width": "fill_container",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "TUApw",
+                                          "name": "Icon",
+                                          "width": 20,
+                                          "height": 20,
+                                          "library": "lucide",
+                                          "icon": "badge-dollar-sign",
+                                          "fill": "$cabana-green"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "Dd0HC",
+                                          "name": "Text",
+                                          "width": "fill_container",
+                                          "fill": "#FFFFFF",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 16,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.5,
+                                          "content": "Plazo y entregables definidos",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "p7IYWt",
+                                  "name": "CTA link",
+                                  "layout": "vertical",
+                                  "gap": 6,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "K2WdMj",
+                                      "name": "Label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Ver AI First Move"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "IfaIX",
+                                      "name": "Underline",
+                                      "width": 141,
+                                      "height": 2,
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OZY1b",
+                  "name": "Lo que hacemos",
+                  "width": 390,
+                  "fill": "$background",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    64,
+                    24
+                  ],
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FyPX9",
+                      "name": "Encabezado",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f9lqPd",
+                          "name": "Título",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 32,
+                          "fontWeight": "700",
+                          "lineHeight": 1.1,
+                          "content": "Lo que hacemos"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R7RyZ",
+                          "name": "Intro",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Cinco cambios que producimos en una empresa, en producción y operados por su equipo. Se cotizan a medida.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "id": "aOw9J",
+                          "type": "ref",
+                          "ref": "QCuy5",
+                          "name": "CTA Ver capacidades",
+                          "descendants": {
+                            "U4otP": {
+                              "content": "Ver lo que hacemos"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Oyqvr",
+                      "name": "Tarjetas",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "e7TiQ1",
+                          "name": "Área · Modernización de datos",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "jh2Uq",
+                              "name": "Accent",
+                              "width": 32,
+                              "height": 3,
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Hdktd",
+                              "name": "Index",
+                              "fill": "$cabana-blue",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "01"
+                            },
+                            {
+                              "type": "text",
+                              "id": "l91GKT",
+                              "name": "Name",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "lineHeight": 1.25,
+                              "content": "Modernización de datos",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lKzBS",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Una sola fuente de datos confiable en la nube, con analítica que se actualiza sola.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "JO3YO",
+                              "name": "Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$cabana-blue"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vbvlb",
+                          "name": "Área · Conocimiento empresarial disponible",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "jRo4x",
+                              "name": "Accent",
+                              "width": 32,
+                              "height": 3,
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qFVex",
+                              "name": "Index",
+                              "fill": "$cabana-blue",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "02"
+                            },
+                            {
+                              "type": "text",
+                              "id": "e6Tch",
+                              "name": "Name",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "lineHeight": 1.25,
+                              "content": "Conocimiento empresarial disponible",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OWjNv",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Su gente consulta políticas, procesos y datos en lenguaje natural, con respuestas que citan la fuente.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "gUj0P",
+                              "name": "Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$cabana-blue"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VU0ym",
+                          "name": "Área · Ciencia de datos y machine learning",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "y7WYTU",
+                              "name": "Accent",
+                              "width": 32,
+                              "height": 3,
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "n8jJ1l",
+                              "name": "Index",
+                              "fill": "$cabana-blue",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "03"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jdLjX",
+                              "name": "Name",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "lineHeight": 1.25,
+                              "content": "Ciencia de datos y machine learning",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "vNcco",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Predicciones y alertas que mejoran decisiones concretas de su operación.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "EWJke",
+                              "name": "Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$cabana-blue"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "P9HW2u",
+                          "name": "Área · Automatización con agentes de IA",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "rmKEi",
+                              "name": "Accent",
+                              "width": 32,
+                              "height": 3,
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "AdSUg",
+                              "name": "Index",
+                              "fill": "$cabana-blue",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "04"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Qsiw7",
+                              "name": "Name",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "lineHeight": 1.25,
+                              "content": "Automatización con agentes de IA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HDo63",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Agentes que analizan y preparan la decisión; su equipo revisa y aprueba.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "DNKbg",
+                              "name": "Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$cabana-blue"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Y8mC7",
+                          "name": "Área · Productos digitales con IA integrada",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "a1old",
+                              "name": "Accent",
+                              "width": 32,
+                              "height": 3,
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "v2TFE",
+                              "name": "Index",
+                              "fill": "$cabana-blue",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "05"
+                            },
+                            {
+                              "type": "text",
+                              "id": "VwGjw",
+                              "name": "Name",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "lineHeight": 1.25,
+                              "content": "Productos digitales con IA integrada",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jShSg",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Aplicaciones a la medida, especificadas desde sus procesos, con IA donde aporta valor.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "PMCfF",
+                              "name": "Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$cabana-blue"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F1nmmb",
+                  "name": "Cases",
+                  "width": "fill_container",
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "padding": [
+                    64,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Hhmr7",
+                      "name": "Header",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "mB5v2",
+                          "type": "ref",
+                          "ref": "hn4I4",
+                          "name": "Eyebrow",
+                          "descendants": {
+                            "xmZiN": {
+                              "content": "EN PRODUCCIÓN, NO EN PRESENTACIONES"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "vpqBh",
+                          "name": "H2",
+                          "width": "fill_container",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "lineHeight": 1.11,
+                          "content": "Resultados medibles en la operación de nuestros clientes",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u99CGT",
+                      "name": "Cards",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CpGNO",
+                          "name": "Case card",
+                          "width": "fill_container",
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vrejd",
+                              "name": "Industry",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "MARKETING Y PUBLICIDAD",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Dcd6F",
+                              "name": "H3",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "Agentes de IA que reúnen el historial de campañas",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ggNNZ",
+                              "name": "Metric",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 30,
+                              "fontWeight": "700",
+                              "lineHeight": 1.11,
+                              "content": "De 20 a 2 minutos",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "TwnD1",
+                              "name": "Metric label",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "para reunir el historial de campañas antes de diseñar una nueva",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jxnic",
+                              "name": "Link",
+                              "gap": 8,
+                              "padding": [
+                                8,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "r7R93",
+                                  "x": 0,
+                                  "y": 8,
+                                  "name": "Label",
+                                  "enabled": false,
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "600",
+                                  "content": "Ver el caso"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "ddXVg",
+                                  "name": "Arrow",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "arrow-right",
+                                  "fill": "#FFFFFF"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eHr58",
+                          "name": "Case card",
+                          "width": "fill_container",
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zEd72",
+                              "name": "Industry",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "PUBLICIDAD DIGITAL",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ri6z6",
+                              "name": "H3",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "Reportería automatizada en Google BigQuery",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "m7bva",
+                              "name": "Metric",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 30,
+                              "fontWeight": "700",
+                              "lineHeight": 1.11,
+                              "content": "45 entidades de 8 plataformas",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "G6l4uy",
+                              "name": "Metric label",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "digitales automatizadas en Google BigQuery",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "X58v80",
+                              "name": "Link",
+                              "gap": 8,
+                              "padding": [
+                                8,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hzfLS",
+                                  "x": 0,
+                                  "y": 8,
+                                  "name": "Label",
+                                  "enabled": false,
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "600",
+                                  "content": "Ver el caso"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "Kmk4f",
+                                  "name": "Arrow",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "arrow-right",
+                                  "fill": "#FFFFFF"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Uvkps",
+                          "name": "Case card",
+                          "width": "fill_container",
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vXuLn",
+                              "name": "Industry",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "BEBIDAS Y DISTRIBUCIÓN",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "aFiFn",
+                              "name": "H3",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "Seguimiento de cuota de ventas en una sola plataforma",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p1gxqa",
+                              "name": "Metric",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 30,
+                              "fontWeight": "700",
+                              "lineHeight": 1.11,
+                              "content": "De 3 fuentes a 1",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ir49d",
+                              "name": "Metric label",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "un único modelo de datos para agentes, supervisores y gerencia",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Owm45",
+                              "name": "Link",
+                              "gap": 8,
+                              "padding": [
+                                8,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FrpRV",
+                                  "x": 0,
+                                  "y": 8,
+                                  "name": "Label",
+                                  "enabled": false,
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "600",
+                                  "content": "Ver el caso"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "kvcTT",
+                                  "name": "Arrow",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "arrow-right",
+                                  "fill": "#FFFFFF"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vytti",
+                  "name": "Method",
+                  "width": "fill_container",
+                  "fill": "$section-light",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    64,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lzOm1",
+                      "name": "Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kXPn6",
+                          "name": "H2",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "lineHeight": 1.11,
+                          "content": "Especificamos antes de construir",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Z9FzQ",
+                          "name": "Body",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Cada proyecto parte de entrevistas a su gente y de la revisión directa de sus sistemas. Documentamos la lógica de negocio, construimos con su equipo y entregamos en producción. Si algo no está listo, se lo decimos, con lo que hay que resolver.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sDCNI",
+                      "name": "Principle",
+                      "width": "fill_container",
+                      "fill": "$cabana-dark",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "iUs4B",
+                          "name": "Icon",
+                          "width": 28,
+                          "height": 28,
+                          "library": "lucide",
+                          "icon": "user-check",
+                          "fill": "$cabana-green"
+                        },
+                        {
+                          "type": "text",
+                          "id": "c5ceX",
+                          "name": "H3",
+                          "width": "fill_container",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 24,
+                          "fontWeight": "600",
+                          "lineHeight": 1.33,
+                          "content": "La IA propone, su equipo decide",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FUDri",
+                          "name": "Body",
+                          "width": "fill_container",
+                          "fill": "#CBD5E1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "En el primer caso, la IA lee, recomienda o redacta, y una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción sin abrir un riesgo que después tenga que explicar en junta.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "C6uLkD",
+                          "name": "Link",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YF7i5",
+                              "name": "Label",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "content": "Ver cómo trabajamos"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "tVoIK",
+                              "name": "Arrow",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$cabana-green"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qZW7u",
+                  "name": "Clients",
+                  "width": "fill_container",
+                  "fill": "$background",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    40,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "q7WBJ",
+                      "name": "Title",
+                      "fill": "$muted-foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "Empresas que ya trabajan con nosotros"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ilbvh",
+                      "name": "Logos",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dy5G1",
+                          "name": "ciisa",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../public/clients/ciisa.png",
+                            "mode": "contain"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WRSJH",
+                          "name": "fifco",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../public/clients/fifco.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fLWzy",
+                      "name": "Logos",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oR9HL",
+                          "name": "london-media",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../public/clients/london-media.png",
+                            "mode": "contain"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UrBr4",
+                          "name": "siru",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../public/clients/siru.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ggEJe",
+                      "name": "Logos",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "sdGcO",
+                          "name": "zebol",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../public/clients/zebol.png",
+                            "mode": "contain"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NLnyC",
+                          "name": "huli",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../public/clients/huli.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y2sVf",
+                  "name": "CTA wrap",
+                  "width": "fill_container",
+                  "fill": "$section-light",
+                  "layout": "vertical",
+                  "padding": [
+                    48,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "id": "OEPc7",
+                      "type": "ref",
+                      "ref": "j5VAN4",
+                      "name": "CTA Block",
+                      "width": "fill_container",
+                      "descendants": {
+                        "alChT": {
+                          "width": "fill_container",
+                          "content": "¿Qué quiere lograr con IA?",
+                          "fontSize": 32
+                        },
+                        "IvrLz": {
+                          "width": "fill_container",
+                          "content": "En una conversación de 20 minutos con quien decide la inversión, revisamos por dónde empezar y qué resultado puede ver en semanas.",
+                          "fontSize": 16
+                        },
+                        "YhB4k/biwyZ": {
+                          "content": "Agendar una conversación"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y3TRem",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    32,
+                    24
+                  ],
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mXr3d",
+                      "name": "Logo",
+                      "fill": "#ffffff",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700",
+                      "content": "Cabana Data"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZnWqP",
+                      "name": "Links",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hnu0U",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "eD490",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Lo que hacemos"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eXrxC",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Cómo trabajamos"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "apNIY",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fi1P9",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Blog"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Hlvcs",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Contacto"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ia0YI",
+                      "name": "Contacto",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TajCa",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RqM3R",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "service@cabanadata.com"
+                            },
+                            {
+                              "type": "text",
+                              "id": "clQtY",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "+506 8511-5245"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "icon",
+                          "id": "EebOa",
+                          "name": "linkedin",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "linkedin",
+                          "fill": "#ffffff"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "x3vRp",
+                      "name": "Divider",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#ffffff1f"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SHFDX",
+                      "name": "Franja legal",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "t0yFf",
+                          "fill": "#94a3b8",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "© 2026 cabanadata.com · San José, Costa Rica 🇨🇷"
+                        },
+                        {
+                          "type": "text",
+                          "id": "b1JHh",
                           "fill": "#94a3b8",
                           "fontFamily": "$font-sans",
                           "fontSize": 12,
