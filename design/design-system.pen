@@ -54604,39 +54604,21 @@
                         {
                           "type": "frame",
                           "id": "PfQNm",
-                          "name": "Foto placeholder",
+                          "name": "Foto equipo imagen",
                           "width": "fill_container",
                           "height": 420,
                           "stroke": "$border",
-                          "strokeWidth": 2,
-                          "fill": "$cabana-slate",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/inicio/equipo-cabana.webp",
+                            "mode": "cover"
+                          },
                           "cornerRadius": "$radius-xl",
                           "layout": "vertical",
                           "gap": 8,
                           "justifyContent": "center",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "sune1",
-                              "name": "Foto placeholder título",
-                              "fill": "$foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 20,
-                              "fontWeight": "600",
-                              "content": "Foto real del equipo"
-                            },
-                            {
-                              "type": "text",
-                              "id": "e99uCF",
-                              "name": "Foto placeholder nota",
-                              "fill": "$muted-foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Pendiente: las 5 personas, en la oficina o con un cliente"
-                            }
-                          ]
+                          "alignItems": "center"
                         },
                         {
                           "type": "text",
@@ -54646,7 +54628,7 @@
                           "fontFamily": "$font-sans",
                           "fontSize": 14,
                           "fontWeight": "normal",
-                          "content": "Walter, Evelyn, Thomas, Eduardo y Melissa · San José, Costa Rica"
+                          "content": "El equipo de Cabana Data en San José, Costa Rica"
                         }
                       ]
                     },
@@ -54692,7 +54674,7 @@
                           "fontSize": 18,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Un solo equipo de datos y desarrollo en San José, Costa Rica. Sin subcontrataciones ni intermediarios.",
+                          "content": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -55748,39 +55730,21 @@
                         {
                           "type": "frame",
                           "id": "asE77",
-                          "name": "Foto placeholder",
+                          "name": "Foto equipo imagen",
                           "width": "fill_container",
                           "height": 420,
                           "stroke": "$border",
-                          "strokeWidth": 2,
-                          "fill": "$cabana-slate",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/inicio/equipo-cabana.webp",
+                            "mode": "cover"
+                          },
                           "cornerRadius": "$radius-xl",
                           "layout": "vertical",
                           "gap": 8,
                           "justifyContent": "center",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "vaikJ",
-                              "name": "Foto placeholder título",
-                              "fill": "$foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 20,
-                              "fontWeight": "600",
-                              "content": "Foto real del equipo"
-                            },
-                            {
-                              "type": "text",
-                              "id": "RojFI",
-                              "name": "Foto placeholder nota",
-                              "fill": "$muted-foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Pendiente: las 5 personas, en la oficina o con un cliente"
-                            }
-                          ]
+                          "alignItems": "center"
                         },
                         {
                           "type": "text",
@@ -55790,7 +55754,7 @@
                           "fontFamily": "$font-sans",
                           "fontSize": 14,
                           "fontWeight": "normal",
-                          "content": "Walter, Evelyn, Thomas, Eduardo y Melissa · San José, Costa Rica"
+                          "content": "El equipo de Cabana Data en San José, Costa Rica"
                         }
                       ]
                     },
@@ -55836,7 +55800,7 @@
                           "fontSize": 18,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Un solo equipo de datos y desarrollo en San José, Costa Rica. Sin subcontrataciones ni intermediarios.",
+                          "content": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -61133,39 +61097,21 @@
                         {
                           "type": "frame",
                           "id": "qXIDL",
-                          "name": "Foto placeholder",
+                          "name": "Foto equipo imagen",
                           "width": "fill_container",
                           "height": 420,
                           "stroke": "$border",
-                          "strokeWidth": 2,
-                          "fill": "$cabana-slate",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/inicio/equipo-cabana.webp",
+                            "mode": "cover"
+                          },
                           "cornerRadius": "$radius-xl",
                           "layout": "vertical",
                           "gap": 8,
                           "justifyContent": "center",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "Abexm",
-                              "name": "Foto placeholder título",
-                              "fill": "$foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 20,
-                              "fontWeight": "600",
-                              "content": "Foto real del equipo"
-                            },
-                            {
-                              "type": "text",
-                              "id": "OgjGJ",
-                              "name": "Foto placeholder nota",
-                              "fill": "$muted-foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Pendiente: las 5 personas, en la oficina o con un cliente"
-                            }
-                          ]
+                          "alignItems": "center"
                         },
                         {
                           "type": "text",
@@ -61175,7 +61121,7 @@
                           "fontFamily": "$font-sans",
                           "fontSize": 14,
                           "fontWeight": "normal",
-                          "content": "Walter, Evelyn, Thomas, Eduardo y Melissa · San José, Costa Rica"
+                          "content": "El equipo de Cabana Data en San José, Costa Rica"
                         }
                       ]
                     },
@@ -61221,7 +61167,7 @@
                           "fontSize": 18,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Un solo equipo de datos y desarrollo en San José, Costa Rica. Sin subcontrataciones ni intermediarios.",
+                          "content": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -63961,40 +63907,22 @@
                         {
                           "type": "frame",
                           "id": "mXamJ",
-                          "name": "Foto placeholder",
+                          "name": "Foto equipo imagen",
                           "width": "fill_container",
                           "height": 240,
                           "stroke": "$border",
-                          "strokeWidth": 2,
-                          "fill": "$cabana-slate",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/inicio/equipo-cabana.webp",
+                            "mode": "cover"
+                          },
                           "cornerRadius": "$radius-xl",
                           "layout": "vertical",
                           "gap": 6,
                           "padding": 16,
                           "justifyContent": "center",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "iPNV5",
-                              "name": "Foto placeholder título",
-                              "fill": "$foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 18,
-                              "fontWeight": "600",
-                              "content": "Foto real del equipo"
-                            },
-                            {
-                              "type": "text",
-                              "id": "m7GOkk",
-                              "name": "Foto placeholder nota",
-                              "fill": "$muted-foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Pendiente"
-                            }
-                          ]
+                          "alignItems": "center"
                         },
                         {
                           "type": "text",
@@ -64005,7 +63933,7 @@
                           "fontFamily": "$font-sans",
                           "fontSize": 14,
                           "fontWeight": "normal",
-                          "content": "Walter, Evelyn, Thomas, Eduardo y Melissa · San José, Costa Rica",
+                          "content": "El equipo de Cabana Data en San José, Costa Rica",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -64052,7 +63980,7 @@
                           "fontSize": 18,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Un solo equipo de datos y desarrollo en San José, Costa Rica. Sin subcontrataciones ni intermediarios.",
+                          "content": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
                           "textGrowth": "fixed-width"
                         },
                         {
