@@ -6,7 +6,6 @@ import { localePath } from "@/components/capacidades/config";
 import { CTASection } from "@/components/capacidades/cta-section";
 import { HeroSection } from "./_components/hero-section";
 import { ClientsSection } from "./_components/clients-section";
-import { SymptomsSection } from "./_components/symptoms-section";
 import { JourneySection } from "./_components/journey-section";
 import { ServicesSection } from "./_components/services-section";
 import { MethodSection } from "./_components/method-section";
@@ -89,7 +88,6 @@ export default async function Home({
     <>
       <JsonLd schemas={[buildOrganizationSchema(tFooter("tagline"))]} />
       <HeroSection />
-      <SymptomsSection />
       <JourneySection />
       <ServicesSection />
       <WhatWeDoSection />

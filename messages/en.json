@@ -2615,25 +2615,6 @@
     "clients": {
       "title": "Companies already working with us"
     },
-    "symptoms": {
-      "eyebrow": "Three blockers we see often",
-      "title": "The pressure for AI results arrives before clarity",
-      "intro": "Companies want to deliver value with AI, and soon. This is what usually holds them back.",
-      "items": [
-        {
-          "title": "The board wants results with AI",
-          "body": "And every area has a different idea, with no way to know which one should come first."
-        },
-        {
-          "title": "Every area has its own version of the numbers",
-          "body": "And in the meeting you argue about which figure is right instead of deciding."
-        },
-        {
-          "title": "AI trials never reach production",
-          "body": "And without a working use case, there is no evidence to approve the next one."
-        }
-      ]
-    },
     "journey": {
       "title": "Clarity first, results right after",
       "intro": "In 4 weeks you know what to do with AI. In 10 weeks you have the first use case working.",
