@@ -3753,7 +3753,7 @@
       "firma": "{firmaNombre} Cabana Data"
     },
     "cookies": {
-      "texto": "We use our own and third-party cookies to measure how the site is used and to improve it. You decide whether to accept them.",
+      "texto": "With your permission, we use Google Analytics cookies to learn which content is useful and improve it. Apollo tells us which company you are visiting from. If you reject them, the site works the same.",
       "aceptar": "Accept",
       "rechazar": "Reject",
       "enlace": "Privacy policy"

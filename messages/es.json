@@ -3737,7 +3737,7 @@
       "firma": "{firmaNombre} Cabana Data"
     },
     "cookies": {
-      "texto": "Usamos cookies propias y de terceros para medir cómo se usa el sitio y mejorarlo. Usted decide si las acepta.",
+      "texto": "Con su permiso, usamos cookies de Google Analytics para saber qué contenido resulta útil y mejorarlo. Apollo nos indica desde qué empresa nos visita. Si rechaza, el sitio funciona igual.",
       "aceptar": "Aceptar",
       "rechazar": "Rechazar",
       "enlace": "Política de privacidad"
