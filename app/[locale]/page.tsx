@@ -11,6 +11,7 @@ import { JourneySection } from "./_components/journey-section";
 import { ServicesSection } from "./_components/services-section";
 import { MethodSection } from "./_components/method-section";
 import { CasesSection } from "./_components/cases-section";
+import { TeamSection } from "./_components/team-section";
 import { WhatWeDoSection } from "./_components/what-we-do-section";
 
 export async function generateMetadata({
@@ -93,6 +94,7 @@ export default async function Home({
       <ServicesSection />
       <WhatWeDoSection />
       <CasesSection />
+      <TeamSection />
       <MethodSection />
       <ClientsSection />
       <CTASection namespace="inicio.cta" className="bg-section-light" />

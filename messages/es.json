@@ -2739,6 +2739,13 @@
         }
       ],
       "cta": "Ver lo que hacemos"
+    },
+    "team": {
+      "title": "Las personas que entienden su operación son las que construyen",
+      "intro": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
+      "caption": "Walter, Evelyn, Thomas, Eduardo y Melissa · San José, Costa Rica",
+      "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
+      "link": "Conozca al equipo y cómo trabajamos"
     }
   },
   "comoTrabajamos": {
