@@ -71,6 +71,21 @@ $PY "$SEO/scripts/gsc_inspect.py" --batch "$RUN/inspect-urls.txt" --site-url sc-
 
 El script termina con código 0 aunque fallen las consultas: revisa `summary.error` y el campo `error` de cada resultado (403 = permisos en la propiedad, 429 = cuota). Si todas fallan, la métrica queda "sin datos".
 
+**URL Inspection de vigilancia** (B-061): URLs que no son páginas objetivo pero que conviene seguir. Va en un archivo aparte y **no cuenta** en `target_indexed` ni en `target_pages`. Hoy son dos grupos:
+
+- URLs redirigidas (301) que siguen con impresiones en GSC: `/capacidades/*` y `/en/capacidades`, que apuntan a `/lo-que-hacemos/*`.
+- Posts con posición alta (≤ 10) y CTR 0, para saber si Google ya rastreó el title vigente.
+
+```bash
+printf 'https://cabanadata.com%s\n' /capacidades/consultoria-de-datos /capacidades/producto-digital /capacidades/ingenieria-de-datos /capacidades/agentes-ia-a-medida /en/capacidades /posts/por-donde-empezar-con-ia /posts/piloto-vs-produccion-ia > "$RUN/watch-urls.txt"
+$PY "$SEO/scripts/gsc_inspect.py" --batch "$RUN/watch-urls.txt" --site-url sc-domain:cabanadata.com --json > "$RUN/gsc-inspect-watch.json"
+```
+
+**Altas y bajas de la lista:** mantenla aquí, en este bloque. Agrega una URL cuando una corrida la muestre en `gsc-page.json` con impresiones y un 301 activo en `next.config.ts`, o cuando un post tenga posición media ≤ 10 y CTR 0. Quítala en el mismo PR de la corrida, y dilo en el reporte, cuando se cumpla una de estas condiciones:
+
+- **URL redirigida:** 0 impresiones en `gsc-page.json` en dos corridas no solapadas seguidas, o Google ya consolidó en el destino (`coverage_state` "Page with redirect" y el destino del 301 aparece en `gsc-page.json` con las consultas que antes tenía la URL vieja).
+- **Post:** tiene clics (CTR > 0) en una corrida no solapada, o `last_crawl_time` es posterior al último cambio de title y el CTR sigue en 0 en dos corridas no solapadas después de ese rastreo (el problema ya no es de rastreo: pasa a ser un ítem de copy en el backlog).
+
 ## 2 · Interpretar
 
 1. **GSC y no-marca:** no calcules a mano. Corre `node scripts/gsc-summary.mjs "$RUN"` (con `--json > "$RUN/gsc-summary.json"` si quieres guardarlo). Da, para las dos ventanas, clics e impresiones del sitio (de `gsc-page.json`), la posición media ponderada por impresiones de las consultas visibles (la API devuelve `totals.position = 0`) y el desglose marca / no-marca (no-marca excluye `cabana`, `ruta ia`, `ruta ai`, `ai first move`). En `metrics.csv`, `gsc_avg_position_7d` es la posición de consultas visibles. Si el script dice "sin datos", la métrica queda vacía.
@@ -83,6 +98,7 @@ El script termina con código 0 aunque fallen las consultas: revisa `summary.err
    - Es **regresión** (P0) una página objetivo que pasa de indexada a no indexada, o que tiene `robots_txt_state` distinto de `ALLOWED`, `indexing_state` distinto de `INDEXING_ALLOWED` o `page_fetch_state` distinto de `SUCCESSFUL`.
    - Si `canonical.match` es `false`, Google eligió otra canónica: anota `google_canonical` y crúzalo con hreflang y redirects.
    - Las que siguen sin indexar (`NEUTRAL` o `FAIL`, p. ej. "Discovered - currently not indexed", "Crawled - currently not indexed") se reportan con `coverage_state` y `last_crawl_time`.
+   - **URLs de vigilancia** (`gsc-inspect-watch.json`): no entran en `target_indexed` ni `target_pages` y no generan regresiones P0. Por cada una, toma `index_status.coverage_state`, `index_status.last_crawl_time` y `canonical.google_canonical`, y crúzalas con sus impresiones, posición y CTR en `gsc-page.json`. En una URL redirigida, lo esperado es "Page with redirect" con un rastreo posterior a la fecha del 301; si Google la sigue mostrando indexada o su canónica elegida es la URL vieja, anótalo como oportunidad. En un post, compara `last_crawl_time` con la fecha del último cambio de title (`git log -p -- data/blog/index.ts`; para los dos posts actuales, B-055, 2026-11-26): si es anterior, Google aún no vio el title vigente. Aplica las reglas de baja de §1.
 5. **Oportunidades GSC:** consultas no-marca con posición 4–20 e impresiones crecientes, y páginas con impresiones pero CTR 0. Cruza cada una con la página objetivo de STRATEGY §3; si la consulta cae en la página equivocada, anótalo como canibalización.
 
 ## 3 · Escribir
@@ -92,7 +108,7 @@ El script termina con código 0 aunque fallen las consultas: revisa `summary.err
 1. Una línea de estado: etapa actual y si va mejor, igual o peor que la semana anterior. Si la corrida es solapada (§0), empieza por eso.
 2. Tabla de KPIs (columnas de `metrics.csv`) con el valor anterior, el actual y la meta.
 3. Regresiones (drift sin PR, errores nuevos de lint, páginas que dejaron de responder 200, páginas objetivo que dejaron de estar indexadas).
-4. Indexación de páginas objetivo: tabla con URL, `verdict`, `coverage_state`, último rastreo y si Google respeta la canónica.
+4. Indexación de páginas objetivo: tabla con URL, `verdict`, `coverage_state`, último rastreo y si Google respeta la canónica. Debajo, en una tabla aparte titulada "URLs de vigilancia (no cuentan en páginas objetivo)": URL, motivo (301 a `<destino>` o post con CTR 0), `coverage_state`, último rastreo, canónica elegida por Google, impresiones y posición de la semana, y si sale de la lista (con la regla de §1 que se cumplió).
 5. Lo que mejoró y qué PR lo explica.
 6. Oportunidades de GSC.
 7. Fuentes sin datos y por qué.
