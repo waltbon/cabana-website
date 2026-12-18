@@ -1,0 +1,368 @@
+{
+  "property": "sc-domain:cabanadata.com",
+  "rows": [
+    {
+      "keys": [
+        "https://cabanadata.com/como-trabajamos"
+      ],
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 3.2,
+      "page": "https://cabanadata.com/como-trabajamos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+      ],
+      "clicks": 1,
+      "impressions": 65,
+      "ctr": 1.54,
+      "position": 9.0,
+      "page": "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 16.8,
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/ai-first-move"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "page": "https://cabanadata.com/ai-first-move"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 89.8,
+      "page": "https://cabanadata.com/capacidades"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades/agentes-ia-a-medida"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 26,
+      "page": "https://cabanadata.com/capacidades/agentes-ia-a-medida"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 112,
+      "ctr": 0,
+      "position": 31.1,
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/capacidades/ingenieria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 29.6,
+      "page": "https://cabanadata.com/capacidades/ingenieria-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/contact"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 5.8,
+      "page": "https://cabanadata.com/contact"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en"
+      ],
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 8.4,
+      "page": "https://cabanadata.com/en"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/capacidades"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6.3,
+      "page": "https://cabanadata.com/en/capacidades"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 82.8,
+      "page": "https://cabanadata.com/en/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/how-we-work"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11,
+      "page": "https://cabanadata.com/en/how-we-work"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/lo-que-hacemos"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://cabanadata.com/en/lo-que-hacemos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/lo-que-hacemos/automatizacion-con-agentes-de-ia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 2,
+      "page": "https://cabanadata.com/en/lo-que-hacemos/automatizacion-con-agentes-de-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/lo-que-hacemos/conocimiento-empresarial"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://cabanadata.com/en/lo-que-hacemos/conocimiento-empresarial"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/lo-que-hacemos/modernizacion-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://cabanadata.com/en/lo-que-hacemos/modernizacion-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/lo-que-hacemos/productos-digitales"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "page": "https://cabanadata.com/en/lo-que-hacemos/productos-digitales"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/posts?category=ai"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://cabanadata.com/en/posts?category=ai"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/services/dashboards-analytics-interfaces"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1.5,
+      "page": "https://cabanadata.com/en/services/dashboards-analytics-interfaces"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/en/services/data-analytics-use-case"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 4.7,
+      "page": "https://cabanadata.com/en/services/data-analytics-use-case"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/lo-que-hacemos"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3.8,
+      "page": "https://cabanadata.com/lo-que-hacemos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/lo-que-hacemos/ciencia-de-datos-y-machine-learning"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://cabanadata.com/lo-que-hacemos/ciencia-de-datos-y-machine-learning"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/lo-que-hacemos/conocimiento-empresarial"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "page": "https://cabanadata.com/lo-que-hacemos/conocimiento-empresarial"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 20.1,
+      "page": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 76.3,
+      "page": "https://cabanadata.com/posts"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/agentes-de-ia-supervision-humana"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.7,
+      "page": "https://cabanadata.com/posts/agentes-de-ia-supervision-humana"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/business-case-de-ia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://cabanadata.com/posts/business-case-de-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/metodologia-aer"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://cabanadata.com/posts/metodologia-aer"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts/piloto-vs-produccion-ia"
+      ],
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 5.0,
+      "page": "https://cabanadata.com/posts/piloto-vs-produccion-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/posts?category=software-architecture"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 97,
+      "page": "https://cabanadata.com/posts?category=software-architecture"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/ruta-ia"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 17.8,
+      "page": "https://cabanadata.com/ruta-ia"
+    },
+    {
+      "keys": [
+        "https://cabanadata.com/services/ai-readiness-assessment"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "page": "https://cabanadata.com/services/ai-readiness-assessment"
+    },
+    {
+      "keys": [
+        "https://ruta-ai.cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://ruta-ai.cabanadata.com/"
+    },
+    {
+      "keys": [
+        "https://ruta-ai.cabanadata.com/evaluation"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://ruta-ai.cabanadata.com/evaluation"
+    }
+  ],
+  "totals": {
+    "clicks": 2,
+    "impressions": 392,
+    "ctr": 0.51,
+    "position": 0
+  },
+  "quick_wins": [],
+  "row_count": 35,
+  "error": null,
+  "date_range": {
+    "start": "2026-12-02",
+    "end": "2026-12-08"
+  }
+}

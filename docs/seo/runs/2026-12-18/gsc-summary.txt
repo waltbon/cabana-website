@@ -1,0 +1,15 @@
+Ventana actual:   2026-12-09 → 2026-12-15
+Ventana anterior: 2026-12-02 → 2026-12-08
+
+                                       anterior     actual
+Clics (gsc-page)                              2          5
+Impresiones (gsc-page)                      392        422
+Posición media (consultas visibles)        28.4       29.9
+Consultas visibles                           52         43
+Impresiones visibles                        199        194
+Clics no-marca                                0          0
+Impresiones no-marca                        174        159
+Posición no-marca                          30.1       31.4
+Clics marca                                   0          2
+Impresiones marca                            25         35
+Posición marca                             16.6       23.1

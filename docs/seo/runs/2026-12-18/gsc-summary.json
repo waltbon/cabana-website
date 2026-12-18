@@ -1,0 +1,56 @@
+{
+  "current": {
+    "date_range": {
+      "start": "2026-12-09",
+      "end": "2026-12-15"
+    },
+    "clicks": 5,
+    "impressions": 422,
+    "totals_source": "gsc-page",
+    "visible": {
+      "queries": 43,
+      "clicks": 2,
+      "impressions": 194,
+      "position": 29.9
+    },
+    "brand": {
+      "queries": 6,
+      "clicks": 2,
+      "impressions": 35,
+      "position": 23.1
+    },
+    "nonbrand": {
+      "queries": 37,
+      "clicks": 0,
+      "impressions": 159,
+      "position": 31.4
+    }
+  },
+  "previous": {
+    "date_range": {
+      "start": "2026-12-02",
+      "end": "2026-12-08"
+    },
+    "clicks": 2,
+    "impressions": 392,
+    "totals_source": "gsc-page",
+    "visible": {
+      "queries": 52,
+      "clicks": 0,
+      "impressions": 199,
+      "position": 28.4
+    },
+    "brand": {
+      "queries": 7,
+      "clicks": 0,
+      "impressions": 25,
+      "position": 16.6
+    },
+    "nonbrand": {
+      "queries": 45,
+      "clicks": 0,
+      "impressions": 174,
+      "position": 30.1
+    }
+  }
+}
