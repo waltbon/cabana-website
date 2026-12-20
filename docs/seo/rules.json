@@ -1,5 +1,5 @@
 {
-  "$comment": "Reglas de seo-lint (scripts/seo-lint.mjs). Fuente: docs/content/GUIA-TONO.md (glosario y checklist) y docs/instructions/01-investigacion-seo.md (términos prohibidos). Si una regla cambia, cambia primero la guía. Las excepciones se justifican con una entrada de docs/seo/DECISIONS.md.",
+  "$comment": "Reglas de seo-lint (scripts/seo-lint.mjs). Fuente: docs/content/GUIA-TONO.md v3.0 (glosario y checklist) y docs/instructions/01-investigacion-seo.md (términos prohibidos). Si una regla cambia, cambia primero la guía. Las excepciones se justifican con una entrada de docs/seo/DECISIONS.md.",
 
   "namespaces": {
     "$comment": "Namespaces de messages/*.json que el lint revisa, con la ruta que los publica. Los namespaces heredados que no están aquí (services, about, solution...) se ignoran hasta que su página se rehaga o se redirija.",
@@ -76,8 +76,17 @@
       "locales": ["es", "en"],
       "namespaces": ["*"],
       "severity": "error",
-      "reason": "Precio fijo y completo, nunca 'desde' ni 'según alcance'.",
-      "use": "USD 12,000 + IVA / USD 24,500 + IVA"
+      "reason": "El precio no se publica en ninguna pieza pública; tampoco 'desde' ni 'según alcance' (GUIA-TONO v3, Cifras, plazos y precio).",
+      "use": "plazo y entregables claros"
+    },
+    {
+      "id": "precio-publicado",
+      "pattern": "USD ?[0-9]|precio fijo|fixed price",
+      "locales": ["es", "en"],
+      "namespaces": ["*", "blog"],
+      "severity": "warning",
+      "reason": "Desde la v2.0 el precio no se publica en ninguna pieza pública (GUIA-TONO v3, Cifras, plazos y precio). Warning mientras se retira de Ruta IA en inglés y de los posts; después, error.",
+      "use": "plazo y entregables claros"
     },
     {
       "id": "tiers",
@@ -86,7 +95,7 @@
       "namespaces": ["*"],
       "severity": "error",
       "reason": "Sin tiers ni planes (brief §1.3).",
-      "use": "precio fijo, un solo envase"
+      "use": "plazo y entregables claros"
     },
     {
       "id": "sponsor",
@@ -131,7 +140,7 @@
       "locales": ["es"],
       "namespaces": ["*", "blog"],
       "severity": "warning",
-      "reason": "Usar 'aplicación a la medida', 'modernización de sistemas', 'arquitectura de datos', 'decidir con datos propios' (GUIA-TONO v2, glosario).",
+      "reason": "Usar 'aplicación a la medida', 'modernización de sistemas', 'arquitectura de datos', 'decidir con datos propios' (GUIA-TONO v3, glosario).",
       "use": "modernización de sistemas / arquitectura de datos"
     },
     {
@@ -140,8 +149,44 @@
       "locales": ["es", "en"],
       "namespaces": ["*", "blog"],
       "severity": "error",
-      "reason": "IA nunca como adjetivo de relleno (GUIA-TONO v2, Dosis de IA).",
-      "use": "IA aplicada sobre una base sólida"
+      "reason": "IA nunca como adjetivo de relleno (GUIA-TONO v3, Dosis de IA).",
+      "use": "IA desde el inicio, en paralelo, donde ya aporta valor"
+    },
+    {
+      "id": "marca-consultoria-ia",
+      "pattern": "consultoría de IA|AI consulting|AI consultancy",
+      "locales": ["es", "en"],
+      "namespaces": ["inicio", "footer"],
+      "severity": "warning",
+      "reason": "Desde la v3 la marca es 'modernización de datos y tecnología'; 'consultoría de IA' no va como titular ni en mensajes de marca (GUIA-TONO v3, glosario; D-013). Warning hasta que salga Inicio v3; después, error.",
+      "use": "modernización de datos y tecnología"
+    },
+    {
+      "id": "marca-relleno",
+      "pattern": "aliados? estratégicos?|partners? de confianza|boutique|equipo pequeño|strategic partners?|trusted partners?|small team",
+      "locales": ["es", "en"],
+      "namespaces": ["*", "blog"],
+      "severity": "error",
+      "reason": "La confianza se prueba con un hecho, no se declara; el equipo no se describe como pequeño ni boutique (GUIA-TONO v3, glosario).",
+      "use": "hechos, casos, personas con nombre / quien conversa con usted es quien construye"
+    },
+    {
+      "id": "marca-dependencia",
+      "pattern": "nos quedamos con usted|relación de por vida|lifelong partner",
+      "locales": ["es", "en"],
+      "namespaces": ["*", "blog"],
+      "severity": "error",
+      "reason": "Nada suena a dependencia: el mensaje es que su equipo queda capaz (GUIA-TONO v3, glosario).",
+      "use": "su equipo queda capaz"
+    },
+    {
+      "id": "partner-certificado",
+      "pattern": "socios? oficial(es)?|partners? certificados?|socios tecnológicos|certified partners?|official partners?",
+      "locales": ["es", "en"],
+      "namespaces": ["*", "blog"],
+      "severity": "error",
+      "reason": "No se escribe 'partner', 'certificado' ni 'socio oficial' sin una certificación o alianza vigente (GUIA-TONO v3, Nombres e idioma).",
+      "use": "el nombre correcto de la tecnología"
     },
     {
       "id": "voseo",

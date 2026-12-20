@@ -1,221 +1,209 @@
-# Copy web · Inicio (v2 borrador)
+# Copy web · Inicio
 
-Oct 25, 2026 · @Walter Bonilla
+Dic 20, 2026 · v3 · @Walter Bonilla
+
+> Copia en el repo de [Google Doc 6M-02.0](https://docs.google.com/document/d/15CKf6ZJdxD5DDueJeA19Bp1fTyJx47kr3nPnNqdMIDI/edit), sincronizada el 2026-12-20. Manda el Google Doc.
 
 ## Cómo leer este borrador
 
-Este es el copy completo de la página /, con la misma estructura y convención de claves que Ruta IA y AI First Move (inicio.<seccion>.<elemento>).
+Versión v3 · 20 dic 2026. Reemplaza el copy del 19 nov 2026 (hero «Consultoría de IA con método…»). El copy anterior queda en el historial de versiones de este documento.
 
-Fuentes: brief de Marketing v1.1, guía de comunicación y tono, keyword map es, brief SEO inicio.es.md, copys aprobados de Ruta IA y AI First Move, y el sitio actual.
+Fuentes: decisiones D-012 a D-018 (cabana-marketing/abm/DECISIONS.md), mensaje base, estructura de Inicio v3 (cabana-marketing/docs/inicio-estructura-v3.md), guía de comunicación y tono v3.0 y brief para Marketing v3.0.
 
-Término principal SEO: "consultoría de IA", acompañado de software y datos. Aparece en el title, el meta description y el primer párrafo del hero. El H1 lleva la promesa de fundamentos, no el término.
+Misma convención de claves que Ruta IA y AI First Move (inicio.<seccion>.<elemento>). En cada tabla, la columna "Texto" es lo que se publica; la columna "Clave" no se ve en la página.
 
-En cada tabla, la columna "Texto" es lo que se publica; la columna "Clave" no se ve en la página.
+Marcas: [ELEGIR] opción de Walter · [PENDIENTE] dato que falta · [SEO] cerrar con cabana-website.
 
-Orden de la página: hero → síntomas → capacidades → sección de IA (recorrido y servicios, ancla #ia) → método y principio → casos → logos de clientes → CTA final. Las secciones de este documento no siguen ese orden; manda esta línea.
+Orden de la página: hero → dos puertas → equipo → cómo sucede una modernización real → IA desde el inicio (Ruta IA y AI First Move, ancla #ia) → resultados y caso ancla → tecnologías → para quién es → logos → CTA final.
 
-## Metadatos SEO
+## Metadatos SEO [SEO]
+
+Término principal candidato: "modernización de datos" (alternativa: "ingeniería de datos Costa Rica"). Se cierra con la investigación de cabana-website/docs/seo/ antes de publicar; si cambia el término, cambian el title y la description; el H1 se mantiene.
 
 | Clave | Texto | Nota |
 | --- | --- | --- |
-| `inicio.meta.title` | Consultoría de IA, software y datos en Costa Rica \| Cabana Data | 61 caracteres. Término principal en su forma corta, acompañado de software y datos (guía, Dosis de IA) |
-| `inicio.meta.description` | Software a la medida, arquitectura de datos y consultoría de IA en Costa Rica. Especificamos, construimos y entregamos en producción. | Nombra las tres líneas de trabajo: software, datos e IA |
-| `inicio.meta.ogTitle` | Cabana Data: primero una base sólida, después IA que funciona | Para LinkedIn y redes |
-| `inicio.meta.ogDescription` | Aplicaciones a la medida y datos confiables para decidir. Sobre esa base, IA que llega a producción. |  |
-| Slug | / | Sin cambio. 301 desde /es (hoy 307) |
-| H1 | Primero una base sólida. Después, IA que funciona. | Ver Hero. "Consultoría de IA" va en el title, el meta description y el primer párrafo |
+| `inicio.meta.title` | Modernización de datos y tecnología en Costa Rica \| Cabana Data | 63 caracteres; si el término final es otro, se reescribe |
+| `inicio.meta.description` | Modernizamos sus datos y sus sistemas a la medida de su negocio, sin detener su operación y con la IA trabajando desde el inicio. Equipo en Costa Rica. | ~150 caracteres |
+| `inicio.meta.ogTitle` | Cabana Data: modernización de datos y tecnología, a la medida de su negocio |  |
+| `inicio.meta.ogDescription` | Datos ordenados y gobernados, aplicaciones a la medida e IA desde el inicio, con un equipo que construye con el suyo. |  |
+| Slug | / | Sin cambio |
+| H1 | Modernización de datos y tecnología, hecha a la medida de su negocio. | D-013 |
 
-## Hero, síntomas y recorrido
-
-### Hero con las tres puertas
-
-Las tres puertas tienen el mismo peso visual: mismo tamaño, mismo estilo de botón. Ninguna es la "principal". La tercera lleva a la sección de IA de esta misma página, donde se elige entre Ruta IA y AI First Move. La tira de cifras del hero se mantiene.
+## 1. Hero
 
 | Clave | Texto |
 | --- | --- |
-| `inicio.hero.eyebrow` | Ingeniería de software y datos para empresas |
-| `inicio.hero.title` | Primero una base sólida. Después, IA que funciona. |
-| `inicio.hero.subtitle` | Somos una consultoría de IA, software y datos en Costa Rica. Diseñamos aplicaciones a la medida y arquitecturas de datos profesionales y, sobre esa base, llevamos la IA a producción. |
-| `inicio.hero.doors[0].label` | Modernizar un sistema |
-| `inicio.hero.doors[0].hint` | Aplicaciones a la medida |
-| `inicio.hero.doors[0].href` | /capacidades/producto-digital |
-| `inicio.hero.doors[1].label` | Ordenar mis datos |
-| `inicio.hero.doors[1].hint` | Arquitectura e ingeniería de datos |
-| `inicio.hero.doors[1].href` | /capacidades/consultoria-de-datos |
-| `inicio.hero.doors[2].label` | Empezar con IA |
-| `inicio.hero.doors[2].hint` | Ruta IA y AI First Move |
-| `inicio.hero.doors[2].href` | #ia |
+| `inicio.hero.title` | Modernización de datos y tecnología, hecha a la medida de su negocio. |
+| `inicio.hero.subtitle` | Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación, con la IA trabajando desde el inicio donde ya aporta valor. |
+| `inicio.hero.cta` | Agendar una conversación |
+| `inicio.hero.ctaSecondary` | Ver casos |
+| `inicio.hero.stats[0]` | Desde 2018 |
+| `inicio.hero.stats[1]` | Más de 50 flujos de datos en producción |
 
-### Síntomas
+Sin eyebrow y sin pilares. Ilustración: se conserva el faro.
 
-Se conserva la estructura problema → consecuencia del sitio actual. Un síntoma por cada puerta: el sistema, los datos y la IA.
+## 2. Dos puertas
 
 | Clave | Texto |
 | --- | --- |
-| `inicio.symptoms.eyebrow` | Tres síntomas, un problema de fondo |
-| `inicio.symptoms.title` | Las decisiones dependen de sistemas que ya no dan abasto |
-| `inicio.symptoms.intro` | Antes de cualquier tecnología nueva, conviene que sus sistemas y sus datos sostengan la operación. |
-| `inicio.symptoms.items[0].title` | Su sistema ya no sigue el ritmo de la operación |
-| `inicio.symptoms.items[0].body` | Y cada cambio cuesta más que el anterior, porque nadie documentó cómo funciona. |
-| `inicio.symptoms.items[1].title` | Cada área tiene su propia versión de los números |
-| `inicio.symptoms.items[1].body` | Y en la reunión se discute cuál dato es el correcto en lugar de decidir. |
-| `inicio.symptoms.items[2].title` | La junta pide avanzar con IA |
-| `inicio.symptoms.items[2].body` | Y nadie sabe si los datos dan para alguna idea. |
+| `inicio.doors.title` | ¿Por dónde quiere empezar? |
+| `inicio.doors.items[0].question` | "Sabemos que nuestros datos tienen que cambiar." |
+| `inicio.doors.items[0].title` | Sus datos, ordenados y gobernados |
+| `inicio.doors.items[0].body` | Una sola fuente confiable, con reglas claras sobre quién usa qué y cómo, que se sostiene sin depender de una persona. |
+| `inicio.doors.items[0].areas` | Modernización de datos · Ciencia de datos y machine learning |
+| `inicio.doors.items[0].cta` | Ver modernización de datos |
+| `inicio.doors.items[1].question` | "Tenemos una necesidad concreta que resolver." |
+| `inicio.doors.items[1].title` | Una necesidad concreta, resuelta a la medida |
+| `inicio.doors.items[1].body` | Una aplicación web o móvil, una automatización o una iniciativa de IA, construida con la lógica de su negocio y conectada a sus sistemas. |
+| `inicio.doors.items[1].areas` | Productos digitales con IA integrada · Automatización con agentes de IA · Conocimiento empresarial disponible |
+| `inicio.doors.items[1].cta` | Ver lo que hacemos |
+| `inicio.doors.note` | En las dos, la IA entra desde el inicio donde ya aporta valor. |
 
-### Sección de IA: recorrido
+Cada área en areas enlaza a su página en /lo-que-hacemos/. Reemplaza el bloque de cinco tarjetas iguales.
 
-Va después de Capacidades, con el ancla #ia. Se muestra como diagrama horizontal de cuatro pasos. La nota de entrada directa va visible, no en letra pequeña.
-
-| Clave | Texto |
-| --- | --- |
-| `inicio.ai.eyebrow` | Consultoría de IA |
-| `inicio.journey.title` | Cuando la base está lista, IA con precio y plazo fijos |
-| `inicio.journey.intro` | Primero se sabe por dónde empezar. Después se empieza, con un caso en producción. |
-| `inicio.journey.steps[0].label` | Punto de partida |
-| `inicio.journey.steps[0].title` | Ideas sueltas |
-| `inicio.journey.steps[0].body` | Cada área tiene la suya y nadie las ha ordenado. |
-| `inicio.journey.steps[1].label` | 4 semanas |
-| `inicio.journey.steps[1].title` | Ruta IA |
-| `inicio.journey.steps[1].body` | Sus 5 mejores oportunidades de IA, ordenadas, y cuáles soportan hoy sus datos. |
-| `inicio.journey.steps[2].label` | 10 semanas |
-| `inicio.journey.steps[2].title` | AI First Move |
-| `inicio.journey.steps[2].body` | El primer caso de uso en producción y el caso de inversión para la junta. |
-| `inicio.journey.steps[3].label` | Después |
-| `inicio.journey.steps[3].title` | Proyecto de implementación |
-| `inicio.journey.steps[3].body` | Los siguientes casos, con presupuesto aprobado sobre evidencia propia. |
-| `inicio.journey.directEntry` | Si quien decide ya eligió la idea, puede entrar directo a AI First Move. Ruta IA no es un paso obligatorio. |
-
-## Servicios, método, casos y capacidades
-
-### Sección de IA: servicios
-
-Dos tarjetas del mismo tamaño, debajo del recorrido. Sin cifra de precio en Inicio: el precio completo vive en cada página de servicio. El título de la sección es journey.title.
+## 3. El equipo
 
 | Clave | Texto |
 | --- | --- |
-| `inicio.services.items[0].door` | No sé por dónde empezar |
-| `inicio.services.items[0].name` | Ruta IA |
-| `inicio.services.items[0].summary` | El diagnóstico que le dice por cuáles oportunidades de IA empezar y si sus datos las soportan. |
-| `inicio.services.items[0].facts[0]` | 4 semanas + 30 días de seguimiento |
-| `inicio.services.items[0].facts[1]` | Precio fijo, sin "depende" |
-| `inicio.services.items[0].cta` | Ver Ruta IA |
-| `inicio.services.items[1].door` | Ya tengo la idea |
-| `inicio.services.items[1].name` | AI First Move |
-| `inicio.services.items[1].summary` | El primer caso de IA en producción, con el caso de inversión que financia los siguientes. |
-| `inicio.services.items[1].facts[0]` | 10 semanas, en dos ciclos |
-| `inicio.services.items[1].facts[1]` | Precio fijo, sin "depende" |
-| `inicio.services.items[1].cta` | Ver AI First Move |
+| `inicio.team.title` | Quien conversa con usted es quien escribe el código |
+| `inicio.team.body` | Datos y desarrollo en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera conversación diseñan y construyen la solución. Sin subcontrataciones ni intermediarios. |
+| `inicio.team.fact` | Datos y desarrollo en un solo equipo |
+| `inicio.team.people` | Nombre, rol y foto, igual que en /como-trabajamos |
+| `inicio.team.cta` | Conocer al equipo |
 
-### Método y principio
+Las cifras "Desde 2018" y "Más de 50 flujos" ya van en el hero; aquí no se repiten. Foto real, sin ilustración. Cita de cliente sobre el equipo: [PENDIENTE] hasta tener autorización.
 
-El H2 habla del método de ingeniería. El principio se presenta como criterio de calidad, con el mismo texto base de AI First Move.
+## 4. Cómo sucede una modernización real
 
 | Clave | Texto |
 | --- | --- |
-| `inicio.method.title` | Especificamos antes de construir |
-| `inicio.method.body` | Cada proyecto parte de entrevistas a su gente y de la revisión directa de sus sistemas. Documentamos la lógica de negocio, construimos con su equipo y entregamos en producción. Si algo no está listo, se lo decimos, con lo que hay que resolver. |
+| `inicio.method.title` | Una modernización que su equipo adopta |
+| `inicio.method.intro` | La tecnología cambia una empresa cuando su gente la usa. Por eso su equipo participa desde el primer día. |
+| `inicio.method.steps[0].title` | Definimos juntos |
+| `inicio.method.steps[0].body` | Talleres con su gente para entender cómo trabaja su negocio antes de construir. |
+| `inicio.method.steps[1].title` | Construimos con su equipo |
+| `inicio.method.steps[1].body` | Su gente participa y su área de tecnología aprueba la arquitectura. |
+| `inicio.method.steps[2].title` | Su equipo queda capaz |
+| `inicio.method.steps[2].body` | Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene. |
 | `inicio.principle.title` | La IA propone, su equipo decide |
-| `inicio.principle.body` | En el primer caso, la IA lee, recomienda o redacta, y una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción sin abrir un riesgo que después tenga que explicar en junta. |
-| `inicio.principle.link` | Ver cómo trabajamos |
+| `inicio.principle.body` | La IA lee, recomienda o redacta; una persona de su equipo aprueba antes de cualquier acción con efecto. |
+| `inicio.method.link` | Ver cómo trabajamos |
 
-### Casos
+## 5. IA desde el inicio (ancla #ia)
 
-Se conserva el hilo del sitio actual. Tres tarjetas anónimas con la cifra grande. Mientras los casos no estén publicados, cada una enlaza a la sección de caso de su capacidad (agentes → Custom AI Agents, reportería → Data Engineering, cuota de ventas → Digital Product); después, a su página en /casos.
+| Clave | Texto |
+| --- | --- |
+| `inicio.ai.title` | IA desde el inicio, no al final |
+| `inicio.ai.intro` | No tiene que esperar a terminar de modernizar para usar IA. Mientras ordenamos sus datos, su equipo empieza a usarla donde ya aporta valor. |
+| `inicio.services.items[0].door` | "Queremos saber por dónde empezar con IA." |
+| `inicio.services.items[0].name` | Ruta IA |
+| `inicio.services.items[0].summary` | Sus mejores oportunidades de IA, priorizadas, y el plan para arrancar. |
+| `inicio.services.items[0].facts[0]` | 4 semanas + 30 días de seguimiento |
+| `inicio.services.items[0].cta` | Ver Ruta IA |
+| `inicio.services.items[1].door` | "Ya sabemos qué queremos hacer con IA." |
+| `inicio.services.items[1].name` | AI First Move |
+| `inicio.services.items[1].summary` | El primer caso de uso en producción, operado por su equipo, con el caso de inversión para los siguientes. |
+| `inicio.services.items[1].facts[0]` | 10 semanas, en dos ciclos |
+| `inicio.services.items[1].cta` | Ver AI First Move |
+| `inicio.ai.directEntry` | Si ya tiene la idea elegida, puede empezar directo con AI First Move. |
+
+Plazos según las fichas vigentes (brief v3.0 §3.1 y §4.1). Ruta IA entrega oportunidades; "caso de uso" solo en AI First Move.
+
+## 6. Resultados y caso ancla
 
 | Clave | Texto |
 | --- | --- |
 | `inicio.cases.eyebrow` | En producción, no en presentaciones |
-| `inicio.cases.title` | Resultados medibles en la operación de nuestros clientes |
+| `inicio.cases.title` | Resultados que su operación nota |
+| `inicio.cases.anchor.industry` | Servicios de marketing |
+| `inicio.cases.anchor.title` | El proceso de datos funciona solo [PENDIENTE: frase del cliente, lunes 2026-12-21] |
+| `inicio.cases.anchor.body` | Dos años de trabajo continuo: integramos sus fuentes, automatizamos los reportes y construimos una aplicación a la medida. La persona que sostenía el proceso a mano hoy puede tomar vacaciones. |
+| `inicio.cases.anchor.metrics` | 3 cifras [PENDIENTE lunes]: horas de analistas liberadas, métricas antes y después, errores que ya no ocurren |
 | `inicio.cases.items[0].industry` | Marketing y publicidad |
-| `inicio.cases.items[0].title` | Agentes de IA que reúnen el historial de campañas |
 | `inicio.cases.items[0].metric` | De 20 a 2 minutos |
 | `inicio.cases.items[0].metricLabel` | para reunir el historial de campañas antes de diseñar una nueva |
 | `inicio.cases.items[1].industry` | Publicidad digital |
-| `inicio.cases.items[1].title` | Reportería automatizada en Google BigQuery |
 | `inicio.cases.items[1].metric` | 45 entidades de 8 plataformas |
 | `inicio.cases.items[1].metricLabel` | digitales automatizadas en Google BigQuery |
 | `inicio.cases.items[2].industry` | Bebidas y distribución |
-| `inicio.cases.items[2].title` | Seguimiento de cuota de ventas en una sola plataforma |
 | `inicio.cases.items[2].metric` | De 3 fuentes a 1 |
 | `inicio.cases.items[2].metricLabel` | un único modelo de datos para agentes, supervisores y gerencia |
 | `inicio.cases.cta` | Ver todos los casos |
 
-### Capacidades: lo que construimos
+Caso ancla anónimo hasta tener autorización escrita. [CONFIRMAR] si la tarjeta de 20 a 2 minutos es del mismo cliente que el caso ancla; si lo es, se cambia por otra para que no parezca un solo cliente. Se quitan los títulos de tarjeta: la cifra y la industria bastan.
 
-Va justo después de Síntomas. Cuatro tarjetas del mismo tamaño que las de servicio, cada una con enlace a su página. Se cotizan a medida, sin precio.
+## 7. Tecnologías (después de resultados; decidido por Walter el 2026-12-20)
 
 | Clave | Texto |
 | --- | --- |
-| `inicio.capabilities.title` | Lo que construimos |
-| `inicio.capabilities.intro` | Proyectos de software y datos especificados desde su proceso real, entregados en producción y documentados para que su equipo los opere. Se cotizan a medida. |
-| `inicio.capabilities.items[0].name` | Digital Product |
-| `inicio.capabilities.items[0].body` | Aplicaciones a la medida con la lógica de su negocio. Ideal para reemplazar sistemas legacy sin perder lo que ya funciona. |
-| `inicio.capabilities.items[1].name` | Data Consulting |
-| `inicio.capabilities.items[1].body` | Arquitectura y gobierno de datos para que la dirección decida con información propia y confiable. |
-| `inicio.capabilities.items[2].name` | Data Engineering |
-| `inicio.capabilities.items[2].body` | Integramos sus sistemas en un data warehouse y lo convertimos en dashboards que su equipo usa a diario. |
-| `inicio.capabilities.items[3].name` | Custom AI Agents |
-| `inicio.capabilities.items[3].body` | Agentes de IA a medida, conectados a sus datos y con aprobación de su equipo. |
-| `inicio.capabilities.cta` | Ver capacidades |
+| `inicio.tech.title` | Trabajamos con las tecnologías que su empresa ya usa |
+| `inicio.tech.items` | Google Cloud · BigQuery · AWS · Microsoft Fabric · Power BI |
 
-### Logos de clientes (decidido: se mantienen)
+Solo tecnologías que el equipo domina; sin "partner" ni "certificado". Lista confirmada por Walter el 2026-12-20. El SEO por tecnología se gana en páginas propias, no aquí.
+
+## 8. Para quién es
+
+| Clave | Texto |
+| --- | --- |
+| `inicio.fit.title` | Para empresas que ya decidieron modernizarse |
+| `inicio.fit.body` | Trabajamos con direcciones que decidieron dar un paso serio en datos y tecnología y quieren hacerlo bien: con un equipo multidisciplinario, con su gente adentro y con resultados que se ven en la operación. |
+
+## 9. Logos
 
 | Clave | Texto |
 | --- | --- |
 | `inicio.clients.title` | Empresas que ya trabajan con nosotros |
 
-## CTA final y datos estructurados
+CIISA, FIFCO, Huli, London Media y Sirú. Sale Zebol.
 
-### CTA final
+## 10. CTA final
 
 | Clave | Texto |
 | --- | --- |
-| `inicio.cta.title` | ¿Qué necesita resolver primero? |
-| `inicio.cta.body` | En una conversación de 20 minutos con quien decide la inversión, revisamos por dónde empezar: un sistema, sus datos o la IA. |
+| `inicio.cta.title` | ¿Qué quiere modernizar primero? |
+| `inicio.cta.body` | En una conversación de 20 minutos con quien decide la inversión, revisamos su situación y por dónde conviene empezar. |
 | `inicio.cta.button` | Agendar una conversación |
 
-### Datos estructurados (JSON-LD)
+## Datos estructurados (JSON-LD) · cambios
 
-Prioridad alta: hoy "Cabana Data Costa Rica" no se reconoce como entidad. La description usa la frase de definición en tercera persona, que no va en el cuerpo de la página (ver Pendientes).
+description y footer (frase de definición GEO, tercera persona; decidida por Walter el 2026-12-20): "Cabana Data moderniza los datos y la tecnología de las empresas a la medida de su negocio, con un equipo de datos y desarrollo en Costa Rica."
 
-{  "@context": "https://schema.org",  "@type": ["Organization", "ProfessionalService"],  "name": "Cabana Data",  "url": "https://cabanadata.com",  "logo": "https://cabanadata.com/logo-horizontal-light.svg",  "description": "<footer.tagline>",  "foundingDate": "2021",  "email": "service@cabanadata.com",  "telephone": "+506 8511-5245",  "address": { "@type": "PostalAddress", "addressLocality": "San José", "addressCountry": "CR" },  "areaServed": ["Costa Rica", "Latinoamérica"],  "sameAs": ["https://linkedin.com/company/cabanadata"],  "makesOffer": [    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ruta IA", "url": "https://cabanadata.com/ruta-ia" } },    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI First Move", "url": "https://cabanadata.com/ai-first-move" } }  ]}
+areaServed: ["Costa Rica", "Latinoamérica", "Estados Unidos"] (brief v3.0 §2).
 
-Además: un bloque WebSite con name y url. Cuando existan perfiles en Clutch o Consultancy.org, se agregan a sameAs. En makesOffer se agregan también las cuatro capacidades como Service con su URL: /capacidades/producto-digital, /capacidades/consultoria-de-datos, /capacidades/ingenieria-de-datos y /capacidades/agentes-ia-a-medida.
+makesOffer: Ruta IA y AI First Move, más las cinco áreas como Service con su URL en /lo-que-hacemos/.
 
-## Qué cambia respecto al Inicio actual
+Sin cambio: nombre, url, logo, foundingDate, address, sameAs.
 
-| Hoy en el sitio | Qué pasa |
+## Qué cambia frente al copy del 19 nov 2026
+
+| Antes | Ahora |
 | --- | --- |
+| H1 "Consultoría de IA con método…" + tres pilares | H1 D-013 + subtítulo D-018, sin pilares ni eyebrow |
+| Síntomas (no publicado) | Sale; las dos puertas cumplen ese papel en positivo |
+| Recorrido de cuatro pasos como eje | Sale; Ruta IA y AI First Move viven en "IA desde el inicio" |
+| Cinco tarjetas de Lo que hacemos | Agrupadas bajo las dos puertas |
+| Equipo fuera de Inicio | Equipo como tercer bloque, con su frase de título |
+| "Especificamos antes de construir" | "Una modernización que su equipo adopta", en tres pasos |
+| CTA "¿Qué quiere lograr con IA?" | "¿Qué quiere modernizar primero?" |
+| Title y término "consultoría de IA" | [SEO] candidato "modernización de datos" |
+| areaServed Costa Rica y Latinoamérica | Suma Estados Unidos |
 
-Hero "Modernizamos la forma en que las organizaciones operan…" | Se reemplaza por la promesa de fundamentos y las tres puertas
+## Revisión contra la guía de tono v3.0
 
-"Servicios que ofrecemos": 5 capacidades al mismo nivel | Capacidades arriba, con voz propia; los dos servicios en la sección de IA
+Usted en todo el texto. Sin precio, tiers ni códigos internos. Ningún cliente con nombre en el texto (solo logos).
 
-Sección de Ruta IA con 6 dimensiones, "2 a 3 semanas" y enlace a ruta-ai.cabanadata.com | Se elimina. La tarjeta de Ruta IA enlaza a /ruta-ia
+Sin "consultoría de IA", "aliado estratégico", "pequeño", "boutique" ni "nos quedamos con usted".
 
-"Socios Tecnológicos Clave" (logos de tecnologías) | Sale de Inicio. Pasa a /capacidades como "Las tecnologías con que trabajamos"
+La IA nunca aparece como "el siguiente paso" ni "después": subtítulo, nota de las puertas y la sección 5, siempre en paralelo.
 
-Bloque de equipo | Sale de Inicio. Pasa a Cómo trabajamos o a Nosotros, según decida dirección
+"IA" aparece 14 veces en el texto publicado (hoy, 22 en el sitio en vivo): 7 en la sección 5, donde es el tema, y 3 en los nombres fijos de las áreas. El único "después" es el de "antes y después" del caso.
 
-Casos en tercera persona ("Cabana Data redujo…") | Tarjetas anónimas con cifra; el detalle vive en /casos
+Cada sección abre con su punto; las frases clave se entienden solas.
 
-Síntomas de datos, procesos e IA | Se conserva la estructura; un síntoma por puerta: sistema, datos e IA
+## Pendientes antes de publicar
 
-Tuteo ("¿Tu empresa está lista?", "Descúbrelo") | Usted en toda la página
+1. Caso ancla: autorización, frase y 3 cifras de London (lunes 2026-12-21).
 
-Meta keywords en inglés | Se eliminan
+2. [SEO] término principal, title y description con cabana-website.
 
-"Agendar Consulta", "¡Conversemos! Habla con un experto hoy" | "Agendar una conversación"
-
-## Pendientes para dirección
-
-- [x] Logos de clientes: DECIDIDO, se mantienen. La anonimidad aplica al texto de los casos: ningún caso lleva el nombre ni la marca del cliente.
-- [x] Métrica del caso de reportería: DECIDIDO, se quita "40 horas" y se usa "45 entidades de 8 plataformas", que es más realista.
-- [x] Precio en Inicio: DECIDIDO, sin precios. El precio es exclusivo de las páginas de servicio.
-- [x] Enlaces de los casos: DECIDIDO, hay un caso por capacidad. Inicio va primero; los casos se trabajan después y, mientras tanto, las tarjetas enlazan a la sección de caso de cada capacidad.
-- [ ] Frase de definición (GEO): se propone "Cabana Data es una consultoría de IA, software y datos en Costa Rica". Está en tercera persona, que la guía evita en el cuerpo, así que se usa solo en footer, schema y meta.
-- [x] Title: RESUELTO. El nuevo title tiene 61 caracteres y se publica completo.
-- [ ] Destino de "Ordenar mis datos": se propone Data Consulting por ser la puerta de entrada. Confirmar o cambiar a Data Engineering.
-- [ ] Keyword map: el término principal pasa de "consultoría de inteligencia artificial Costa Rica" a "consultoría de IA" con software y datos. Revisar contra el brief SEO de Drive antes de publicar.
-Revisado contra el checklist de la guía: usted en todo el texto; "oportunidades" para Ruta IA y "caso de uso" solo para AI First Move; sin business case, ROI, PoC, piloto ni agentes autónomos; sin precio parcial ni "desde"; sin códigos internos ni nombres de clientes en los casos; cada sección abre con su punto; una sola intención de búsqueda; "IA" solo en el title, el hero, el síntoma 3, la sección de IA, Custom AI Agents y un caso.
-
+3. [CONFIRMAR] si la tarjeta de 20 a 2 minutos es del cliente del caso ancla.
