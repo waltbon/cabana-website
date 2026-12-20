@@ -52074,17 +52074,6 @@
                       "gap": 16,
                       "children": [
                         {
-                          "id": "K2qhiq",
-                          "type": "ref",
-                          "ref": "hn4I4",
-                          "name": "Pretitle",
-                          "descendants": {
-                            "xmZiN": {
-                              "content": "CÓMO TRABAJAMOS"
-                            }
-                          }
-                        },
-                        {
                           "type": "text",
                           "id": "r1Yrtr",
                           "name": "H2",
@@ -52439,25 +52428,7 @@
                       "name": "Principle Icon Wrapper",
                       "width": 64,
                       "height": 64,
-                      "fill": {
-                        "type": "gradient",
-                        "gradientType": "linear",
-                        "enabled": true,
-                        "rotation": 135,
-                        "size": {
-                          "height": 1
-                        },
-                        "colors": [
-                          {
-                            "color": "#c6f590",
-                            "position": 0
-                          },
-                          {
-                            "color": "#57ff8f",
-                            "position": 1
-                          }
-                        ]
-                      },
+                      "fill": "$cabana-green",
                       "cornerRadius": 999,
                       "justifyContent": "center",
                       "alignItems": "center",
@@ -53131,17 +53102,6 @@
                   "gap": 16,
                   "children": [
                     {
-                      "id": "wRG11",
-                      "type": "ref",
-                      "ref": "hn4I4",
-                      "name": "Pretitle",
-                      "descendants": {
-                        "xmZiN": {
-                          "content": "CÓMO TRABAJAMOS"
-                        }
-                      }
-                    },
-                    {
                       "type": "text",
                       "id": "B4LOKq",
                       "name": "H2",
@@ -53538,25 +53498,7 @@
                       "name": "Principle Icon Wrapper",
                       "width": 56,
                       "height": 56,
-                      "fill": {
-                        "type": "gradient",
-                        "gradientType": "linear",
-                        "enabled": true,
-                        "rotation": 135,
-                        "size": {
-                          "height": 1
-                        },
-                        "colors": [
-                          {
-                            "color": "#c6f590",
-                            "position": 0
-                          },
-                          {
-                            "color": "#57ff8f",
-                            "position": 1
-                          }
-                        ]
-                      },
+                      "fill": "$cabana-green",
                       "cornerRadius": 999,
                       "justifyContent": "center",
                       "alignItems": "center",
