@@ -347,8 +347,6 @@
         "headline": "Clear, fast, and no surprises",
         "duration": "4 weeks + 30 days of follow-up",
         "durationLabel": "Full assessment",
-        "price": "USD 12,000 + VAT",
-        "priceLabel": "Introductory price",
         "description": "We work with your team in a non-invasive way. No disrupting operations, no unnecessary access to systems. Just the technical interviews and architecture reviews needed to give you an honest assessment."
       },
       "personas": {
@@ -1645,10 +1643,6 @@
           "unsupervisedDecisions": {
             "question": "Can the agent make decisions on its own, without supervision?",
             "answer": "It can be configured with human-in-the-loop supervision for critical decisions, based on what we define together."
-          },
-          "cost": {
-            "question": "How much does it cost?",
-            "answer": "Ruta IA has a fixed price: USD 12,000 + VAT. Agent development is quoted case by case."
           }
         }
       },
@@ -2188,21 +2182,6 @@
         "body": "Agents connected to your data that prepare the work. Your team approves what gets executed."
       }
     ],
-    "bridge": {
-      "title": "No decision or budget yet?",
-      "items": [
-        {
-          "tag": "Ruta IA · 4 weeks",
-          "text": "If you don't know where to start with AI, start with Ruta IA: 4 weeks at a fixed price.",
-          "link": "Explore Ruta IA"
-        },
-        {
-          "tag": "AI First Move · 10 weeks",
-          "text": "If you already chose the idea and need board approval, AI First Move takes it to production in 10 weeks, at a fixed price.",
-          "link": "Explore AI First Move"
-        }
-      ]
-    },
     "stack": {
       "title": "The technologies we work with",
       "intro": "We choose technology to fit your operation. Google Cloud is our standard.",
@@ -2317,11 +2296,6 @@
         ]
       },
       "how": "We work through interviews and workshops with your departments, with read-only access to your systems. We don't interrupt your operation.",
-      "vsRutaIa": {
-        "title": "Data Consulting or Ruta IA?",
-        "body": "If your question is where to start with AI, the starting point is Ruta IA: 4 weeks at a fixed price. Data Consulting solves a data problem you have already identified, and is quoted to scope.",
-        "link": "Explore Ruta IA"
-      },
       "next": "If you decide to build what the roadmap defines, the next step is a Data Engineering project.",
       "nextLink": "See Data Engineering"
     },
@@ -2546,7 +2520,6 @@
           }
         ]
       },
-      "bridge": "Is this your first AI use case and you need board approval? AI First Move takes it to production in 10 weeks, at a fixed price.",
       "bridgeLink": "Explore AI First Move",
       "faq": [
         {

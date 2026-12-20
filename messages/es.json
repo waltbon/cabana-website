@@ -347,8 +347,6 @@
         "headline": "Claro, rápido y sin sorpresas",
         "duration": "4 semanas + 30 días de seguimiento",
         "durationLabel": "Diagnóstico completo",
-        "price": "USD 12,000 + IVA",
-        "priceLabel": "Precio introductorio",
         "description": "Trabajamos con su equipo de forma no invasiva. Sin interrumpir operaciones, sin acceso innecesario a sistemas. Solo las entrevistas técnicas y revisiones de arquitectura necesarias para darle un diagnóstico honesto."
       },
       "personas": {
@@ -1645,10 +1643,6 @@
           "unsupervisedDecisions": {
             "question": "¿El agente puede tomar decisiones solo, sin supervisión?",
             "answer": "Se puede configurar con supervisión humana (human-in-the-loop) para decisiones críticas, según lo que definamos juntos."
-          },
-          "cost": {
-            "question": "¿Cuánto cuesta?",
-            "answer": "Ruta IA tiene precio fijo: USD 12,000 + IVA. El desarrollo de agentes se cotiza a medida."
           }
         }
       },
@@ -2175,21 +2169,6 @@
         "body": "Agentes conectados a sus datos que preparan el trabajo. Su equipo aprueba lo que se ejecuta."
       }
     ],
-    "bridge": {
-      "title": "¿Todavía no tiene decisión o presupuesto?",
-      "items": [
-        {
-          "tag": "Ruta IA · 4 semanas",
-          "text": "Si no sabe por dónde empezar con IA, empiece con Ruta IA: 4 semanas y precio fijo.",
-          "link": "Conocer Ruta IA"
-        },
-        {
-          "tag": "AI First Move · 10 semanas",
-          "text": "Si ya eligió la idea y le falta la aprobación de la junta, AI First Move la lleva a producción en 10 semanas, con precio fijo.",
-          "link": "Conocer AI First Move"
-        }
-      ]
-    },
     "stack": {
       "title": "Las tecnologías con que trabajamos",
       "intro": "Elegimos la tecnología según su operación. Google Cloud es nuestro estándar.",
@@ -2304,11 +2283,6 @@
         ]
       },
       "how": "Trabajamos con entrevistas y talleres con sus áreas, y con acceso de lectura a sus sistemas. No interrumpimos su operación.",
-      "vsRutaIa": {
-        "title": "¿Data Consulting o Ruta IA?",
-        "body": "Si su pregunta es por dónde empezar con IA, el punto de partida es Ruta IA: 4 semanas y precio fijo. Data Consulting resuelve un problema de datos que usted ya identificó, y se cotiza a medida.",
-        "link": "Conocer Ruta IA"
-      },
       "next": "Si decide construir lo que define la hoja de ruta, el siguiente paso es un proyecto de Data Engineering.",
       "nextLink": "Ver Data Engineering"
     },
@@ -2533,7 +2507,6 @@
           }
         ]
       },
-      "bridge": "¿Es su primer caso de IA y necesita la aprobación de la junta? AI First Move lo lleva a producción en 10 semanas, con precio fijo.",
       "bridgeLink": "Conocer AI First Move",
       "faq": [
         {

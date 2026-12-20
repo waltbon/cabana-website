@@ -187,6 +187,23 @@ function checkContent() {
       }
     }
 
+    // Terms marked "allNamespaces" also cover the namespaces the lint otherwise
+    // ignores (legacy pages behind redirects): a price must not survive anywhere.
+    const wide = terms.filter((t) => t.allNamespaces && t.locales.includes(locale));
+    for (const ns of Object.keys(messages[locale]).filter((n) => !namespaces.includes(n))) {
+      for (const [key, text] of leaves(messages[locale][ns], ns)) {
+        for (const term of wide) {
+          for (const match of text.matchAll(term.regex)) {
+            if (isException(term.id, key)) continue;
+            report("content", term.severity, `"${match[0]}": ${term.reason} Usar: ${term.use}.`, {
+              rule: term.id, file, locale, key,
+              excerpt: excerpt(text, match.index, match[0].length),
+            });
+          }
+        }
+      }
+    }
+
     checkAiDose(messages[locale], file, locale);
 
     for (const [title, keys] of titles) {

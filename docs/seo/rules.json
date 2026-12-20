@@ -87,6 +87,7 @@
       "namespaces": ["*", "blog"],
       "severity": "error",
       "blogStrict": true,
+      "allNamespaces": true,
       "reason": "El precio no se publica en ninguna pieza pública (GUIA-TONO v3, Cifras, plazos y precio; Q1, 2026-12-20). Error desde que quedó en 0 en messages y posts (C26).",
       "use": "plazo y entregables claros"
     },
