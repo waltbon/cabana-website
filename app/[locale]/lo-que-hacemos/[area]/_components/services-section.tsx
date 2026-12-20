@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { getTranslations } from "next-intl/server";
 import type { AreaSlug } from "./areas";
 
@@ -10,7 +11,7 @@ export async function ServicesSection({ slug }: { slug: AreaSlug }) {
   return (
     <section className="bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-8 md:gap-10">
-        <h2 className="text-3xl text-foreground md:text-4xl">{t("title")}</h2>
+        <h2 className="text-3xl text-foreground md:text-4xl">{t.rich("title", trazoTags)}</h2>
         <ol className="flex flex-col gap-3">
           {items.map((item, i) => (
             <li

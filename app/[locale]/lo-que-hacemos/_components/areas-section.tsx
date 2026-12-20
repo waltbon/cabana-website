@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { IlustracionAnimada } from "@/components/ilustraciones/ilustracion-animada";
 import type { IlustracionSlug } from "@/components/ilustraciones/registry";
 import { ArrowRight } from "lucide-react";
@@ -24,7 +25,7 @@ export async function AreasSection() {
   return (
     <section id="areas" className="scroll-mt-20 bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-10 md:gap-12">
-        <h2 className="max-w-3xl text-foreground">{t("title")}</h2>
+        <h2 className="max-w-3xl text-foreground">{t.rich("title", trazoTags)}</h2>
         <ul className="flex flex-col gap-4">
           {items.map((area, i) => (
             <li key={area.href}>

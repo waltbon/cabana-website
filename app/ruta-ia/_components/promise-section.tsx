@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { getRutaIaTranslations } from "../lib/i18n";
 
@@ -8,7 +9,7 @@ export async function PromiseSection() {
   return (
     <section className="bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-foreground text-center">{t("title")}</h2>
+        <h2 className="text-foreground text-center">{t.rich("title", trazoTags)}</h2>
         <Image
           src="/ruta-ai/roadmap.webp"
           alt={t("illustrationAlt")}

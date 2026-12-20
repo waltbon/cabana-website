@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import {
   FileCheck,
   Presentation,
@@ -58,7 +59,7 @@ export async function DeliverablesSection() {
   return (
     <section id="incluye" className="bg-background py-16 md:py-24 scroll-mt-14">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-foreground">{t("title")}</h2>
+        <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
         <div className="grid gap-6 lg:grid-cols-2">
           <DeliverableCard item={featured} icon={icons[0]} featured />
           <div className="grid gap-6 sm:grid-cols-2">

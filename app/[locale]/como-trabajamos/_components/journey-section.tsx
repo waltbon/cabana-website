@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import NextLink from "next/link";
 import { CornerDownRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
@@ -18,7 +19,7 @@ export async function JourneySection() {
     <section className="bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-8 md:gap-10">
         <div className="flex flex-col gap-3">
-          <h2 className="text-foreground">{t("title")}</h2>
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-muted-foreground">{t("intro")}</p>
         </div>
         <ol className="grid gap-4 lg:grid-cols-3">

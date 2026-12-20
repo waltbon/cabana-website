@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { ArrowRightLeft } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
@@ -8,7 +9,7 @@ export async function NotForSection() {
   return (
     <section className="bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-foreground">{t("title")}</h2>
+        <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
         <ul className="grid gap-4 md:grid-cols-2">
           {items.map((item) => (
             <li

@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { Badge } from "@/components/ui/badge";
 import { getTranslations } from "next-intl/server";
 
@@ -10,7 +11,7 @@ export async function ProcessSection() {
   return (
     <section className="bg-section-dark py-16 md:py-24">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-white max-w-3xl">{t("title")}</h2>
+        <h2 className="text-white max-w-3xl">{t.rich("title", trazoTags)}</h2>
         <ol className="grid gap-10 md:grid-cols-2 md:gap-8">
           {cycles.map((step) => (
             <li key={step.label} className="flex flex-col gap-4">

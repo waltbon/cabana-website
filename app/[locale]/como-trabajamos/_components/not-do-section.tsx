@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { X } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
@@ -8,7 +9,7 @@ export async function NotDoSection() {
   return (
     <section className="bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-8">
-        <h2 className="text-foreground">{t("title")}</h2>
+        <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
         <ul className="flex flex-col gap-3">
           {items.map((item) => (
             <li key={item} className="flex items-center gap-4 rounded-xl border bg-card px-6 py-5">

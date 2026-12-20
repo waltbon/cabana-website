@@ -1858,14 +1858,14 @@
       "imageAlt": "Ilustración de un camino que va de la revisión de los datos a un plan de acción con las oportunidades de IA ordenadas."
     },
     "moment": {
-      "title": "Cuando alguien pregunta \"¿por dónde empezamos con IA?\"",
+      "title": "Cuando alguien pregunta \"¿por dónde <k>empezamos</k> con IA?\"",
       "body": [
         "La junta o la casa matriz piden resultados con IA, y pronto. Cada área tiene su idea, y nadie sabe cuál aporta más valor ni cuál puede arrancar primero.",
         "En esa reunión, la respuesta suele ser una opinión. Ruta IA la reemplaza con evidencia de su propia operación: entrevistas a su gente y revisión directa de sus sistemas."
       ]
     },
     "promise": {
-      "title": "Lo que la dirección sabe al terminar",
+      "title": "Lo que la dirección sabe <k>al terminar</k>",
       "items": [
         "Qué oportunidades de IA implementar primero, en orden.",
         "Cuáles pueden arrancar ya con lo que su empresa tiene hoy.",
@@ -1874,7 +1874,7 @@
       "illustrationAlt": "Ilustración de un camino con cuatro paradas: revisión de los datos, bloqueos detectados, oportunidades de IA ordenadas y plan de acción."
     },
     "deliverables": {
-      "title": "Qué recibe al terminar Ruta IA",
+      "title": "<k>Qué recibe</k> al terminar Ruta IA",
       "items": [
         {
           "title": "Mapa de Oportunidades de IA",
@@ -1900,7 +1900,7 @@
       "note": "\"Lista para arrancar\" significa que nada en su operación la bloquea hoy. La viabilidad de construirla se confirma en la siguiente etapa."
     },
     "process": {
-      "title": "Cómo funciona: 4 semanas, con evidencia de su operación",
+      "title": "Cómo funciona: <k>4 semanas</k>, con evidencia de su operación",
       "steps": [
         {
           "label": "Semana 1",
@@ -1926,7 +1926,7 @@
       "method": "Todo sale de entrevistas a su gente y de la revisión de sus sistemas, no de un benchmark genérico."
     },
     "clientTime": {
-      "title": "Cuánto tiempo pide a su equipo",
+      "title": "Cuánto <k>tiempo</k> pide a su equipo",
       "intro": "El trabajo pesado lo hace nuestro equipo. De su lado, el tiempo se concentra en pocos espacios:",
       "items": [
         "Dirección: una reunión de arranque de 60 minutos y la sesión de devolución de 120 minutos.",
@@ -1936,13 +1936,13 @@
       ]
     },
     "pricing": {
-      "title": "Plazo y alcance claros",
+      "title": "Plazo y alcance <k>claros</k>",
       "duration": "4 semanas + 30 días de seguimiento",
       "scope": "Para 1 o 2 unidades de negocio",
       "credit": "Si contrata un proyecto de implementación en los 90 días siguientes, le acreditamos la mitad de lo invertido en Ruta IA."
     },
     "notFor": {
-      "title": "Cuándo Ruta IA no es el punto de partida",
+      "title": "Cuándo Ruta IA <k>no es</k> el punto de partida",
       "items": [
         "Si quien decide ya eligió la idea de IA, el siguiente paso es AI First Move.",
         "Si ya tiene decisión, presupuesto y mandato, conviene un proyecto directo.",
@@ -1951,7 +1951,7 @@
       ]
     },
     "faq": {
-      "title": "Preguntas frecuentes",
+      "title": "Preguntas <k>frecuentes</k>",
       "items": [
         {
           "question": "¿Me entregan el business case de cada oportunidad?",
@@ -2012,7 +2012,7 @@
       "imageAlt": "Ilustración de un camino del caso de uso en producción, operado por su equipo, al caso de inversión presentado ante la junta."
     },
     "moment": {
-      "title": "Cuando ya saben por dónde empezar, pero falta la aprobación",
+      "title": "Cuando ya saben por dónde empezar, pero falta <k>la aprobación</k>",
       "body": [
         "Quien decide ya eligió la idea y hay convicción de avanzar. Lo que no hay es aprobación para un proyecto grande, y un documento no la va a conseguir.",
         "La junta aprueba lo que ve funcionando. AI First Move le da esa evidencia: un caso real en su operación, como automatizar el análisis de una decisión que hoy se toma a mano, y los números para financiar los siguientes."
@@ -2020,7 +2020,7 @@
       "bridge": "Ruta IA le dice por dónde empezar. AI First Move es empezar."
     },
     "promise": {
-      "title": "Lo que tiene al terminar",
+      "title": "Lo que tiene <k>al terminar</k>",
       "items": [
         "Un caso de IA funcionando en producción, que su equipo opera.",
         "Un caso de inversión que puede defender ante junta directiva o casa matriz, con números de su propia operación."
@@ -2028,7 +2028,7 @@
       "illustrationAlt": "Ilustración de un camino del caso de uso en producción, operado por su equipo, al caso de inversión presentado ante la junta."
     },
     "deliverables": {
-      "title": "Qué recibe",
+      "title": "Qué <k>recibe</k>",
       "items": [
         {
           "title": "Un caso de uso en producción",
@@ -2049,7 +2049,7 @@
       ]
     },
     "process": {
-      "title": "Cómo funciona: dos ciclos, 10 semanas",
+      "title": "Cómo funciona: dos ciclos, <k>10 semanas</k>",
       "cycles": [
         {
           "label": "Ciclo 1 · Semanas 1 a 7",
@@ -2065,7 +2065,7 @@
       "differentiator": "Lo que construimos se queda funcionando: termina en producción, con su equipo operándolo."
     },
     "principle": {
-      "title": "La IA propone, su equipo decide",
+      "title": "La IA propone, su equipo <k>decide</k>",
       "body": "En el primer caso, la IA lee, recomienda o redacta, y una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción en 10 semanas sin abrir un riesgo que después tenga que explicar en junta.",
       "items": [
         "Una persona aprueba antes de enviar, modificar registros o mover dinero.",
@@ -2073,16 +2073,16 @@
       ]
     },
     "clientTime": {
-      "title": "Cuánto tiempo pide a su equipo",
+      "title": "Cuánto <k>tiempo</k> pide a su equipo",
       "body": "Una persona técnica, unas horas por semana. La construcción la hace nuestro equipo, y su persona técnica participa para quedar capaz de operar el caso."
     },
     "pricing": {
-      "title": "Plazo y alcance claros",
+      "title": "Plazo y alcance <k>claros</k>",
       "duration": "10 semanas, en dos ciclos",
       "scope": "Un caso de uso de tamaño pequeño o mediano, con datos que ya existen y son accesibles"
     },
     "notFor": {
-      "title": "Cuándo AI First Move no es el punto de partida",
+      "title": "Cuándo AI First Move <k>no es</k> el punto de partida",
       "items": [
         "Si todavía no hay una idea elegida por quien decide, o hay varias sin ordenar, el punto de partida es Ruta IA.",
         "Si ya tiene decisión, presupuesto y mandato, conviene un proyecto directo.",
@@ -2091,7 +2091,7 @@
       ]
     },
     "faq": {
-      "title": "Preguntas frecuentes",
+      "title": "Preguntas <k>frecuentes</k>",
       "items": [
         {
           "question": "¿No es caro para un solo caso de uso?",
@@ -2705,7 +2705,7 @@
       "imageAlt": "Balanza en la que una pila de bloques de datos pesa más que unos globos de diálogo vacíos, con dos personas al pie"
     },
     "journey": {
-      "title": "Claridad, implementación y un aliado que se queda",
+      "title": "Claridad, implementación y un aliado que <k>se queda</k>",
       "intro": "Nuestro trabajo es un recorrido, no un catálogo. Cada etapa responde una pregunta distinta de la dirección.",
       "steps": [
         {
@@ -2735,7 +2735,7 @@
       ]
     },
     "method": {
-      "title": "Especificar, construir con su equipo, dejar operando",
+      "title": "Especificar, construir con su equipo, <k>dejar operando</k>",
       "intro": "La ingeniería de software y datos es nuestra razón para confiar en que la IA va a funcionar en su operación, y la suya para confiar en nosotros.",
       "items": [
         {
@@ -2764,7 +2764,7 @@
     },
     "team": {
       "eyebrow": "Nuestro equipo",
-      "title": "El mismo equipo, de la primera conversación a producción",
+      "title": "El <k>mismo equipo</k>, de la primera conversación a producción",
       "intro": "Un solo equipo de datos y desarrollo en San José, Costa Rica. Las mismas personas que entienden su operación son las que construyen. Sin subcontrataciones ni intermediarios.",
       "proof": [
         "Desde 2018 con empresas de Costa Rica y Latinoamérica.",
@@ -2800,7 +2800,7 @@
     },
     "techAlly": {
       "eyebrow": "Para el área de tecnología",
-      "title": "Usted define la estrategia; nosotros la llevamos a producción con su equipo",
+      "title": "Usted define la estrategia; nosotros la llevamos a <k>producción</k> con su equipo",
       "body": "Somos el aliado de su área de tecnología, no su reemplazo. Trabajamos con la arquitectura que usted aprueba y lo dejamos todo documentado para que su gente lo opere.",
       "items": [
         "La arquitectura y la seguridad se definen y se aprueban con usted.",
@@ -2812,7 +2812,7 @@
     },
     "principle": {
       "eyebrow": "IA con supervisión humana",
-      "title": "La IA propone, su equipo decide",
+      "title": "La IA propone, su equipo <k>decide</k>",
       "body": "La IA lee, analiza, recomienda o redacta. Una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción en semanas sin abrir un riesgo que después tenga que explicar en junta.",
       "items": [
         "Una persona aprueba antes de enviar, modificar registros o mover dinero.",
@@ -2822,7 +2822,7 @@
       "link": "Ver Automatización con agentes de IA"
     },
     "notDo": {
-      "title": "Lo que no hacemos",
+      "title": "Lo que <k>no hacemos</k>",
       "items": [
         "No recomendamos desde un benchmark genérico. Todo sale de su operación.",
         "No entregamos algo que se apaga al terminar. Lo que construimos queda en producción, operado por su equipo.",
@@ -2852,7 +2852,7 @@
       "cta": "Agendar una conversación"
     },
     "areas": {
-      "title": "Cinco áreas, un mismo criterio: que funcione en su operación",
+      "title": "Cinco áreas, un mismo criterio: que funcione en <k>su operación</k>",
       "items": [
         {
           "name": "Modernización de datos",
@@ -2893,7 +2893,7 @@
       "cardCta": "Ver cómo lo hacemos"
     },
     "start": {
-      "title": "¿No sabe cuál le conviene primero?",
+      "title": "¿No sabe cuál le conviene <k>primero</k>?",
       "items": [
         {
           "body": "Ruta IA lo define en 4 semanas: sus 5 mejores oportunidades de IA, priorizadas, y el plan para arrancar.",
@@ -2906,7 +2906,7 @@
       ]
     },
     "method": {
-      "title": "El mismo método en cada proyecto",
+      "title": "El <k>mismo método</k> en cada proyecto",
       "items": [
         "Especificamos antes de construir, desde sus procesos reales.",
         "Construimos con su equipo, con la arquitectura que su área de tecnología aprueba.",
@@ -2919,7 +2919,7 @@
       "title": "Las tecnologías con que trabajamos",
       "intro": "Elegimos la tecnología según su operación y lo que su equipo puede mantener."
     },
-    "faqTitle": "Preguntas frecuentes",
+    "faqTitle": "Preguntas <k>frecuentes</k>",
     "faq": [
       {
         "question": "¿Tengo que ordenar mis datos antes de empezar con IA?",
@@ -2964,14 +2964,14 @@
         "cta": "Agendar una conversación"
       },
       "moment": {
-        "title": "Cuando cada área llega con su propio número",
+        "title": "Cuando cada área llega con su <k>propio número</k>",
         "body": [
           "Los reportes se arman a mano en hojas de cálculo. Los sistemas no se hablan y cada área llega a la reunión con una cifra distinta.",
           "La dirección decide con datos de la semana pasada, y el equipo pasa más tiempo juntando información que analizándola."
         ]
       },
       "change": {
-        "title": "Lo que cambia en su empresa",
+        "title": "Lo que <k>cambia</k> en su empresa",
         "items": [
           "Una sola fuente de datos confiable para toda la empresa.",
           "Integraciones que corren solas, sin copiar y pegar entre sistemas.",
@@ -2981,7 +2981,7 @@
         ]
       },
       "services": {
-        "title": "Construimos su arquitectura de datos y la ingeniería que la sostiene",
+        "title": "Construimos su <k>arquitectura de datos</k> y la ingeniería que la sostiene",
         "items": [
           {
             "title": "Data warehouse en la nube",
@@ -3002,7 +3002,7 @@
         ]
       },
       "process": {
-        "title": "Cómo lo hacemos",
+        "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
             "title": "Entendemos",
@@ -3025,13 +3025,13 @@
       "case": {
         "eyebrow": "Caso",
         "industry": "Medios y publicidad digital",
-        "title": "Toda la analítica en una sola fuente",
+        "title": "Toda la analítica en <k>una sola fuente</k>",
         "metric": "45 entidades de 8 plataformas",
         "metricLabel": "digitales, automatizadas en Google BigQuery",
         "body": "Llevamos toda su estructura analítica a Google BigQuery y automatizamos la integración de datos esencial de su cadena de valor."
       },
       "bridge": {
-        "title": "¿Y la IA?",
+        "title": "¿Y la <k>IA</k>?",
         "body": "No necesita terminar este proyecto para empezar con IA. Puede avanzar en paralelo.",
         "items": [
           "Si quiere saber qué hacer con IA, Ruta IA lo define en 4 semanas.",
@@ -3083,14 +3083,14 @@
         "cta": "Agendar una conversación"
       },
       "moment": {
-        "title": "Cuando lo que la empresa sabe vive en pocas cabezas",
+        "title": "Cuando lo que la empresa sabe vive en <k>pocas cabezas</k>",
         "body": [
           "Las políticas, los procedimientos y los contratos están repartidos en carpetas, correos y sistemas. Encontrar una respuesta exige saber a quién preguntar.",
           "Cada consulta interrumpe a alguien con experiencia, y una persona nueva tarda meses en ser productiva."
         ]
       },
       "change": {
-        "title": "Lo que cambia en su empresa",
+        "title": "Lo que <k>cambia</k> en su empresa",
         "items": [
           "Su gente pregunta en lenguaje natural y recibe la respuesta, sin buscar carpeta por carpeta.",
           "Cada respuesta cita el documento del que sale, para que se pueda verificar.",
@@ -3100,7 +3100,7 @@
         ]
       },
       "services": {
-        "title": "Qué construimos",
+        "title": "Qué <k>construimos</k>",
         "items": [
           {
             "title": "Asistentes internos",
@@ -3121,7 +3121,7 @@
         ]
       },
       "process": {
-        "title": "Cómo lo hacemos",
+        "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
             "title": "Entendemos",
@@ -3144,13 +3144,13 @@
       "case": {
         "eyebrow": "Caso",
         "industry": "Consultoría de marketing",
-        "title": "Cientos de estudios de marca, consultables en segundos",
+        "title": "Cientos de estudios de marca, consultables <k>en segundos</k>",
         "metric": "De 90 minutos a 30 segundos",
         "metricLabel": "para encontrar y sintetizar una respuesta en cientos de estudios de marca y de mercado",
         "body": "Construimos un asistente de IA que ubica la información relevante en cientos de estudios de la firma y sintetiza la respuesta, citando el estudio y la diapositiva de donde sale. Lo usan 130 personas cada día."
       },
       "bridge": {
-        "title": "¿Por dónde empezar?",
+        "title": "¿Por dónde <k>empezar</k>?",
         "body": "Si es su primer proyecto con IA, hay dos formas de arrancar.",
         "items": [
           "Si quiere saber qué hacer con IA, Ruta IA lo define en 4 semanas.",
@@ -3202,14 +3202,14 @@
         "cta": "Agendar una conversación"
       },
       "moment": {
-        "title": "Cuando decisiones importantes dependen de la intuición",
+        "title": "Cuando decisiones importantes dependen de la <k>intuición</k>",
         "body": [
           "Cuánto producir, qué cliente está por irse, dónde hay un riesgo o un error que nadie ve. Son decisiones que se toman con análisis manual o con la experiencia de pocas personas.",
           "La información para anticiparlas suele existir, pero nadie alcanza a analizarla a tiempo."
         ]
       },
       "change": {
-        "title": "Lo que cambia en su empresa",
+        "title": "Lo que <k>cambia</k> en su empresa",
         "items": [
           "Predicciones integradas en la operación, en el momento en que se toma la decisión.",
           "Alertas tempranas sobre riesgos, errores o cambios que antes se veían tarde.",
@@ -3219,7 +3219,7 @@
         ]
       },
       "services": {
-        "title": "Qué construimos",
+        "title": "Qué <k>construimos</k>",
         "items": [
           {
             "title": "Pronóstico",
@@ -3244,7 +3244,7 @@
         ]
       },
       "process": {
-        "title": "Cómo lo hacemos",
+        "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
             "title": "Entendemos",
@@ -3267,13 +3267,13 @@
       "case": {
         "eyebrow": "Caso",
         "industry": "Mercadeo digital",
-        "title": "Ajustar campañas con predicción, no a ojo",
+        "title": "Ajustar campañas con <k>predicción</k>, no a ojo",
         "metric": "De 12-25% a 3-5%",
         "metricLabel": "de desviación al anticipar el resultado de una campaña en curso",
         "body": "Construimos un modelo que predice cómo se comportará una campaña al ajustar sus variables, con base en su histórico y un modelo de datos enriquecido. Sus analistas deciden cada ajuste con esa predicción."
       },
       "bridge": {
-        "title": "¿Por dónde empezar?",
+        "title": "¿Por dónde <k>empezar</k>?",
         "body": "Si es su primer proyecto con IA, hay dos formas de arrancar.",
         "items": [
           "Si tiene varias decisiones candidatas, Ruta IA define en 4 semanas cuál conviene mejorar primero.",
@@ -3325,14 +3325,14 @@
         "cta": "Agendar una conversación"
       },
       "moment": {
-        "title": "Cuando su equipo pasa el día revisando, clasificando y conciliando",
+        "title": "Cuando su equipo pasa el día revisando, clasificando y <k>conciliando</k>",
         "body": [
           "Revisar solicitudes, clasificar documentos, conciliar información entre sistemas, preparar respuestas. Son tareas repetitivas, pero exigen criterio, y por eso siguen haciéndose a mano.",
           "Las personas que mejor conocen el negocio pasan horas reuniendo información, y les queda poco tiempo para analizarla y decidir."
         ]
       },
       "change": {
-        "title": "Lo que cambia en su empresa",
+        "title": "Lo que <k>cambia</k> en su empresa",
         "items": [
           "El análisis y la recomendación de cada caso llegan listos para revisar.",
           "La información que hoy se busca en varios sistemas se reúne sola.",
@@ -3342,7 +3342,7 @@
         ]
       },
       "services": {
-        "title": "Qué construimos",
+        "title": "Qué <k>construimos</k>",
         "items": [
           {
             "title": "Rediseño del flujo de trabajo",
@@ -3363,7 +3363,7 @@
         ]
       },
       "process": {
-        "title": "Cómo lo hacemos",
+        "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
             "title": "Entendemos",
@@ -3386,13 +3386,13 @@
       "case": {
         "eyebrow": "Caso",
         "industry": "Marketing y publicidad",
-        "title": "El historial de campañas, listo en minutos",
+        "title": "El historial de campañas, listo <k>en minutos</k>",
         "metric": "De 20 a 2 minutos",
         "metricLabel": "para reunir el historial de campañas antes de diseñar una nueva",
         "body": "Antes de diseñar una campaña, el equipo reunía a mano el historial de las anteriores. Ahora un agente de IA lo prepara y el equipo arranca con el contexto completo."
       },
       "bridge": {
-        "title": "¿Por dónde empezar?",
+        "title": "¿Por dónde <k>empezar</k>?",
         "body": "Si es su primer proyecto con agentes de IA, hay dos formas de arrancar.",
         "items": [
           "Si tiene varios procesos candidatos, Ruta IA define en 4 semanas cuál conviene automatizar primero.",
@@ -3444,14 +3444,14 @@
         "cta": "Agendar una conversación"
       },
       "moment": {
-        "title": "Cuando el sistema frena la operación",
+        "title": "Cuando el sistema <k>frena</k> la operación",
         "body": [
           "Un sistema antiguo obliga a su equipo a trabajar alrededor de él: datos en hojas de cálculo, pasos a mano y cambios que nadie se atreve a hacer.",
           "O la empresa quiere lanzar un producto digital nuevo, y agregar la IA al final sale caro y funciona mal."
         ]
       },
       "change": {
-        "title": "Lo que cambia en su empresa",
+        "title": "Lo que <k>cambia</k> en su empresa",
         "items": [
           "Una aplicación hecha para sus procesos reales, no al revés.",
           "La IA integrada desde el diseño, donde aporta valor.",
@@ -3461,7 +3461,7 @@
         ]
       },
       "services": {
-        "title": "Qué construimos",
+        "title": "Qué <k>construimos</k>",
         "items": [
           {
             "title": "Especificación y diseño de producto",
@@ -3482,7 +3482,7 @@
         ]
       },
       "process": {
-        "title": "Cómo lo hacemos",
+        "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
             "title": "Entendemos",
@@ -3505,13 +3505,13 @@
       "case": {
         "eyebrow": "Caso",
         "industry": "Bebidas y distribución",
-        "title": "Una sola vista de la cuota de ventas",
+        "title": "<k>Una sola vista</k> de la cuota de ventas",
         "metric": "De 3 fuentes a 1",
         "metricLabel": "para dar seguimiento a la cuota de ventas",
         "body": "Construimos una aplicación con un único modelo de datos para agentes de ventas, supervisores y gerencia. Todos ven el mismo número, desde un solo lugar."
       },
       "bridge": {
-        "title": "¿Y la IA?",
+        "title": "¿Y la <k>IA</k>?",
         "body": "Si todavía no sabe dónde aporta valor la IA en su producto o en su operación, hay dos formas de empezar.",
         "items": [
           "Si quiere saber qué hacer con IA, Ruta IA lo define en 4 semanas.",
@@ -3551,7 +3551,7 @@
       }
     },
     "common": {
-      "faqTitle": "Preguntas frecuentes"
+      "faqTitle": "Preguntas <k>frecuentes</k>"
     }
   },
   "contacto": {

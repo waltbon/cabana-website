@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { Check } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
@@ -13,7 +14,7 @@ export async function TechAllySection() {
           <Badge variant="pretitle" className="self-start">
             {t("eyebrow")}
           </Badge>
-          <h2 className="text-foreground">{t("title")}</h2>
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-muted-foreground">{t("body")}</p>
         </div>
         <ul className="flex flex-col border-b">

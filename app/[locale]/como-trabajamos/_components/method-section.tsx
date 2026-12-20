@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { FeatureItem } from "@/components/feature-item";
@@ -13,7 +14,7 @@ export async function MethodSection() {
       <div className="container grid gap-10 lg:grid-cols-[1fr_17.5rem] lg:gap-14">
         <div className="flex flex-col gap-8 md:gap-10">
           <div className="flex flex-col gap-3">
-            <h2 className="text-foreground">{t("title")}</h2>
+            <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
             <p className="text-lg text-muted-foreground">{t("intro")}</p>
           </div>
           <div className="grid gap-x-10 gap-y-8 md:grid-cols-2">

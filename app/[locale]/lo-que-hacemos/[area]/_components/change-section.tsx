@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { Check } from "lucide-react";
 import { getTranslations } from "next-intl/server";
@@ -23,7 +24,7 @@ export async function ChangeSection({ area }: { area: AreaConfig }) {
     <section className="bg-background py-16 md:py-24">
       <div className="container grid gap-8 lg:grid-cols-[27.5rem_1fr] lg:gap-20">
         <div className="flex flex-col gap-10">
-          <h2 className="text-3xl text-foreground md:text-4xl">{t("title")}</h2>
+          <h2 className="text-3xl text-foreground md:text-4xl">{t.rich("title", trazoTags)}</h2>
           {image && <div className="hidden lg:block">{image}</div>}
         </div>
         <ul className="flex flex-col border-b">

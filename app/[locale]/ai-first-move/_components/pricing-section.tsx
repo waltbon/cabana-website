@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { Box, CalendarRange } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
@@ -12,7 +13,7 @@ export async function PricingSection() {
   return (
     <section className="bg-background py-16 md:py-24">
       <div className="container flex flex-col gap-8 md:items-center md:gap-12">
-        <h2 className="text-foreground md:text-center">{t("title")}</h2>
+        <h2 className="text-foreground md:text-center">{t.rich("title", trazoTags)}</h2>
         <ul className="grid w-full max-w-[51.25rem] gap-4 md:grid-cols-2">
           {terms.map(({ icon: Icon, text }) => (
             <li key={text} className="flex flex-col gap-4 rounded-xl border bg-card p-7">
