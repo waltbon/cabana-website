@@ -53,7 +53,6 @@ const faqKeys = [
   "realExperience",
   "needsCleanData",
   "unsupervisedDecisions",
-  "cost",
 ];
 
 export default async function CustomAIAgentsPage() {

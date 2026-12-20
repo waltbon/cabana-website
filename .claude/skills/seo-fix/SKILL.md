@@ -35,7 +35,7 @@ Si devuelve "bloqueado", vuelve a `main`, borra la rama y explícalo.
 
 Hay texto visible si el diff toca `messages/`, `data/blog/` o strings en JSX/metadata. Revísalo con `git diff main -- messages data/blog app`.
 
-1. Lanza `brand-guardian` con el diff y los textos que citó el implementador.
+1. Lanza `brand-guardian` con el diff y los textos que citó el implementador. Antes, extrae el texto del brief de Marketing del Google Doc (ID en `docs/content/BRIEF-MARKETING.md`) a un archivo temporal y pasa su ruta en el prompt.
 2. Si devuelve `CAMBIOS`, aplica las correcciones (tú o de nuevo `seo-implementer`) y vuelve a revisar. Máximo dos vueltas; si sigue en `CAMBIOS`, detente y muéstrale al usuario el desacuerdo.
 3. Con `APROBADO`, **muestra al usuario los textos antes → después y pide su aprobación explícita.** Sin aprobación no hay PR (STRATEGY §5).
 

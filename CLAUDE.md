@@ -170,4 +170,4 @@ Design tokens are implemented in `app/globals.css`. The design source of truth i
 
 ## Content Guidelines
 
-`docs/content/` holds the guide documents for site content (tone of voice, marketing brief, etc.). **Read and follow them before writing or editing any copy** — page text, `messages/es.json` / `messages/en.json`, blog posts, CTAs and SEO metadata. If a guide conflicts with existing copy, the guide wins; flag the conflict instead of resolving it silently.
+`docs/content/` holds the guide documents for site content (tone of voice, etc.). The marketing brief is NOT in the repo: its source of truth is a Google Doc (ID and how to read it in `docs/content/BRIEF-MARKETING.md`); fetch it with the Google Docs connector and pass the extracted text path to subagents that need it. **Read and follow them before writing or editing any copy** — page text, `messages/es.json` / `messages/en.json`, blog posts, CTAs and SEO metadata. If a guide conflicts with existing copy, the guide wins; flag the conflict instead of resolving it silently.

@@ -4,7 +4,8 @@
 // Rules live in docs/seo/rules.json (derived from docs/content/GUIA-TONO.md).
 // No dependencies: runs in CI without `pnpm install`.
 // The "content" check covers messages/*.json and the blog posts in data/blog
-// (title, excerpt, cta; warnings only, see rules.blog).
+// (title, excerpt, cta and MDX bodies; warnings unless the term is "blogStrict",
+// see rules.blog).
 //
 // Usage:
 //   node scripts/seo-lint.mjs                      # content + routes (static, CI)
@@ -186,6 +187,23 @@ function checkContent() {
       }
     }
 
+    // Terms marked "allNamespaces" also cover the namespaces the lint otherwise
+    // ignores (legacy pages behind redirects): a price must not survive anywhere.
+    const wide = terms.filter((t) => t.allNamespaces && t.locales.includes(locale));
+    for (const ns of Object.keys(messages[locale]).filter((n) => !namespaces.includes(n))) {
+      for (const [key, text] of leaves(messages[locale][ns], ns)) {
+        for (const term of wide) {
+          for (const match of text.matchAll(term.regex)) {
+            if (isException(term.id, key)) continue;
+            report("content", term.severity, `"${match[0]}": ${term.reason} Usar: ${term.use}.`, {
+              rule: term.id, file, locale, key,
+              excerpt: excerpt(text, match.index, match[0].length),
+            });
+          }
+        }
+      }
+    }
+
     checkAiDose(messages[locale], file, locale);
 
     for (const [title, keys] of titles) {
@@ -203,7 +221,7 @@ function checkContent() {
 
 // ---------------------------------------------------------------------------
 // blog: title/excerpt/cta of each post in data/blog (TypeScript source, read
-// without a TS toolchain). Everything is reported as warning (B-011).
+// without a TS toolchain). Warnings (B-011) unless the term is "blogStrict".
 // ---------------------------------------------------------------------------
 
 const TS_STRING = /(\w+)\s*:\s*("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'|`(?:[^`\\]|\\.)*`)/g;
@@ -232,6 +250,11 @@ function readPosts(file) {
   });
 }
 
+// Blog findings are warnings until the posts copy is approved (B-011), except
+// terms marked "blogStrict": the rule is already at 0 in the posts and must stay
+// there (e.g. precio-publicado once the prices were removed).
+const blogSeverity = (term) => (term.blogStrict ? term.severity : "warning");
+
 function checkBlog() {
   const { source: file, locale, titleSuffix = "" } = rules.blog;
   const { titleMax, descriptionMin, descriptionMax } = rules.meta;
@@ -252,7 +275,7 @@ function checkBlog() {
       for (const term of terms) {
         for (const match of text.matchAll(term.regex)) {
           if (isException(term.id, key)) continue;
-          report("content", "warning", `"${match[0]}": ${term.reason} Usar: ${term.use}.`, {
+          report("content", blogSeverity(term), `"${match[0]}": ${term.reason} Usar: ${term.use}.`, {
             rule: term.id, file, locale, key,
             excerpt: excerpt(text, match.index, match[0].length),
           });
@@ -301,7 +324,7 @@ function checkBlogBodies() {
       for (const match of text.matchAll(term.regex)) {
         if (isException(term.id, key)) continue;
         const line = text.slice(0, match.index).split("\n").length;
-        report("content", "warning", `"${match[0]}" (línea ${line}): ${term.reason} Usar: ${term.use}.`, {
+        report("content", blogSeverity(term), `"${match[0]}" (línea ${line}): ${term.reason} Usar: ${term.use}.`, {
           rule: term.id, file, locale, key,
           excerpt: excerpt(text, match.index, match[0].length),
         });

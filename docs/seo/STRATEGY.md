@@ -2,7 +2,7 @@
 
 Este documento define a dónde vamos y cómo sabemos que llegamos. Lo leen las personas y los agentes del ciclo (`seo-strategist`, `seo-implementer`, `brand-guardian`) antes de proponer o cambiar nada.
 
-Fuentes: `docs/content/BRIEF-MARKETING.md`, `docs/content/GUIA-TONO.md`, `docs/seo/03-resumen.md`. Si este documento contradice el brief o la guía, mandan ellos.
+Fuentes: brief de Marketing (Google Doc, ver `docs/content/BRIEF-MARKETING.md`), `docs/content/GUIA-TONO.md`, `docs/seo/03-resumen.md`. Si este documento contradice el brief o la guía, mandan ellos.
 
 ## 1 · Objetivo
 
@@ -45,11 +45,11 @@ Cada página responde una sola intención por idioma (GUIA-TONO, "SEO y visibili
 | Página | Ruta es | Término principal es | Ruta en | Término principal en-US |
 |---|---|---|---|---|
 | Inicio | `/` | modernización de datos (Q24; copy Inicio v3) | `/en` | data modernization (Q24) |
-| Ruta IA | `/ruta-ia` | estrategia de IA para empresas (copy web v2, Q17); secundario: diagnóstico de IA | `/en/ai-opportunity-assessment` (provisional; Ruta IA solo en español, Q20) | AI opportunity assessment |
+| Ruta IA | `/ruta-ia` | estrategia de IA para empresas (copy web v2, Q17); "diagnóstico de IA" fuera del mapa (C27) | `/en/ai-opportunity-assessment` (provisional; Ruta IA solo en español, Q20) | AI opportunity assessment |
 | AI First Move | `/ai-first-move` | primer caso de IA en producción; secundario: IA con supervisión humana (D-011) | `/en/ai-first-move` | first AI use case in production; secondary: human-in-the-loop AI implementation |
-| Cómo trabajamos | `/como-trabajamos` (B-012) | cómo trabajamos con IA (copy web v2, Q17; reemplaza D-011 y Q14) | `/en/how-we-work` (provisional) | how we work, consulting methodology |
-| Lo que hacemos | `/lo-que-hacemos` (hub) + 5 áreas (reemplaza `/capacidades`, 301) | hub: soluciones de IA y datos para empresas; áreas: modernización de datos, conocimiento empresarial, ciencia de datos y machine learning, automatización con agentes de IA, productos digitales con IA integrada | `/en/lo-que-hacemos` (slug provisional, B-008) | AI and data solutions for businesses |
-| Casos | `/casos` (pendiente) | casos de éxito de IA | `/en/case-studies` | AI consulting case studies |
+| Cómo trabajamos | `/como-trabajamos` (B-012) | cómo trabajamos con IA (copy web v2, Q17; reemplaza D-011 y Q14). Por revisar con el copy v3 (C23) | `/en/how-we-work` (provisional) | how we work, consulting methodology |
+| Lo que hacemos | `/lo-que-hacemos` (hub) + 5 áreas (reemplaza `/capacidades`, 301) | hub: soluciones de IA y datos para empresas; áreas: modernización de datos (pasa a "ingeniería de datos Costa Rica" con el copy v3, C22), conocimiento empresarial, ciencia de datos y machine learning, automatización con agentes de IA, productos digitales con IA integrada | `/en/lo-que-hacemos` (slug provisional, B-008) | AI and data solutions for businesses |
+| Casos | `/casos` (pendiente) | casos de éxito de IA (por revisar con el copy v3, C23) | `/en/case-studies` | AI consulting case studies |
 
 **Uso de IA (Q17, 2026-11-20).** El copy web v2 reemplaza la "Dosis de IA" de GUIA-TONO v2, D-011 y Q14: la IA puede ir en title, H1 y encabezados donde describe lo que se entrega. Sigue prohibida como adjetivo de relleno (`ia-relleno` en `rules.json`). Aplica igual en inglés (Q15).
 
@@ -58,7 +58,7 @@ Los términos informativos ("por dónde empezar con IA", "AI readiness assessmen
 ## 4 · Reglas que el ciclo no puede cambiar
 
 - Glosario, tratamiento (usted) y términos prohibidos: `docs/content/GUIA-TONO.md`. La versión ejecutable está en `docs/seo/rules.json` y la aplica `scripts/seo-lint.mjs`.
-- Estructura de las páginas de servicio: momento → promesa → qué se lleva → cómo funciona → duración y precio → para quién no es → FAQ → CTA.
+- Estructura de las páginas de servicio: momento → promesa → qué se lleva → cómo funciona → duración y entregables (nunca precio, Q1) → para quién no es → FAQ → CTA.
 - El volumen de búsqueda nunca justifica romper la guía. Si un término prohibido tiene demanda, se registra como artículo de blog en el backlog.
 - Conflictos entre SEO y brief o guía: se registran en `DECISIONS.md` y los resuelve dirección. Ningún agente los resuelve.
 

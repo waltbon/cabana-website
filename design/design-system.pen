@@ -6340,12 +6340,12 @@
                 },
                 {
                   "type": "frame",
-                  "id": "jjWOU",
+                  "id": "SiM3H",
                   "name": "Method",
                   "width": "fill_container",
-                  "fill": "$background",
+                  "fill": "$cabana-dark",
                   "layout": "vertical",
-                  "gap": 64,
+                  "gap": 24,
                   "padding": [
                     96,
                     120
@@ -6353,26 +6353,29 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "MEDwE",
-                      "name": "Top",
+                      "id": "Zi2gA",
+                      "name": "Bento Row 1",
                       "width": "fill_container",
-                      "gap": 80,
-                      "alignItems": "center",
+                      "gap": 24,
                       "children": [
                         {
                           "type": "frame",
-                          "id": "aydco",
-                          "name": "Text",
+                          "id": "pQ5il",
+                          "name": "Tile Header",
                           "width": "fill_container",
                           "layout": "vertical",
-                          "gap": 24,
+                          "gap": 16,
+                          "padding": [
+                            8,
+                            0
+                          ],
                           "children": [
                             {
                               "type": "text",
-                              "id": "dMMYw",
+                              "id": "M9SfO",
                               "name": "H2",
                               "width": "fill_container",
-                              "fill": "$foreground",
+                              "fill": "#FFFFFF",
                               "fontFamily": "$font-sans",
                               "fontSize": 36,
                               "fontWeight": "700",
@@ -6382,10 +6385,10 @@
                             },
                             {
                               "type": "text",
-                              "id": "kaKva",
-                              "name": "Body",
+                              "id": "lAeE1",
+                              "name": "Intro",
                               "width": "fill_container",
-                              "fill": "$muted-foreground",
+                              "fill": "#CBD5E1",
                               "fontFamily": "$font-sans",
                               "fontSize": 18,
                               "fontWeight": "normal",
@@ -6397,31 +6400,59 @@
                         },
                         {
                           "type": "frame",
-                          "id": "ajqof",
-                          "name": "Principle",
+                          "id": "JuOXg",
+                          "name": "Tile Principle",
                           "width": "fill_container",
-                          "fill": "$cabana-dark",
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "rotation": 135,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "#c6f590",
+                                "position": 0
+                              },
+                              {
+                                "color": "#57ff8f",
+                                "position": 1
+                              }
+                            ]
+                          },
                           "cornerRadius": 12,
                           "layout": "vertical",
                           "gap": 16,
                           "padding": 40,
                           "children": [
                             {
-                              "type": "icon",
-                              "id": "CeMPs",
-                              "name": "Icon",
-                              "width": 28,
-                              "height": 28,
-                              "library": "lucide",
-                              "icon": "user-check",
-                              "fill": "$cabana-green"
+                              "type": "frame",
+                              "id": "F3mEb",
+                              "name": "Principle Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "YQtvF",
+                                  "name": "Principle Icon",
+                                  "width": 32,
+                                  "height": 32,
+                                  "library": "lucide",
+                                  "icon": "user-check",
+                                  "fill": "$cabana-dark"
+                                }
+                              ]
                             },
                             {
                               "type": "text",
-                              "id": "L8TMUS",
-                              "name": "H3",
+                              "id": "o4kaVe",
+                              "name": "Principle Title",
                               "width": "fill_container",
-                              "fill": "#FFFFFF",
+                              "fill": "$cabana-dark",
                               "fontFamily": "$font-sans",
                               "fontSize": 24,
                               "fontWeight": "600",
@@ -6431,10 +6462,10 @@
                             },
                             {
                               "type": "text",
-                              "id": "OFfYM",
-                              "name": "Body",
+                              "id": "c07RN",
+                              "name": "Principle Body",
                               "width": "fill_container",
-                              "fill": "#CBD5E1",
+                              "fill": "$cabana-dark",
                               "fontFamily": "$font-sans",
                               "fontSize": 16,
                               "fontWeight": "normal",
@@ -6444,16 +6475,16 @@
                             },
                             {
                               "type": "frame",
-                              "id": "jQw8a",
-                              "name": "Link",
+                              "id": "goxSo",
+                              "name": "Principle Link",
                               "gap": 8,
                               "alignItems": "center",
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "BWlGE",
-                                  "name": "Label",
-                                  "fill": "$cabana-green",
+                                  "id": "DEzFO",
+                                  "name": "Link Label",
+                                  "fill": "$cabana-dark",
                                   "fontFamily": "$font-sans",
                                   "fontSize": 16,
                                   "fontWeight": "600",
@@ -6461,13 +6492,13 @@
                                 },
                                 {
                                   "type": "icon",
-                                  "id": "dp0Yo",
-                                  "name": "Arrow",
+                                  "id": "Wb3uD",
+                                  "name": "Link Arrow",
                                   "width": 16,
                                   "height": 16,
                                   "library": "lucide",
                                   "icon": "arrow-right",
-                                  "fill": "$cabana-green"
+                                  "fill": "$cabana-dark"
                                 }
                               ]
                             }
@@ -6477,64 +6508,373 @@
                     },
                     {
                       "type": "frame",
-                      "id": "TE25g",
-                      "name": "Pasos",
+                      "id": "wZnOh",
+                      "name": "Bento Row 2",
                       "width": "fill_container",
-                      "gap": 32,
+                      "gap": 24,
                       "children": [
                         {
-                          "id": "f1uH2q",
-                          "type": "ref",
-                          "ref": "K5lZ8u",
-                          "name": "Paso",
+                          "type": "frame",
+                          "id": "FfJHp",
+                          "name": "Tile Step",
                           "width": "fill_container",
-                          "descendants": {
-                            "M4oFcA": {
-                              "content": "01"
+                          "stroke": "#FFFFFF1A",
+                          "strokeWidth": 1,
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": 32,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "tgmGO",
+                              "name": "Step Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "c81J6",
+                                  "name": "Step Icon Wrapper",
+                                  "width": 48,
+                                  "height": 48,
+                                  "fill": "$cabana-navy",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "kDVOM",
+                                      "name": "Step Icon",
+                                      "width": 24,
+                                      "height": 24,
+                                      "library": "lucide",
+                                      "icon": "messages-square",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "enNys",
+                                  "name": "Step Number",
+                                  "fill": "#FFFFFF14",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 72,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "01"
+                                }
+                              ]
                             },
-                            "BR2b1": {
-                              "content": "Definimos juntos"
+                            {
+                              "type": "frame",
+                              "id": "q2XQye",
+                              "name": "Step Progress",
+                              "width": "fill_container",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "uAv9u",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "foBON",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "#FFFFFF1F",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "EQtYM",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "#FFFFFF1F",
+                                  "cornerRadius": 999
+                                }
+                              ]
                             },
-                            "Izhpe": {
-                              "content": "Talleres con su gente para entender cómo trabaja su negocio antes de construir."
+                            {
+                              "type": "text",
+                              "id": "RWdD8",
+                              "name": "Step Title",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Definimos juntos",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "uk57O",
+                              "name": "Step Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Talleres con su gente para entender cómo trabaja su negocio antes de construir.",
+                              "textGrowth": "fixed-width"
                             }
-                          }
+                          ]
                         },
                         {
-                          "id": "BhAH8",
-                          "type": "ref",
-                          "ref": "K5lZ8u",
-                          "name": "Paso",
+                          "type": "frame",
+                          "id": "zuBA6",
+                          "name": "Tile Step",
                           "width": "fill_container",
-                          "descendants": {
-                            "M4oFcA": {
-                              "content": "02"
+                          "stroke": "#FFFFFF1A",
+                          "strokeWidth": 1,
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": 32,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Iwm4W",
+                              "name": "Step Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "YJHs8",
+                                  "name": "Step Icon Wrapper",
+                                  "width": 48,
+                                  "height": 48,
+                                  "fill": "$cabana-navy",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "Vvzh7",
+                                      "name": "Step Icon",
+                                      "width": 24,
+                                      "height": 24,
+                                      "library": "lucide",
+                                      "icon": "blocks",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "dr8qF",
+                                  "name": "Step Number",
+                                  "fill": "#FFFFFF14",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 72,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "02"
+                                }
+                              ]
                             },
-                            "BR2b1": {
-                              "content": "Construimos con su equipo"
+                            {
+                              "type": "frame",
+                              "id": "e6sSWP",
+                              "name": "Step Progress",
+                              "width": "fill_container",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "CiouZ",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "NzNdE",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "K5TUdu",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "#FFFFFF1F",
+                                  "cornerRadius": 999
+                                }
+                              ]
                             },
-                            "Izhpe": {
-                              "content": "Su gente participa y su área de tecnología aprueba la arquitectura."
+                            {
+                              "type": "text",
+                              "id": "KszN7",
+                              "name": "Step Title",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Construimos con su equipo",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "MxI2F",
+                              "name": "Step Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Su gente participa y su área de tecnología aprueba la arquitectura.",
+                              "textGrowth": "fixed-width"
                             }
-                          }
+                          ]
                         },
                         {
-                          "id": "AKopJ",
-                          "type": "ref",
-                          "ref": "K5lZ8u",
-                          "name": "Paso",
+                          "type": "frame",
+                          "id": "T2UD3E",
+                          "name": "Tile Step",
                           "width": "fill_container",
-                          "descendants": {
-                            "M4oFcA": {
-                              "content": "03"
+                          "stroke": "#FFFFFF1A",
+                          "strokeWidth": 1,
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": 32,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TLwpN",
+                              "name": "Step Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "T1NKN",
+                                  "name": "Step Icon Wrapper",
+                                  "width": 48,
+                                  "height": 48,
+                                  "fill": "$cabana-navy",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "mPTfa",
+                                      "name": "Step Icon",
+                                      "width": 24,
+                                      "height": 24,
+                                      "library": "lucide",
+                                      "icon": "graduation-cap",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "yFToB",
+                                  "name": "Step Number",
+                                  "fill": "#FFFFFF14",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 72,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "03"
+                                }
+                              ]
                             },
-                            "BR2b1": {
-                              "content": "Su equipo queda capaz"
+                            {
+                              "type": "frame",
+                              "id": "r2vS3R",
+                              "name": "Step Progress",
+                              "width": "fill_container",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "C639H",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "XI2iH",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "XhPam",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                }
+                              ]
                             },
-                            "Izhpe": {
-                              "content": "Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene."
+                            {
+                              "type": "text",
+                              "id": "D0fsV",
+                              "name": "Step Title",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Su equipo queda capaz",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gxKIi",
+                              "name": "Step Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene.",
+                              "textGrowth": "fixed-width"
                             }
-                          }
+                          ]
                         }
                       ]
                     }
@@ -9185,12 +9525,12 @@
                 },
                 {
                   "type": "frame",
-                  "id": "HGOzt",
+                  "id": "AdVmG",
                   "name": "Method",
                   "width": "fill_container",
-                  "fill": "$background",
+                  "fill": "$cabana-dark",
                   "layout": "vertical",
-                  "gap": 32,
+                  "gap": 24,
                   "padding": [
                     64,
                     16
@@ -9198,177 +9538,530 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "Xi9dh",
-                      "name": "Text",
+                      "id": "taJ3m",
+                      "name": "Bento Row 1",
                       "width": "fill_container",
                       "layout": "vertical",
                       "gap": 16,
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "AqOHE",
-                          "name": "H2",
-                          "width": "fill_container",
-                          "fill": "$foreground",
-                          "fontFamily": "$font-sans",
-                          "fontSize": 36,
-                          "fontWeight": "700",
-                          "lineHeight": 1.11,
-                          "content": "Una modernización que su equipo adopta",
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "P9om6",
-                          "name": "Body",
-                          "width": "fill_container",
-                          "fill": "$muted-foreground",
-                          "fontFamily": "$font-sans",
-                          "fontSize": 18,
-                          "fontWeight": "normal",
-                          "lineHeight": 1.5,
-                          "content": "La tecnología cambia una empresa cuando su gente la usa. Por eso su equipo participa desde el primer día.",
-                          "textGrowth": "fixed-width"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "BoCvC",
-                      "name": "Pasos",
-                      "width": "fill_container",
-                      "layout": "vertical",
-                      "gap": 28,
-                      "children": [
-                        {
-                          "id": "PuLfj",
-                          "type": "ref",
-                          "ref": "K5lZ8u",
-                          "name": "Paso",
-                          "width": "fill_container",
-                          "descendants": {
-                            "M4oFcA": {
-                              "content": "01"
-                            },
-                            "BR2b1": {
-                              "content": "Definimos juntos"
-                            },
-                            "Izhpe": {
-                              "content": "Talleres con su gente para entender cómo trabaja su negocio antes de construir."
-                            }
-                          }
-                        },
-                        {
-                          "id": "Hb1az",
-                          "type": "ref",
-                          "ref": "K5lZ8u",
-                          "name": "Paso",
-                          "width": "fill_container",
-                          "descendants": {
-                            "M4oFcA": {
-                              "content": "02"
-                            },
-                            "BR2b1": {
-                              "content": "Construimos con su equipo"
-                            },
-                            "Izhpe": {
-                              "content": "Su gente participa y su área de tecnología aprueba la arquitectura."
-                            }
-                          }
-                        },
-                        {
-                          "id": "uWhF7",
-                          "type": "ref",
-                          "ref": "K5lZ8u",
-                          "name": "Paso",
-                          "width": "fill_container",
-                          "descendants": {
-                            "M4oFcA": {
-                              "content": "03"
-                            },
-                            "BR2b1": {
-                              "content": "Su equipo queda capaz"
-                            },
-                            "Izhpe": {
-                              "content": "Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene."
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "A5rZs",
-                      "name": "Principle",
-                      "width": "fill_container",
-                      "fill": "$cabana-dark",
-                      "cornerRadius": 12,
-                      "layout": "vertical",
-                      "gap": 16,
-                      "padding": 24,
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "T3ujd",
-                          "name": "Icon",
-                          "width": 28,
-                          "height": 28,
-                          "library": "lucide",
-                          "icon": "user-check",
-                          "fill": "$cabana-green"
-                        },
-                        {
-                          "type": "text",
-                          "id": "GmVqo",
-                          "name": "H3",
-                          "width": "fill_container",
-                          "fill": "#FFFFFF",
-                          "fontFamily": "$font-sans",
-                          "fontSize": 24,
-                          "fontWeight": "600",
-                          "lineHeight": 1.33,
-                          "content": "La IA propone, su equipo decide",
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "aeHXg",
-                          "name": "Body",
-                          "width": "fill_container",
-                          "fill": "#CBD5E1",
-                          "fontFamily": "$font-sans",
-                          "fontSize": 16,
-                          "fontWeight": "normal",
-                          "lineHeight": 1.5,
-                          "content": "La IA lee, recomienda o redacta; una persona de su equipo aprueba antes de cualquier acción con efecto.",
-                          "textGrowth": "fixed-width"
-                        },
                         {
                           "type": "frame",
-                          "id": "Nnnot",
-                          "name": "Link",
-                          "gap": 8,
-                          "alignItems": "center",
+                          "id": "nSo09",
+                          "name": "Tile Header",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": [
+                            0,
+                            8,
+                            16,
+                            8
+                          ],
                           "children": [
                             {
                               "type": "text",
-                              "id": "yfWRt",
-                              "name": "Label",
-                              "fill": "$cabana-green",
+                              "id": "a6DGzR",
+                              "name": "H2",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
                               "fontFamily": "$font-sans",
-                              "fontSize": 16,
-                              "fontWeight": "600",
-                              "content": "Ver cómo trabajamos"
+                              "fontSize": 30,
+                              "fontWeight": "700",
+                              "lineHeight": 1.11,
+                              "content": "Una modernización que su equipo adopta",
+                              "textGrowth": "fixed-width"
                             },
                             {
-                              "type": "icon",
-                              "id": "EYp9j",
-                              "name": "Arrow",
-                              "width": 16,
-                              "height": 16,
-                              "library": "lucide",
-                              "icon": "arrow-right",
-                              "fill": "$cabana-green"
+                              "type": "text",
+                              "id": "ONuR8",
+                              "name": "Intro",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "La tecnología cambia una empresa cuando su gente la usa. Por eso su equipo participa desde el primer día.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I31nsJ",
+                          "name": "Tile Principle",
+                          "width": "fill_container",
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "rotation": 135,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "#c6f590",
+                                "position": 0
+                              },
+                              {
+                                "color": "#57ff8f",
+                                "position": 1
+                              }
+                            ]
+                          },
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "YClDU",
+                              "name": "Principle Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "dDGbr",
+                                  "name": "Principle Icon",
+                                  "width": 32,
+                                  "height": 32,
+                                  "library": "lucide",
+                                  "icon": "user-check",
+                                  "fill": "$cabana-dark"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "W7J5b",
+                              "name": "Principle Title",
+                              "width": "fill_container",
+                              "fill": "$cabana-dark",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "La IA propone, su equipo decide",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "WBgZQ",
+                              "name": "Principle Body",
+                              "width": "fill_container",
+                              "fill": "$cabana-dark",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "La IA lee, recomienda o redacta; una persona de su equipo aprueba antes de cualquier acción con efecto.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "uQeOr",
+                              "name": "Principle Link",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "rUB6G",
+                                  "name": "Link Label",
+                                  "fill": "$cabana-dark",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Ver cómo trabajamos"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "tHosB",
+                                  "name": "Link Arrow",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "arrow-right",
+                                  "fill": "$cabana-dark"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W4uvIN",
+                      "name": "Bento Row 2",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PWyf1",
+                          "name": "Tile Step",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF1A",
+                          "strokeWidth": 1,
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "A2GaQc",
+                              "name": "Step Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "f0VMK",
+                                  "name": "Step Icon Wrapper",
+                                  "width": 48,
+                                  "height": 48,
+                                  "fill": "$cabana-navy",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "S9IQg",
+                                      "name": "Step Icon",
+                                      "width": 24,
+                                      "height": 24,
+                                      "library": "lucide",
+                                      "icon": "messages-square",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "SElTo",
+                                  "name": "Step Number",
+                                  "fill": "#FFFFFF14",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 72,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "01"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "doQG7",
+                              "name": "Step Progress",
+                              "width": "fill_container",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "mfqbB",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "jICXS",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "#FFFFFF1F",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "iTH8N",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "#FFFFFF1F",
+                                  "cornerRadius": 999
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "TnXqA",
+                              "name": "Step Title",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Definimos juntos",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "d1Dyx",
+                              "name": "Step Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Talleres con su gente para entender cómo trabaja su negocio antes de construir.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Irq3u",
+                          "name": "Tile Step",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF1A",
+                          "strokeWidth": 1,
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "mEt5Z",
+                              "name": "Step Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Yh3j7",
+                                  "name": "Step Icon Wrapper",
+                                  "width": 48,
+                                  "height": 48,
+                                  "fill": "$cabana-navy",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "WrGWH",
+                                      "name": "Step Icon",
+                                      "width": 24,
+                                      "height": 24,
+                                      "library": "lucide",
+                                      "icon": "blocks",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zd3cc",
+                                  "name": "Step Number",
+                                  "fill": "#FFFFFF14",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 72,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "02"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PThU4",
+                              "name": "Step Progress",
+                              "width": "fill_container",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "HsI8H",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "qxG9N",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "KtUBm",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "#FFFFFF1F",
+                                  "cornerRadius": 999
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "T3jGnf",
+                              "name": "Step Title",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Construimos con su equipo",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "adHnH",
+                              "name": "Step Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Su gente participa y su área de tecnología aprueba la arquitectura.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Puguz",
+                          "name": "Tile Step",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF1A",
+                          "strokeWidth": 1,
+                          "fill": "$cabana-dark-2",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "JOBrS",
+                              "name": "Step Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ACoti",
+                                  "name": "Step Icon Wrapper",
+                                  "width": 48,
+                                  "height": 48,
+                                  "fill": "$cabana-navy",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "Yljut",
+                                      "name": "Step Icon",
+                                      "width": 24,
+                                      "height": 24,
+                                      "library": "lucide",
+                                      "icon": "graduation-cap",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "n1YyC",
+                                  "name": "Step Number",
+                                  "fill": "#FFFFFF14",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 72,
+                                  "fontWeight": "700",
+                                  "lineHeight": 1,
+                                  "content": "03"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "L3IhSo",
+                              "name": "Step Progress",
+                              "width": "fill_container",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "ALHt0",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "Q3D0ma",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "zhAPK",
+                                  "name": "Progress Segment",
+                                  "width": "fill_container",
+                                  "height": 4,
+                                  "fill": "$cabana-green",
+                                  "cornerRadius": 999
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "MEcSI",
+                              "name": "Step Title",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Su equipo queda capaz",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Q7hwBx",
+                              "name": "Step Body",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene.",
+                              "textGrowth": "fixed-width"
                             }
                           ]
                         }
