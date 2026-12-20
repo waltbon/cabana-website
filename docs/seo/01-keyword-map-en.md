@@ -2,7 +2,7 @@
 
 > **2026-11-20 (Q17):** el copy web v2 reemplaza la "Dosis de IA" de GUIA-TONO v2. Este mapa en inglés sigue siendo el de la investigación del 25 oct 2026 y está pendiente de actualizar a la arquitectura v2 (B-050).
 
-> **2026-12-20 (GUIA-TONO v3.0, Q24):** Inicio en inglés ya sigue v3: término principal "data modernization", título "Data modernization in Costa Rica | Cabana Data" (Q24). El resto del mapa está en revisión: la guía v3 no cubre inglés y queda abierto si se alinea ya o se espera a la guía en inglés (C24 en `DECISIONS.md`).
+> **2026-12-20 (GUIA-TONO v3.0, Q24):** Inicio en inglés ya sigue v3: término principal "data modernization", título "Data modernization in Costa Rica | Cabana Data" (Q24). El resto del mapa espera la guía de tono en inglés (C24, decidida por Walter el 2026-12-20). Sin precio en ninguna pieza (Q1).
 
 Fecha: 25 oct 2026 · Alcance: Fase 1 de `docs/instructions/01-investigacion-seo.md`, solo inglés (EE. UU.) · Mercado tratado como propio, no como traducción del español.
 

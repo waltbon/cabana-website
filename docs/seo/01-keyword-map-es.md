@@ -6,7 +6,7 @@ Fecha: 25 oct 2026 · Fases 1 y 2 · Solo investigación (no es copy final)
 
 > **Actualización 2026-11-20 (Q17, web v2).** Dirección decidió que el copy web v2 (`docs/copy-web-v2/`) reemplaza la "Dosis de IA" de GUIA-TONO v2, D-011 y Q14. Los términos de Inicio, Ruta IA, Cómo trabajamos y Lo que hacemos (§1, Cluster C, matriz de enlaces y §4) siguen el copy v2. El resto (semillas, SERPs, competidores) es la investigación original del 25 oct 2026 y no se reescribió. Sigue abierta B-051: el post pilar sobre "estrategia de IA para empresas" compite con Ruta IA por el mismo término.
 
-> **Actualización 2026-12-20 (GUIA-TONO v3.0, Q24).** La marca pasa a "modernización de datos y tecnología, hecha a la medida de su negocio". **Inicio ya sigue v3**: término principal "modernización de datos", título "Modernización de datos en Costa Rica | Cabana Data" (Q24, Inicio v3, #102). **El resto del mapa está en revisión** y sigue en v2 hasta que dirección decida en `DECISIONS.md`: canibalización Inicio ↔ `/lo-que-hacemos/modernizacion-de-datos` (C22), términos v2 de Cómo trabajamos, Lo que hacemos y Casos (C23), inglés (C24) y páginas por tecnología (C25). Los secundarios de Inicio en la tabla de abajo ("consultoría de IA…") son v2: no se usan.
+> **Actualización 2026-12-20 (GUIA-TONO v3.0, Q24).** La marca pasa a "modernización de datos y tecnología, hecha a la medida de su negocio". **Inicio ya sigue v3**: término principal "modernización de datos", título "Modernización de datos en Costa Rica | Cabana Data" (Q24, Inicio v3, #102). **El resto del mapa está en revisión** y sigue en v2 hasta el copy v3 de marketing de cada página. Decidido por Walter el 2026-12-20 (`DECISIONS.md`): `/lo-que-hacemos/modernizacion-de-datos` pasa a "ingeniería de datos Costa Rica" (C22); los términos de Cómo trabajamos, Lo que hacemos y Casos se definen con su copy v3 (C23); el inglés espera su guía (C24); habrá una página por tecnología: BigQuery, Power BI, Microsoft Fabric (C25, falta investigación de keywords); "diagnóstico de IA" sale del mapa (C27); sin precio (Q1). Los secundarios de Inicio en la tabla de abajo ("consultoría de IA…") son v2: no se usan.
 
 ---
 
@@ -15,7 +15,7 @@ Fecha: 25 oct 2026 · Fases 1 y 2 · Solo investigación (no es copy final)
 | Página (slug) | Término principal | Secundarios | Intención | Tipo de página que muestra el SERP | Recomendación |
 |---|---|---|---|---|---|
 | **Inicio** `/` | modernización de datos (Q24, 2026-12-20; antes: consultoría de IA en Costa Rica, Q17) | consultoría de IA para empresas; software a la medida Costa Rica; arquitectura de datos; consultoría de IA Latinoamérica | Comercial / navegacional de categoría | Mixto: noticias de ecosistema, directorios (Clutch, Consultancy.org, ensun), páginas de consultores individuales. Ninguna consultora local domina | Mantener en Inicio el término de categoría + país (el title actual ya lo usa). Es el único término comercial con geografía donde un sitio local puede competir. Variantes MX y CO no merecen páginas propias hoy (ver §6) |
-| **Ruta IA** `/ruta-ia` | estrategia de IA para empresas (copy web v2, Q17; antes: diagnóstico de IA para empresas) | evaluación de preparación para IA; diagnóstico de datos para IA; hoja de ruta de IA; por dónde empezar con IA (puente desde blog) | Comercial (evaluar un servicio) | Mixto: páginas de servicio de consultoras (RSM Colombia "estrategia de datos e IA", gend.co, yourdevs, nordflux, Oracle) + artículos/glosarios ("modelo de madurez de IA") | Página de servicio con el término "diagnóstico de IA". "por dónde empezar con IA" es informativo: va al blog con enlace a Ruta IA. Evitar "madurez" como término principal: el SERP lo asocia a niveles tipo CMMI y Ruta IA no entrega un nivel de madurez |
+| **Ruta IA** `/ruta-ia` | estrategia de IA para empresas (copy web v2, Q17; antes: diagnóstico de IA para empresas) | evaluación de preparación para IA; diagnóstico de datos para IA; hoja de ruta de IA; por dónde empezar con IA (puente desde blog) | Comercial (evaluar un servicio) | Mixto: páginas de servicio de consultoras (RSM Colombia "estrategia de datos e IA", gend.co, yourdevs, nordflux, Oracle) + artículos/glosarios ("modelo de madurez de IA") | Página de servicio con el término "estrategia de IA para empresas"; "diagnóstico de IA" sale del mapa (C27). "por dónde empezar con IA" es informativo: va al blog con enlace a Ruta IA. Evitar "madurez" como término principal: el SERP lo asocia a niveles tipo CMMI y Ruta IA no entrega un nivel de madurez |
 | **AI First Move** `/ai-first-move` | llevar IA a producción | IA en producción (con contexto de empresa); primer caso de IA en producción; caso de inversión de IA; implementación de IA en empresas | Comercial | "IA en producción" a secas devuelve **manufactura / plantas** (Rockwell, Capgemini, INESEM): fuera de perfil (OT). "Piloto a producción" devuelve artículos (mayoría en inglés) | Página de servicio con "llevar IA a producción" / "primer caso de IA en producción". El término comparativo "piloto vs producción" va al blog (contiene "piloto/PoC", prohibidos en la página) |
 | **Cómo trabajamos** `/como-trabajamos` | cómo trabajamos con IA (copy web v2, Q17) | la IA propone, una persona decide; método de implementación de IA | Informativa / evaluación de proveedor | Artículos y guías ("cómo implementar IA en tu empresa": itsitio, cyberclick, Vodafone) | No pelear el head term informativo con esta página. Optimizarla para marca + método ("cómo trabajamos con IA", "IA con supervisión humana"; Q17 revierte Q14: la IA vuelve al title y al H1) y dejar "cómo implementar IA en tu empresa" al artículo pilar del blog |
 | **Contacto** `/contact` (formulario de dos pasos, copy 6M-02.5; `/contact/gracias` es noindex) | contacto Cabana Data | — | Navegacional / de acción | Páginas de contacto de empresas y la ficha de marca | La página no compite por "consultoría de IA" (es de Inicio) ni por Ruta IA o AI First Move. Title y H1 no abren con "consultoría de IA". Sin términos secundarios por decisión de dirección; las variantes `?interes=` y `?origen=` apuntan su canonical a `/contact` y no van al sitemap |
@@ -33,7 +33,7 @@ Volumen y dificultad: **estimado, sin DataForSEO**. Escala: alto / medio / bajo 
 | por dónde empezar con IA (en mi empresa) | bajo | medio | media (blogs de medios y telcos) | Informativa | Blog pilar → Ruta IA |
 | estrategia de IA para empresas | bajo | alto | alta (SAP, Salesforce, CIO, PwC) | Informativa | Blog pilar; Ruta IA como enlace |
 | diagnóstico de datos para IA | casi nulo | bajo | baja-media | Comercial-informativa | Ruta IA (secundario) + blog "¿sus datos aguantan la IA?" |
-| diagnóstico de IA / evaluación de preparación para IA | casi nulo | bajo-medio | media | Comercial | **Ruta IA (principal)** |
+| diagnóstico de IA / evaluación de preparación para IA | casi nulo | bajo-medio | media | Comercial | Fuera del mapa (C27): Ruta IA no se presenta como diagnóstico |
 | evaluación de madurez de IA | casi nulo | bajo-medio | media | Comercial / informativa | No usar como principal (ver §1) |
 | hoja de ruta de IA | casi nulo | bajo | media (SERP mayormente en inglés) | Comercial | Ruta IA (secundario) |
 | datos listos para IA / preparación de datos para IA | casi nulo | medio | media (IBM, EY, datos.gob.es) | Informativa | Blog → Ruta IA |
@@ -72,7 +72,7 @@ Coincidencias de 2-3 dominios entre pares → "interlink" (no fusionar). Ningún
   - Por qué su idea favorita de IA puede no estar lista (priorizar oportunidades de IA)
   - Estrategia de IA para empresas medianas: decisiones, no herramientas
   - Checklist: ¿está su empresa lista para IA? (lead magnet del brief)
-- Página de dinero: **/ruta-ia** (diagnóstico de IA para empresas)
+- Página de dinero: **/ruta-ia** (estrategia de IA para empresas; "diagnóstico de IA" fuera del mapa, C27)
 
 ### Cluster B · "Empezar bien / producción" (pilar: blog) → servicio AI First Move
 - Pilar (blog): **Piloto vs. producción: por qué los PoC no consiguen presupuesto** (piloto vs producción IA, por qué fallan los PoC, prueba de concepto IA)
@@ -97,7 +97,7 @@ Coincidencias de 2-3 dominios entre pares → "interlink" (no fusionar). Ningún
 ### Matriz de enlaces internos (mínimo)
 | Desde | Hacia | Ancla sugerida |
 |---|---|---|
-| Blog pilar A y sus satélites | /ruta-ia | "diagnóstico de IA de 4 semanas" |
+| Blog pilar A y sus satélites | /ruta-ia | "sepa en 4 semanas por dónde empezar con IA" |
 | Blog pilar B y sus satélites | /ai-first-move | "primer caso de IA en producción" |
 | /ruta-ia | /ai-first-move | "AI First Move" (puente "Ruta IA le dijo por dónde empezar...") |
 | /ai-first-move | /ruta-ia | "si aún no hay una idea elegida" (para quién no es) |
@@ -114,7 +114,7 @@ Coincidencias de 2-3 dominios entre pares → "interlink" (no fusionar). Ningún
 |---|---|---|---|
 | consultoría de inteligencia artificial Costa Rica | Fragmentado (noticias, directorios, empleo) | Inicio | **Sí, con oportunidad**: no hay una página de servicio local dominante |
 | estrategia de IA para empresas | Guías de grandes marcas | Servicio (Ruta IA, Q17) | **Parcial**: el SERP son guías informativas; ver B-051 (canibalización con el post pilar) |
-| diagnóstico de IA para empresas | Mixto servicio + glosario | Secundario de Ruta IA | Sí |
+| diagnóstico de IA para empresas | Mixto servicio + glosario | Fuera del mapa (C27) | No |
 | por dónde empezar con IA | Artículos | Blog | Sí (no usar como principal de Ruta IA) |
 | llevar IA a producción | Artículos (en inglés mayormente) | Servicio (AI First Move) | **Parcial**: el SERP es informativo. Riesgo de mismatch; reforzar la página con una sección explicativa breve y apoyarla con el pilar B |
 | IA en producción | Manufactura | — | **No**: intención OT, fuera de perfil |
@@ -189,7 +189,7 @@ Los artículos 3, 4, 5 y 6 cumplen la regla de las instrucciones: el término pr
 - **C3 · Nombres de capacidades en inglés.** Data Engineering / Data Consulting se buscan en español ("ingeniería de datos", "consultoría de datos"). La guía exige el nombre en inglés. Propuesta para decidir: nombre en inglés como etiqueta y término en español en title, H1 descriptivo y primer párrafo ("Data Engineering: ingeniería de datos para..."). ¿Lo acepta dirección?
 - **C4 · "Sponsor".** El brief usa "sponsor"; la guía lo prohíbe en texto público. No tiene valor SEO; usar "quien decide la inversión".
 - **C5 · "IA en producción".** Semilla del brief, pero el SERP es de manufactura/OT (fuera de perfil). Recomendado: "llevar IA a producción". No es conflicto con la guía, sí con el supuesto del brief.
-- **C6 · Precio publicado.** Decisión pendiente en el brief. Para GEO, publicar "USD 12,000 + IVA" como texto ayuda a ser citado en respuestas de "cuánto cuesta un diagnóstico de IA". Recomendación SEO: opción (a). Decide dirección.
+- **C6 · Precio publicado.** Decisión pendiente en el brief. Para GEO, publicar "USD 12,000 + IVA" como texto ayuda a ser citado en respuestas de "cuánto cuesta un diagnóstico de IA". Recomendación SEO: opción (a). Decide dirección. **Decidido 2026-12-20 (Q1): sin precio en ninguna pieza pública.**
 - **C7 · Slug `/ai-first-move`.** El nombre en inglés no contiene ningún término buscado en español. Aceptable (marca), pero el title debe llevar "primer caso de IA en producción".
 
 ---

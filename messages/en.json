@@ -1954,12 +1954,9 @@
       ]
     },
     "pricing": {
-      "title": "One price, one scope, no surprises",
-      "price": "USD 12,000",
-      "tax": "+ VAT · fixed price",
+      "title": "Clear timeline and scope",
       "duration": "4 weeks + 30 days of follow-up",
       "scope": "For 1 or 2 business units",
-      "payment": "30% on signing and 70% on delivery",
       "credit": "If you hire an implementation project within the following 90 days, we credit 50% of what you invested in Ruta IA.",
       "cta": "Book a conversation"
     },

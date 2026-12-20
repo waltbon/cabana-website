@@ -85,8 +85,9 @@
       "pattern": "USD ?[0-9][0-9.,]*|precio fijo|fixed price",
       "locales": ["es", "en"],
       "namespaces": ["*", "blog"],
-      "severity": "warning",
-      "reason": "Desde la v2.0 el precio no se publica en ninguna pieza pública (GUIA-TONO v3, Cifras, plazos y precio). Warning mientras se retira de Ruta IA en inglés y de los posts; después, error.",
+      "severity": "error",
+      "blogStrict": true,
+      "reason": "El precio no se publica en ninguna pieza pública (GUIA-TONO v3, Cifras, plazos y precio; Q1, 2026-12-20). Error desde que quedó en 0 en messages y posts (C26).",
       "use": "plazo y entregables claros"
     },
     {
