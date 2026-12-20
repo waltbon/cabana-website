@@ -22,7 +22,7 @@ Término principal candidato: "modernización de datos" (alternativa: "ingenier�
 
 | Clave | Texto | Nota |
 | --- | --- | --- |
-| `inicio.meta.title` | Modernización de datos y tecnología en Costa Rica \| Cabana Data | 63 caracteres; si el término final es otro, se reescribe |
+| `inicio.meta.title` | Modernización de datos en Costa Rica \| Cabana Data | 50 caracteres; término principal "modernización de datos" (DECISIONS Q24, 2026-12-20). El copy fuente proponía "Modernización de datos y tecnología en Costa Rica \| Cabana Data" (63) |
 | `inicio.meta.description` | Modernizamos sus datos y sus sistemas a la medida de su negocio, sin detener su operación y con la IA trabajando desde el inicio. Equipo en Costa Rica. | ~150 caracteres |
 | `inicio.meta.ogTitle` | Cabana Data: modernización de datos y tecnología, a la medida de su negocio |  |
 | `inicio.meta.ogDescription` | Datos ordenados y gobernados, aplicaciones a la medida e IA desde el inicio, con un equipo que construye con el suyo. |  |
