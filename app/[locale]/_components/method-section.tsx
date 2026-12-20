@@ -18,7 +18,7 @@ const STEP_ICONS: LucideIcon[] = [MessagesSquare, Blocks, GraduationCap];
  * How a real modernization happens, as a dark bento: header + the principle
  * (the section's one brand gradient) on top, three steps below with a
  * progress bar that fills step by step.
- * Design: CH-inicio-metodo/Inicio · Método (B, bento).
+ * Design: PG/index → Method (and its mobile frame).
  */
 export async function MethodSection() {
   const [tMethod, tPrinciple] = await Promise.all([
