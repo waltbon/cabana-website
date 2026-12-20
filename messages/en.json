@@ -2563,7 +2563,7 @@
       ]
     },
     "doors": {
-      "title": "Where do you want to start?",
+      "title": "Where do you want to <k>start?</k>",
       "items": [
         {
           "question": "“We know our data has to change.”",
@@ -2590,7 +2590,7 @@
       "note": "In both, AI comes in from day one wherever it already adds value."
     },
     "team": {
-      "title": "The person you talk to is the person who writes the code",
+      "title": "The person you talk to is the person who writes <k>the code</k>",
       "body": "Data and development in a single team in San José, Costa Rica. The same people who understand your business in the first conversation design and build the solution. No subcontractors or middlemen.",
       "fact": "Data and development in a single team",
       "caption": "The Cabana Data team in San José, Costa Rica",
@@ -2598,7 +2598,7 @@
       "link": "Meet the team"
     },
     "method": {
-      "title": "A modernization your team adopts",
+      "title": "A modernization your team <k>adopts</k>",
       "intro": "Technology changes a company when its people use it. That is why your team takes part from day one.",
       "steps": [
         {
@@ -2621,7 +2621,7 @@
       "link": "See how we work"
     },
     "ai": {
-      "title": "AI from day one, not at the end",
+      "title": "AI <k>from day one</k>, not at the end",
       "intro": "You don't have to finish modernizing to use AI. While we put your data in order, your team starts using it wherever it already adds value.",
       "directEntry": "If you have already chosen the idea, you can start directly with AI First Move."
     },
@@ -2651,7 +2651,7 @@
     },
     "cases": {
       "eyebrow": "In production, not in slide decks",
-      "title": "Results your operation notices",
+      "title": "Results your operation <k>notices</k>",
       "anchor": {
         "industry": "Marketing services",
         "title": "The data process runs on its own",
@@ -2688,7 +2688,7 @@
       ]
     },
     "fit": {
-      "title": "For companies that have already decided to modernize",
+      "title": "For companies that have already decided to <k>modernize</k>",
       "body": "We work with leadership teams that decided to take a serious step in data and technology and want to do it right: with a multidisciplinary team, with their people involved and with results that show in the operation."
     },
     "clients": {
