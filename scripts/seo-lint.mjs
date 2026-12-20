@@ -80,7 +80,7 @@ function excerpt(text, index, length) {
 // content: glossary terms, meta lengths, es/en parity
 // ---------------------------------------------------------------------------
 
-// Dosis de IA (GUIA-TONO v2, B-039): config in rules.aiDose.
+// Dosis de IA (GUIA-TONO v3, B-039): config in rules.aiDose.
 function checkAiDose(tree, file, locale) {
   const cfg = rules.aiDose;
   if (!cfg?.pattern?.[locale]) return;
@@ -110,7 +110,7 @@ function checkAiDose(tree, file, locale) {
       const max = section in sections ? sections[section] : 0;
       if (max === null || list.length <= max) continue;
       for (const [key, text] of list.slice(max)) {
-        warn("ia-dosis-encabezados", key, `"${cfg.pattern[locale]}" en un encabezado de ${path}.${section} (máx. ${max} en esa sección). Los demás títulos hablan de sistemas, datos y método (GUIA-TONO v2, Dosis de IA).`, text);
+        warn("ia-dosis-encabezados", key, `"${cfg.pattern[locale]}" en un encabezado de ${path}.${section} (máx. ${max} en esa sección). Los demás títulos hablan de sistemas, datos y método (GUIA-TONO, Dosis de IA).`, text);
       }
     }
   }
@@ -122,7 +122,7 @@ function checkAiDose(tree, file, locale) {
       if (node === undefined) continue;
       for (const [key, text] of leaves(node, full)) {
         if (!mentions(text)) continue;
-        warn("ia-dosis-title-hero", key, `"${cfg.pattern[locale]}" en el title o el hero de ${path}: aquí la IA entra al final, como lo que la base hace posible (GUIA-TONO v2, Dosis de IA).`, text);
+        warn("ia-dosis-title-hero", key, `"${cfg.pattern[locale]}" en el title o el hero de ${path}: en Inicio la IA no es el titular; va en el subtítulo y en su sección, en paralelo (GUIA-TONO, Dosis de IA).`, text);
       }
     }
   }
