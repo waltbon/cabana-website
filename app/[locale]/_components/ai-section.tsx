@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { ArrowRight, ArrowUpRight, CalendarRange, ClipboardCheck } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { ArrowRight, ArrowUpRight, CalendarRange, CornerDownRight } from "lucide-react";
 import { ServiceLink } from "@/components/service-link";
 import { cn } from "@/lib/utils";
 
@@ -14,7 +13,7 @@ type Service = {
   href: string;
 };
 
-const factIcons = [CalendarRange, ClipboardCheck];
+const factIcons = [CalendarRange];
 
 /** Card themes, in item order: light for Ruta IA, brand blue for AI First Move. */
 const themes = [
@@ -34,15 +33,21 @@ const themes = [
   },
 ];
 
-export async function ServicesSection() {
-  const t = await getTranslations("inicio.services");
-  const items = t.raw("items") as Service[];
+/** "IA desde el inicio" (#ia): the two AI services in parallel to the modernization (design: CH-inicio-v3). */
+export async function AiSection() {
+  const [t, tServices] = await Promise.all([
+    getTranslations("inicio.ai"),
+    getTranslations("inicio.services"),
+  ]);
+  const items = tServices.raw("items") as Service[];
 
   return (
-    // Continues the AI section (#ia) right under the journey; the section
-    // title is journey.title, so no header of its own.
-    <section className="bg-section-light pb-16 md:pb-24">
-      <div className="container flex flex-col">
+    <section id="ia" className="scroll-mt-20 bg-section-light py-16 md:py-24">
+      <div className="container flex flex-col gap-10 md:gap-12">
+        <div className="flex flex-col gap-4">
+          <h2 className="text-foreground">{t("title")}</h2>
+          <p className="text-lg text-muted-foreground">{t("intro")}</p>
+        </div>
         <div className="grid gap-6 md:grid-cols-2">
           {items.map((item, idx) => {
             const theme = themes[idx % themes.length];
@@ -54,10 +59,8 @@ export async function ServicesSection() {
                   theme.card,
                 )}
               >
-                <div className="flex items-center justify-between gap-4">
-                  <span className={cn("text-xs font-semibold uppercase tracking-wider", theme.accent)}>
-                    {item.door}
-                  </span>
+                <div className="flex items-start justify-between gap-4">
+                  <span className={cn("font-semibold italic", theme.accent)}>{item.door}</span>
                   <ArrowUpRight className="size-7 shrink-0" aria-hidden />
                 </div>
                 {theme.image && (
@@ -99,6 +102,10 @@ export async function ServicesSection() {
             );
           })}
         </div>
+        <p className="flex items-start gap-3 rounded-xl bg-cabana-light px-6 py-5 text-lg font-semibold text-foreground md:items-center">
+          <CornerDownRight className="mt-1 size-5 shrink-0 text-primary md:mt-0" aria-hidden />
+          {t("directEntry")}
+        </p>
       </div>
     </section>
   );

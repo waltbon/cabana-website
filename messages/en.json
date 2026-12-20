@@ -102,7 +102,7 @@
     "done": "Copied!"
   },
   "footer": {
-    "tagline": "Cabana Data is an AI consultancy in Costa Rica that takes AI into production with a clear method.",
+    "tagline": "Cabana Data modernizes companies' data and technology around how their business works, with a data and development team in Costa Rica.",
     "links": {
       "rutaIa": "Ruta IA",
       "services": "Services",
@@ -2088,7 +2088,7 @@
     },
     "principle": {
       "title": "AI proposes, your team decides",
-      "body": "In the first use case, AI reads, recommends or drafts, and a person on your team approves before any action with an effect. That's how it reaches production in 10 weeks without opening a risk you later have to explain to the board.",
+      "body": "In the first use case, AI reads, recommends or drafts, and a person on your team approves before any action takes effect. That's how it reaches production in 10 weeks without opening a risk you later have to explain to the board.",
       "items": [
         "A person approves before sending, changing records or moving money.",
         "It's used by people in your company, not by customers or third parties."
@@ -2569,180 +2569,165 @@
   },
   "inicio": {
     "meta": {
-      "title": "AI, software and data consulting | Cabana Data",
-      "description": "AI consulting in Costa Rica: in 4 weeks, know where to start with AI. Then take your first use case to production, run by your own team.",
-      "ogTitle": "Cabana Data: AI consulting with a method and results in production",
-      "ogDescription": "Clarity on what to do with AI, the first result in production in weeks and an ally for your technology team."
+      "title": "Data and technology modernization in Costa Rica | Cabana Data",
+      "description": "We modernize your data and systems around how your business works, without stopping your operation and with AI at work from day one. Team in Costa Rica.",
+      "ogTitle": "Cabana Data: data and technology modernization, built around your business",
+      "ogDescription": "Organized, governed data, custom applications and AI from day one, with a team that builds alongside yours."
     },
     "hero": {
-      "eyebrow": "Strategy, implementation and support",
-      "title": "AI consulting with a method, delivering results in production.",
-      "subtitle": "We help you choose what to do with AI, get it working in weeks and leave it running with your team, documented and under your control.",
+      "title": "Data and technology modernization, built around your business.",
+      "subtitle": "We learn how your business works and modernize your data and systems without stopping your operation, with AI at work from day one wherever it already adds value.",
       "imageAlt": "Illustration of a lighthouse on a rock of blocks marked with data, gear and application symbols. A green beam of light shines from its lantern.",
-      "statsLabel": "Results from client projects",
+      "cta": "Book a conversation",
+      "ctaSecondary": "See case studies",
+      "statsLabel": "Cabana Data in numbers",
       "stats": [
         {
+          "value": "Since 2018",
+          "label": ""
+        },
+        {
           "value": "50+",
-          "label": "BigQuery pipelines in production"
-        },
-        {
-          "value": "20→2 min",
-          "label": "to gather campaign history"
-        },
-        {
-          "value": "45",
-          "label": "entities from 8 platforms, automated"
-        }
-      ],
-      "pillars": [
-        {
-          "title": "Clarity",
-          "body": "Know which AI solutions to implement first and with what plan.",
-          "href": "/ruta-ia"
-        },
-        {
-          "title": "Immediate implementation",
-          "body": "Your first AI use case in production in 10 weeks.",
-          "href": "/ai-first-move"
-        },
-        {
-          "title": "An ally for your technology team",
-          "body": "We build with your team, with the architecture you approve.",
-          "href": "/como-trabajamos"
+          "label": "data pipelines in production"
         }
       ]
     },
-    "clients": {
-      "title": "Companies already working with us"
-    },
-    "journey": {
-      "title": "Clarity first, results right after",
-      "intro": "In 4 weeks you know what to do with AI. In 10 weeks you have the first use case working.",
-      "steps": [
+    "doors": {
+      "title": "Where do you want to start?",
+      "items": [
         {
-          "label": "Starting point",
-          "title": "Scattered ideas",
-          "body": "Every area has its own and nobody has ranked them."
+          "question": "“We know our data has to change.”",
+          "title": "Your data, organized and governed",
+          "body": "A single trusted source, with clear rules on who uses what and how, that holds up without depending on one person.",
+          "areas": [
+            "Data modernization",
+            "Data science and machine learning"
+          ],
+          "cta": "See data modernization"
         },
         {
-          "label": "4 weeks",
-          "title": "Ruta IA",
-          "body": "Your top 5 AI opportunities, prioritized, and the plan to get started."
-        },
-        {
-          "label": "10 weeks",
-          "title": "AI First Move",
-          "body": "The first use case in production and the investment case for the board."
-        },
-        {
-          "label": "Next",
-          "title": "Implementation project",
-          "body": "The next use cases, with budget approved on your own evidence."
+          "question": "“We have a specific need to solve.”",
+          "title": "A specific need, solved around your business",
+          "body": "A web or mobile application, an automation or an AI initiative, built on your business logic and connected to your systems.",
+          "areas": [
+            "Digital products with built-in AI",
+            "Automation with AI agents",
+            "Enterprise knowledge, available"
+          ],
+          "cta": "See what we do"
         }
       ],
-      "directEntry": "If the decision-maker has already chosen the idea, you can go straight to AI First Move. Ruta IA is not a required step."
+      "note": "In both, AI comes in from day one wherever it already adds value."
+    },
+    "team": {
+      "title": "The person you talk to is the person who writes the code",
+      "body": "Data and development in a single team in San José, Costa Rica. The same people who understand your business in the first conversation design and build the solution. No subcontractors or middlemen.",
+      "fact": "Data and development in a single team",
+      "caption": "The Cabana Data team in San José, Costa Rica",
+      "imageAlt": "The Cabana Data team at its office in San José, Costa Rica",
+      "link": "Meet the team"
+    },
+    "method": {
+      "title": "A modernization your team adopts",
+      "intro": "Technology changes a company when its people use it. That is why your team takes part from day one.",
+      "steps": [
+        {
+          "title": "We define it together",
+          "body": "Workshops with your people to understand how your business works before we build."
+        },
+        {
+          "title": "We build with your team",
+          "body": "Your people take part and your technology area approves the architecture."
+        },
+        {
+          "title": "Your team ends up capable",
+          "body": "We leave adoption and governance in place: what we build gets used and sustained."
+        }
+      ]
+    },
+    "principle": {
+      "title": "AI proposes, your team decides",
+      "body": "AI reads, recommends or drafts; a person on your team approves before any action takes effect.",
+      "link": "See how we work"
+    },
+    "ai": {
+      "title": "AI from day one, not at the end",
+      "intro": "You don't have to finish modernizing to use AI. While we put your data in order, your team starts using it wherever it already adds value.",
+      "directEntry": "If you have already chosen the idea, you can start directly with AI First Move."
     },
     "services": {
       "items": [
         {
-          "door": "I don't know where to start",
+          "door": "“We want to know where to start with AI.”",
           "name": "Ruta IA",
-          "summary": "Know which AI solutions to implement first and with what plan to start.",
+          "summary": "Your best AI opportunities, prioritized, and the plan to get started.",
           "facts": [
-            "4 weeks + 30 days of follow-up",
-            "Defined timeline and deliverables"
+            "4 weeks + 30 days of follow-up"
           ],
           "cta": "See Ruta IA",
           "href": "/ruta-ia"
         },
         {
-          "door": "I already have the idea",
+          "door": "“We already know what we want to do with AI.”",
           "name": "AI First Move",
-          "summary": "Your first AI use case in production, with the investment case that funds the next ones.",
+          "summary": "The first use case in production, run by your team, with the investment case for the next ones.",
           "facts": [
-            "10 weeks, in two cycles",
-            "Defined timeline and deliverables"
+            "10 weeks, in two cycles"
           ],
           "cta": "See AI First Move",
           "href": "/ai-first-move"
         }
       ]
     },
-    "method": {
-      "title": "We specify before we build",
-      "body": "Every project starts with interviews with your people and a direct review of your systems. We document the business logic, build with your team and deliver in production. If something isn't ready, we tell you, along with what needs to be solved."
-    },
-    "principle": {
-      "title": "AI proposes, your team decides",
-      "body": "In the first use case, AI reads, recommends or drafts, and a person on your team approves before any action takes effect. That way it reaches production without opening a risk you'd later have to explain to the board.",
-      "link": "See how we work"
-    },
     "cases": {
       "eyebrow": "In production, not in slide decks",
-      "title": "Measurable results in our clients' operations",
+      "title": "Results your operation notices",
+      "anchor": {
+        "industry": "Marketing services",
+        "title": "The data process runs on its own",
+        "body": "Two years of continuous work: we integrated their sources, automated the reports and built a custom application. The person who kept the process running by hand can now take a vacation.",
+        "metrics": []
+      },
       "items": [
         {
           "industry": "Marketing and advertising",
-          "title": "AI agents that gather the campaign history",
           "metric": "From 20 to 2 minutes",
-          "metricLabel": "to gather campaign history before designing a new one"
+          "metricLabel": "to gather the campaign history before designing a new one"
         },
         {
           "industry": "Digital advertising",
-          "title": "Automated reporting in Google BigQuery",
           "metric": "45 entities from 8 platforms",
-          "metricLabel": "digital, automated in Google BigQuery"
+          "metricLabel": "automated in Google BigQuery"
         },
         {
           "industry": "Beverages and distribution",
-          "title": "Sales quota tracking on a single platform",
           "metric": "From 3 sources to 1",
           "metricLabel": "a single data model for agents, supervisors and management"
         }
       ],
-      "cta": "See all cases"
+      "cta": "See all case studies"
+    },
+    "tech": {
+      "title": "We work with the technologies your company already uses",
+      "items": [
+        "Google Cloud",
+        "BigQuery",
+        "AWS",
+        "Microsoft Fabric",
+        "Power BI"
+      ]
+    },
+    "fit": {
+      "title": "For companies that have already decided to modernize",
+      "body": "We work with leadership teams that decided to take a serious step in data and technology and want to do it right: with a multidisciplinary team, with their people involved and with results that show in the operation."
+    },
+    "clients": {
+      "title": "Companies already working with us"
     },
     "cta": {
-      "title": "What do you want to achieve with AI?",
-      "body": "In a 20-minute conversation with whoever decides the investment, we review where to start and what result you can see in weeks.",
+      "title": "What do you want to modernize first?",
+      "body": "In a 20-minute conversation with whoever makes the investment decision, we review your situation and where it makes sense to start.",
       "button": "Book a conversation"
-    },
-    "ai": {
-      "eyebrow": "AI consulting"
-    },
-    "whatWeDo": {
-      "title": "What we do",
-      "intro": "Five changes we bring to a company, in production and run by your team. Quoted to scope.",
-      "items": [
-        {
-          "name": "Data modernization",
-          "body": "A single reliable data source in the cloud, with analytics that update on their own."
-        },
-        {
-          "name": "Enterprise knowledge, available",
-          "body": "Your people query policies, processes and data in natural language, with answers that cite the source."
-        },
-        {
-          "name": "Data science and machine learning",
-          "body": "Predictions and alerts that improve specific decisions in your operation."
-        },
-        {
-          "name": "Automation with AI agents",
-          "body": "Agents that analyze and prepare the decision; your team reviews and approves."
-        },
-        {
-          "name": "Digital products with built-in AI",
-          "body": "Custom applications, specified from your processes, with AI where it adds value."
-        }
-      ],
-      "cta": "See what we do"
-    },
-    "team": {
-      "title": "The people who understand your operation are the ones who build",
-      "intro": "Data and development in one team in San José, Costa Rica. The person you talk to is the one who writes the code.",
-      "caption": "The Cabana Data team in San José, Costa Rica",
-      "imageAlt": "The Cabana Data team at its office in San José, Costa Rica",
-      "link": "Meet the team and see how we work"
     }
   },
   "comoTrabajamos": {
