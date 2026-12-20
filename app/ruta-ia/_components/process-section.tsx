@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { getRutaIaTranslations } from "../lib/i18n";
@@ -11,7 +12,7 @@ export async function ProcessSection() {
   return (
     <section className="bg-section-dark py-16 md:py-24">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-white max-w-3xl">{t("title")}</h2>
+        <h2 className="text-white max-w-3xl">{t.rich("title", trazoTags)}</h2>
         <ol className="grid gap-10 md:grid-cols-4 md:gap-8">
           {steps.map((step, i) => (
             <li key={step.label} className="flex flex-col gap-4">

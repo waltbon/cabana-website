@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -14,7 +15,7 @@ export async function PrincipleSection() {
           <Badge variant="pretitle" className="self-start">
             {t("eyebrow")}
           </Badge>
-          <h2 className="text-white">{t("title")}</h2>
+          <h2 className="text-white">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-slate-300">{t("body")}</p>
           <Link
             href="/lo-que-hacemos/automatizacion-con-agentes-de-ia"

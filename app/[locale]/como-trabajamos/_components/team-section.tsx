@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { CircleCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
@@ -19,7 +20,7 @@ export async function TeamSection() {
               <Badge variant="pretitle" className="self-start">
                 {t("eyebrow")}
               </Badge>
-              <h2 className="text-foreground">{t("title")}</h2>
+              <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
               <p className="text-lg text-muted-foreground">{t("intro")}</p>
             </div>
             <ul className="flex flex-col gap-2.5">

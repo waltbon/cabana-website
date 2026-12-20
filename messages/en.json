@@ -1858,14 +1858,14 @@
       "imageAlt": "Illustration of a road from a data review to an action plan with ranked AI opportunities."
     },
     "moment": {
-      "title": "When someone asks \"where do we start with AI?\"",
+      "title": "When someone asks \"where do we <k>start</k> with AI?\"",
       "body": [
         "The board or headquarters wants progress on AI. Every area has its own idea, and nobody knows which one should come first or whether the data is good enough for any of them.",
         "In that meeting, the answer is usually an opinion. Ruta IA replaces it with evidence from your own operation: interviews with your people and a direct review of your systems."
       ]
     },
     "promise": {
-      "title": "What leadership knows at the end",
+      "title": "What leadership knows <k>at the end</k>",
       "items": [
         "Which AI opportunities to start with, in order.",
         "Which ones your data supports today.",
@@ -1874,7 +1874,7 @@
       "illustrationAlt": "Illustration of a road with four stops: data review, detected blockers, ranked AI opportunities and an action plan."
     },
     "deliverables": {
-      "title": "What you get from the AI assessment",
+      "title": "<k>What you get</k> from the AI assessment",
       "items": [
         {
           "title": "AI Opportunity Map",
@@ -1900,7 +1900,7 @@
       "note": "\"Ready to start\" means your data doesn't block it. Whether it can be built is confirmed in the next stage."
     },
     "process": {
-      "title": "How it works: 4 weeks, with evidence from your operation",
+      "title": "How it works: <k>4 weeks</k>, with evidence from your operation",
       "steps": [
         {
           "label": "Week 1",
@@ -1926,7 +1926,7 @@
       "method": "Everything comes from interviews with your people and a review of your systems, not from a generic benchmark."
     },
     "clientTime": {
-      "title": "How much time it asks of your team",
+      "title": "How much <k>time</k> it asks of your team",
       "intro": "Our team does the heavy lifting. On your side, the time is concentrated in a few sessions:",
       "items": [
         {
@@ -1948,14 +1948,14 @@
       ]
     },
     "pricing": {
-      "title": "Clear timeline and scope",
+      "title": "<k>Clear</k> timeline and scope",
       "duration": "4 weeks + 30 days of follow-up",
       "scope": "For 1 or 2 business units",
       "credit": "If you hire an implementation project within the following 90 days, we credit 50% of what you invested in Ruta IA.",
       "cta": "Book a conversation"
     },
     "notFor": {
-      "title": "When Ruta IA isn't the starting point",
+      "title": "When Ruta IA <k>isn't</k> the starting point",
       "items": [
         "If the decision-maker has already chosen the AI idea, the next step is AI First Move.",
         "If you already have the decision, budget and mandate, a direct project is a better fit.",
@@ -1964,7 +1964,7 @@
       ]
     },
     "faq": {
-      "title": "Frequently asked questions",
+      "title": "<k>Frequently</k> asked questions",
       "items": [
         {
           "question": "Do you deliver a business case for each opportunity?",
@@ -2025,7 +2025,7 @@
       "imageAlt": "Illustration of a road from a use case in production, run by your team, to an investment case presented to the board."
     },
     "moment": {
-      "title": "When you know where to start, but approval is missing",
+      "title": "When you know where to start, but <k>approval</k> is missing",
       "body": [
         "The decision-maker has already chosen the idea and there's conviction to move forward. What's missing is approval for a big project, and a document won't get it.",
         "The board approves what it sees working. AI First Move gives you that evidence: a real use case in your operation, such as automating the analysis behind a decision that is made by hand today, and the numbers to fund the next ones."
@@ -2033,7 +2033,7 @@
       "bridge": "Ruta IA tells you where to start. AI First Move is starting."
     },
     "promise": {
-      "title": "What you have at the end",
+      "title": "What you have <k>at the end</k>",
       "items": [
         "An AI use case running in production, operated by your team.",
         "An investment case you can defend before the board or headquarters, with numbers from your own operation."
@@ -2041,7 +2041,7 @@
       "illustrationAlt": "Illustration of a road from a use case in production, run by your team, to an investment case presented to the board."
     },
     "deliverables": {
-      "title": "What you get",
+      "title": "What you <k>get</k>",
       "items": [
         {
           "title": "A use case in production",
@@ -2062,7 +2062,7 @@
       ]
     },
     "process": {
-      "title": "How it works: two cycles, 10 weeks",
+      "title": "How it works: two cycles, <k>10 weeks</k>",
       "cycles": [
         {
           "label": "Cycle 1 · Weeks 1 to 7",
@@ -2078,7 +2078,7 @@
       "differentiator": "What we build stays running: it ends in production, with your team operating it."
     },
     "principle": {
-      "title": "AI proposes, your team decides",
+      "title": "AI proposes, your team <k>decides</k>",
       "body": "In the first use case, AI reads, recommends or drafts, and a person on your team approves before any action takes effect. That's how it reaches production in 10 weeks without opening a risk you later have to explain to the board.",
       "items": [
         "A person approves before sending, changing records or moving money.",
@@ -2086,16 +2086,16 @@
       ]
     },
     "clientTime": {
-      "title": "How much time it asks of your team",
+      "title": "How much <k>time</k> it asks of your team",
       "body": "One technical person, a few hours a week. Our team does the build, and your technical person takes part so they can operate the use case."
     },
     "pricing": {
-      "title": "Clear timeline and scope",
+      "title": "<k>Clear</k> timeline and scope",
       "duration": "10 weeks, in two cycles",
       "scope": "One small or medium use case, with data that already exists and is accessible"
     },
     "notFor": {
-      "title": "When AI First Move isn't the starting point",
+      "title": "When AI First Move <k>isn't</k> the starting point",
       "items": [
         "If the decision-maker hasn't chosen an idea yet, or there are several unranked ones, the starting point is Ruta IA.",
         "If you already have the decision, budget and mandate, a direct project is a better fit.",
@@ -2104,7 +2104,7 @@
       ]
     },
     "faq": {
-      "title": "Frequently asked questions",
+      "title": "<k>Frequently</k> asked questions",
       "items": [
         {
           "question": "Isn't it expensive for a single use case?",
@@ -2718,7 +2718,7 @@
       "imageAlt": "A balance scale where a stack of data blocks outweighs a few empty speech bubbles, with two people at its base"
     },
     "journey": {
-      "title": "Clarity, implementation and an ally who stays",
+      "title": "Clarity, implementation and an ally who <k>stays</k>",
       "intro": "Our work is a journey, not a catalog. Each stage answers a different question from leadership.",
       "steps": [
         {
@@ -2748,7 +2748,7 @@
       ]
     },
     "method": {
-      "title": "Specify, build with your team, leave it running",
+      "title": "Specify, build with your team, <k>leave it running</k>",
       "intro": "Software and data engineering is our reason to trust that AI will work in your operation, and yours to trust us.",
       "items": [
         {
@@ -2777,7 +2777,7 @@
     },
     "team": {
       "eyebrow": "Our team",
-      "title": "The same team, from the first conversation to production",
+      "title": "The <k>same team</k>, from the first conversation to production",
       "intro": "A single data and development team in San José, Costa Rica. The same people who understand your operation are the ones who build. No subcontractors or intermediaries.",
       "proof": [
         "Since 2018 with companies in Costa Rica and Latin America.",
@@ -2813,7 +2813,7 @@
     },
     "techAlly": {
       "eyebrow": "For the technology department",
-      "title": "You set the strategy; we take it to production with your team",
+      "title": "You set the strategy; we take it to <k>production</k> with your team",
       "body": "We are your technology department's ally, not its replacement. We work with the architecture you approve and leave everything documented so your people can run it.",
       "items": [
         "Architecture and security are defined and approved with you.",
@@ -2825,7 +2825,7 @@
     },
     "principle": {
       "eyebrow": "AI with human oversight",
-      "title": "AI proposes, your team decides",
+      "title": "AI proposes, your team <k>decides</k>",
       "body": "AI reads, analyzes, recommends or drafts. A person on your team approves before any action takes effect. That way it reaches production in weeks without opening a risk you'd later have to explain to the board.",
       "items": [
         "A person approves before sending, changing records or moving money.",
@@ -2835,7 +2835,7 @@
       "link": "See Automation with AI agents"
     },
     "notDo": {
-      "title": "What we don't do",
+      "title": "What we <k>don't do</k>",
       "items": [
         "We don't recommend from a generic benchmark. Everything comes from your operation.",
         "We don't deliver something that shuts down when we finish. What we build stays in production, run by your team.",
@@ -2865,7 +2865,7 @@
       "cta": "Schedule a conversation"
     },
     "areas": {
-      "title": "Five areas, one criterion: that it works in your operation",
+      "title": "Five areas, one criterion: that it works in <k>your operation</k>",
       "items": [
         {
           "name": "Data modernization",
@@ -2906,7 +2906,7 @@
       "cardCta": "See how we do it"
     },
     "start": {
-      "title": "Not sure which one fits you first?",
+      "title": "Not sure which one fits you <k>first</k>?",
       "items": [
         {
           "body": "Ruta IA defines it in 4 weeks: your 5 best AI opportunities, prioritized, and the plan to get started.",
@@ -2919,7 +2919,7 @@
       ]
     },
     "method": {
-      "title": "The same method in every project",
+      "title": "The <k>same method</k> in every project",
       "items": [
         "We specify before we build, based on your real processes.",
         "We build with your team, with the architecture your technology department approves.",
@@ -2932,7 +2932,7 @@
       "title": "The technologies we work with",
       "intro": "We choose technology based on your operation and what your team can maintain."
     },
-    "faqTitle": "Frequently asked questions",
+    "faqTitle": "<k>Frequently</k> asked questions",
     "faq": [
       {
         "question": "Do I have to organize my data before starting with AI?",
@@ -2977,14 +2977,14 @@
         "cta": "Schedule a conversation"
       },
       "moment": {
-        "title": "When every department shows up with its own number",
+        "title": "When every department shows up with its <k>own number</k>",
         "body": [
           "Reports are built by hand in spreadsheets. Systems don't talk to each other, and every department arrives at the meeting with a different figure.",
           "Leadership decides with last week's data, and the team spends more time gathering information than analyzing it."
         ]
       },
       "change": {
-        "title": "What changes in your company",
+        "title": "What <k>changes</k> in your company",
         "items": [
           "A single trusted data source for the whole company.",
           "Integrations that run on their own, with no copying and pasting between systems.",
@@ -2994,7 +2994,7 @@
         ]
       },
       "services": {
-        "title": "We build your data architecture and the engineering that supports it",
+        "title": "We build your <k>data architecture</k> and the engineering that supports it",
         "items": [
           {
             "title": "Cloud data warehouse",
@@ -3015,7 +3015,7 @@
         ]
       },
       "process": {
-        "title": "How we do it",
+        "title": "How we <k>do it</k>",
         "steps": [
           {
             "title": "We understand",
@@ -3038,13 +3038,13 @@
       "case": {
         "eyebrow": "Case",
         "industry": "Media and digital advertising",
-        "title": "All analytics in a single source",
+        "title": "All analytics in a <k>single source</k>",
         "metric": "45 entities from 8",
         "metricLabel": "digital platforms, automated in Google BigQuery",
         "body": "We moved their entire analytics structure to Google BigQuery and automated the integration of the essential data in their value chain."
       },
       "bridge": {
-        "title": "What about AI?",
+        "title": "What about <k>AI</k>?",
         "body": "You don't need to finish this project to start with AI. You can move forward in parallel.",
         "items": [
           "If you want to know what to do with AI, Ruta IA defines it in 4 weeks.",
@@ -3096,14 +3096,14 @@
         "cta": "Schedule a conversation"
       },
       "moment": {
-        "title": "When what the company knows lives in a few people's heads",
+        "title": "When what the company knows lives in a <k>few people's heads</k>",
         "body": [
           "Policies, procedures and contracts are scattered across folders, emails and systems. Finding an answer requires knowing whom to ask.",
           "Every question interrupts someone experienced, and a new hire takes months to become productive."
         ]
       },
       "change": {
-        "title": "What changes in your company",
+        "title": "What <k>changes</k> in your company",
         "items": [
           "Your people ask in natural language and get the answer, without searching folder by folder.",
           "Each answer cites the document it comes from, so it can be verified.",
@@ -3113,7 +3113,7 @@
         ]
       },
       "services": {
-        "title": "What we build",
+        "title": "What we <k>build</k>",
         "items": [
           {
             "title": "Internal assistants",
@@ -3134,7 +3134,7 @@
         ]
       },
       "process": {
-        "title": "How we do it",
+        "title": "How we <k>do it</k>",
         "steps": [
           {
             "title": "We understand",
@@ -3157,13 +3157,13 @@
       "case": {
         "eyebrow": "Case",
         "industry": "Marketing consulting",
-        "title": "Hundreds of brand studies, searchable in seconds",
+        "title": "Hundreds of brand studies, searchable <k>in seconds</k>",
         "metric": "From 90 minutes to 30 seconds",
         "metricLabel": "to find and synthesize an answer across hundreds of brand and market studies",
         "body": "We built an AI assistant that locates the relevant information across hundreds of the firm's studies and synthesizes the answer, citing the study and the slide it comes from. 130 people use it every day."
       },
       "bridge": {
-        "title": "Where to start?",
+        "title": "Where to <k>start</k>?",
         "body": "If this is your first AI project, there are two ways to get started.",
         "items": [
           "If you want to know what to do with AI, Ruta IA defines it in 4 weeks.",
@@ -3215,14 +3215,14 @@
         "cta": "Schedule a conversation"
       },
       "moment": {
-        "title": "When important decisions depend on intuition",
+        "title": "When important decisions depend on <k>intuition</k>",
         "body": [
           "How much to produce, which customer is about to leave, where there's a risk or an error no one sees. These are decisions made with manual analysis or the experience of a few people.",
           "The information to anticipate them usually exists, but no one manages to analyze it in time."
         ]
       },
       "change": {
-        "title": "What changes in your company",
+        "title": "What <k>changes</k> in your company",
         "items": [
           "Predictions built into the operation, at the moment the decision is made.",
           "Early alerts on risks, errors or changes that used to be spotted late.",
@@ -3232,7 +3232,7 @@
         ]
       },
       "services": {
-        "title": "What we build",
+        "title": "What we <k>build</k>",
         "items": [
           {
             "title": "Forecasting",
@@ -3257,7 +3257,7 @@
         ]
       },
       "process": {
-        "title": "How we do it",
+        "title": "How we <k>do it</k>",
         "steps": [
           {
             "title": "We understand",
@@ -3280,13 +3280,13 @@
       "case": {
         "eyebrow": "Case",
         "industry": "Digital marketing",
-        "title": "Adjusting campaigns with prediction, not by eye",
+        "title": "Adjusting campaigns with <k>prediction</k>, not by eye",
         "metric": "From 12-25% to 3-5%",
         "metricLabel": "deviation when anticipating the outcome of an ongoing campaign",
         "body": "We built a model that predicts how a campaign will perform when its variables are adjusted, based on its history and an enriched data model. Their analysts make each adjustment with that prediction."
       },
       "bridge": {
-        "title": "Where to start?",
+        "title": "Where to <k>start</k>?",
         "body": "If this is your first AI project, there are two ways to get started.",
         "items": [
           "If you have several candidate decisions, Ruta IA defines in 4 weeks which one makes the most sense to improve first.",
@@ -3338,14 +3338,14 @@
         "cta": "Schedule a conversation"
       },
       "moment": {
-        "title": "When your team spends the day reviewing, classifying and reconciling",
+        "title": "When your team spends the day reviewing, classifying and <k>reconciling</k>",
         "body": [
           "Reviewing requests, classifying documents, reconciling information across systems, preparing responses. These tasks are repetitive, but they require judgment, and that's why they're still done by hand.",
           "The people who know the business best spend hours gathering information, and have little time left to analyze it and decide."
         ]
       },
       "change": {
-        "title": "What changes in your company",
+        "title": "What <k>changes</k> in your company",
         "items": [
           "The analysis and recommendation for each case arrive ready for review.",
           "The information that today is searched for across several systems is gathered on its own.",
@@ -3355,7 +3355,7 @@
         ]
       },
       "services": {
-        "title": "What we build",
+        "title": "What we <k>build</k>",
         "items": [
           {
             "title": "Workflow redesign",
@@ -3376,7 +3376,7 @@
         ]
       },
       "process": {
-        "title": "How we do it",
+        "title": "How we <k>do it</k>",
         "steps": [
           {
             "title": "We understand",
@@ -3399,13 +3399,13 @@
       "case": {
         "eyebrow": "Case",
         "industry": "Marketing and advertising",
-        "title": "Campaign history, ready in minutes",
+        "title": "Campaign history, ready <k>in minutes</k>",
         "metric": "From 20 to 2 minutes",
         "metricLabel": "to gather the campaign history before designing a new one",
         "body": "Before designing a campaign, the team gathered the history of previous ones by hand. Now an AI agent prepares it and the team starts with the full context."
       },
       "bridge": {
-        "title": "Where to start?",
+        "title": "Where to <k>start</k>?",
         "body": "If this is your first project with AI agents, there are two ways to get started.",
         "items": [
           "If you have several candidate processes, Ruta IA defines in 4 weeks which one makes the most sense to automate first.",
@@ -3457,14 +3457,14 @@
         "cta": "Schedule a conversation"
       },
       "moment": {
-        "title": "When the system holds back the operation",
+        "title": "When the system <k>holds back</k> the operation",
         "body": [
           "An old system forces your team to work around it: data in spreadsheets, manual steps and changes no one dares to make.",
           "Or the company wants to launch a new digital product, and adding AI at the end turns out expensive and works poorly."
         ]
       },
       "change": {
-        "title": "What changes in your company",
+        "title": "What <k>changes</k> in your company",
         "items": [
           "An application built for your real processes, not the other way around.",
           "AI built in from the design stage, where it adds value.",
@@ -3474,7 +3474,7 @@
         ]
       },
       "services": {
-        "title": "What we build",
+        "title": "What we <k>build</k>",
         "items": [
           {
             "title": "Product specification and design",
@@ -3495,7 +3495,7 @@
         ]
       },
       "process": {
-        "title": "How we do it",
+        "title": "How we <k>do it</k>",
         "steps": [
           {
             "title": "We understand",
@@ -3518,13 +3518,13 @@
       "case": {
         "eyebrow": "Case",
         "industry": "Beverages and distribution",
-        "title": "A single view of the sales quota",
+        "title": "A <k>single view</k> of the sales quota",
         "metric": "From 3 sources to 1",
         "metricLabel": "to track the sales quota",
         "body": "We built an application with a single data model for sales reps, supervisors and management. Everyone sees the same number, from one place."
       },
       "bridge": {
-        "title": "What about AI?",
+        "title": "What about <k>AI</k>?",
         "body": "If you don't yet know where AI adds value in your product or your operation, there are two ways to start.",
         "items": [
           "If you want to know what to do with AI, Ruta IA defines it in 4 weeks.",
@@ -3564,7 +3564,7 @@
       }
     },
     "common": {
-      "faqTitle": "Frequently asked questions"
+      "faqTitle": "<k>Frequently</k> asked questions"
     }
   },
   "contacto": {

@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import NextLink from "next/link";
 import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
@@ -17,7 +18,7 @@ export async function BridgeSection({ slug }: { slug: AreaSlug }) {
     <section className="bg-section-light py-16 md:py-24">
       <div className="container grid gap-8 lg:grid-cols-[27.5rem_1fr] lg:gap-20">
         <div className="flex flex-col gap-4">
-          <h2 className="text-3xl text-foreground md:text-4xl">{t("title")}</h2>
+          <h2 className="text-3xl text-foreground md:text-4xl">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-muted-foreground">{t("body")}</p>
         </div>
         <div className="grid gap-4 md:grid-cols-2">

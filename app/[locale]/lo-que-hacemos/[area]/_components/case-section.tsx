@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import type { AreaSlug } from "./areas";
@@ -13,7 +14,7 @@ export async function CaseSection({ slug }: { slug: AreaSlug }) {
             <Badge variant="pretitle">{t("eyebrow")}</Badge>
             <span className="text-sm font-medium text-slate-400">{t("industry")}</span>
           </div>
-          <h2 className="text-3xl text-white md:text-4xl">{t("title")}</h2>
+          <h2 className="text-3xl text-white md:text-4xl">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-slate-300 md:text-xl">{t("body")}</p>
         </div>
         <div className="flex flex-col gap-3 rounded-xl border border-cabana-navy bg-section-dark-2 p-6 md:p-8">

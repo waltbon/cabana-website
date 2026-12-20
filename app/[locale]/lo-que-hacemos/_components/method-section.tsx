@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -11,7 +12,7 @@ export async function MethodSection() {
     <section className="bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-10">
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-          <h2 className="text-foreground">{t("title")}</h2>
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
           <Link
             href="/como-trabajamos"
             className="group hidden items-center gap-1.5 font-semibold text-primary md:flex"

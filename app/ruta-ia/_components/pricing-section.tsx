@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { BadgePercent, Building2, CalendarClock } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { getRutaIaTranslations } from "../lib/i18n";
@@ -14,7 +15,7 @@ export async function PricingSection() {
   return (
     <section className="bg-background py-16 md:py-24">
       <div className="container flex flex-col gap-8 md:items-center md:gap-12">
-        <h2 className="text-foreground md:text-center">{t("title")}</h2>
+        <h2 className="text-foreground md:text-center">{t.rich("title", trazoTags)}</h2>
         <ul className="grid w-full gap-4 md:grid-cols-3">
           {terms.map(({ icon: Icon, text, highlight }) => (
             <li

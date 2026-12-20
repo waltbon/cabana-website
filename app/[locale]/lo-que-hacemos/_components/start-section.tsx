@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { IlustracionAnimada } from "@/components/ilustraciones/ilustracion-animada";
 import NextLink from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -19,7 +20,7 @@ export async function StartSection() {
     <section className="bg-section-dark py-16 md:py-24">
       <div className="container grid items-center gap-10 lg:grid-cols-[1fr_480px] lg:gap-16">
         <div className="flex flex-col gap-8">
-          <h2 className="text-2xl text-white md:text-3xl">{t("title")}</h2>
+          <h2 className="text-2xl text-white md:text-3xl">{t.rich("title", trazoTags)}</h2>
           <div className="flex flex-col gap-4">
             <div className={cardClass}>
               <p className={bodyClass}>{rutaIa.body}</p>

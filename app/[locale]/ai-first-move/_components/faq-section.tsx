@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import {
   Accordion,
   AccordionContent,
@@ -15,7 +16,7 @@ export async function FaqSection() {
   return (
     <section className="bg-background py-16 md:py-24">
       <div className="container grid gap-8 lg:grid-cols-[25rem_1fr] lg:gap-20">
-        <h2 className="text-foreground">{t("title")}</h2>
+        <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
         <Accordion type="single" collapsible defaultValue="faq-0">
           {items.map((item, i) => (
             <AccordionItem key={item.question} value={`faq-${i}`}>

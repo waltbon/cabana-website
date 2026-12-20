@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { getRutaIaTranslations } from "../lib/i18n";
 
 /** Each item reads "Rol: detalle" in the copy; the role is bolded in place
@@ -17,7 +18,7 @@ export async function ClientTimeSection() {
     <section className="bg-section-slate py-16 md:py-24">
       <div className="container grid gap-8 lg:grid-cols-[30rem_1fr] lg:gap-20">
         <div className="flex flex-col gap-4">
-          <h2 className="text-foreground">{t("title")}</h2>
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-muted-foreground">{t("intro")}</p>
         </div>
         <ul className="divide-y">
