@@ -51871,7 +51871,7 @@
                       "id": "a1uHNf",
                       "name": "Puertas",
                       "width": "fill_container",
-                      "height": 533,
+                      "height": 507,
                       "gap": 24,
                       "children": [
                         {
@@ -51896,29 +51896,6 @@
                               "gap": 16,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "Dc3ee",
-                                  "name": "Icono",
-                                  "width": 48,
-                                  "height": 48,
-                                  "fill": "$cabana-navy",
-                                  "cornerRadius": "$radius-full",
-                                  "justifyContent": "center",
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "icon",
-                                      "id": "TAX0D",
-                                      "name": "Icon",
-                                      "width": 24,
-                                      "height": 24,
-                                      "library": "lucide",
-                                      "icon": "database",
-                                      "fill": "$cabana-green"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "text",
                                   "id": "zesPY",
@@ -52231,29 +52208,6 @@
                               "gap": 16,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "cK8lB",
-                                  "name": "Icono",
-                                  "width": 48,
-                                  "height": 48,
-                                  "fill": "$cabana-navy",
-                                  "cornerRadius": "$radius-full",
-                                  "justifyContent": "center",
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "icon",
-                                      "id": "ymnJf",
-                                      "name": "Icon",
-                                      "width": 24,
-                                      "height": 24,
-                                      "library": "lucide",
-                                      "icon": "app-window",
-                                      "fill": "$cabana-green"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "text",
                                   "id": "UASmf",
@@ -54883,29 +54837,6 @@
                               "gap": 12,
                               "children": [
                                 {
-                                  "type": "frame",
-                                  "id": "o90Ti",
-                                  "name": "Icono",
-                                  "width": 48,
-                                  "height": 48,
-                                  "fill": "$cabana-navy",
-                                  "cornerRadius": "$radius-full",
-                                  "justifyContent": "center",
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "icon",
-                                      "id": "ioP7k",
-                                      "name": "Icon",
-                                      "width": 24,
-                                      "height": 24,
-                                      "library": "lucide",
-                                      "icon": "database",
-                                      "fill": "$cabana-green"
-                                    }
-                                  ]
-                                },
-                                {
                                   "type": "text",
                                   "id": "B97Ait",
                                   "name": "Pregunta",
@@ -55175,29 +55106,6 @@
                               "layout": "vertical",
                               "gap": 12,
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "NViSX",
-                                  "name": "Icono",
-                                  "width": 48,
-                                  "height": 48,
-                                  "fill": "$cabana-navy",
-                                  "cornerRadius": "$radius-full",
-                                  "justifyContent": "center",
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "icon",
-                                      "id": "ceLsb",
-                                      "name": "Icon",
-                                      "width": 24,
-                                      "height": 24,
-                                      "library": "lucide",
-                                      "icon": "app-window",
-                                      "fill": "$cabana-green"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "text",
                                   "id": "w6tUaF",
