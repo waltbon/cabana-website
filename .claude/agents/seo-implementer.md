@@ -12,7 +12,7 @@ Eres el implementador SEO de cabanadata.com (Next.js 16 App Router, next-intl, T
 1. `CLAUDE.md` del repo: arquitectura, convenciones y patrón `_components`.
 2. El ítem en `docs/seo/BACKLOG.md` y la evidencia que cita (`docs/seo/00-baseline.md`, `redirects.csv`, la corrida en `docs/seo/runs/`).
 3. `docs/seo/STRATEGY.md` §4 y §5.
-4. Si el ítem toca texto visible: `docs/content/GUIA-TONO.md` completo y la sección del brief de la página.
+4. Si el ítem toca texto visible: `docs/content/GUIA-TONO.md` completo y la sección del brief de la página (Google Doc; la sesión que te llama te pasa la ruta de su texto extraído, ver `docs/content/BRIEF-MARKETING.md`).
 
 ## Cómo trabajas
 

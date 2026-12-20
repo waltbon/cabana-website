@@ -2,7 +2,7 @@
 
 Este documento define a dónde vamos y cómo sabemos que llegamos. Lo leen las personas y los agentes del ciclo (`seo-strategist`, `seo-implementer`, `brand-guardian`) antes de proponer o cambiar nada.
 
-Fuentes: `docs/content/BRIEF-MARKETING.md`, `docs/content/GUIA-TONO.md`, `docs/seo/03-resumen.md`. Si este documento contradice el brief o la guía, mandan ellos.
+Fuentes: brief de Marketing (Google Doc, ver `docs/content/BRIEF-MARKETING.md`), `docs/content/GUIA-TONO.md`, `docs/seo/03-resumen.md`. Si este documento contradice el brief o la guía, mandan ellos.
 
 ## 1 · Objetivo
 

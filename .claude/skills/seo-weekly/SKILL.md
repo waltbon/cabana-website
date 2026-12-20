@@ -101,7 +101,7 @@ El script termina con código 0 aunque fallen las consultas: revisa `summary.err
 
 ## 4 · Backlog
 
-Lanza el agente `seo-strategist` con la ruta del reporte:
+Lanza el agente `seo-strategist` con la ruta del reporte. Antes, extrae el texto del brief de Marketing del Google Doc (ID en `docs/content/BRIEF-MARKETING.md`) a un archivo temporal y pasa su ruta en el prompt. Prompt:
 
 > Corrida semanal en `docs/seo/runs/<fecha>/`. Lee `report.md` y los JSON de esa carpeta, actualiza `docs/seo/BACKLOG.md` y `docs/seo/DECISIONS.md` según tus instrucciones y devuélveme tu resumen.
 
