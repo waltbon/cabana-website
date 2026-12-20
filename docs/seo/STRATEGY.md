@@ -44,7 +44,7 @@ Cada página responde una sola intención por idioma (GUIA-TONO, "SEO y visibili
 
 | Página | Ruta es | Término principal es | Ruta en | Término principal en-US |
 |---|---|---|---|---|
-| Inicio | `/` | consultoría de IA en Costa Rica (copy web v2, Q17) | `/en` | AI, software and data consulting for mid-market companies (Q15: la guía v2 aplica en inglés) |
+| Inicio | `/` | modernización de datos (Q24; copy Inicio v3) | `/en` | data modernization (Q24) |
 | Ruta IA | `/ruta-ia` | estrategia de IA para empresas (copy web v2, Q17); secundario: diagnóstico de IA | `/en/ai-opportunity-assessment` (provisional; Ruta IA solo en español, Q20) | AI opportunity assessment |
 | AI First Move | `/ai-first-move` | primer caso de IA en producción; secundario: IA con supervisión humana (D-011) | `/en/ai-first-move` | first AI use case in production; secondary: human-in-the-loop AI implementation |
 | Cómo trabajamos | `/como-trabajamos` (B-012) | cómo trabajamos con IA (copy web v2, Q17; reemplaza D-011 y Q14) | `/en/how-we-work` (provisional) | how we work, consulting methodology |

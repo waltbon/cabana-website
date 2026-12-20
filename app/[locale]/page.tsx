@@ -6,12 +6,13 @@ import { localePath } from "@/components/capacidades/config";
 import { CTASection } from "@/components/capacidades/cta-section";
 import { HeroSection } from "./_components/hero-section";
 import { ClientsSection } from "./_components/clients-section";
-import { JourneySection } from "./_components/journey-section";
-import { ServicesSection } from "./_components/services-section";
-import { MethodSection } from "./_components/method-section";
-import { CasesSection } from "./_components/cases-section";
+import { DoorsSection } from "./_components/doors-section";
 import { TeamSection } from "./_components/team-section";
-import { WhatWeDoSection } from "./_components/what-we-do-section";
+import { MethodSection } from "./_components/method-section";
+import { AiSection } from "./_components/ai-section";
+import { CasesSection } from "./_components/cases-section";
+import { TechSection } from "./_components/tech-section";
+import { FitSection } from "./_components/fit-section";
 
 export async function generateMetadata({
   params,
@@ -23,7 +24,7 @@ export async function generateMetadata({
   const url = `${siteConfig.site_domain}${localePath(locale)}`;
 
   return {
-    // Home title is the guide's term alone (GUIA-TONO v2, <= 60 chars); skip the layout template
+    // Home title already carries the brand (copy Inicio v3); skip the layout template
     title: { absolute: t("title") },
     description: t("description"),
     alternates: {
@@ -56,7 +57,7 @@ const buildOrganizationSchema = (description: string) => ({
     addressLocality: "San José",
     addressCountry: "CR",
   },
-  areaServed: ["Costa Rica", "Latinoamérica"],
+  areaServed: ["Costa Rica", "Latinoamérica", "Estados Unidos"],
   makesOffer: [
     { name: "Ruta IA", path: "/ruta-ia" },
     { name: "AI First Move", path: "/ai-first-move" },
@@ -88,12 +89,13 @@ export default async function Home({
     <>
       <JsonLd schemas={[buildOrganizationSchema(tFooter("tagline"))]} />
       <HeroSection />
+      <DoorsSection />
       <TeamSection />
-      <JourneySection />
-      <ServicesSection />
-      <WhatWeDoSection />
-      <CasesSection />
       <MethodSection />
+      <AiSection />
+      <CasesSection />
+      <TechSection />
+      <FitSection />
       <ClientsSection />
       <CTASection namespace="inicio.cta" className="bg-section-light" />
     </>

@@ -6,7 +6,6 @@ const clients = [
   { name: "FIFCO", logo: "/clients/fifco.png" },
   { name: "London Media", logo: "/clients/london-media.png" },
   { name: "Siru", logo: "/clients/siru.png" },
-  { name: "Zebol", logo: "/clients/zebol.png" },
   { name: "Huli", logo: "/clients/huli.png" },
 ];
 

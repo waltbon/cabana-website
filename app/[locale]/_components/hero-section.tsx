@@ -1,28 +1,22 @@
 import Image from "next/image";
-import { Compass, Handshake, Rocket } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import { Badge } from "@/components/ui/badge";
-import { ServiceLink } from "@/components/service-link";
+import { Button } from "@/components/ui/button";
+import { Link } from "@/i18n/navigation";
 
-type Pillar = { title: string; body: string; href: string };
 type Stat = { value: string; label: string };
 
-// Order matches `inicio.hero.pillars`: clarity, implementation, ally
-const pillarIcons = [Compass, Rocket, Handshake];
-
 /**
- * Split hero: copy on a dark band with diagonal accents and the illustration on
- * the right (below on mobile). Three equal pillars sit under the copy. The
- * stats bar is temporarily hidden.
+ * Split hero (design: CH-inicio-v3): copy on a dark band with diagonal accents
+ * and the lighthouse on the right (below on mobile). Two actions and two
+ * figures under the copy.
  */
 export async function HeroSection() {
   const t = await getTranslations("inicio.hero");
-  const pillars = t.raw("pillars") as Pillar[];
-  // const stats = t.raw("stats") as Stat[]; // stats bar hidden, see below
+  const stats = t.raw("stats") as Stat[];
   const [firstLine, secondLine] = t("title").split(/(?<=[.,])\s+/);
 
   return (
-    <section className="relative bg-background pb-5">
+    <section className="relative bg-background">
       <div className="relative flex flex-col overflow-hidden bg-cabana-dark lg:block">
         {/* Decorative diagonals */}
         <div
@@ -45,76 +39,53 @@ export async function HeroSection() {
           />
         </div>
 
-        <div className="container relative py-14 lg:pt-16 lg:pb-20">
-          <div className="flex flex-col gap-6 lg:gap-7">
-            <div className="flex max-w-200 flex-col gap-6">
-              <Badge variant="pretitle" className="self-start">
-                {t("eyebrow")}
-              </Badge>
-              <h1 className="text-4xl text-white md:text-5xl lg:text-6xl">
-                {firstLine}
-                {secondLine && (
-                  <>
-                    <br />
-                    <span className="text-gradient-cabana-light">{secondLine}</span>
-                  </>
-                )}
-              </h1>
-              <p className="max-w-150 text-base text-slate-300 md:text-lg">{t("subtitle")}</p>
+        <div className="container relative py-14 lg:pt-16 lg:pb-24">
+          <div className="flex max-w-200 flex-col gap-6">
+            <h1 className="text-4xl text-white md:text-5xl lg:text-6xl">
+              {firstLine}
+              {secondLine && (
+                <>
+                  <br />
+                  <span className="text-gradient-cabana-light">{secondLine}</span>
+                </>
+              )}
+            </h1>
+            <p className="max-w-150 text-base text-slate-300 md:text-lg">{t("subtitle")}</p>
+          </div>
+
+          <div className="mt-10 flex flex-col gap-10 lg:mt-12 lg:gap-12">
+            <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
+              <Button asChild size="lg" className="px-8">
+                <Link href="/contact">{t("cta")}</Link>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-white/35 bg-transparent px-8 text-white hover:bg-white/10 hover:text-white"
+              >
+                <a href="#casos">{t("ctaSecondary")}</a>
+              </Button>
             </div>
 
-            {/* Three pillars with the same visual weight */}
-            <ul className="mt-4 grid gap-3 md:grid-cols-3 md:gap-5 lg:mt-4 lg:w-[65%]">
-              {pillars.map((pillar, i) => {
-                const Icon = pillarIcons[i];
-                return (
-                  <li key={pillar.href} className="flex">
-                    <ServiceLink
-                      href={pillar.href}
-                      className="flex w-full items-center gap-4 rounded-xl border border-white/20 bg-white/5 p-5 backdrop-blur-md transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:flex-col md:items-start md:gap-4 md:p-6 lg:p-5"
-                    >
-                      <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-cabana-green/15 text-cabana-green md:size-13">
-                        <Icon className="size-5 md:size-6" aria-hidden />
-                      </span>
-                      <span className="flex flex-1 flex-col gap-1.5">
-                        <span className="text-lg font-bold leading-tight text-white md:text-2xl lg:text-xl">
-                          {pillar.title}
-                        </span>
-                        <span className="text-sm text-cabana-light">{pillar.body}</span>
-                      </span>
-                    </ServiceLink>
-                  </li>
-                );
-              })}
-            </ul>
+            <dl aria-label={t("statsLabel")} className="flex items-center gap-6 sm:gap-10">
+              {stats.map((stat, i) => (
+                <div
+                  key={stat.value}
+                  className={
+                    i > 0 ? "flex flex-col gap-1 border-l border-white/25 pl-6 sm:pl-10" : "flex flex-col gap-1"
+                  }
+                >
+                  <dt className="text-2xl font-bold leading-none text-cabana-green md:text-3xl">
+                    {stat.value}
+                  </dt>
+                  {stat.label && <dd className="text-sm text-cabana-light">{stat.label}</dd>}
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
       </div>
-
-      {/*
-        Stats bar hidden for now (2026-11-20): the figures need to be rethought.
-        Texts stay in messages under inicio.hero.stats / statsLabel.
-
-        Stats bar: overlaps the dark band's bottom edge on desktop.
-        <div className="container relative mt-4 lg:-mt-14">
-          <dl
-            aria-label={t("statsLabel")}
-            className="flex flex-col items-center gap-6 rounded-xl bg-cabana-blue px-6 py-8 sm:flex-row sm:justify-center sm:gap-0 sm:divide-x sm:divide-white/25 lg:py-8"
-          >
-            {stats.map((stat) => (
-              <div
-                key={stat.label}
-                className="flex flex-col-reverse items-center gap-1.5 px-4 text-center sm:w-56 lg:w-70"
-              >
-                <dt className="max-w-56 text-sm text-cabana-light">{stat.label}</dt>
-                <dd className="whitespace-nowrap text-4xl font-bold leading-none text-white lg:text-5xl">
-                  {stat.value}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      */}
     </section>
   );
 }

@@ -46,6 +46,7 @@ export default async function ContactPage({
   const sp = await searchParams;
   const t = await getTranslations({ locale, namespace: "contacto" });
   const nav = await getTranslations({ locale, namespace: "nav" });
+  const tFooter = await getTranslations({ locale, namespace: "footer" });
 
   const first = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
   const interes = parseInteres(first(sp.interes));
@@ -99,10 +100,7 @@ export default async function ContactPage({
         "@type": "Organization",
         name: siteConfig.site_name,
         url: siteConfig.site_domain,
-        description:
-          locale === "en"
-            ? "Cabana Data is an AI consultancy in Costa Rica that takes AI to production with a method"
-            : "Cabana Data es una consultoría de IA en Costa Rica que lleva la IA a producción con método",
+        description: tFooter("tagline"),
       },
     },
     {

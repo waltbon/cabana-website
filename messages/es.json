@@ -102,7 +102,7 @@
     "done": "¡Copiado!"
   },
   "footer": {
-    "tagline": "Cabana Data es una consultoría de IA en Costa Rica que lleva la IA a producción con método.",
+    "tagline": "Cabana Data moderniza los datos y la tecnología de las empresas a la medida de su negocio, con un equipo de datos y desarrollo en Costa Rica.",
     "links": {
       "rutaIa": "Ruta IA",
       "services": "Servicios",
@@ -2553,180 +2553,165 @@
   },
   "inicio": {
     "meta": {
-      "title": "Consultoría de IA en Costa Rica | Cabana Data",
-      "description": "Consultoría de IA en Costa Rica: elegimos con usted qué hacer con IA, la llevamos a producción en semanas y la dejamos operando con su equipo.",
-      "ogTitle": "Cabana Data: consultoría de IA con método y resultados en producción",
-      "ogDescription": "Claridad sobre qué hacer con IA, el primer resultado en producción en semanas y un aliado para su equipo de tecnología."
+      "title": "Modernización de datos en Costa Rica | Cabana Data",
+      "description": "Modernizamos sus datos y sus sistemas a la medida de su negocio, sin detener su operación y con la IA trabajando desde el inicio. Equipo en Costa Rica.",
+      "ogTitle": "Cabana Data: modernización de datos y tecnología, a la medida de su negocio",
+      "ogDescription": "Datos ordenados y gobernados, aplicaciones a la medida e IA desde el inicio, con un equipo que construye con el suyo."
     },
     "hero": {
-      "eyebrow": "Estrategia, implementación y acompañamiento",
-      "title": "Consultoría de IA con método, que entrega resultados en producción.",
-      "subtitle": "Le ayudamos a elegir qué hacer con IA, la ponemos a funcionar en semanas y la dejamos operando con su equipo, documentada y bajo su control.",
+      "title": "Modernización de datos y tecnología, hecha a la medida de su negocio.",
+      "subtitle": "Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación, con la IA trabajando desde el inicio donde ya aporta valor.",
       "imageAlt": "Ilustración de un faro sobre una roca de bloques con símbolos de datos, engranaje y aplicación. De su linterna sale un haz de luz verde.",
-      "statsLabel": "Resultados en proyectos de clientes",
+      "cta": "Agendar una conversación",
+      "ctaSecondary": "Ver casos",
+      "statsLabel": "Cabana Data en cifras",
       "stats": [
         {
-          "value": "50+",
-          "label": "pipelines de BigQuery en producción"
+          "value": "Desde 2018",
+          "label": ""
         },
         {
-          "value": "20→2 min",
-          "label": "para reunir el historial de campañas"
-        },
-        {
-          "value": "45",
-          "label": "entidades de 8 plataformas, automatizadas"
-        }
-      ],
-      "pillars": [
-        {
-          "title": "Claridad",
-          "body": "Sepa qué soluciones de IA implementar primero y con qué plan.",
-          "href": "/ruta-ia"
-        },
-        {
-          "title": "Implementación inmediata",
-          "body": "Su primer caso de IA en producción en 10 semanas.",
-          "href": "/ai-first-move"
-        },
-        {
-          "title": "Un aliado para su equipo de tecnología",
-          "body": "Construimos con su equipo, con la arquitectura que usted aprueba.",
-          "href": "/como-trabajamos"
+          "value": "Más de 50",
+          "label": "flujos de datos en producción"
         }
       ]
     },
-    "clients": {
-      "title": "Empresas que ya trabajan con nosotros"
-    },
-    "journey": {
-      "title": "Claridad primero, resultados enseguida",
-      "intro": "En 4 semanas sabe qué hacer con IA. En 10 semanas tiene el primer caso funcionando.",
-      "steps": [
+    "doors": {
+      "title": "¿Por dónde quiere empezar?",
+      "items": [
         {
-          "label": "Punto de partida",
-          "title": "Ideas sueltas",
-          "body": "Cada área tiene la suya y nadie las ha ordenado."
+          "question": "“Sabemos que nuestros datos tienen que cambiar.”",
+          "title": "Sus datos, ordenados y gobernados",
+          "body": "Una sola fuente confiable, con reglas claras sobre quién usa qué y cómo, que se sostiene sin depender de una persona.",
+          "areas": [
+            "Modernización de datos",
+            "Ciencia de datos y machine learning"
+          ],
+          "cta": "Ver modernización de datos"
         },
         {
-          "label": "4 semanas",
-          "title": "Ruta IA",
-          "body": "Sus 5 mejores oportunidades de IA, priorizadas, y el plan para arrancar."
-        },
-        {
-          "label": "10 semanas",
-          "title": "AI First Move",
-          "body": "El primer caso de uso en producción y el caso de inversión para la junta."
-        },
-        {
-          "label": "Después",
-          "title": "Proyecto de implementación",
-          "body": "Los siguientes casos, con presupuesto aprobado sobre evidencia propia."
+          "question": "“Tenemos una necesidad concreta que resolver.”",
+          "title": "Una necesidad concreta, resuelta a la medida",
+          "body": "Una aplicación web o móvil, una automatización o una iniciativa de IA, construida con la lógica de su negocio y conectada a sus sistemas.",
+          "areas": [
+            "Productos digitales con IA integrada",
+            "Automatización con agentes de IA",
+            "Conocimiento empresarial disponible"
+          ],
+          "cta": "Ver lo que hacemos"
         }
       ],
-      "directEntry": "Si quien decide ya eligió la idea, puede entrar directo a AI First Move. Ruta IA no es un paso obligatorio."
+      "note": "En las dos, la IA entra desde el inicio donde ya aporta valor."
+    },
+    "team": {
+      "title": "Quien conversa con usted es quien escribe el código",
+      "body": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera conversación diseñan y construyen la solución. Sin subcontrataciones ni intermediarios.",
+      "fact": "Datos y desarrollo en un solo equipo",
+      "caption": "El equipo de Cabana Data en San José, Costa Rica",
+      "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
+      "link": "Conocer al equipo"
+    },
+    "method": {
+      "title": "Una modernización que su equipo adopta",
+      "intro": "La tecnología cambia una empresa cuando su gente la usa. Por eso su equipo participa desde el primer día.",
+      "steps": [
+        {
+          "title": "Definimos juntos",
+          "body": "Talleres con su gente para entender cómo trabaja su negocio antes de construir."
+        },
+        {
+          "title": "Construimos con su equipo",
+          "body": "Su gente participa y su área de tecnología aprueba la arquitectura."
+        },
+        {
+          "title": "Su equipo queda capaz",
+          "body": "Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene."
+        }
+      ]
+    },
+    "principle": {
+      "title": "La IA propone, su equipo decide",
+      "body": "La IA lee, recomienda o redacta; una persona de su equipo aprueba antes de cualquier acción con efecto.",
+      "link": "Ver cómo trabajamos"
+    },
+    "ai": {
+      "title": "IA desde el inicio, no al final",
+      "intro": "No tiene que esperar a terminar de modernizar para usar IA. Mientras ordenamos sus datos, su equipo empieza a usarla donde ya aporta valor.",
+      "directEntry": "Si ya tiene la idea elegida, puede empezar directo con AI First Move."
     },
     "services": {
       "items": [
         {
-          "door": "No sé por dónde empezar",
+          "door": "“Queremos saber por dónde empezar con IA.”",
           "name": "Ruta IA",
-          "summary": "Sepa qué soluciones de IA implementar primero y con qué plan arrancar.",
+          "summary": "Sus mejores oportunidades de IA, priorizadas, y el plan para arrancar.",
           "facts": [
-            "4 semanas + 30 días de seguimiento",
-            "Plazo y entregables definidos"
+            "4 semanas + 30 días de seguimiento"
           ],
           "cta": "Ver Ruta IA",
           "href": "/ruta-ia"
         },
         {
-          "door": "Ya tengo la idea",
+          "door": "“Ya sabemos qué queremos hacer con IA.”",
           "name": "AI First Move",
-          "summary": "El primer caso de IA en producción, con el caso de inversión que financia los siguientes.",
+          "summary": "El primer caso de uso en producción, operado por su equipo, con el caso de inversión para los siguientes.",
           "facts": [
-            "10 semanas, en dos ciclos",
-            "Plazo y entregables definidos"
+            "10 semanas, en dos ciclos"
           ],
           "cta": "Ver AI First Move",
           "href": "/ai-first-move"
         }
       ]
     },
-    "method": {
-      "title": "Especificamos antes de construir",
-      "body": "Cada proyecto parte de entrevistas a su gente y de la revisión directa de sus sistemas. Documentamos la lógica de negocio, construimos con su equipo y entregamos en producción. Si algo no está listo, se lo decimos, con lo que hay que resolver."
-    },
-    "principle": {
-      "title": "La IA propone, su equipo decide",
-      "body": "En el primer caso, la IA lee, recomienda o redacta, y una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción sin abrir un riesgo que después tenga que explicar en junta.",
-      "link": "Ver cómo trabajamos"
-    },
     "cases": {
       "eyebrow": "En producción, no en presentaciones",
-      "title": "Resultados medibles en la operación de nuestros clientes",
+      "title": "Resultados que su operación nota",
+      "anchor": {
+        "industry": "Servicios de marketing",
+        "title": "El proceso de datos funciona solo",
+        "body": "Dos años de trabajo continuo: integramos sus fuentes, automatizamos los reportes y construimos una aplicación a la medida. La persona que sostenía el proceso a mano hoy puede tomar vacaciones.",
+        "metrics": []
+      },
       "items": [
         {
           "industry": "Marketing y publicidad",
-          "title": "Agentes de IA que reúnen el historial de campañas",
           "metric": "De 20 a 2 minutos",
           "metricLabel": "para reunir el historial de campañas antes de diseñar una nueva"
         },
         {
           "industry": "Publicidad digital",
-          "title": "Reportería automatizada en Google BigQuery",
           "metric": "45 entidades de 8 plataformas",
           "metricLabel": "digitales automatizadas en Google BigQuery"
         },
         {
           "industry": "Bebidas y distribución",
-          "title": "Seguimiento de cuota de ventas en una sola plataforma",
           "metric": "De 3 fuentes a 1",
           "metricLabel": "un único modelo de datos para agentes, supervisores y gerencia"
         }
       ],
       "cta": "Ver todos los casos"
     },
-    "cta": {
-      "title": "¿Qué quiere lograr con IA?",
-      "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos por dónde empezar y qué resultado puede ver en semanas.",
-      "button": "Agendar una conversación"
-    },
-    "ai": {
-      "eyebrow": "Consultoría de IA"
-    },
-    "whatWeDo": {
-      "title": "Lo que hacemos",
-      "intro": "Cinco cambios que producimos en una empresa, en producción y operados por su equipo. Se cotizan a medida.",
+    "tech": {
+      "title": "Trabajamos con las tecnologías que su empresa ya usa",
       "items": [
-        {
-          "name": "Modernización de datos",
-          "body": "Una sola fuente de datos confiable en la nube, con analítica que se actualiza sola."
-        },
-        {
-          "name": "Conocimiento empresarial disponible",
-          "body": "Su gente consulta políticas, procesos y datos en lenguaje natural, con respuestas que citan la fuente."
-        },
-        {
-          "name": "Ciencia de datos y machine learning",
-          "body": "Predicciones y alertas que mejoran decisiones concretas de su operación."
-        },
-        {
-          "name": "Automatización con agentes de IA",
-          "body": "Agentes que analizan y preparan la decisión; su equipo revisa y aprueba."
-        },
-        {
-          "name": "Productos digitales con IA integrada",
-          "body": "Aplicaciones a la medida, especificadas desde sus procesos, con IA donde aporta valor."
-        }
-      ],
-      "cta": "Ver lo que hacemos"
+        "Google Cloud",
+        "BigQuery",
+        "AWS",
+        "Microsoft Fabric",
+        "Power BI"
+      ]
     },
-    "team": {
-      "title": "Las personas que entienden su operación son las que construyen",
-      "intro": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Quien conversa con usted es quien escribe el código.",
-      "caption": "El equipo de Cabana Data en San José, Costa Rica",
-      "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
-      "link": "Conozca al equipo y cómo trabajamos"
+    "fit": {
+      "title": "Para empresas que ya decidieron modernizarse",
+      "body": "Trabajamos con direcciones que decidieron dar un paso serio en datos y tecnología y quieren hacerlo bien: con un equipo multidisciplinario, con su gente adentro y con resultados que se ven en la operación."
+    },
+    "clients": {
+      "title": "Empresas que ya trabajan con nosotros"
+    },
+    "cta": {
+      "title": "¿Qué quiere modernizar primero?",
+      "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos su situación y por dónde conviene empezar.",
+      "button": "Agendar una conversación"
     }
   },
   "comoTrabajamos": {

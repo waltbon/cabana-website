@@ -54,9 +54,10 @@ export default async function ComoTrabajamosPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const [tMeta, tHero] = await Promise.all([
+  const [tMeta, tHero, tFooter] = await Promise.all([
     getTranslations({ locale, namespace: "comoTrabajamos.meta" }),
     getTranslations({ locale, namespace: "comoTrabajamos.hero" }),
+    getTranslations({ locale, namespace: "footer" }),
   ]);
   const domain = siteConfig.site_domain;
   const pageUrl = `${domain}${pagePath(locale)}`;
@@ -78,8 +79,8 @@ export default async function ComoTrabajamosPage({
         "@id": `${domain}/#organization`,
         name: siteConfig.site_name,
         url: domain,
-        // Definition sentence from the brief (copy 6M-02.4)
-        description: "Cabana Data es una consultoría de IA en Costa Rica que lleva la IA a producción con método",
+        // Definition sentence (footer.tagline, copy 6M-02.0 v3)
+        description: tFooter("tagline"),
       },
     },
     {
