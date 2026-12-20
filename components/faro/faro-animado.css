@@ -1,0 +1,205 @@
+/* Faro animado: capa decorativa sobre la imagen original.
+   La <img> sigue en el HTML (SEO + LCP); esta capa solo la "despierta". */
+
+.faro {
+  position: relative;
+  margin: 0;
+}
+.faro > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Lienzo en coordenadas de la imagen (1080 × 1080); el JS lo escala al tamaño real. */
+.faro-fx {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1080px;
+  height: 1080px;
+  transform-origin: 0 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .45s ease;
+  overflow: hidden;
+  contain: layout paint;
+}
+.faro-fx.is-ready { opacity: 1; }
+.faro-fx.is-paused,
+.faro-fx.is-paused * { animation-play-state: paused !important; }
+
+.faro-fx > *,
+.faro-beam > *,
+.faro-group > * { position: absolute; }
+
+/* Parches del color de fondo (#0F172B) que tapan la pieza original que se anima */
+.faro-cover { background: #0F172B; }
+.faro-round { border-radius: 50%; }
+
+/* Piezas recortadas de la misma imagen (no hay descarga extra) */
+.faro-piece {
+  background-repeat: no-repeat;
+  background-size: 1080px 1080px;
+  will-change: transform;
+}
+.faro-lighten { mix-blend-mode: lighten; }
+
+/* 1 · Haz de luz */
+.faro-beam {
+  animation: faro-sweep 6s ease-in-out infinite;
+}
+.faro-shine {
+  left: 0; top: 0; width: 100%; height: 100%;
+  mix-blend-mode: screen;
+}
+.faro-shine > i {
+  position: absolute;
+  top: 0; left: 0;
+  width: 140px; height: 100%;
+  background: linear-gradient(90deg, rgba(110,247,135,0) 0%, rgba(110,247,135,.6) 50%, rgba(110,247,135,0) 100%);
+  transform: translateX(-140px);
+  animation: faro-shine 12s linear 7.2s infinite;
+}
+.faro-glow {
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(96,255,122,.45) 0%, rgba(96,255,122,.18) 40%, rgba(96,255,122,0) 70%);
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: faro-glow 3s ease-in-out infinite;
+}
+.faro-pop { animation: faro-pop 12s ease-in-out infinite; }
+.faro-flash { animation: faro-flash 12s ease-out infinite; }
+
+/* 2 · Destellos */
+.faro-twinkle { animation: faro-twinkle 4.4s ease-in-out infinite; }
+
+/* 3 · Flechas punteadas */
+.faro-paths { left: 0; top: 0; overflow: visible; }
+.faro-paths .faro-dash-cover {
+  fill: none; stroke: #0F172B; stroke-width: 15;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.faro-paths .faro-dash {
+  fill: none; stroke: #858DA1; stroke-width: 6.5;
+  stroke-linecap: round;
+  stroke-dasharray: 6.5 12;
+  animation: faro-march 1.25s linear infinite;
+}
+
+/* 4 · Mar: cada línea describe una pequeña órbita, como el agua al pasar una ola */
+.faro-swell {
+  --ax: 8px; --ay: 3px;
+  animation: faro-swell 7s linear infinite;
+}
+
+/* Las crestas tocan las rocas: se flexionan desde ese punto, sin despegarse */
+.faro-flex {
+  --dir: 1;
+  animation: faro-flex 6s ease-in-out infinite;
+}
+
+/* 6 · Circuito de energía y reflejo, en el verde del haz */
+.faro-fill { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.faro-icon {
+  opacity: 0;
+  animation: faro-icon 12s ease-in-out infinite;
+}
+.faro-data {
+  left: 0; top: 0;
+  width: 15px; height: 15px;
+  border-radius: 50%;
+  background: #60FF7A;
+  box-shadow: 0 0 14px 5px rgba(96,255,122,.5);
+  offset-rotate: 0deg;
+  offset-anchor: center;
+  opacity: 0;
+}
+.faro-data-0 { animation: faro-data-0 12s linear infinite; }
+.faro-data-1 { animation: faro-data-1 12s linear infinite; }
+.faro-glint {
+  --w: 200px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 50%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 50%, transparent);
+  -webkit-mask-size: 80px 100%;  mask-size: 80px 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: -80px 0; mask-position: -80px 0;
+  animation: faro-glint 6s ease-in-out infinite;
+}
+
+/* 5 · Engranaje */
+.faro-spin { animation: faro-spin 20s linear infinite; }
+
+@keyframes faro-sweep {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(-2.5deg); }
+  75%  { transform: rotate(2.5deg); }
+  100% { transform: rotate(0deg); }
+}
+@keyframes faro-shine {
+  0%        { transform: translateX(-140px); }
+  20%, 100% { transform: translateX(370px); }
+}
+@keyframes faro-flash {
+  0%, 44%  { opacity: 0; transform: scale(.7); }
+  46.5%    { opacity: 1; transform: scale(1.15); }
+  58%, 100% { opacity: 0; transform: scale(1.3); }
+}
+@keyframes faro-icon {
+  0%        { opacity: 0; }
+  4%, 46%   { opacity: 1; }
+  54%, 100% { opacity: 0; }
+}
+@keyframes faro-data-0 {
+  0%, 20%   { offset-distance: 0%;   opacity: 0; }
+  22%       { opacity: 1; }
+  40%       { opacity: 1; }
+  41.7%, 100% { offset-distance: 100%; opacity: 0; }
+}
+@keyframes faro-data-1 {
+  0%, 28.3% { offset-distance: 0%;   opacity: 0; }
+  30%       { opacity: 1; }
+  40%       { opacity: 1; }
+  41.7%, 100% { offset-distance: 100%; opacity: 0; }
+}
+@keyframes faro-glint {
+  0%        { -webkit-mask-position: -80px 0; mask-position: -80px 0; }
+  45%, 100% { -webkit-mask-position: var(--w) 0; mask-position: var(--w) 0; }
+}
+@keyframes faro-glow {
+  0%, 100% { opacity: 0;  transform: scale(.85); }
+  50%      { opacity: 1;  transform: scale(1.05); }
+}
+@keyframes faro-pop {
+  0%, 5%, 100% { transform: scale(1); }
+  2.5%         { transform: scale(1.3); }
+}
+@keyframes faro-twinkle {
+  0%, 30%, 100% { transform: scale(1);    opacity: 1; }
+  45%           { transform: scale(.55);  opacity: .55; }
+  60%           { transform: scale(1.12); opacity: 1; }
+  72%           { transform: scale(1); }
+}
+@keyframes faro-march { to { stroke-dashoffset: -18.5; } }
+@keyframes faro-swell {
+  0% { transform: translate(calc(var(--ax) * 0.0), calc(var(--ay) * -0.0)); }
+  12.5% { transform: translate(calc(var(--ax) * 0.707), calc(var(--ay) * -0.293)); }
+  25% { transform: translate(calc(var(--ax) * 1.0), calc(var(--ay) * -1.0)); }
+  37.5% { transform: translate(calc(var(--ax) * 0.707), calc(var(--ay) * -1.707)); }
+  50% { transform: translate(calc(var(--ax) * 0.0), calc(var(--ay) * -2.0)); }
+  62.5% { transform: translate(calc(var(--ax) * -0.707), calc(var(--ay) * -1.707)); }
+  75% { transform: translate(calc(var(--ax) * -1.0), calc(var(--ay) * -1.0)); }
+  87.5% { transform: translate(calc(var(--ax) * -0.707), calc(var(--ay) * -0.293)); }
+  100% { transform: translate(calc(var(--ax) * -0.0), calc(var(--ay) * -0.0)); }
+}
+@keyframes faro-flex {
+  0%, 100% { transform: rotate(0deg) scaleX(1); }
+  25%      { transform: rotate(calc(var(--dir) * 1.4deg)) scaleX(1.03); }
+  75%      { transform: rotate(calc(var(--dir) * -0.8deg)) scaleX(.985); }
+}
+@keyframes faro-spin { to { transform: rotate(360deg); } }
+
+/* Quien pide menos movimiento ve la imagen original, estática */
+@media (prefers-reduced-motion: reduce) {
+  .faro-fx { display: none; }
+}
