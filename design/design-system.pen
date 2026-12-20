@@ -51871,7 +51871,7 @@
                       "id": "a1uHNf",
                       "name": "Puertas",
                       "width": "fill_container",
-                      "height": 484,
+                      "height": 533,
                       "gap": 24,
                       "children": [
                         {
@@ -51976,85 +51976,196 @@
                               "id": "GhS3r",
                               "name": "Áreas",
                               "width": "fill_container",
-                              "stroke": "$border",
-                              "strokeWidth": {
-                                "top": 1
-                              },
-                              "layout": "vertical",
+                              "height": 196,
+                              "gap": 12,
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "NLMIm",
-                                  "name": "Área",
+                                  "id": "fWoYV",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "height": "fill_container",
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
-                                  "alignItems": "center",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "layout": "vertical",
+                                  "padding": 6,
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "EfIoh",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Modernización de datos"
+                                      "type": "frame",
+                                      "id": "MKSck",
+                                      "name": "Ilustración",
+                                      "width": "fill_container",
+                                      "height": 112,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-modernizacion-de-datos.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "pVvea",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "frame",
+                                      "id": "T1dGc",
+                                      "name": "Pie",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "gap": 8,
+                                      "padding": [
+                                        12,
+                                        6,
+                                        6,
+                                        8
+                                      ],
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "I65w4D",
+                                          "name": "Área nombre",
+                                          "width": "fill_container",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 14,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3,
+                                          "content": "Modernización de datos",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "FNWna",
+                                          "name": "Flecha wrap",
+                                          "width": 28,
+                                          "height": 28,
+                                          "fill": "$cabana-light",
+                                          "cornerRadius": "$radius-full",
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "icon",
+                                              "id": "zDvSH",
+                                              "name": "Flecha",
+                                              "width": 14,
+                                              "height": 14,
+                                              "library": "lucide",
+                                              "icon": "arrow-up-right",
+                                              "fill": "$primary"
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "prtmS",
-                                  "name": "Área",
+                                  "id": "i5IWPf",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "height": "fill_container",
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
-                                  "alignItems": "center",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "layout": "vertical",
+                                  "padding": 6,
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "TneWb",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Ciencia de datos y machine learning"
+                                      "type": "frame",
+                                      "id": "qOL7H",
+                                      "name": "Ilustración",
+                                      "width": "fill_container",
+                                      "height": 112,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-ciencia-de-datos-y-machine-learning.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "o7nXj",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "frame",
+                                      "id": "Hf42K",
+                                      "name": "Pie",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "gap": 8,
+                                      "padding": [
+                                        12,
+                                        6,
+                                        6,
+                                        8
+                                      ],
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "odUdX",
+                                          "name": "Área nombre",
+                                          "width": "fill_container",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 14,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3,
+                                          "content": "Ciencia de datos y machine learning",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "oCTpq",
+                                          "name": "Flecha wrap",
+                                          "width": 28,
+                                          "height": 28,
+                                          "fill": "$cabana-light",
+                                          "cornerRadius": "$radius-full",
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "icon",
+                                              "id": "C3Ii4",
+                                              "name": "Flecha",
+                                              "width": 14,
+                                              "height": 14,
+                                              "library": "lucide",
+                                              "icon": "arrow-up-right",
+                                              "fill": "$primary"
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -52200,123 +52311,291 @@
                               "id": "j3WEV",
                               "name": "Áreas",
                               "width": "fill_container",
-                              "stroke": "$border",
-                              "strokeWidth": {
-                                "top": 1
-                              },
-                              "layout": "vertical",
+                              "height": 196,
+                              "gap": 12,
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "u2V9xD",
-                                  "name": "Área",
+                                  "id": "FMtba",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "height": "fill_container",
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
-                                  "alignItems": "center",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "layout": "vertical",
+                                  "padding": 6,
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "RNFdp",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Productos digitales con IA integrada"
+                                      "type": "frame",
+                                      "id": "aaP34",
+                                      "name": "Ilustración",
+                                      "width": "fill_container",
+                                      "height": 112,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-productos-digitales.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "d6sGh",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "frame",
+                                      "id": "Wbgo7",
+                                      "name": "Pie",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "gap": 8,
+                                      "padding": [
+                                        12,
+                                        6,
+                                        6,
+                                        8
+                                      ],
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "YfbVO",
+                                          "name": "Área nombre",
+                                          "width": "fill_container",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 14,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3,
+                                          "content": "Productos digitales con IA integrada",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "iPI99",
+                                          "name": "Flecha wrap",
+                                          "width": 28,
+                                          "height": 28,
+                                          "fill": "$cabana-light",
+                                          "cornerRadius": "$radius-full",
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "icon",
+                                              "id": "TM85D",
+                                              "name": "Flecha",
+                                              "width": 14,
+                                              "height": 14,
+                                              "library": "lucide",
+                                              "icon": "arrow-up-right",
+                                              "fill": "$primary"
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "r6ic7",
-                                  "name": "Área",
+                                  "id": "c5Nyeb",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "height": "fill_container",
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
-                                  "alignItems": "center",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "layout": "vertical",
+                                  "padding": 6,
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "dEGEm",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Automatización con agentes de IA"
+                                      "type": "frame",
+                                      "id": "lx7nV",
+                                      "name": "Ilustración",
+                                      "width": "fill_container",
+                                      "height": 112,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-automatizacion-con-agentes-de-ia.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "e35k9",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "frame",
+                                      "id": "u7NYWG",
+                                      "name": "Pie",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "gap": 8,
+                                      "padding": [
+                                        12,
+                                        6,
+                                        6,
+                                        8
+                                      ],
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "SFVXo",
+                                          "name": "Área nombre",
+                                          "width": "fill_container",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 14,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3,
+                                          "content": "Automatización con agentes de IA",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "Y6J0u",
+                                          "name": "Flecha wrap",
+                                          "width": 28,
+                                          "height": 28,
+                                          "fill": "$cabana-light",
+                                          "cornerRadius": "$radius-full",
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "icon",
+                                              "id": "v9I3n",
+                                              "name": "Flecha",
+                                              "width": 14,
+                                              "height": 14,
+                                              "library": "lucide",
+                                              "icon": "arrow-up-right",
+                                              "fill": "$primary"
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "qmZo8",
-                                  "name": "Área",
+                                  "id": "O1dpv",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "height": "fill_container",
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
-                                  "alignItems": "center",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "layout": "vertical",
+                                  "padding": 6,
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "XivH3",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Conocimiento empresarial disponible"
+                                      "type": "frame",
+                                      "id": "Y7pOM",
+                                      "name": "Ilustración",
+                                      "width": "fill_container",
+                                      "height": 112,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-conocimiento-empresarial.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "Gv3u2",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "frame",
+                                      "id": "P0h3X6",
+                                      "name": "Pie",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "gap": 8,
+                                      "padding": [
+                                        12,
+                                        6,
+                                        6,
+                                        8
+                                      ],
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "u1Hps2",
+                                          "name": "Área nombre",
+                                          "width": "fill_container",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 14,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3,
+                                          "content": "Conocimiento empresarial disponible",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "a4qlpx",
+                                          "name": "Flecha wrap",
+                                          "width": 28,
+                                          "height": 28,
+                                          "fill": "$cabana-light",
+                                          "cornerRadius": "$radius-full",
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "icon",
+                                              "id": "MYPbc",
+                                              "name": "Flecha",
+                                              "width": 14,
+                                              "height": 14,
+                                              "library": "lucide",
+                                              "icon": "arrow-up-right",
+                                              "fill": "$primary"
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -54683,85 +54962,162 @@
                               "id": "Swzqk",
                               "name": "Áreas",
                               "width": "fill_container",
-                              "stroke": "$border",
-                              "strokeWidth": {
-                                "top": 1
-                              },
                               "layout": "vertical",
+                              "gap": 10,
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "jPABC",
-                                  "name": "Área",
+                                  "id": "pFjVx",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "gap": 12,
+                                  "padding": 6,
                                   "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "v3naxG",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Modernización de datos"
+                                      "type": "frame",
+                                      "id": "uCaaz",
+                                      "name": "Ilustración",
+                                      "width": 96,
+                                      "height": 68,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-modernizacion-de-datos.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "S1fRj",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "text",
+                                      "id": "mSEbZ",
+                                      "name": "Área nombre",
+                                      "width": "fill_container",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.3,
+                                      "content": "Modernización de datos",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "s006wp",
+                                      "name": "Flecha wrap",
+                                      "width": 28,
+                                      "height": 28,
+                                      "fill": "$cabana-light",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "eG7Xr",
+                                          "name": "Flecha",
+                                          "width": 14,
+                                          "height": 14,
+                                          "library": "lucide",
+                                          "icon": "arrow-up-right",
+                                          "fill": "$primary"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "OQCrO",
-                                  "name": "Área",
+                                  "id": "K8bTV",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "gap": 12,
+                                  "padding": 6,
                                   "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "tO675",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Ciencia de datos y machine learning"
+                                      "type": "frame",
+                                      "id": "G9D9V",
+                                      "name": "Ilustración",
+                                      "width": 96,
+                                      "height": 68,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-ciencia-de-datos-y-machine-learning.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "XMbRG",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "text",
+                                      "id": "kwBTt",
+                                      "name": "Área nombre",
+                                      "width": "fill_container",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.3,
+                                      "content": "Ciencia de datos y machine learning",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "x3MUe",
+                                      "name": "Flecha wrap",
+                                      "width": 28,
+                                      "height": 28,
+                                      "fill": "$cabana-light",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "K0zrqG",
+                                          "name": "Flecha",
+                                          "width": 14,
+                                          "height": 14,
+                                          "library": "lucide",
+                                          "icon": "arrow-up-right",
+                                          "fill": "$primary"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -54899,123 +55255,240 @@
                               "id": "h4XiyI",
                               "name": "Áreas",
                               "width": "fill_container",
-                              "stroke": "$border",
-                              "strokeWidth": {
-                                "top": 1
-                              },
                               "layout": "vertical",
+                              "gap": 10,
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "SrqrH",
-                                  "name": "Área",
+                                  "id": "A0cwbX",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "gap": 12,
+                                  "padding": 6,
                                   "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "N3nWWD",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Productos digitales con IA integrada"
+                                      "type": "frame",
+                                      "id": "lE7uc",
+                                      "name": "Ilustración",
+                                      "width": 96,
+                                      "height": 68,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-productos-digitales.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "zChZC",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "text",
+                                      "id": "Y6Q39E",
+                                      "name": "Área nombre",
+                                      "width": "fill_container",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.3,
+                                      "content": "Productos digitales con IA integrada",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "k099MT",
+                                      "name": "Flecha wrap",
+                                      "width": 28,
+                                      "height": 28,
+                                      "fill": "$cabana-light",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "lEvcD",
+                                          "name": "Flecha",
+                                          "width": 14,
+                                          "height": 14,
+                                          "library": "lucide",
+                                          "icon": "arrow-up-right",
+                                          "fill": "$primary"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "Ngkh3",
-                                  "name": "Área",
+                                  "id": "s9ll1q",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "gap": 12,
+                                  "padding": 6,
                                   "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "agrEB",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Automatización con agentes de IA"
+                                      "type": "frame",
+                                      "id": "lhtqk",
+                                      "name": "Ilustración",
+                                      "width": 96,
+                                      "height": 68,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-automatizacion-con-agentes-de-ia.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "v7fSLM",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "text",
+                                      "id": "x5F2yO",
+                                      "name": "Área nombre",
+                                      "width": "fill_container",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.3,
+                                      "content": "Automatización con agentes de IA",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "J4rTH",
+                                      "name": "Flecha wrap",
+                                      "width": 28,
+                                      "height": 28,
+                                      "fill": "$cabana-light",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "YsZNU",
+                                          "name": "Flecha",
+                                          "width": 14,
+                                          "height": 14,
+                                          "library": "lucide",
+                                          "icon": "arrow-up-right",
+                                          "fill": "$primary"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "CbN9W",
-                                  "name": "Área",
+                                  "id": "OF5lD",
+                                  "name": "Área card",
                                   "width": "fill_container",
-                                  "stroke": "$border",
-                                  "strokeWidth": {
-                                    "bottom": 1
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "#0f172a14",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": 1
+                                    },
+                                    "blur": 3
                                   },
-                                  "padding": [
-                                    14,
-                                    0
-                                  ],
-                                  "justifyContent": "space_between",
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "fill": "$background",
+                                  "cornerRadius": "$radius-lg",
+                                  "gap": 12,
+                                  "padding": 6,
                                   "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "xQWNx",
-                                      "name": "Área nombre",
-                                      "fill": "$foreground",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 16,
-                                      "fontWeight": "500",
-                                      "content": "Conocimiento empresarial disponible"
+                                      "type": "frame",
+                                      "id": "G7sPP5",
+                                      "name": "Ilustración",
+                                      "width": 96,
+                                      "height": 68,
+                                      "fill": [
+                                        "$section-slate",
+                                        {
+                                          "type": "image",
+                                          "enabled": true,
+                                          "url": "images/illustrations/home-area-conocimiento-empresarial.webp",
+                                          "mode": "contain"
+                                        }
+                                      ],
+                                      "cornerRadius": "$radius-md"
                                     },
                                     {
-                                      "type": "icon",
-                                      "id": "TcgZc",
-                                      "name": "Flecha",
-                                      "width": 18,
-                                      "height": 18,
-                                      "library": "lucide",
-                                      "icon": "arrow-up-right",
-                                      "fill": "$primary"
+                                      "type": "text",
+                                      "id": "rbcuR",
+                                      "name": "Área nombre",
+                                      "width": "fill_container",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.3,
+                                      "content": "Conocimiento empresarial disponible",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "fnMBf",
+                                      "name": "Flecha wrap",
+                                      "width": 28,
+                                      "height": 28,
+                                      "fill": "$cabana-light",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "aMYzP",
+                                          "name": "Flecha",
+                                          "width": 14,
+                                          "height": 14,
+                                          "library": "lucide",
+                                          "icon": "arrow-up-right",
+                                          "fill": "$primary"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
