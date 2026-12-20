@@ -1,0 +1,115 @@
+/* automatizacion-con-agentes-de-ia — capa decorativa sobre la imagen original.
+   La <img> sigue en el HTML (SEO + LCP); esta capa solo la anima. */
+
+.aai {
+  position: relative;
+  margin: 0;
+}
+.aai > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Lienzo en coordenadas de la ilustración; el JS lo escala al tamaño real */
+.aai-fx {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+  --k: 1; /* escala de la ilustración; la pone el JS */
+}
+.aai-fx > *,
+.aai-stage > *,
+.aai-shine > * { position: absolute; }
+.aai-stage {
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.aai-fx.is-paused,
+.aai-fx.is-paused * { animation-play-state: paused !important; }
+
+.aai-piece {
+  background-repeat: no-repeat;
+}
+.aai-dot {
+  left: 0;
+  top: 0;
+  offset-rotate: 0deg;
+  offset-anchor: center;
+  border-radius: 50%;
+  opacity: 0;
+}
+.aai-glow {
+  opacity: 0;
+}
+.aai-shine { overflow: hidden; }
+.aai-shine > .aai-band {
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+/* Destello que titila (compartido) */
+.aai-twinkle { animation: aai-twinkle 4.4s ease-in-out infinite; }
+@keyframes aai-twinkle {
+  0%, 30%, 100% { transform: scale(1);    opacity: 1; }
+  45%           { transform: scale(.55);  opacity: .55; }
+  60%           { transform: scale(1.12); opacity: 1; }
+  72%           { transform: scale(1); }
+}
+
+/* Ciclo de 6 s: el agente trabaja (líneas de movimiento) → envía la tarea → la aprobación se confirma */
+.aai-whoosh { animation: aai-whoosh 1.4s ease-in-out infinite; }
+@keyframes aai-whoosh {
+  0%, 100% { transform: translateX(0); opacity: 1; }
+  50%      { transform: translateX(calc(-7px * var(--k))); opacity: .35; }
+}
+.aai-jiggle { animation: aai-jiggle 1.1s ease-in-out infinite; }
+@keyframes aai-jiggle {
+  0%, 100% { transform: translate(0, 0); opacity: 1; }
+  50%      { transform: translate(calc(-3px * var(--k)), calc(-2px * var(--k))); opacity: .4; }
+}
+.aai-task {
+  width: 20px; height: 20px;
+  background: #6EF28F;
+  border: 3px solid #181818;
+  box-sizing: border-box;
+  animation: aai-task 6s ease-in-out infinite;
+}
+@keyframes aai-task {
+  0%          { offset-distance: 0%;   opacity: 0; }
+  2.5%        { opacity: 1; }
+  21.7%       { opacity: 1; }
+  23.3%, 100% { offset-distance: 100%; opacity: 0; }
+}
+.aai-ring {
+  border: 3px solid #181818;
+  box-sizing: border-box;
+  animation: aai-ring 6s ease-out infinite;
+  animation-delay: 0s;
+}
+@keyframes aai-ring {
+  0%, 28.3%        { transform: scale(1);    opacity: 0; }
+  29.2%            { transform: scale(1);    opacity: .9; }
+  46.7%, 100%     { transform: scale(1.45); opacity: 0; }
+}
+.aai-sweep {
+  width: 70px;
+  background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.6) 50%, rgba(255,255,255,0) 100%);
+  transform: translateX(-70px);
+  animation: aai-sweep 6s ease-in-out infinite;
+}
+@keyframes aai-sweep {
+  0%, 28.3%       { transform: translateX(-70px); }
+  43.3%, 100% { transform: translateX(150px); }
+}
+
+/* Quien pide menos movimiento ve la imagen original, estática */
+@media (prefers-reduced-motion: reduce) {
+  .aai-fx { display: none; }
+  .aai > img { -webkit-mask-image: none !important; mask-image: none !important; }
+}

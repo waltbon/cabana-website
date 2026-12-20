@@ -1,0 +1,111 @@
+/* por-donde-empezar — capa decorativa sobre la imagen original.
+   La <img> sigue en el HTML (SEO + LCP); esta capa solo la anima. */
+
+.pde {
+  position: relative;
+  margin: 0;
+}
+.pde > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Lienzo en coordenadas de la ilustración; el JS lo escala al tamaño real */
+.pde-fx {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+  --k: 1; /* escala de la ilustración; la pone el JS */
+}
+.pde-fx > *,
+.pde-stage > *,
+.pde-shine > * { position: absolute; }
+.pde-stage {
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.pde-fx.is-paused,
+.pde-fx.is-paused * { animation-play-state: paused !important; }
+
+.pde-piece {
+  background-repeat: no-repeat;
+}
+.pde-dot {
+  left: 0;
+  top: 0;
+  offset-rotate: 0deg;
+  offset-anchor: center;
+  border-radius: 50%;
+  opacity: 0;
+}
+.pde-glow {
+  opacity: 0;
+}
+.pde-shine { overflow: hidden; }
+.pde-shine > .pde-band {
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+/* Destello que titila (compartido) */
+.pde-twinkle { animation: pde-twinkle 4.4s ease-in-out infinite; }
+@keyframes pde-twinkle {
+  0%, 30%, 100% { transform: scale(1);    opacity: 1; }
+  45%           { transform: scale(.55);  opacity: .55; }
+  60%           { transform: scale(1.12); opacity: 1; }
+  72%           { transform: scale(1); }
+}
+
+/* Recorrido: ciclo de 10 s */
+.pde-car {
+  width: 34px; height: 34px;
+  background: #69FB65;
+  box-shadow: 0 0 22px 8px rgba(105,251,101,.45);
+  animation: pde-car 10s linear infinite;
+}
+@keyframes pde-car {
+  0%        { offset-distance: 0%;   opacity: 0; }
+  3%        { opacity: 1; }
+  66.0%     { opacity: 1; }
+  68.0%, 100% { offset-distance: 100%; opacity: 0; }
+}
+.pde-flag { animation: pde-flag 2.6s ease-in-out infinite; }
+@keyframes pde-flag {
+  0%, 100% { transform: skewY(0deg) scaleX(1); }
+  30%      { transform: skewY(-5deg) scaleX(.95); }
+  70%      { transform: skewY(3deg) scaleX(1.02); }
+}
+.pde-rays { animation: pde-rays 10s ease-out infinite; }
+@keyframes pde-rays {
+  0%, 35.5%, 45.5%, 100% { transform: scale(1); opacity: 1; }
+  38.0%  { transform: scale(1.25); opacity: 1; }
+  40.5%    { transform: scale(.9); opacity: .4; }
+}
+.pde-seal { animation: pde-seal 10s ease-in-out infinite; }
+@keyframes pde-seal {
+  0%, 68.0%, 77.0%, 100% { transform: scale(1) rotate(0deg); }
+  70.5% { transform: scale(1.18) rotate(-8deg); }
+  73.5% { transform: scale(.97) rotate(3deg); }
+}
+.pde-halo {
+  background: radial-gradient(circle, rgba(105,251,101,.55) 0%, rgba(105,251,101,.18) 45%, rgba(105,251,101,0) 70%);
+  mix-blend-mode: screen;
+  animation: pde-halo 10s ease-out infinite;
+}
+@keyframes pde-halo {
+  0%, 67.5%, 100% { opacity: 0; transform: scale(.6); }
+  70.5% { opacity: 1; transform: scale(1); }
+  82.0%  { opacity: 0; transform: scale(1.2); }
+}
+
+/* Quien pide menos movimiento ve la imagen original, estática */
+@media (prefers-reduced-motion: reduce) {
+  .pde-fx { display: none; }
+  .pde > img { -webkit-mask-image: none !important; mask-image: none !important; }
+}

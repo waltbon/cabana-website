@@ -2550,7 +2550,7 @@
       ]
     },
     "doors": {
-      "title": "¿Por dónde quiere empezar?",
+      "title": "¿Por dónde quiere <k>empezar?</k>",
       "items": [
         {
           "question": "“Sabemos que nuestros datos tienen que cambiar.”",
@@ -2577,7 +2577,7 @@
       "note": "En las dos, la IA entra desde el inicio donde ya aporta valor."
     },
     "team": {
-      "title": "Quien conversa con usted es quien escribe el código",
+      "title": "Quien conversa con usted es quien escribe <k>el código</k>",
       "body": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera conversación diseñan y construyen la solución. Sin subcontrataciones ni intermediarios.",
       "fact": "Datos y desarrollo en un solo equipo",
       "caption": "El equipo de Cabana Data en San José, Costa Rica",
@@ -2585,7 +2585,7 @@
       "link": "Conocer al equipo"
     },
     "method": {
-      "title": "Una modernización que su equipo adopta",
+      "title": "Una modernización que su equipo <k>adopta</k>",
       "intro": "La tecnología cambia una empresa cuando su gente la usa. Por eso su equipo participa desde el primer día.",
       "steps": [
         {
@@ -2608,7 +2608,7 @@
       "link": "Ver cómo trabajamos"
     },
     "ai": {
-      "title": "IA desde el inicio, no al final",
+      "title": "IA <k>desde el inicio</k>, no al final",
       "intro": "No tiene que esperar a terminar de modernizar para usar IA. Mientras ordenamos sus datos, su equipo empieza a usarla donde ya aporta valor.",
       "directEntry": "Si ya tiene la idea elegida, puede empezar directo con AI First Move."
     },
@@ -2638,7 +2638,7 @@
     },
     "cases": {
       "eyebrow": "En producción, no en presentaciones",
-      "title": "Resultados que su operación nota",
+      "title": "Resultados que su operación <k>nota</k>",
       "anchor": {
         "industry": "Servicios de marketing",
         "title": "El proceso de datos funciona solo",
@@ -2675,7 +2675,7 @@
       ]
     },
     "fit": {
-      "title": "Para empresas que ya decidieron modernizarse",
+      "title": "Para empresas que ya decidieron <k>modernizarse</k>",
       "body": "Trabajamos con direcciones que decidieron dar un paso serio en datos y tecnología y quieren hacerlo bien: con un equipo multidisciplinario, con su gente adentro y con resultados que se ven en la operación."
     },
     "clients": {

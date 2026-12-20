@@ -1,0 +1,104 @@
+/* modernizacion-de-datos — capa decorativa sobre la imagen original.
+   La <img> sigue en el HTML (SEO + LCP); esta capa solo la anima. */
+
+.mdd {
+  position: relative;
+  margin: 0;
+}
+.mdd > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Lienzo en coordenadas de la ilustración; el JS lo escala al tamaño real */
+.mdd-fx {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+  --k: 1; /* escala de la ilustración; la pone el JS */
+}
+.mdd-fx > *,
+.mdd-stage > *,
+.mdd-shine > * { position: absolute; }
+.mdd-stage {
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.mdd-fx.is-paused,
+.mdd-fx.is-paused * { animation-play-state: paused !important; }
+
+.mdd-piece {
+  background-repeat: no-repeat;
+}
+.mdd-dot {
+  left: 0;
+  top: 0;
+  offset-rotate: 0deg;
+  offset-anchor: center;
+  border-radius: 50%;
+  opacity: 0;
+}
+.mdd-glow {
+  opacity: 0;
+}
+.mdd-shine { overflow: hidden; }
+.mdd-shine > .mdd-band {
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+/* Destello que titila (compartido) */
+.mdd-twinkle { animation: mdd-twinkle 4.4s ease-in-out infinite; }
+@keyframes mdd-twinkle {
+  0%, 30%, 100% { transform: scale(1);    opacity: 1; }
+  45%           { transform: scale(.55);  opacity: .55; }
+  60%           { transform: scale(1.12); opacity: 1; }
+  72%           { transform: scale(1); }
+}
+
+/* Ciclo de 7 s: los datos viajan de los documentos a la base → la flecha empuja → la base brilla → el gráfico se actualiza */
+.mdd-data {
+  width: 21px; height: 21px;
+  background: #6DF693;
+  border: 3px solid #181818;
+  box-sizing: border-box;
+  animation: mdd-data 7s linear infinite;
+}
+@keyframes mdd-data {
+  0%          { offset-distance: 0%;   opacity: 0; }
+  2.1%        { opacity: 1; }
+  23.1%       { opacity: 1; }
+  25.7%, 100% { offset-distance: 100%; opacity: 0; }
+}
+.mdd-arrow { animation: mdd-arrow 7s ease-in-out infinite; }
+@keyframes mdd-arrow {
+  0%, 33.6%, 49.3%, 100% { transform: translateX(0); }
+  40.7% { transform: translateX(calc(6px * var(--k))); }
+}
+.mdd-sweep {
+  width: 90px;
+  background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.65) 50%, rgba(255,255,255,0) 100%);
+  transform: translateX(-90px);
+  animation: mdd-sweep 7s ease-in-out infinite;
+}
+@keyframes mdd-sweep {
+  0%, 40.7% { transform: translateX(-90px); }
+  55.0%, 100% { transform: translateX(260px); }
+}
+.mdd-point { animation: mdd-point 7s ease-in-out infinite; }
+@keyframes mdd-point {
+  0%, 50.7%, 62.1%, 100% { transform: scale(1); }
+  55.0% { transform: scale(1.6); }
+}
+
+/* Quien pide menos movimiento ve la imagen original, estática */
+@media (prefers-reduced-motion: reduce) {
+  .mdd-fx { display: none; }
+  .mdd > img { -webkit-mask-image: none !important; mask-image: none !important; }
+}

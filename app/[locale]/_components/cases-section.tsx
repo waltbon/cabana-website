@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import { getTranslations } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -36,7 +37,7 @@ export async function CasesSection() {
           <Badge variant="pretitle" className="self-start">
             {t("eyebrow")}
           </Badge>
-          <h2 className="text-white">{t("title")}</h2>
+          <h2 className="text-white">{t.rich("title", trazoTags)}</h2>
         </div>
 
         <article className="grid gap-7 rounded-xl border border-cabana-green/25 bg-section-dark-2 p-6 md:p-12 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-16">

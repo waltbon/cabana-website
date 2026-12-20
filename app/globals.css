@@ -150,8 +150,8 @@
     /* Heading Styles */
     --heading-xl-size: 72px;
     --heading-xl-line-height: 72px;
-    --heading-lg-size: 36px;
-    --heading-lg-line-height: 40px;
+    --heading-lg-size: 44px;
+    --heading-lg-line-height: 1.1;
     --heading-md-size: 24px;
     --heading-md-line-height: 32px;
 
@@ -295,9 +295,17 @@
     }
 
     h2 {
-        font-size: var(--heading-lg-size);
+        font-size: 32px;
         line-height: var(--heading-lg-line-height);
         font-weight: 700;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+    }
+
+    @media (min-width: 768px) {
+        h2 {
+            font-size: var(--heading-lg-size);
+        }
     }
 
     h3 {

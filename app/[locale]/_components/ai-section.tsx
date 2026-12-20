@@ -1,3 +1,4 @@
+import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { ArrowRight, ArrowUpRight, CalendarRange, CornerDownRight } from "lucide-react";
@@ -45,7 +46,7 @@ export async function AiSection() {
     <section id="ia" className="scroll-mt-20 bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-10 md:gap-12">
         <div className="flex flex-col gap-4">
-          <h2 className="text-foreground">{t("title")}</h2>
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-muted-foreground">{t("intro")}</p>
         </div>
         <div className="grid gap-6 md:grid-cols-2">

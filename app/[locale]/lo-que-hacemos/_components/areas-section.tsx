@@ -1,4 +1,5 @@
-import Image from "next/image";
+import { IlustracionAnimada } from "@/components/ilustraciones/ilustracion-animada";
+import type { IlustracionSlug } from "@/components/ilustraciones/registry";
 import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -33,12 +34,12 @@ export async function AreasSection() {
               >
                 <div className="relative h-48 shrink-0 rounded-lg bg-section-light p-4 lg:h-auto lg:w-75">
                   <div className="relative size-full">
-                    <Image
+                    <IlustracionAnimada
+                      slug={AREAS[i].slug as IlustracionSlug}
                       src={`/home/areas/${AREAS[i].slug}.webp`}
-                      alt=""
-                      fill
                       sizes="(min-width: 1024px) 300px, 100vw"
-                      className="object-contain transition-transform duration-300 motion-safe:group-hover:scale-105"
+                      fit="contain"
+                      className="transition-transform duration-300 motion-safe:group-hover:scale-105"
                     />
                   </div>
                 </div>
