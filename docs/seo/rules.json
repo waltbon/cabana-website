@@ -164,8 +164,9 @@
         "*",
         "blog"
       ],
-      "severity": "warning",
-      "reason": "Desde la v3 la marca es 'modernización de datos y tecnología'; 'consultoría de IA' no va como titular ni en mensajes de marca (GUIA-TONO v3, glosario). Todo el sitio en español desde 2026-12-20. Warning mientras queden hits (ver BACKLOG); con 0, error.",
+      "severity": "error",
+      "blogStrict": true,
+      "reason": "Desde la v3 la marca es 'modernización de datos y tecnología'; 'consultoría de IA' no va como titular ni en mensajes de marca (GUIA-TONO v3, glosario). Todo el sitio en español; error desde 2026-12-20, cuando quedó en 0 (B-060).",
       "use": "modernización de datos y tecnología"
     },
     {
