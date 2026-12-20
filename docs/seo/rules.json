@@ -9,6 +9,7 @@
     "loQueHacemos": "/lo-que-hacemos",
     "areasImpacto": "/lo-que-hacemos/*",
     "comoTrabajamos": "/como-trabajamos",
+    "contacto": "/contact",
     "nav": "*",
     "footer": "*",
     "common": "*",
@@ -81,7 +82,7 @@
     },
     {
       "id": "precio-publicado",
-      "pattern": "USD ?[0-9]|precio fijo|fixed price",
+      "pattern": "USD ?[0-9][0-9.,]*|precio fijo|fixed price",
       "locales": ["es", "en"],
       "namespaces": ["*", "blog"],
       "severity": "warning",
@@ -154,12 +155,45 @@
     },
     {
       "id": "marca-consultoria-ia",
-      "pattern": "consultoría de IA|AI consulting|AI consultancy",
-      "locales": ["es", "en"],
-      "namespaces": ["inicio", "footer"],
+      "pattern": "consultoría de IA|consultora de IA",
+      "locales": [
+        "es"
+      ],
+      "namespaces": [
+        "*",
+        "blog"
+      ],
       "severity": "warning",
-      "reason": "Desde la v3 la marca es 'modernización de datos y tecnología'; 'consultoría de IA' no va como titular ni en mensajes de marca (GUIA-TONO v3, glosario; D-013). Warning hasta que salga Inicio v3; después, error.",
+      "reason": "Desde la v3 la marca es 'modernización de datos y tecnología'; 'consultoría de IA' no va como titular ni en mensajes de marca (GUIA-TONO v3, glosario). Todo el sitio en español desde 2026-12-20. Warning mientras queden hits (ver BACKLOG); con 0, error.",
       "use": "modernización de datos y tecnología"
+    },
+    {
+      "id": "marca-consultoria-ia-en",
+      "pattern": "AI consulting|AI consultancy",
+      "locales": [
+        "en"
+      ],
+      "namespaces": [
+        "inicio",
+        "footer"
+      ],
+      "severity": "warning",
+      "reason": "Inicio y footer en inglés siguen la marca v3 (Q23, Q24). El resto del inglés espera la guía en inglés (DECISIONS, inglés v3).",
+      "use": "data and technology modernization"
+    },
+    {
+      "id": "ia-prueba-de-orden",
+      "pattern": "(?:después|luego|más adelante|(?:el|como|un|su) (?:siguiente|próximo) paso(?! (?:es|sería|natural es) (?:AI First Move|Ruta IA))|la siguiente etapa)[^.!?:;\\n]{0,30}?(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])|(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])[^.!?:;\\n]{0,30}?(?:después|luego|más adelante|(?:el|como|un|su) (?:siguiente|próximo) paso(?! (?:es|sería|natural es) (?:AI First Move|Ruta IA))|la siguiente etapa)|(?:cuando (?:sus|los|tengan sus) datos (?:estén|esten) listos|una vez que (?:sus|los) datos (?:estén|esten)|datos listos para (?:la )?IA)[^.!?:;\\n]{0,80}?(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])|(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])[^.!?:;\\n]{0,80}?(?:cuando (?:sus|los|tengan sus) datos (?:estén|esten) listos|una vez que (?:sus|los) datos (?:estén|esten)|datos listos para (?:la )?IA)",
+      "locales": [
+        "es"
+      ],
+      "namespaces": [
+        "*",
+        "blog"
+      ],
+      "severity": "warning",
+      "reason": "Prueba de orden: la frase deja la IA para 'después', 'el siguiente paso' o 'cuando sus datos estén listos'. La IA va en paralelo, desde el inicio (GUIA-TONO v3, Dosis de IA). Ventana corta (30 caracteres; 80 para 'datos listos') y sin 'Ruta IA' ni 'el siguiente paso es AI First Move' para evitar falsos positivos.",
+      "use": "IA desde el inicio, en paralelo a la modernización"
     },
     {
       "id": "marca-relleno",
