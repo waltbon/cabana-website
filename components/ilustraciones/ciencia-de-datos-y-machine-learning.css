@@ -1,0 +1,105 @@
+/* ciencia-de-datos-y-machine-learning — capa decorativa sobre la imagen original.
+   La <img> sigue en el HTML (SEO + LCP); esta capa solo la anima. */
+
+.cdm {
+  position: relative;
+  margin: 0;
+}
+.cdm > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Lienzo en coordenadas de la ilustración; el JS lo escala al tamaño real */
+.cdm-fx {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+  --k: 1; /* escala de la ilustración; la pone el JS */
+}
+.cdm-fx > *,
+.cdm-stage > *,
+.cdm-shine > * { position: absolute; }
+.cdm-stage {
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.cdm-fx.is-paused,
+.cdm-fx.is-paused * { animation-play-state: paused !important; }
+
+.cdm-piece {
+  background-repeat: no-repeat;
+}
+.cdm-dot {
+  left: 0;
+  top: 0;
+  offset-rotate: 0deg;
+  offset-anchor: center;
+  border-radius: 50%;
+  opacity: 0;
+}
+.cdm-glow {
+  opacity: 0;
+}
+.cdm-shine { overflow: hidden; }
+.cdm-shine > .cdm-band {
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+/* Destello que titila (compartido) */
+.cdm-twinkle { animation: cdm-twinkle 4.4s ease-in-out infinite; }
+@keyframes cdm-twinkle {
+  0%, 30%, 100% { transform: scale(1);    opacity: 1; }
+  45%           { transform: scale(.55);  opacity: .55; }
+  60%           { transform: scale(1.12); opacity: 1; }
+  72%           { transform: scale(1); }
+}
+
+/* Ciclo de 7 s: un dato recorre la tendencia → alcanza el umbral → la campana avisa */
+.cdm-trend {
+  width: 22px; height: 22px;
+  background: #71F68F;
+  border: 3px solid #181818;
+  box-sizing: border-box;
+  animation: cdm-trend 7s ease-in infinite;
+}
+@keyframes cdm-trend {
+  0%          { offset-distance: 0%;   opacity: 0; }
+  2.9%        { opacity: 1; }
+  35.7%       { opacity: 1; }
+  37.1%, 100% { offset-distance: 100%; opacity: 0; }
+}
+.cdm-point { animation: cdm-point 7s ease-out infinite; }
+@keyframes cdm-point {
+  0%, 36.4%, 47.1%, 100% { transform: scale(1); }
+  40.0% { transform: scale(1.4); }
+}
+.cdm-bell { animation: cdm-bell 7s ease-in-out infinite; }
+@keyframes cdm-bell {
+  0%, 39.3%, 62.1%, 100% { transform: rotate(0deg); }
+  42.1% { transform: rotate(14deg); }
+  45.7%  { transform: rotate(-12deg); }
+  49.3% { transform: rotate(8deg); }
+  52.9%  { transform: rotate(-5deg); }
+  57.1%  { transform: rotate(2deg); }
+}
+.cdm-ray { animation: cdm-ray 7s ease-out infinite; }
+@keyframes cdm-ray {
+  0%, 40.0%, 60.0%, 100% { transform: scale(1); opacity: 1; }
+  43.6% { transform: scale(1.18); opacity: 1; }
+  47.9% { transform: scale(.92); opacity: .35; }
+  52.1% { transform: scale(1.12); opacity: 1; }
+}
+
+/* Quien pide menos movimiento ve la imagen original, estática */
+@media (prefers-reduced-motion: reduce) {
+  .cdm-fx { display: none; }
+  .cdm > img { -webkit-mask-image: none !important; mask-image: none !important; }
+}

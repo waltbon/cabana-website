@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { IlustracionAnimada } from "@/components/ilustraciones/ilustracion-animada";
 import NextLink from "next/link";
 import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
@@ -38,11 +38,9 @@ export async function StartSection() {
             </div>
           </div>
         </div>
-        <Image
+        <IlustracionAnimada
+          slug="por-donde-empezar"
           src="/lo-que-hacemos/por-donde-empezar.webp"
-          alt=""
-          width={480}
-          height={480}
           sizes="(min-width: 1024px) 480px, 100vw"
           className="mx-auto w-full max-w-md lg:max-w-none"
         />

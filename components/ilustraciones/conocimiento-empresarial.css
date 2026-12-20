@@ -1,0 +1,100 @@
+/* conocimiento-empresarial — capa decorativa sobre la imagen original.
+   La <img> sigue en el HTML (SEO + LCP); esta capa solo la anima. */
+
+.coe {
+  position: relative;
+  margin: 0;
+}
+.coe > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Lienzo en coordenadas de la ilustración; el JS lo escala al tamaño real */
+.coe-fx {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+  --k: 1; /* escala de la ilustración; la pone el JS */
+}
+.coe-fx > *,
+.coe-stage > *,
+.coe-shine > * { position: absolute; }
+.coe-stage {
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.coe-fx.is-paused,
+.coe-fx.is-paused * { animation-play-state: paused !important; }
+
+.coe-piece {
+  background-repeat: no-repeat;
+}
+.coe-dot {
+  left: 0;
+  top: 0;
+  offset-rotate: 0deg;
+  offset-anchor: center;
+  border-radius: 50%;
+  opacity: 0;
+}
+.coe-glow {
+  opacity: 0;
+}
+.coe-shine { overflow: hidden; }
+.coe-shine > .coe-band {
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+/* Destello que titila (compartido) */
+.coe-twinkle { animation: coe-twinkle 4.4s ease-in-out infinite; }
+@keyframes coe-twinkle {
+  0%, 30%, 100% { transform: scale(1);    opacity: 1; }
+  45%           { transform: scale(.55);  opacity: .55; }
+  60%           { transform: scale(1.12); opacity: 1; }
+  72%           { transform: scale(1); }
+}
+
+/* Ciclo de 7 s: una idea sale del cuaderno, recorre el camino y "salta" al mensaje, que se ilumina */
+.coe-idea {
+  width: 20px; height: 20px;
+  background: #74F995;
+  border: 3px solid #181818;
+  box-sizing: border-box;
+  animation: coe-idea 7s linear infinite;
+}
+@keyframes coe-idea {
+  0%          { offset-distance: 0%;   opacity: 0; }
+  2.9%        { opacity: 1; }
+  29.3%       { opacity: 1; }
+  31.4%, 100% { offset-distance: 100%; opacity: 0; }
+}
+.coe-bubble { animation: coe-bubble 7s ease-in-out infinite; }
+@keyframes coe-bubble {
+  0%, 30.7%, 44.3%, 100% { transform: scale(1) rotate(0deg); }
+  35.0% { transform: scale(1.05) rotate(-1.5deg); }
+  39.3% { transform: scale(.99) rotate(.5deg); }
+}
+.coe-sweep {
+  width: 120px;
+  background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.5) 50%, rgba(255,255,255,0) 100%);
+  transform: translateX(-120px);
+  animation: coe-sweep 7s ease-in-out infinite;
+}
+@keyframes coe-sweep {
+  0%, 40.0% { transform: translateX(-120px); }
+  58.6%, 100% { transform: translateX(470px); }
+}
+
+/* Quien pide menos movimiento ve la imagen original, estática */
+@media (prefers-reduced-motion: reduce) {
+  .coe-fx { display: none; }
+  .coe > img { -webkit-mask-image: none !important; mask-image: none !important; }
+}

@@ -1,4 +1,5 @@
-import Image from "next/image";
+import { IlustracionAnimada } from "@/components/ilustraciones/ilustracion-animada";
+import type { IlustracionSlug } from "@/components/ilustraciones/registry";
 import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -79,12 +80,11 @@ function AreaCard({ name, slug }: { name: string; slug: string }) {
       className="group flex w-full items-center gap-3 rounded-lg border bg-background p-1.5 shadow-xs transition-shadow hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-col sm:items-stretch sm:gap-0"
     >
       <span className="relative h-17 w-24 shrink-0 overflow-hidden rounded-md bg-section-slate sm:h-28 sm:w-full">
-        <Image
+        <IlustracionAnimada
+          slug={slug as IlustracionSlug}
           src={`/home/areas/${slug}.webp`}
-          alt=""
-          fill
           sizes="(min-width: 640px) 240px, 96px"
-          className="object-contain"
+          fit="contain"
         />
       </span>
       <span className="flex flex-1 items-center gap-2 sm:items-end sm:px-1.5 sm:pt-3 sm:pb-1.5 sm:pl-2">
