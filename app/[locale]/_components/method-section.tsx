@@ -32,7 +32,7 @@ export async function MethodSection() {
       <div className="container flex flex-col gap-6 md:gap-8">
         <div className="grid gap-6 lg:grid-cols-2 lg:items-stretch lg:gap-8">
           <div className="flex flex-col justify-center gap-4 lg:pr-8">
-            <h2 className="text-white">{tMethod("title")}</h2>
+            <h2 className="text-3xl text-white md:text-(length:--heading-lg-size)">{tMethod("title")}</h2>
             <p className="text-lg text-slate-300">{tMethod("intro")}</p>
           </div>
 
