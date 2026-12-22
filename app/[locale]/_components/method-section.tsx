@@ -5,7 +5,6 @@ import {
   Blocks,
   GraduationCap,
   MessagesSquare,
-  UserCheck,
   type LucideIcon,
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -16,39 +15,28 @@ type Step = { title: string; body: string };
 const STEP_ICONS: LucideIcon[] = [MessagesSquare, Blocks, GraduationCap];
 
 /**
- * How a real modernization happens, as a dark bento: header + the principle
- * (the section's one brand gradient) on top, three steps below with a
- * progress bar that fills step by step.
- * Design: PG/index → Method (and its mobile frame).
+ * How a real modernization happens: header with the link to Cómo trabajamos on
+ * top, three steps below with a progress bar that fills step by step.
  */
 export async function MethodSection() {
-  const [tMethod, tPrinciple] = await Promise.all([
-    getTranslations("inicio.method"),
-    getTranslations("inicio.principle"),
-  ]);
-  const steps = tMethod.raw("steps") as Step[];
+  const t = await getTranslations("inicio.method");
+  const steps = t.raw("steps") as Step[];
 
   return (
     <section className="bg-section-dark py-16 md:py-24">
       <div className="container flex flex-col gap-6 md:gap-8">
-        <div className="grid gap-6 lg:grid-cols-2 lg:items-stretch lg:gap-8">
-          <div className="flex flex-col justify-center gap-4 lg:pr-8">
-            <h2 className="text-white">{tMethod.rich("title", trazoTags)}</h2>
-            <p className="text-lg text-slate-300">{tMethod("intro")}</p>
+        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between md:gap-12">
+          <div className="flex flex-col gap-4">
+            <h2 className="text-white">{t.rich("title", trazoTags)}</h2>
+            <p className="text-lg text-slate-300">{t("intro")}</p>
           </div>
-
-          <div className="flex flex-col gap-4 rounded-xl bg-linear-to-tr from-cabana-green to-[#c6f590] p-6 text-cabana-dark md:p-10">
-            <UserCheck className="size-10" aria-hidden />
-            <h3 className="text-cabana-dark">{tPrinciple("title")}</h3>
-            <p className="text-lg">{tPrinciple("body")}</p>
-            <Link
-              href="/como-trabajamos"
-              className="mt-2 inline-flex items-center gap-2 self-start rounded-sm font-semibold hover:underline focus-visible:ring-2 focus-visible:ring-cabana-dark"
-            >
-              {tPrinciple("link")}
-              <ArrowRight className="size-4" aria-hidden />
-            </Link>
-          </div>
+          <Link
+            href="/como-trabajamos"
+            className="inline-flex shrink-0 items-center gap-2 self-start rounded-sm font-semibold text-cabana-green hover:underline focus-visible:ring-2 focus-visible:ring-ring md:self-auto"
+          >
+            {t("link")}
+            <ArrowRight className="size-4" aria-hidden />
+          </Link>
         </div>
 
         <ol className="grid gap-6 md:grid-cols-3 md:gap-8">

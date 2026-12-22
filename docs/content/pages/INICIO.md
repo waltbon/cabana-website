@@ -1,8 +1,8 @@
 # Copy web · Inicio
 
-Dic 20, 2026 · v3 · @Walter Bonilla
+Dic 21, 2026 · v3 · @Walter Bonilla
 
-> Copia en el repo de [Google Doc 6M-02.0](https://docs.google.com/document/d/15CKf6ZJdxD5DDueJeA19Bp1fTyJx47kr3nPnNqdMIDI/edit), sincronizada el 2026-12-20. Manda el Google Doc.
+> Copia en el repo de [Google Doc 6M-02.0](https://docs.google.com/document/d/15CKf6ZJdxD5DDueJeA19Bp1fTyJx47kr3nPnNqdMIDI/edit), sincronizada el 2026-12-21. Manda el Google Doc.
 
 ## Cómo leer este borrador
 
@@ -35,7 +35,7 @@ Término principal candidato: "modernización de datos" (alternativa: "ingenier�
 | --- | --- |
 | `inicio.hero.title` | Modernización de datos y tecnología, hecha a la medida de su negocio. |
 | `inicio.hero.subtitle` | Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación, con la IA trabajando desde el inicio donde ya aporta valor. |
-| `inicio.hero.cta` | Agendar una conversación |
+| `inicio.hero.cta` | Hablar con un experto |
 | `inicio.hero.ctaSecondary` | Ver casos |
 | `inicio.hero.stats[0]` | Desde 2018 |
 | `inicio.hero.stats[1]` | Más de 50 flujos de datos en producción |
@@ -66,8 +66,8 @@ Cada área en areas enlaza a su página en /lo-que-hacemos/. Reemplaza el bloque
 | Clave | Texto |
 | --- | --- |
 | `inicio.team.title` | Quien conversa con usted es quien escribe el código |
-| `inicio.team.body` | Datos y desarrollo en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera conversación diseñan y construyen la solución. Sin subcontrataciones ni intermediarios. |
-| `inicio.team.fact` | Datos y desarrollo en un solo equipo |
+| `inicio.team.body` | Ingeniería de datos, ciencia de datos, ingeniería de IA y desarrollo full-stack en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera llamada diseñan y construyen la solución. Sin intermediarios. |
+| `inicio.team.fact` | Cuatro especialidades, un solo equipo |
 | `inicio.team.people` | Nombre, rol y foto, igual que en /como-trabajamos |
 | `inicio.team.cta` | Conocer al equipo |
 
@@ -85,8 +85,6 @@ Las cifras "Desde 2018" y "Más de 50 flujos" ya van en el hero; aquí no se rep
 | `inicio.method.steps[1].body` | Su gente participa y su área de tecnología aprueba la arquitectura. |
 | `inicio.method.steps[2].title` | Su equipo queda capaz |
 | `inicio.method.steps[2].body` | Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene. |
-| `inicio.principle.title` | La IA propone, su equipo decide |
-| `inicio.principle.body` | La IA lee, recomienda o redacta; una persona de su equipo aprueba antes de cualquier acción con efecto. |
 | `inicio.method.link` | Ver cómo trabajamos |
 
 ## 5. IA desde el inicio (ancla #ia)
@@ -95,6 +93,8 @@ Las cifras "Desde 2018" y "Más de 50 flujos" ya van en el hero; aquí no se rep
 | --- | --- |
 | `inicio.ai.title` | IA desde el inicio, no al final |
 | `inicio.ai.intro` | No tiene que esperar a terminar de modernizar para usar IA. Mientras ordenamos sus datos, su equipo empieza a usarla donde ya aporta valor. |
+| `inicio.principle.title` | IA a la medida, que su empresa adopta y gobierna |
+| `inicio.principle.body` | Diseñamos la IA a la medida de su negocio para que su equipo la adopte, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa. |
 | `inicio.services.items[0].door` | "Queremos saber por dónde empezar con IA." |
 | `inicio.services.items[0].name` | Ruta IA |
 | `inicio.services.items[0].summary` | Sus mejores oportunidades de IA, priorizadas, y el plan para arrancar. |
@@ -115,6 +115,7 @@ Plazos según las fichas vigentes (brief v3.0 §3.1 y §4.1). Ruta IA entrega op
 | --- | --- |
 | `inicio.cases.eyebrow` | En producción, no en presentaciones |
 | `inicio.cases.title` | Resultados que su operación nota |
+| `inicio.cases.intro` | Su equipo queda capaz de seguir sin nosotros. Aun así, nuestros clientes principales han seguido trabajando con nosotros por años. |
 | `inicio.cases.anchor.industry` | Servicios de marketing |
 | `inicio.cases.anchor.title` | El proceso de datos funciona solo [PENDIENTE: frase del cliente, lunes 2026-12-21] |
 | `inicio.cases.anchor.body` | Dos años de trabajo continuo: integramos sus fuentes, automatizamos los reportes y construimos una aplicación a la medida. La persona que sostenía el proceso a mano hoy puede tomar vacaciones. |
@@ -160,9 +161,9 @@ CIISA, FIFCO, Huli, London Media y Sirú. Sale Zebol.
 
 | Clave | Texto |
 | --- | --- |
-| `inicio.cta.title` | ¿Qué quiere modernizar primero? |
-| `inicio.cta.body` | En una conversación de 20 minutos con quien decide la inversión, revisamos su situación y por dónde conviene empezar. |
-| `inicio.cta.button` | Agendar una conversación |
+| `inicio.cta.title` | Agende un primer diagnóstico con un experto |
+| `inicio.cta.body` | En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión. |
+| `inicio.cta.button` | Hablar con un experto |
 
 ## Datos estructurados (JSON-LD) · cambios
 
@@ -184,7 +185,7 @@ Sin cambio: nombre, url, logo, foundingDate, address, sameAs.
 | Cinco tarjetas de Lo que hacemos | Agrupadas bajo las dos puertas |
 | Equipo fuera de Inicio | Equipo como tercer bloque, con su frase de título |
 | "Especificamos antes de construir" | "Una modernización que su equipo adopta", en tres pasos |
-| CTA "¿Qué quiere lograr con IA?" | "¿Qué quiere modernizar primero?" |
+| CTA "¿Qué quiere lograr con IA?" | "Agende un primer diagnóstico con un experto" |
 | Title y término "consultoría de IA" | [SEO] candidato "modernización de datos" |
 | areaServed Costa Rica y Latinoamérica | Suma Estados Unidos |
 

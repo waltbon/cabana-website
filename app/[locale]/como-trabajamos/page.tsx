@@ -4,15 +4,17 @@ import { siteConfig } from "@/site.config";
 import { JsonLd } from "@/components/capacidades/json-ld";
 import { localePath } from "@/components/capacidades/config";
 import { localizedHref } from "@/lib/localized-paths";
+import { CTASection } from "@/components/capacidades/cta-section";
 import {
   HeroSection,
-  JourneySection,
+  FirstCallSection,
   MethodSection,
   TeamSection,
+  ClientRoleSection,
   TechAllySection,
   PrincipleSection,
+  ContinuitySection,
   NotDoSection,
-  CTASection,
 } from "./_components";
 
 // Spanish path; the English route (/en/how-we-work) re-exports this page (D-009)
@@ -54,9 +56,10 @@ export default async function ComoTrabajamosPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const [tMeta, tHero, tFooter] = await Promise.all([
+  const [tMeta, tHero, tServices, tFooter] = await Promise.all([
     getTranslations({ locale, namespace: "comoTrabajamos.meta" }),
     getTranslations({ locale, namespace: "comoTrabajamos.hero" }),
+    getTranslations({ locale, namespace: "loQueHacemos" }),
     getTranslations({ locale, namespace: "footer" }),
   ]);
   const domain = siteConfig.site_domain;
@@ -73,6 +76,7 @@ export default async function ComoTrabajamosPage({
       about: [
         { name: "Ruta IA", path: "/ruta-ia" },
         { name: "AI First Move", path: localePath(locale, "/ai-first-move") },
+        { name: tServices("breadcrumb"), path: localePath(locale, "/lo-que-hacemos") },
       ].map(({ name, path }) => ({ "@type": "Service", name, url: `${domain}${path}` })),
       publisher: {
         "@type": "Organization",
@@ -81,6 +85,7 @@ export default async function ComoTrabajamosPage({
         url: domain,
         // Definition sentence (footer.tagline, copy 6M-02.0 v3)
         description: tFooter("tagline"),
+        areaServed: ["Costa Rica", "Latinoamérica", "Estados Unidos"],
       },
     },
     {
@@ -97,13 +102,15 @@ export default async function ComoTrabajamosPage({
     <>
       <JsonLd schemas={schemas} />
       <HeroSection />
-      <JourneySection />
+      <FirstCallSection />
       <MethodSection />
       <TeamSection />
+      <ClientRoleSection />
       <TechAllySection />
       <PrincipleSection />
+      <ContinuitySection />
       <NotDoSection />
-      <CTASection />
+      <CTASection namespace="comoTrabajamos.cta" href="/contact" />
     </>
   );
 }
