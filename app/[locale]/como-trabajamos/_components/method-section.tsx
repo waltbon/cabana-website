@@ -11,35 +11,33 @@ export async function MethodSection() {
 
   return (
     <section className="bg-background py-16 md:py-24">
-      <div className="container grid gap-10 lg:grid-cols-[1fr_17.5rem] lg:gap-14">
-        <div className="flex flex-col gap-8 md:gap-10">
-          <div className="flex flex-col gap-3">
-            <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
-            <p className="text-lg text-muted-foreground">{t("intro")}</p>
-          </div>
-          <div className="grid gap-x-10 gap-y-8 md:grid-cols-2">
-            {items.map((item, i) => (
-              <FeatureItem
-                key={item.title}
-                variant="numbered"
-                number={String(i + 1).padStart(2, "0")}
-                title={item.title}
-                body={item.body}
-              />
-            ))}
+      <div className="container flex flex-col gap-8 md:gap-10">
+        <div className="flex flex-col gap-3">
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+          <p className="text-lg text-muted-foreground">{t("intro")}</p>
+        </div>
+        <div className="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3 lg:gap-y-12">
+          {items.map((item, i) => (
+            <FeatureItem
+              key={item.title}
+              variant="numbered"
+              number={String(i + 1).padStart(2, "0")}
+              title={item.title}
+              body={item.body}
+            />
+          ))}
+          {/* Decorative: fills the sixth cell of the grid */}
+          <div className="flex items-center self-start rounded-xl bg-section-dark p-5">
+            <Image
+              src="/como-trabajamos/aprobacion-talanquera.webp"
+              alt=""
+              width={1007}
+              height={570}
+              sizes="(min-width: 1024px) 350px, (min-width: 768px) 50vw, 100vw"
+              className="h-auto w-full"
+            />
           </div>
         </div>
-        <aside className="flex flex-col gap-6 self-start rounded-xl bg-section-dark p-7">
-          <Image
-            src="/como-trabajamos/aprobacion-talanquera.webp"
-            alt=""
-            width={1007}
-            height={570}
-            sizes="280px"
-            className="h-auto w-full"
-          />
-          <p className="text-xl font-semibold text-white">{t("closing")}</p>
-        </aside>
       </div>
     </section>
   );

@@ -56,7 +56,7 @@ export default async function ContactPage({
   const initialGeneral = errorParam.includes("general");
 
   const items = t.raw("confianza.items") as string[];
-  const trustItems = [items[0], items[1], t("confianza.plazo"), items[2], items[3]];
+  const trustItems = [...items, t("confianza.plazo")];
   const options = (t.raw("paso1.interes.options") as string[]).map((label, i) => ({
     value: INTERES[i],
     label,

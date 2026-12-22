@@ -16,7 +16,7 @@
     "aiReadinessAssessment": "Ruta IA — Diagnóstico de Preparación",
     "blog": "Blog",
     "contact": "Contacto",
-    "getStarted": "Agendar una conversación",
+    "getStarted": "Hablar con un experto",
     "costaRica": "Costa Rica",
     "writeUs": "Escríbenos",
     "emailLabel": "Escribir a Cabana Data por correo",
@@ -1840,7 +1840,7 @@
       "breadcrumbHome": "Inicio"
     },
     "nav": {
-      "cta": "Agendar una conversación",
+      "cta": "Hablar con un experto",
       "contact": "Contáctanos",
       "toggleMenu": "Abrir o cerrar el menú"
     },
@@ -1853,7 +1853,7 @@
         "5 oportunidades priorizadas y un plan de arranque",
         "Basado en sus datos y su gente"
       ],
-      "ctaPrimary": "Agendar una conversación",
+      "ctaPrimary": "Hablar con un experto",
       "ctaSecondary": "Ver qué incluye",
       "imageAlt": "Ilustración de un camino que va de la revisión de los datos a un plan de acción con las oportunidades de IA ordenadas."
     },
@@ -1985,8 +1985,8 @@
     },
     "cta": {
       "title": "¿Por dónde empezar con IA en su empresa?",
-      "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos si Ruta IA es el punto de partida correcto para su empresa.",
-      "button": "Agendar una conversación"
+      "body": "En una llamada de 20 minutos, un experto revisa su situación y le dice si Ruta IA es el punto de partida correcto para su empresa.",
+      "button": "Hablar con un experto"
     }
   },
   "aiFirstMove": {
@@ -2007,7 +2007,7 @@
         "Construido con su equipo, con datos que ya existen",
         "Termina en producción, operado por su equipo"
       ],
-      "ctaPrimary": "Agendar una conversación",
+      "ctaPrimary": "Hablar con un experto",
       "ctaSecondary": "Ver qué incluye",
       "imageAlt": "Ilustración de un camino del caso de uso en producción, operado por su equipo, al caso de inversión presentado ante la junta."
     },
@@ -2121,8 +2121,8 @@
     },
     "cta": {
       "title": "¿Ya tiene la idea? Llevémosla a producción.",
-      "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos si su idea encaja en AI First Move.",
-      "button": "Agendar una conversación"
+      "body": "En una llamada de 20 minutos, un experto revisa su idea y le dice si puede arrancar ya o qué falta preparar.",
+      "button": "Hablar con un experto"
     }
   },
   "capacidades": {
@@ -2535,7 +2535,7 @@
       "title": "Modernización de datos y tecnología, hecha a la medida de su negocio.",
       "subtitle": "Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación, con la IA trabajando desde el inicio donde ya aporta valor.",
       "imageAlt": "Ilustración de un faro sobre una roca de bloques con símbolos de datos, engranaje y aplicación. De su linterna sale un haz de luz verde.",
-      "cta": "Agendar una conversación",
+      "cta": "Hablar con un experto",
       "ctaSecondary": "Ver casos",
       "statsLabel": "Cabana Data en cifras",
       "stats": [
@@ -2578,8 +2578,8 @@
     },
     "team": {
       "title": "Quien conversa con usted es quien escribe <k>el código</k>",
-      "body": "Datos y desarrollo en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera conversación diseñan y construyen la solución. Sin subcontrataciones ni intermediarios.",
-      "fact": "Datos y desarrollo en un solo equipo",
+      "body": "Ingeniería de datos, ciencia de datos, ingeniería de IA y desarrollo full-stack en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera llamada diseñan y construyen la solución. Sin intermediarios.",
+      "fact": "Cuatro especialidades, un solo equipo",
       "caption": "El equipo de Cabana Data en San José, Costa Rica",
       "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
       "link": "Conocer al equipo"
@@ -2600,12 +2600,12 @@
           "title": "Su equipo queda capaz",
           "body": "Dejamos la adopción y la gobernanza listas: lo construido se usa y se sostiene."
         }
-      ]
+      ],
+      "link": "Ver cómo trabajamos"
     },
     "principle": {
-      "title": "La IA propone, su equipo decide",
-      "body": "La IA lee, recomienda o redacta; una persona de su equipo aprueba antes de cualquier acción con efecto.",
-      "link": "Ver cómo trabajamos"
+      "title": "IA a la medida, que su empresa adopta y gobierna",
+      "body": "Diseñamos la IA a la medida de su negocio para que su equipo la adopte, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa."
     },
     "ai": {
       "title": "IA <k>desde el inicio</k>, no al final",
@@ -2639,6 +2639,7 @@
     "cases": {
       "eyebrow": "En producción, no en presentaciones",
       "title": "Resultados que su operación <k>nota</k>",
+      "intro": "Su equipo queda capaz de seguir sin nosotros. Aun así, nuestros clientes principales han seguido trabajando con nosotros por años.",
       "anchor": {
         "industry": "Servicios de marketing",
         "title": "El proceso de datos funciona solo",
@@ -2682,94 +2683,98 @@
       "title": "Empresas que ya trabajan con nosotros"
     },
     "cta": {
-      "title": "¿Qué quiere modernizar primero?",
-      "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos su situación y por dónde conviene empezar.",
-      "button": "Agendar una conversación"
+      "title": "Agende un primer diagnóstico con un experto",
+      "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "button": "Hablar con un experto"
     }
   },
   "comoTrabajamos": {
     "meta": {
-      "title": "Cómo trabajamos con IA: con método y su equipo | Cabana Data",
-      "description": "Especificamos antes de construir, construimos con su equipo y lo dejamos en producción. La IA propone, su equipo decide.",
-      "ogTitle": "Cómo trabajamos: del plan de IA a producción, con su equipo",
-      "ogDescription": "Un método de ingeniería, un aliado para su área de tecnología y un principio: la IA propone, su equipo decide.",
+      "title": "Cómo trabajamos con su empresa, de principio a fin | Cabana Data",
+      "description": "Definimos juntos, construimos con su equipo y su empresa queda capaz de operar lo construido, sin detener su negocio. Hable con un experto.",
+      "ogTitle": "Cómo trabajamos: una modernización que su empresa adopta",
+      "ogDescription": "Talleres con su gente, construcción con su equipo e IA a la medida que su empresa gobierna.",
       "breadcrumbHome": "Inicio"
     },
     "hero": {
       "eyebrow": "Cómo trabajamos",
-      "title": "Cómo trabajamos con IA: con método, con su equipo y en producción",
+      "title": "Una modernización que su empresa adopta",
       "body": [
-        "Cada proyecto sigue el mismo método: especificamos antes de construir, construimos con su equipo adentro y lo dejamos en producción, documentado para que su gente lo opere.",
+        "La tecnología cambia una empresa cuando su gente la usa. Por eso cada proyecto parte de los objetivos de su negocio, se construye con su equipo y termina con una empresa capaz de operarlo.",
         "Cada recomendación sale de su gente y de sus sistemas, no de un benchmark genérico. Y cada solución queda funcionando en su operación, no en una presentación."
       ],
-      "imageAlt": "Balanza en la que una pila de bloques de datos pesa más que unos globos de diálogo vacíos, con dos personas al pie"
+      "imageAlt": "Balanza en la que una pila de bloques de datos pesa más que unos globos de diálogo vacíos, con dos personas al pie",
+      "cta": "Hablar con un experto"
     },
-    "journey": {
-      "title": "Claridad, implementación y un aliado que <k>se queda</k>",
-      "intro": "Nuestro trabajo es un recorrido, no un catálogo. Cada etapa responde una pregunta distinta de la dirección.",
-      "steps": [
+    "firstCall": {
+      "title": "En 20 minutos sabe <k>por dónde empezar</k>",
+      "intro": "Habla con un experto de nuestro equipo, no con un vendedor.",
+      "items": [
         {
-          "stage": "Claridad",
-          "service": "Ruta IA",
-          "question": "\"¿Qué hacemos con IA y por dónde empezamos?\"",
-          "answer": "En 4 semanas, sus 5 mejores oportunidades ordenadas, cuáles pueden arrancar ya y el plan para arrancar."
+          "title": "Usted nos cuenta su situación",
+          "body": "Qué quiere resolver, qué sistemas usa y qué ha intentado. No necesita preparar nada."
         },
         {
-          "stage": "Implementación inmediata",
-          "service": "AI First Move",
-          "question": "\"Ya sabemos qué. Queremos verlo funcionando.\"",
-          "answer": "En 10 semanas, un caso de uso en producción y el caso de inversión para financiar los siguientes."
+          "title": "Recibe un primer diagnóstico",
+          "body": "Le decimos qué vemos en su caso: qué se puede resolver pronto y qué hay que preparar."
         },
         {
-          "stage": "Aliado de tecnología",
-          "service": "Lo que hacemos",
-          "question": "\"¿Cómo seguimos después del primer resultado?\"",
-          "answer": "Seguimos construyendo con su equipo en cinco áreas: datos, conocimiento empresarial, ciencia de datos, automatización con agentes y productos digitales."
+          "title": "Sale con una recomendación",
+          "body": "Por dónde empezar y cuál sería el siguiente paso. Si no somos el equipo adecuado, se lo decimos."
         }
-      ],
-      "rules": [
-        "Ruta IA no es obligatorio. Si quien decide ya eligió la idea, se empieza directo con AI First Move.",
-        "El recorrido es secuencial: un servicio termina antes de que empiece el otro.",
-        "No necesita tener sus datos ordenados para empezar. Lo que haga falta se resuelve en el camino o en paralelo.",
-        "Si ya tiene un tema concreto de datos, conocimiento, automatización o software, puede empezar con un proyecto de Lo que hacemos."
       ]
     },
     "method": {
-      "title": "Especificar, construir con su equipo, <k>dejar operando</k>",
-      "intro": "La ingeniería de software y datos es nuestra razón para confiar en que la IA va a funcionar en su operación, y la suya para confiar en nosotros.",
+      "title": "Así avanza <k>cada proyecto</k>",
+      "intro": "La ingeniería de software y datos es lo que hace que una solución funcione en su operación. Este es el método que seguimos en cada proyecto, de datos, de aplicaciones o de IA.",
       "items": [
         {
-          "title": "Partimos de su operación",
-          "body": "Escuchamos a quienes conocen la operación y revisamos sus sistemas directamente, con acceso de lectura o en sesiones de pantalla compartida. En Ruta IA son hasta 8 entrevistas, sin encuestas de autoevaluación."
+          "title": "Definimos juntos",
+          "body": "En talleres con quienes conocen la operación entendemos cómo trabaja su negocio, y revisamos sus sistemas directamente, con acceso de lectura o en pantalla compartida. Antes de escribir código documentamos las reglas, los datos y los criterios de aceptación, y usted aprueba qué se va a construir."
         },
         {
-          "title": "Especificamos antes de construir",
-          "body": "Documentamos la decisión de negocio, las reglas, los datos y los criterios de aceptación. Usted aprueba qué se va a construir antes de que escribamos código."
+          "title": "Construimos con su equipo",
+          "body": "Una persona técnica de su empresa participa unas horas por semana y su área de tecnología aprueba la arquitectura. Su empresa ve el avance en cada entrega; no recibe una caja negra al final."
         },
         {
-          "title": "Construimos con su equipo adentro",
-          "body": "Una persona técnica de su empresa participa unas horas por semana, y su área de tecnología aprueba la arquitectura."
+          "title": "Sin detener su operación",
+          "body": "Modernizamos por etapas: lo nuevo convive con lo que ya funciona hasta que su equipo lo valida, y el cambio se hace cuando está probado."
         },
         {
-          "title": "Lo dejamos operando",
-          "body": "Entregamos en producción y documentado. Su gente queda capaz de operar y extender lo que construimos."
+          "title": "Su empresa queda capaz",
+          "body": "Entregamos en producción y documentado, con la adopción y la gobernanza listas: su gente usa lo construido, lo opera y lo puede extender."
         },
         {
           "title": "Le decimos lo que no está listo",
           "body": "Si una idea no puede arrancar ya, se lo decimos, con lo que hay que preparar y en qué orden. Es parte de la evidencia, no una mala noticia."
         }
-      ],
-      "closing": "Por eso el caso de inversión de AI First Move se calcula sobre el caso ya construido, no sobre supuestos.",
-      "imageAlt": ""
+      ]
     },
     "team": {
       "eyebrow": "Nuestro equipo",
-      "title": "El <k>mismo equipo</k>, de la primera conversación a producción",
-      "intro": "Un solo equipo de datos y desarrollo en San José, Costa Rica. Las mismas personas que entienden su operación son las que construyen. Sin subcontrataciones ni intermediarios.",
+      "title": "Quien conversa con usted es quien escribe <k>el código</k>",
+      "intro": "Cuatro especialidades en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera llamada diseñan, construyen y acompañan la adopción. Sin intermediarios.",
       "proof": [
-        "Desde 2018 con empresas de Costa Rica y Latinoamérica.",
-        "Más de 50 flujos de datos funcionando en producción.",
-        "Datos y desarrollo en un solo equipo: nada se pierde entre proveedores."
+        "Desde 2018 con empresas de Costa Rica, Latinoamérica y Estados Unidos.",
+        "Más de 50 flujos de datos funcionando en producción."
+      ],
+      "roles": [
+        {
+          "title": "Ingeniería de datos",
+          "body": "Conecta sus sistemas y deja una sola fuente confiable."
+        },
+        {
+          "title": "Ciencia de datos",
+          "body": "Convierte su historial en predicciones que ayudan a decidir."
+        },
+        {
+          "title": "Ingeniería de IA",
+          "body": "Construye los asistentes y agentes que trabajan con la información de su empresa."
+        },
+        {
+          "title": "Desarrollo full-stack",
+          "body": "Crea las aplicaciones web y móviles que su gente usa todos los días."
+        }
       ],
       "members": [
         {
@@ -2795,51 +2800,66 @@
       ],
       "quote": "\"Un buen resultado no debería depender de quién le toque en el proyecto.\"",
       "quoteAuthor": "Walter Bonilla, fundador y líder técnico",
-      "imageAlt": "Ilustración de cinco personas que caminan de una mesa con una lupa hacia una máquina en funcionamiento",
+      "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
       "founderImageAlt": "Walter Bonilla, fundador de Cabana Data"
+    },
+    "clientRole": {
+      "title": "Lo que necesitamos de <k>su empresa</k>",
+      "intro": "Una modernización se adopta cuando su gente participa. Esto es lo que pedimos, desde el inicio.",
+      "items": [
+        "<b>Quien decide</b>, para definir la prioridad y aprobar qué se construye.",
+        "<b>Quienes conocen la operación</b>, en los talleres donde definimos la solución.",
+        "<b>Una persona técnica</b>, unas horas por semana durante la construcción.",
+        "<b>Acceso a sus sistemas</b>, de lectura o en pantalla compartida."
+      ]
     },
     "techAlly": {
       "eyebrow": "Para el área de tecnología",
       "title": "Usted define la estrategia; nosotros la llevamos a <k>producción</k> con su equipo",
-      "body": "Somos el aliado de su área de tecnología, no su reemplazo. Trabajamos con la arquitectura que usted aprueba y lo dejamos todo documentado para que su gente lo opere.",
+      "body": "Trabajamos con su área de tecnología, no en su lugar. La arquitectura es la que usted aprueba y todo queda documentado para que su gente lo opere.",
       "items": [
         "La arquitectura y la seguridad se definen y se aprueban con usted.",
-        "Trabajamos sobre los sistemas y los datos que ya tiene.",
-        "Su equipo participa en la construcción; no recibe una caja negra.",
+        "Trabajamos sobre los sistemas y los datos que ya tiene, con las tecnologías que su equipo puede mantener.",
+        "Su equipo participa en la construcción; su empresa no recibe una caja negra.",
         "Cada entrega queda documentada: qué se construyó, cómo funciona y cómo se opera.",
-        "Después del primer resultado, seguimos construyendo con su equipo en las áreas que usted priorice."
+        "Su equipo queda capaz de operar y extender lo construido. Si decide seguir, priorizamos juntos lo siguiente."
       ]
     },
     "principle": {
-      "eyebrow": "IA con supervisión humana",
-      "title": "La IA propone, su equipo <k>decide</k>",
-      "body": "La IA lee, analiza, recomienda o redacta. Una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción en semanas sin abrir un riesgo que después tenga que explicar en junta.",
+      "eyebrow": "Adopción de IA con supervisión humana",
+      "title": "IA a la medida, que su empresa <k>adopta y gobierna</k>",
+      "body": "Diseñamos la IA a la medida de su negocio para que su equipo la adopte, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa.",
       "items": [
         "Una persona aprueba antes de enviar, modificar registros o mover dinero.",
-        "Automatizar una decisión significa automatizar su análisis y su recomendación. La decisión sigue siendo de su equipo.",
+        "Automatizar una decisión significa automatizar su análisis y su recomendación. La decisión sigue siendo de su empresa.",
         "En el primer caso con AI First Move, la solución la usan personas de su empresa, no clientes ni terceros."
       ],
       "link": "Ver Automatización con agentes de IA"
+    },
+    "continuity": {
+      "eyebrow": "Después de entregar",
+      "title": "Su empresa queda <k>capaz</k> de seguir sin nosotros. Nuestros clientes principales han elegido continuar.",
+      "body": "Lo construido queda en manos de su gente, documentado y en producción. Cuando aparece la siguiente necesidad, la resuelve un equipo que ya conoce su negocio.",
+      "proof": [
+        "Más de 3 años con una empresa de bebidas y distribución.",
+        "2 años de trabajo continuo con una empresa de servicios de marketing."
+      ]
     },
     "notDo": {
       "title": "Lo que <k>no hacemos</k>",
       "items": [
         "No recomendamos desde un benchmark genérico. Todo sale de su operación.",
-        "No entregamos algo que se apaga al terminar. Lo que construimos queda en producción, operado por su equipo.",
+        "No entregamos algo que se apaga al terminar. Lo que construimos queda en producción, en manos de su empresa.",
         "No ponemos a la IA a actuar sola sobre sus clientes, sus registros o su dinero.",
         "No le pedimos que ordene sus datos antes de empezar con IA.",
+        "No detenemos su operación para modernizarla.",
         "No reemplazamos a su área de tecnología: trabajamos con ella."
       ]
     },
     "cta": {
-      "title": "¿En qué punto está su empresa?",
-      "doors": [
-        "Tenemos varias ideas y no sabemos cuál → Ruta IA",
-        "Tenemos una idea elegida por la dirección → AI First Move",
-        "Tenemos un tema concreto de datos, conocimiento, automatización o software → Lo que hacemos"
-      ],
-      "body": "Si no está seguro, lo revisamos en una conversación de 20 minutos con quien decide la inversión.",
-      "button": "Agendar una conversación"
+      "title": "Agende un primer diagnóstico con un experto",
+      "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "button": "Hablar con un experto"
     }
   },
   "loQueHacemos": {
@@ -2849,7 +2869,7 @@
       "eyebrow": "Lo que hacemos",
       "title": "Lo que hacemos: cinco cambios que llevamos a producción en su empresa",
       "subtitle": "Cada área describe cómo opera su empresa antes y después. Todo termina en producción, documentado y operado por su equipo.",
-      "cta": "Agendar una conversación"
+      "cta": "Hablar con un experto"
     },
     "areas": {
       "title": "Cinco áreas, un mismo criterio: que funcione en <k>su operación</k>",
@@ -2911,7 +2931,7 @@
         "Especificamos antes de construir, desde sus procesos reales.",
         "Construimos con su equipo, con la arquitectura que su área de tecnología aprueba.",
         "Entregamos en producción, documentado para que su gente lo opere.",
-        "La IA propone, su equipo decide."
+        "IA a la medida, que su empresa adopta y gobierna."
       ],
       "link": "Ver cómo trabajamos"
     },
@@ -2939,9 +2959,9 @@
       }
     ],
     "cta": {
-      "title": "¿Qué cambio necesita su empresa primero?",
-      "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos por dónde conviene empezar.",
-      "button": "Agendar una conversación"
+      "title": "Agende un primer diagnóstico con un experto",
+      "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "button": "Hablar con un experto"
     },
     "meta": {
       "title": "Soluciones de IA y datos para empresas | Cabana Data",
@@ -2961,7 +2981,7 @@
           "Integraciones automáticas entre sus sistemas",
           "Gobierno de datos y documentación"
         ],
-        "cta": "Agendar una conversación"
+        "cta": "Hablar con un experto"
       },
       "moment": {
         "title": "Cuando cada área llega con su <k>propio número</k>",
@@ -3060,8 +3080,8 @@
       ],
       "cta": {
         "title": "¿Cuánto tiempo pierde hoy su equipo juntando datos?",
-        "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos sus fuentes y por dónde conviene empezar.",
-        "button": "Agendar una conversación"
+        "body": "En una llamada de 20 minutos, un experto revisa sus fuentes, le da un primer diagnóstico y le recomienda qué ordenar primero.",
+        "button": "Hablar con un experto"
       },
       "meta": {
         "title": "Modernización de datos para empresas | Cabana Data",
@@ -3080,7 +3100,7 @@
           "Respuestas que citan la fuente",
           "Acceso según los permisos de cada persona"
         ],
-        "cta": "Agendar una conversación"
+        "cta": "Hablar con un experto"
       },
       "moment": {
         "title": "Cuando lo que la empresa sabe vive en <k>pocas cabezas</k>",
@@ -3179,8 +3199,8 @@
       ],
       "cta": {
         "title": "¿Cuántas veces al día alguien interrumpe a su experto para preguntar lo mismo?",
-        "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos qué conocimiento conviene poner a disposición primero.",
-        "button": "Agendar una conversación"
+        "body": "En una llamada de 20 minutos, un experto revisa su caso y le recomienda qué conocimiento poner a disposición primero.",
+        "button": "Hablar con un experto"
       },
       "meta": {
         "title": "Conocimiento empresarial disponible con IA | Cabana Data",
@@ -3199,7 +3219,7 @@
           "Detección de anomalías y riesgo",
           "Modelos en producción, monitoreados"
         ],
-        "cta": "Agendar una conversación"
+        "cta": "Hablar con un experto"
       },
       "moment": {
         "title": "Cuando decisiones importantes dependen de la <k>intuición</k>",
@@ -3302,8 +3322,8 @@
       ],
       "cta": {
         "title": "¿Qué decisión de su empresa todavía depende de la intuición?",
-        "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos qué decisión conviene mejorar primero y con qué datos.",
-        "button": "Agendar una conversación"
+        "body": "En una llamada de 20 minutos, un experto revisa qué decisión quiere mejorar y le dice con qué datos conviene empezar.",
+        "button": "Hablar con un experto"
       },
       "meta": {
         "title": "Ciencia de datos y machine learning | Cabana Data",
@@ -3322,7 +3342,7 @@
           "Agentes conectados a sus sistemas",
           "Aprobación de su equipo antes de cada acción"
         ],
-        "cta": "Agendar una conversación"
+        "cta": "Hablar con un experto"
       },
       "moment": {
         "title": "Cuando su equipo pasa el día revisando, clasificando y <k>conciliando</k>",
@@ -3421,8 +3441,8 @@
       ],
       "cta": {
         "title": "¿Cuántas horas dedica su equipo a preparar decisiones?",
-        "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos qué proceso conviene automatizar primero.",
-        "button": "Agendar una conversación"
+        "body": "En una llamada de 20 minutos, un experto revisa sus procesos y le recomienda cuál automatizar primero.",
+        "button": "Hablar con un experto"
       },
       "meta": {
         "title": "Automatización con agentes de IA | Cabana Data",
@@ -3441,7 +3461,7 @@
           "Desarrollo web a la medida",
           "Modernización de sistemas legacy"
         ],
-        "cta": "Agendar una conversación"
+        "cta": "Hablar con un experto"
       },
       "moment": {
         "title": "Cuando el sistema <k>frena</k> la operación",
@@ -3540,8 +3560,8 @@
       ],
       "cta": {
         "title": "¿Qué sistema frena hoy a su equipo?",
-        "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos su situación y por dónde conviene empezar.",
-        "button": "Agendar una conversación"
+        "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+        "button": "Hablar con un experto"
       },
       "meta": {
         "title": "Productos digitales con IA integrada | Cabana Data",
@@ -3556,25 +3576,25 @@
   },
   "contacto": {
     "meta": {
-      "title": "Contacto | Converse 20 minutos con Cabana Data",
+      "title": "Contacto | Hable con un experto de Cabana Data",
       "description": "Modernizamos los datos y la tecnología de su empresa con un equipo en Costa Rica. Cuéntenos qué quiere resolver y reserve 20 minutos con nosotros.",
       "ogTitle": "Converse 20 minutos con Cabana Data sobre lo que quiere resolver",
       "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos 20 minutos."
     },
     "hero": {
       "eyebrow": "Contacto",
-      "title": "Conversemos 20 minutos sobre lo que quiere resolver con IA",
-      "body": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos una conversación de 20 minutos. Sin compromiso."
+      "title": "Hable con un experto y salga con una recomendación para su caso",
+      "body": "Cuéntenos qué quiere resolver y elija un horario. En 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le dice por dónde empezaría. Sin compromiso."
     },
     "confianza": {
-      "title": "Qué pasa después de enviar",
+      "title": "Qué recibe en la llamada",
       "items": [
-        "Recibe una confirmación en su correo en segundos.",
-        "Le responde una persona de nuestro equipo, no un sistema automático.",
-        "Si hay una oportunidad, reservamos 20 minutos. Conviene que participe quien decide la inversión.",
-        "Si no somos el aliado adecuado, se lo decimos."
+        "Una lectura de su caso, hecha por quien diseña y construye las soluciones.",
+        "Un primer diagnóstico: qué se puede resolver pronto y qué hay que preparar.",
+        "Una recomendación de por dónde empezar y el siguiente paso, si conviene avanzar.",
+        "Una respuesta franca: si no somos el equipo adecuado, se lo decimos."
       ],
-      "plazo": "La respuesta llega en un día hábil."
+      "plazo": "Elija su horario al enviar el formulario. Si prefiere que le escribamos, le respondemos en un día hábil."
     },
     "paso1": {
       "progreso": "Paso 1 de 2",
@@ -3609,7 +3629,7 @@
         "label": "Quiero recibir contenido ocasional de Cabana Data (opcional)"
       },
       "boton": {
-        "normal": "Quiero conversar 20 minutos",
+        "normal": "Elegir horario con un experto",
         "cargando": "Enviando…"
       }
     },
@@ -3624,7 +3644,7 @@
     "paso2": {
       "progreso": "Paso 2 de 2",
       "title": "Recibimos su solicitud, {nombre}",
-      "body": "Ya tiene una confirmación en su correo. Elija un horario para conversar 20 minutos, o ayúdenos a prepararnos con unas preguntas breves.",
+      "body": "Ya tiene una confirmación en su correo. Elija el horario de su llamada. Si nos responde unas preguntas breves, el experto llega con su caso revisado.",
       "calendario": {
         "title": "Elija un horario de 20 minutos",
         "ayuda": "Si prefiere no reservar ahora, le enviamos el enlace por correo.",
@@ -3650,7 +3670,7 @@
       }
     },
     "reservado": {
-      "title": "Su conversación quedó reservada",
+      "title": "Su llamada con un experto quedó reservada",
       "body": "Le enviamos la invitación a su correo. Si necesita cambiar el horario, use el enlace de esa invitación.",
       "enlace": "Mientras tanto, conozca cómo trabajamos"
     },

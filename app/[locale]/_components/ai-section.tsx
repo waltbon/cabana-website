@@ -1,7 +1,7 @@
 import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { ArrowRight, ArrowUpRight, CalendarRange, CornerDownRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CalendarRange, CornerDownRight, UserCheck } from "lucide-react";
 import { ServiceLink } from "@/components/service-link";
 import { cn } from "@/lib/utils";
 
@@ -34,10 +34,14 @@ const themes = [
   },
 ];
 
-/** "IA desde el inicio" (#ia): the two AI services in parallel to the modernization (design: CH-inicio-v3). */
+/**
+ * "IA desde el inicio" (#ia): the AI adoption principle (the section's one brand
+ * gradient) and the two AI services, in parallel to the modernization.
+ */
 export async function AiSection() {
-  const [t, tServices] = await Promise.all([
+  const [t, tPrinciple, tServices] = await Promise.all([
     getTranslations("inicio.ai"),
+    getTranslations("inicio.principle"),
     getTranslations("inicio.services"),
   ]);
   const items = tServices.raw("items") as Service[];
@@ -48,6 +52,13 @@ export async function AiSection() {
         <div className="flex flex-col gap-4">
           <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-muted-foreground">{t("intro")}</p>
+        </div>
+        <div className="flex flex-col gap-4 rounded-xl bg-linear-to-tr from-cabana-green to-[#c6f590] p-6 text-cabana-dark md:flex-row md:items-start md:gap-8 md:p-10">
+          <UserCheck className="size-10 shrink-0" aria-hidden />
+          <div className="flex flex-col gap-3">
+            <h3 className="text-cabana-dark">{tPrinciple("title")}</h3>
+            <p className="text-lg">{tPrinciple("body")}</p>
+          </div>
         </div>
         <div className="grid gap-6 md:grid-cols-2">
           {items.map((item, idx) => {

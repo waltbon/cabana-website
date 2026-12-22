@@ -8,7 +8,7 @@ interface TrustBlockProps {
   className?: string;
 }
 
-/** "Qué pasa después de enviar": plain HTML text so crawlers and AI read it. */
+/** "Qué recibe en la llamada": plain HTML text so crawlers and AI read it. */
 export function TrustBlock({ title, items, tone, className }: TrustBlockProps) {
   const dark = tone === "dark";
   return (

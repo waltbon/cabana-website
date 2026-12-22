@@ -1,95 +1,165 @@
-# Cómo trabajamos — copy v2
+# Copy web · Cómo trabajamos
 
-v1: Drive "Copy web · Cómo trabajamos (v1 borrador)", 2026-10-25. v2 (2026-11-11) reescrita por indicación de dirección: menos narrativa, más directa, y **sin hablar de trabajar con IA** (el Home ya lo cubre). El foco es la efectividad, la seriedad y la preparación mediante sistemas propios, y la capacidad de ir al grano. Base de contenido: Constitución de Sistemas v1.0 (sin códigos internos, nombres de instrumentos ni tiers).
+Dic 21, 2026 · v3 · @Walter Bonilla
 
-Decisiones: D-009 (retiro de /about), D-010 (equipo sin Sergio ni Rebeca, sin bitácora, sin cita), D-011 (enfoque y término SEO).
+> Copia en el repo del Google Doc 6M-02.4 (Drive `1ItX1SxMwyJ5PvJZxRsuiBszkSl4RFtYVjxtwRKN4f_k`), sincronizada el 2026-12-21. Manda el Google Doc. Reemplaza la v2 (`docs/copy-web-v2/6M-02.4-como-trabajamos.md`).
 
-Término SEO: marca + método ("cómo trabajamos", "metodología de consultoría"). Los nombres de servicio Ruta IA y AI First Move se mantienen.
+Orden de la página: hero → primera llamada → método → equipo → lo que necesitamos de su empresa → área de tecnología → IA → después de entregar → lo que no hacemos → CTA final.
 
-## Metadatos
-
-| Clave | Texto |
-|---|---|
-| comoTrabajamos.meta.title | Cómo trabajamos: un sistema para cada proyecto \| Cabana Data |
-| comoTrabajamos.meta.description | Sistemas propios con fases, entregables y criterios de salida verificables. De Ruta IA en 4 semanas a un caso en producción en 10 semanas. |
-| comoTrabajamos.meta.ogTitle | Cómo trabajamos: un sistema para cada proyecto |
-| comoTrabajamos.meta.ogDescription | Fases definidas, entregables con nombre y una condición clara para dar cada fase por terminada. |
-
-## Apertura
+## Metadatos SEO
 
 | Clave | Texto |
-|---|---|
-| comoTrabajamos.hero.eyebrow | Cómo trabajamos |
-| comoTrabajamos.hero.title (H1) | Cómo trabajamos: un sistema para cada proyecto, no improvisación |
-| comoTrabajamos.hero.body | Cada servicio se ejecuta con un método propio. Fases definidas, entregables con nombre y una condición clara para dar cada fase por terminada. Cualquier persona de nuestro equipo llega al mismo resultado. |
-| comoTrabajamos.hero.imageAlt | Balanza en la que una pila de bloques de datos pesa más que unos globos de diálogo vacíos, con dos personas al pie |
+| --- | --- |
+| `comoTrabajamos.meta.title` | Cómo trabajamos con su empresa, de principio a fin \| Cabana Data |
+| `comoTrabajamos.meta.description` | Definimos juntos, construimos con su equipo y su empresa queda capaz de operar lo construido, sin detener su negocio. Hable con un experto. |
+| `comoTrabajamos.meta.ogTitle` | Cómo trabajamos: una modernización que su empresa adopta |
+| `comoTrabajamos.meta.ogDescription` | Talleres con su gente, construcción con su equipo e IA a la medida que su empresa gobierna. |
+| `comoTrabajamos.meta.breadcrumbHome` | Inicio |
 
-## Lo que tiene cada sistema
+Término SEO de marca + método: pendiente. Slug sin cambio: `/como-trabajamos` (`/en/how-we-work`).
 
-| Clave | Texto |
-|---|---|
-| comoTrabajamos.systems.title | Lo que tiene cada sistema |
-| comoTrabajamos.systems.items[0] | **Fases en orden** Cada una con lo que necesita y lo que entrega. |
-| comoTrabajamos.systems.items[1] | **Entregables con nombre** Usted sabe qué recibe antes de empezar. |
-| comoTrabajamos.systems.items[2] | **Herramientas probadas** Plantillas y guiones de taller que usamos en cada proyecto. |
-| comoTrabajamos.systems.items[3] | **Criterio de salida** Una fase termina cuando se cumple algo que usted puede verificar, no cuando se acaba el tiempo. |
-
-## Usted aprueba antes de avanzar
+## Hero
 
 | Clave | Texto |
-|---|---|
-| comoTrabajamos.approval.title | Usted aprueba antes de avanzar |
-| comoTrabajamos.approval.body | Si una fase condiciona lo que sigue, se detiene hasta su aprobación. Nada se construye sobre algo que usted no validó. |
+| --- | --- |
+| `comoTrabajamos.hero.eyebrow` | Cómo trabajamos |
+| `comoTrabajamos.hero.title` | Una modernización que su empresa adopta |
+| `comoTrabajamos.hero.body[0]` | La tecnología cambia una empresa cuando su gente la usa. Por eso cada proyecto parte de los objetivos de su negocio, se construye con su equipo y termina con una empresa capaz de operarlo. |
+| `comoTrabajamos.hero.body[1]` | Cada recomendación sale de su gente y de sus sistemas, no de un benchmark genérico. Y cada solución queda funcionando en su operación, no en una presentación. |
+| `comoTrabajamos.hero.imageAlt` | Balanza en la que una pila de bloques de datos pesa más que unos globos de diálogo vacíos, con dos personas al pie |
+| `comoTrabajamos.hero.cta` | Hablar con un experto |
 
-## Dos servicios, en orden
-
-Reutiliza el diagrama de `inicio.journey.steps`.
+## La primera llamada
 
 | Clave | Texto |
-|---|---|
-| comoTrabajamos.journey.title | Dos servicios, en orden |
-| comoTrabajamos.journey.items[0] | **Ruta IA · 4 semanas** Sus 5 mejores oportunidades y cuáles soportan hoy sus datos. |
-| comoTrabajamos.journey.items[1] | **AI First Move · 10 semanas** Un caso en producción y el caso de inversión. |
-| comoTrabajamos.journey.note | Ruta IA no es obligatorio. Precio y alcance fijos. |
+| --- | --- |
+| `comoTrabajamos.firstCall.title` | En 20 minutos sabe por dónde empezar |
+| `comoTrabajamos.firstCall.intro` | Habla con un experto de nuestro equipo, no con un vendedor. |
+| `comoTrabajamos.firstCall.items[0].title` | Usted nos cuenta su situación |
+| `comoTrabajamos.firstCall.items[0].body` | Qué quiere resolver, qué sistemas usa y qué ha intentado. No necesita preparar nada. |
+| `comoTrabajamos.firstCall.items[1].title` | Recibe un primer diagnóstico |
+| `comoTrabajamos.firstCall.items[1].body` | Le decimos qué vemos en su caso: qué se puede resolver pronto y qué hay que preparar. |
+| `comoTrabajamos.firstCall.items[2].title` | Sale con una recomendación |
+| `comoTrabajamos.firstCall.items[2].body` | Por dónde empezar y cuál sería el siguiente paso. Si no somos el equipo adecuado, se lo decimos. |
+
+## El método
+
+| Clave | Texto |
+| --- | --- |
+| `comoTrabajamos.method.title` | Así avanza cada proyecto |
+| `comoTrabajamos.method.intro` | La ingeniería de software y datos es lo que hace que una solución funcione en su operación. Este es el método que seguimos en cada proyecto, de datos, de aplicaciones o de IA. |
+| `comoTrabajamos.method.items[0].title` | Definimos juntos |
+| `comoTrabajamos.method.items[0].body` | En talleres con quienes conocen la operación entendemos cómo trabaja su negocio, y revisamos sus sistemas directamente, con acceso de lectura o en pantalla compartida. Antes de escribir código documentamos las reglas, los datos y los criterios de aceptación, y usted aprueba qué se va a construir. |
+| `comoTrabajamos.method.items[1].title` | Construimos con su equipo |
+| `comoTrabajamos.method.items[1].body` | Una persona técnica de su empresa participa unas horas por semana y su área de tecnología aprueba la arquitectura. Su empresa ve el avance en cada entrega; no recibe una caja negra al final. |
+| `comoTrabajamos.method.items[2].title` | Sin detener su operación |
+| `comoTrabajamos.method.items[2].body` | Modernizamos por etapas: lo nuevo convive con lo que ya funciona hasta que su equipo lo valida, y el cambio se hace cuando está probado. |
+| `comoTrabajamos.method.items[3].title` | Su empresa queda capaz |
+| `comoTrabajamos.method.items[3].body` | Entregamos en producción y documentado, con la adopción y la gobernanza listas: su gente usa lo construido, lo opera y lo puede extender. |
+| `comoTrabajamos.method.items[4].title` | Le decimos lo que no está listo |
+| `comoTrabajamos.method.items[4].body` | Si una idea no puede arrancar ya, se lo decimos, con lo que hay que preparar y en qué orden. Es parte de la evidencia, no una mala noticia. |
+
+## El equipo
+
+| Clave | Texto |
+| --- | --- |
+| `comoTrabajamos.team.eyebrow` | Nuestro equipo |
+| `comoTrabajamos.team.title` | Quien conversa con usted es quien escribe el código |
+| `comoTrabajamos.team.intro` | Cuatro especialidades en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera llamada diseñan, construyen y acompañan la adopción. Sin intermediarios. |
+| `comoTrabajamos.team.proof[0]` | Desde 2018 con empresas de Costa Rica, Latinoamérica y Estados Unidos. |
+| `comoTrabajamos.team.proof[1]` | Más de 50 flujos de datos funcionando en producción. |
+| `comoTrabajamos.team.roles[0].title` | Ingeniería de datos |
+| `comoTrabajamos.team.roles[0].body` | Conecta sus sistemas y deja una sola fuente confiable. |
+| `comoTrabajamos.team.roles[1].title` | Ciencia de datos |
+| `comoTrabajamos.team.roles[1].body` | Convierte su historial en predicciones que ayudan a decidir. |
+| `comoTrabajamos.team.roles[2].title` | Ingeniería de IA |
+| `comoTrabajamos.team.roles[2].body` | Construye los asistentes y agentes que trabajan con la información de su empresa. |
+| `comoTrabajamos.team.roles[3].title` | Desarrollo full-stack |
+| `comoTrabajamos.team.roles[3].body` | Crea las aplicaciones web y móviles que su gente usa todos los días. |
+| `comoTrabajamos.team.members[0]` | Walter · Fundador y líder técnico |
+| `comoTrabajamos.team.members[1]` | Evelyn · Gerente administrativa |
+| `comoTrabajamos.team.members[2]` | Thomas · Científico de datos |
+| `comoTrabajamos.team.members[3]` | Eduardo · Ingeniero de datos |
+| `comoTrabajamos.team.members[4]` | Melissa · Desarrolladora full-stack |
+| `comoTrabajamos.team.quote` | "Un buen resultado no debería depender de quién le toque en el proyecto." |
+| `comoTrabajamos.team.quoteAuthor` | Walter Bonilla, fundador y líder técnico |
+| `comoTrabajamos.team.imageAlt` | Equipo de Cabana Data en su oficina de San José, Costa Rica |
+| `comoTrabajamos.team.founderImageAlt` | Walter Bonilla, fundador de Cabana Data |
+
+Foto: `public/inicio/equipo-cabana.webp`, la misma de Inicio.
+
+## Lo que necesitamos de su empresa
+
+| Clave | Texto |
+| --- | --- |
+| `comoTrabajamos.clientRole.title` | Lo que necesitamos de su empresa |
+| `comoTrabajamos.clientRole.intro` | Una modernización se adopta cuando su gente participa. Esto es lo que pedimos, desde el inicio. |
+| `comoTrabajamos.clientRole.items[0]` | **Quien decide**, para definir la prioridad y aprobar qué se construye. |
+| `comoTrabajamos.clientRole.items[1]` | **Quienes conocen la operación**, en los talleres donde definimos la solución. |
+| `comoTrabajamos.clientRole.items[2]` | **Una persona técnica**, unas horas por semana durante la construcción. |
+| `comoTrabajamos.clientRole.items[3]` | **Acceso a sus sistemas**, de lectura o en pantalla compartida. |
+
+## Para el área de tecnología
+
+| Clave | Texto |
+| --- | --- |
+| `comoTrabajamos.techAlly.eyebrow` | Para el área de tecnología |
+| `comoTrabajamos.techAlly.title` | Usted define la estrategia; nosotros la llevamos a producción con su equipo |
+| `comoTrabajamos.techAlly.body` | Trabajamos con su área de tecnología, no en su lugar. La arquitectura es la que usted aprueba y todo queda documentado para que su gente lo opere. |
+| `comoTrabajamos.techAlly.items[0]` | La arquitectura y la seguridad se definen y se aprueban con usted. |
+| `comoTrabajamos.techAlly.items[1]` | Trabajamos sobre los sistemas y los datos que ya tiene, con las tecnologías que su equipo puede mantener. |
+| `comoTrabajamos.techAlly.items[2]` | Su equipo participa en la construcción; su empresa no recibe una caja negra. |
+| `comoTrabajamos.techAlly.items[3]` | Cada entrega queda documentada: qué se construyó, cómo funciona y cómo se opera. |
+| `comoTrabajamos.techAlly.items[4]` | Su equipo queda capaz de operar y extender lo construido. Si decide seguir, priorizamos juntos lo siguiente. |
+
+## IA a la medida, que su empresa adopta y gobierna
+
+| Clave | Texto |
+| --- | --- |
+| `comoTrabajamos.principle.eyebrow` | Adopción de IA con supervisión humana |
+| `comoTrabajamos.principle.title` | IA a la medida, que su empresa adopta y gobierna |
+| `comoTrabajamos.principle.body` | Diseñamos la IA a la medida de su negocio para que su equipo la adopte, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa. |
+| `comoTrabajamos.principle.items[0]` | Una persona aprueba antes de enviar, modificar registros o mover dinero. |
+| `comoTrabajamos.principle.items[1]` | Automatizar una decisión significa automatizar su análisis y su recomendación. La decisión sigue siendo de su empresa. |
+| `comoTrabajamos.principle.items[2]` | En el primer caso con AI First Move, la solución la usan personas de su empresa, no clientes ni terceros. |
+| `comoTrabajamos.principle.link` | Ver Automatización con agentes de IA |
+
+## Después de entregar
+
+| Clave | Texto |
+| --- | --- |
+| `comoTrabajamos.continuity.eyebrow` | Después de entregar |
+| `comoTrabajamos.continuity.title` | Su empresa queda capaz de seguir sin nosotros. Nuestros clientes principales han elegido continuar. |
+| `comoTrabajamos.continuity.body` | Lo construido queda en manos de su gente, documentado y en producción. Cuando aparece la siguiente necesidad, la resuelve un equipo que ya conoce su negocio. |
+| `comoTrabajamos.continuity.proof[0]` | Más de 3 años con una empresa de bebidas y distribución. |
+| `comoTrabajamos.continuity.proof[1]` | 2 años de trabajo continuo con una empresa de servicios de marketing. |
 
 ## Lo que no hacemos
 
 | Clave | Texto |
-|---|---|
-| comoTrabajamos.notDo.title | Lo que no hacemos |
-| comoTrabajamos.notDo.items[0] | **Trabajo que nadie pidió** Cada resultado lo usa la fase siguiente o lo recibe usted. |
-| comoTrabajamos.notDo.items[1] | **Alcances que crecen sin avisar** Lo que no entra se dice desde el inicio. |
-| comoTrabajamos.notDo.items[2] | **Entregables que se apagan al terminar** |
-
-## Equipo
-
-| Clave | Texto |
-|---|---|
-| comoTrabajamos.team.title | El mismo equipo, del diagnóstico a producción |
-| comoTrabajamos.team.intro | Un solo equipo en San José, Costa Rica, sin subcontrataciones. |
-| comoTrabajamos.team.proof[0] | 2018 · Desde |
-| comoTrabajamos.team.proof[1] | 50+ · Flujos de datos en producción |
-| comoTrabajamos.team.members | Walter · Fundador y líder técnico; Evelyn · Gerente administrativa; Thomas · Científico de datos; Eduardo · Ingeniero de datos; Melissa · Desarrolladora full-stack |
-| comoTrabajamos.team.imageAlt | Ilustración de cinco personas que caminan de una mesa con una lupa hacia una máquina en funcionamiento |
-
-## Fundador (antes del CTA, D-012)
-
-| Clave | Texto |
-|---|---|
-| comoTrabajamos.founder.quote | Un buen resultado no debería depender de quién le toque en el proyecto. Por eso cada servicio sigue un sistema: cualquiera de nuestro equipo llega al mismo resultado. |
-| comoTrabajamos.founder.name | Walter Bonilla |
-| comoTrabajamos.founder.role | Fundador y líder técnico |
-| comoTrabajamos.founder.imageAlt | Walter Bonilla, fundador de Cabana Data |
+| --- | --- |
+| `comoTrabajamos.notDo.title` | Lo que no hacemos |
+| `comoTrabajamos.notDo.items[0]` | No recomendamos desde un benchmark genérico. Todo sale de su operación. |
+| `comoTrabajamos.notDo.items[1]` | No entregamos algo que se apaga al terminar. Lo que construimos queda en producción, en manos de su empresa. |
+| `comoTrabajamos.notDo.items[2]` | No ponemos a la IA a actuar sola sobre sus clientes, sus registros o su dinero. |
+| `comoTrabajamos.notDo.items[3]` | No le pedimos que ordene sus datos antes de empezar con IA. |
+| `comoTrabajamos.notDo.items[4]` | No detenemos su operación para modernizarla. |
+| `comoTrabajamos.notDo.items[5]` | No reemplazamos a su área de tecnología: trabajamos con ella. |
 
 ## CTA final
 
 | Clave | Texto |
-|---|---|
-| comoTrabajamos.cta.title | ¿En qué punto está su empresa? |
-| comoTrabajamos.cta.doors[0] | No sé por dónde empezar → Ruta IA |
-| comoTrabajamos.cta.doors[1] | Ya tengo la idea → AI First Move |
-| comoTrabajamos.cta.button | Agendar una conversación |
+| --- | --- |
+| `comoTrabajamos.cta.title` | Agende un primer diagnóstico con un experto |
+| `comoTrabajamos.cta.body` | En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión. |
+| `comoTrabajamos.cta.button` | Hablar con un experto |
 
-## Datos estructurados
+Mismo cierre que Inicio y Lo que hacemos.
 
-`AboutPage` (name = meta.title, description = meta.description, url /como-trabajamos, about = Services Ruta IA y AI First Move, publisher Organization) + `BreadcrumbList` Inicio → Cómo trabajamos.
+## Datos estructurados (JSON-LD)
+
+`AboutPage` + `BreadcrumbList` (Inicio → Cómo trabajamos).
+
+- `about`: `Service` Ruta IA, AI First Move y Lo que hacemos.
+- `publisher.description`: frase de definición de Inicio (`footer.tagline`).
+- `publisher.areaServed`: `["Costa Rica", "Latinoamérica", "Estados Unidos"]`.

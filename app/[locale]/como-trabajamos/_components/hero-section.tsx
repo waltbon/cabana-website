@@ -1,8 +1,10 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 
-/** Split hero (ServiceHero layout) without CTAs: copy on dark, 1:1 illustration on the right. */
+/** Split hero (ServiceHero layout) with one CTA: copy on dark, 1:1 illustration on the right. */
 export async function HeroSection() {
   const t = await getTranslations("comoTrabajamos.hero");
 
@@ -31,6 +33,9 @@ export async function HeroSection() {
               {p}
             </p>
           ))}
+          <Button asChild size="lg" className="w-full sm:w-auto sm:self-start">
+            <Link href="/contact">{t("cta")}</Link>
+          </Button>
         </div>
       </div>
     </section>
