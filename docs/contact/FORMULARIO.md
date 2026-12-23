@@ -1,11 +1,11 @@
 # Formulario de contacto de Cabana Data
 
-Formulario en dos pasos para que una persona pida una conversación de 20 minutos. Vive en `/contact` (paso 1) y `/contact/gracias` (paso 2). Guía técnica: [`README.md`](README.md).
+Formulario en dos pasos para que una persona pida una conversación de 30 minutos. Vive en `/contact` (paso 1) y `/contact/gracias` (paso 2). Guía técnica: [`README.md`](README.md).
 
 ## Cómo funciona
 
 1. **Paso 1** (`/contact`): la persona deja nombre, correo, empresa y qué quiere resolver. Al enviar se crea un contacto en ClickUp, se le manda un correo de confirmación y el equipo recibe un aviso interno.
-2. **Paso 2** (`/contact/gracias`): la persona elige un horario de 20 minutos en el calendario de Google y, si quiere, responde dos preguntas opcionales (cargo y área de tecnología) que actualizan el mismo contacto. Ninguna respuesta bloquea el calendario.
+2. **Paso 2** (`/contact/gracias`): la persona elige un horario de 30 minutos en el calendario de Google y, si quiere, responde dos preguntas opcionales (cargo y área de tecnología) que actualizan el mismo contacto. Ninguna respuesta bloquea el calendario.
 
 Notas:
 - Los datos se guardan al terminar el paso 1, aunque la persona no continúe.

@@ -2136,7 +2136,7 @@
     },
     "cta": {
       "title": "Already have the idea? Let's take it to production.",
-      "body": "In a 20-minute call, an expert reviews your idea and tells you whether it can start now or what still needs to be prepared.",
+      "body": "In a 30-minute call, an expert reviews your idea and tells you whether it can start now or what still needs to be prepared.",
       "button": "Talk to an expert"
     }
   },
@@ -2238,7 +2238,7 @@
     },
     "cta": {
       "title": "Tell us what you want to build",
-      "body": "In a 20-minute conversation with whoever owns the investment decision, we review the scope and explain how we would quote it.",
+      "body": "In a 30-minute conversation with whoever owns the investment decision, we review the scope and explain how we would quote it.",
       "button": "Book a conversation"
     },
     "common": {
@@ -2699,7 +2699,7 @@
     },
     "cta": {
       "title": "Book a first diagnosis with an expert",
-      "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2722,7 +2722,7 @@
       "cta": "Talk to an expert"
     },
     "firstCall": {
-      "title": "In 20 minutes you'll know <k>where to start</k>",
+      "title": "In 30 minutes you'll know <k>where to start</k>",
       "intro": "You talk to an expert from our team, not a salesperson.",
       "items": [
         {
@@ -2873,7 +2873,7 @@
     },
     "cta": {
       "title": "Book a first diagnosis with an expert",
-      "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2975,7 +2975,7 @@
     ],
     "cta": {
       "title": "Book a first diagnosis with an expert",
-      "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     },
     "meta": {
@@ -3095,7 +3095,7 @@
       ],
       "cta": {
         "title": "How much time does your team lose today gathering data?",
-        "body": "In a 20-minute call, an expert reviews your sources, gives you a first diagnosis and recommends what to put in order first.",
+        "body": "In a 30-minute call, an expert reviews your sources, gives you a first diagnosis and recommends what to put in order first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3214,7 +3214,7 @@
       ],
       "cta": {
         "title": "How many times a day does someone interrupt your expert to ask the same thing?",
-        "body": "In a 20-minute call, an expert reviews your case and recommends which knowledge to make available first.",
+        "body": "In a 30-minute call, an expert reviews your case and recommends which knowledge to make available first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3337,7 +3337,7 @@
       ],
       "cta": {
         "title": "Which decision in your company still depends on intuition?",
-        "body": "In a 20-minute call, an expert reviews which decision you want to improve and tells you which data to start with.",
+        "body": "In a 30-minute call, an expert reviews which decision you want to improve and tells you which data to start with.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3456,7 +3456,7 @@
       ],
       "cta": {
         "title": "How many hours does your team spend preparing decisions?",
-        "body": "In a 20-minute call, an expert reviews your processes and recommends which one to automate first.",
+        "body": "In a 30-minute call, an expert reviews your processes and recommends which one to automate first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3575,7 +3575,7 @@
       ],
       "cta": {
         "title": "Which system is holding your team back today?",
-        "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+        "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3592,14 +3592,14 @@
   "contacto": {
     "meta": {
       "title": "Contact | Talk to a Cabana Data expert",
-      "description": "Cabana Data is an AI consultancy in Costa Rica. Tell us what you want to solve and book 20 minutes with our team.",
-      "ogTitle": "Talk for 20 minutes with Cabana Data about what you want to solve",
-      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book 20 minutes."
+      "description": "Cabana Data is an AI consultancy in Costa Rica. Tell us what you want to solve and book 30 minutes with our team.",
+      "ogTitle": "Talk for 30 minutes with Cabana Data about what you want to solve",
+      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book 30 minutes."
     },
     "hero": {
       "eyebrow": "Contact",
       "title": "Talk to an expert and leave with a recommendation for your case",
-      "body": "Tell us what you want to solve and choose a time. In 20 minutes, an expert from our team reviews your case, gives you a first diagnosis and tells you where they would start. No commitment."
+      "body": "Tell us what you want to solve and choose a time. In 30 minutes, an expert from our team reviews your case, gives you a first diagnosis and tells you where they would start. No commitment."
     },
     "confianza": {
       "title": "What you get on the call",
@@ -3661,7 +3661,7 @@
       "title": "We received your request, {nombre}",
       "body": "You already have a confirmation in your email. Choose the time of your call. If you answer a few short questions, the expert will have reviewed your case beforehand.",
       "calendario": {
-        "title": "Choose a 20-minute time slot",
+        "title": "Choose a 30-minute time slot",
         "ayuda": "If you prefer not to book now, we will email you the link.",
         "cargando": "Loading the calendar…",
         "alternativa": "Can't see the calendar? Open it in a new tab."
@@ -3695,8 +3695,8 @@
       "cuerpo": [
         "Hello, {nombre}:",
         "We received your request. You told us: «{interes}».",
-        "What happens next. Someone from our team will reply. If you prefer to get ahead, choose a 20-minute time slot now: {enlaceAgenda}",
-        "What the conversation is like. It lasts 20 minutes and you do not need to prepare anything. You tell us what you want to solve and we tell you frankly whether we can help and where we would start. If we are not the right partner, we will tell you that too.",
+        "What happens next. Someone from our team will reply. If you prefer to get ahead, choose a 30-minute time slot now: {enlaceAgenda}",
+        "What the conversation is like. It lasts 30 minutes and you do not need to prepare anything. You tell us what you want to solve and we tell you frankly whether we can help and where we would start. If we are not the right partner, we will tell you that too.",
         "About your data. We use it only to respond to your request. You can ask us to correct or delete it by replying to this email.",
         "If something is urgent, reply directly to this message."
       ],
@@ -3705,10 +3705,10 @@
     },
     "correoPreparacion": {
       "asunto": "Your conversation with Cabana Data: {fecha}",
-      "preheader": "What we will do in the 20 minutes and what you can bring, if you wish.",
+      "preheader": "What we will do in the 30 minutes and what you can bring, if you wish.",
       "cuerpo": [
         "Hello, {nombre}:",
-        "Your 20-minute conversation is booked for {fecha} at {hora} ({zona}). Video call link: {enlaceVideollamada}",
+        "Your 30-minute conversation is booked for {fecha} at {hora} ({zona}). Video call link: {enlaceVideollamada}",
         "What we will do. You tell us about your situation. We tell you whether we can help and where we would start. If it makes sense, we agree on the next step, including scope, timeline and investment.",
         "What you can bring, if you wish. A sentence about the result you are after and, if it exists, the list of ideas you have considered. You do not need to prepare anything else.",
         "Who should join. The person who decides on the investment in this topic. If your technology team can also join, even better.",

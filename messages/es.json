@@ -2136,7 +2136,7 @@
     },
     "cta": {
       "title": "¿Ya tiene la idea? Llevémosla a producción.",
-      "body": "En una llamada de 20 minutos, un experto revisa su idea y le dice si puede arrancar ya o qué falta preparar.",
+      "body": "En una llamada de 30 minutos, un experto revisa su idea y le dice si puede arrancar ya o qué falta preparar.",
       "button": "Hablar con un experto"
     }
   },
@@ -2238,7 +2238,7 @@
     },
     "cta": {
       "title": "Cuéntenos qué quiere construir",
-      "body": "En una conversación de 20 minutos con quien decide la inversión, revisamos el alcance y le explicamos cómo lo cotizaríamos.",
+      "body": "En una conversación de 30 minutos con quien decide la inversión, revisamos el alcance y le explicamos cómo lo cotizaríamos.",
       "button": "Agendar una conversación"
     },
     "common": {
@@ -2699,7 +2699,7 @@
     },
     "cta": {
       "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     }
   },
@@ -2722,7 +2722,7 @@
       "cta": "Hablar con un experto"
     },
     "firstCall": {
-      "title": "En 20 minutos sabe <k>por dónde empezar</k>",
+      "title": "En 30 minutos sabe <k>por dónde empezar</k>",
       "intro": "Habla con un experto de nuestro equipo, no con un vendedor.",
       "items": [
         {
@@ -2873,7 +2873,7 @@
     },
     "cta": {
       "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     }
   },
@@ -2975,7 +2975,7 @@
     ],
     "cta": {
       "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     },
     "meta": {
@@ -3095,7 +3095,7 @@
       ],
       "cta": {
         "title": "¿Cuánto tiempo pierde hoy su equipo juntando datos?",
-        "body": "En una llamada de 20 minutos, un experto revisa sus fuentes, le da un primer diagnóstico y le recomienda qué ordenar primero.",
+        "body": "En una llamada de 30 minutos, un experto revisa sus fuentes, le da un primer diagnóstico y le recomienda qué ordenar primero.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3214,7 +3214,7 @@
       ],
       "cta": {
         "title": "¿Cuántas veces al día alguien interrumpe a su experto para preguntar lo mismo?",
-        "body": "En una llamada de 20 minutos, un experto revisa su caso y le recomienda qué conocimiento poner a disposición primero.",
+        "body": "En una llamada de 30 minutos, un experto revisa su caso y le recomienda qué conocimiento poner a disposición primero.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3337,7 +3337,7 @@
       ],
       "cta": {
         "title": "¿Qué decisión de su empresa todavía depende de la intuición?",
-        "body": "En una llamada de 20 minutos, un experto revisa qué decisión quiere mejorar y le dice con qué datos conviene empezar.",
+        "body": "En una llamada de 30 minutos, un experto revisa qué decisión quiere mejorar y le dice con qué datos conviene empezar.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3456,7 +3456,7 @@
       ],
       "cta": {
         "title": "¿Cuántas horas dedica su equipo a preparar decisiones?",
-        "body": "En una llamada de 20 minutos, un experto revisa sus procesos y le recomienda cuál automatizar primero.",
+        "body": "En una llamada de 30 minutos, un experto revisa sus procesos y le recomienda cuál automatizar primero.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3575,7 +3575,7 @@
       ],
       "cta": {
         "title": "¿Qué sistema frena hoy a su equipo?",
-        "body": "En una llamada de 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+        "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3592,14 +3592,14 @@
   "contacto": {
     "meta": {
       "title": "Contacto | Hable con un experto de Cabana Data",
-      "description": "Modernizamos los datos y la tecnología de su empresa con un equipo en Costa Rica. Cuéntenos qué quiere resolver y reserve 20 minutos con nosotros.",
-      "ogTitle": "Converse 20 minutos con Cabana Data sobre lo que quiere resolver",
-      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos 20 minutos."
+      "description": "Modernizamos los datos y la tecnología de su empresa con un equipo en Costa Rica. Cuéntenos qué quiere resolver y reserve 30 minutos con nosotros.",
+      "ogTitle": "Converse 30 minutos con Cabana Data sobre lo que quiere resolver",
+      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos 30 minutos."
     },
     "hero": {
       "eyebrow": "Contacto",
       "title": "Hable con un experto y salga con una recomendación para su caso",
-      "body": "Cuéntenos qué quiere resolver y elija un horario. En 20 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le dice por dónde empezaría. Sin compromiso."
+      "body": "Cuéntenos qué quiere resolver y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le dice por dónde empezaría. Sin compromiso."
     },
     "confianza": {
       "title": "Qué recibe en la llamada",
@@ -3661,7 +3661,7 @@
       "title": "Recibimos su solicitud, {nombre}",
       "body": "Ya tiene una confirmación en su correo. Elija el horario de su llamada. Si nos responde unas preguntas breves, el experto llega con su caso revisado.",
       "calendario": {
-        "title": "Elija un horario de 20 minutos",
+        "title": "Elija un horario de 30 minutos",
         "ayuda": "Si prefiere no reservar ahora, le enviamos el enlace por correo.",
         "cargando": "Cargando el calendario…",
         "alternativa": "¿No ve el calendario? Ábralo en una pestaña nueva."
@@ -3695,8 +3695,8 @@
       "cuerpo": [
         "Hola, {nombre}:",
         "Recibimos su solicitud. Usted nos indicó: «{interes}».",
-        "Qué sigue. Una persona de nuestro equipo le responde. Si prefiere adelantarse, elija ya un horario de 20 minutos: {enlaceAgenda}",
-        "Cómo es la conversación. Dura 20 minutos y no necesita preparar nada. Nos cuenta qué quiere resolver y le decimos con franqueza si podemos ayudarle y por dónde empezaríamos. Si no somos el aliado adecuado, también se lo decimos.",
+        "Qué sigue. Una persona de nuestro equipo le responde. Si prefiere adelantarse, elija ya un horario de 30 minutos: {enlaceAgenda}",
+        "Cómo es la conversación. Dura 30 minutos y no necesita preparar nada. Nos cuenta qué quiere resolver y le decimos con franqueza si podemos ayudarle y por dónde empezaríamos. Si no somos el aliado adecuado, también se lo decimos.",
         "Sobre sus datos. Los usamos solo para responder su solicitud. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
         "Si algo es urgente, responda directamente a este mensaje."
       ],
@@ -3705,10 +3705,10 @@
     },
     "correoPreparacion": {
       "asunto": "Su conversación con Cabana Data: {fecha}",
-      "preheader": "Qué haremos en los 20 minutos y qué puede traer, si quiere.",
+      "preheader": "Qué haremos en los 30 minutos y qué puede traer, si quiere.",
       "cuerpo": [
         "Hola, {nombre}:",
-        "Su conversación de 20 minutos quedó reservada para el {fecha} a las {hora} ({zona}). Enlace de la videollamada: {enlaceVideollamada}",
+        "Su conversación de 30 minutos quedó reservada para el {fecha} a las {hora} ({zona}). Enlace de la videollamada: {enlaceVideollamada}",
         "Qué haremos. Usted nos cuenta su situación. Le decimos si podemos ayudarle y por dónde empezaríamos. Si conviene, acordamos el siguiente paso, incluido el alcance, el plazo y la inversión.",
         "Qué puede traer, si quiere. Una frase sobre el resultado que busca y, si ya existe, la lista de ideas que han considerado. No necesita preparar nada más.",
         "Quién conviene que participe. Quien decide la inversión en este tema. Si su área de tecnología también puede unirse, mejor.",

@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 
 type Item = { title: string; body: string };
 
-/** What the visitor takes away from the first 20-minute call. */
+/** What the visitor takes away from the first 30-minute call. */
 export async function FirstCallSection() {
   const t = await getTranslations("comoTrabajamos.firstCall");
   const items = t.raw("items") as Item[];
