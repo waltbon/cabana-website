@@ -31,14 +31,15 @@ export function ServiceHero({
 }) {
   return (
     <section className="bg-background px-3 pt-3 pb-8 md:px-6 md:pt-6 md:pb-12">
-      <div className="flex flex-col overflow-hidden rounded-xl bg-section-dark lg:min-h-160 lg:flex-row">
-        <div className="relative h-65 shrink-0 lg:order-last lg:h-auto lg:w-[42%] xl:w-165">
+      {/* 1264px = container content (1104px) + 80px inner padding per side: the copy lines up with the nav logo */}
+      <div className="mx-auto flex max-w-316 flex-col overflow-hidden rounded-xl bg-section-dark lg:min-h-160 lg:flex-row">
+        <div className="relative h-65 shrink-0 lg:order-last lg:h-auto lg:w-[42%]">
           <Image
             src={image.src}
             alt={image.alt}
             fill
             priority
-            sizes="(min-width: 1024px) 42vw, 100vw"
+            sizes="(min-width: 1312px) 531px, (min-width: 1024px) 42vw, 100vw"
             className={
               image.fit === "contain" ? "object-contain" : "object-cover lg:rounded-xl"
             }
