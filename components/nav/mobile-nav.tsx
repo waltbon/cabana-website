@@ -20,7 +20,7 @@ import {
 } from "@/components/ui/sheet";
 import { Separator } from "@/components/ui/separator";
 
-import { mainMenu, contentMenu } from "@/menu.config";
+import { mainMenu } from "@/menu.config";
 import { useLocale, useTranslations } from "next-intl";
 import { localizedHref } from "@/lib/localized-paths";
 import { ContactLink } from "@/components/contact-link";
@@ -145,13 +145,6 @@ export function MobileNav() {
               <Phone className="size-5" aria-hidden="true" />
               {siteConfig.site_phone}
             </ContactLink>
-            <h3 className="text-small pt-6">{t("blogMenu")}</h3>
-            <Separator />
-            {Object.entries(contentMenu).map(([key, href]) => (
-              <MobileLink key={key} href={href} onOpenChange={setOpen}>
-                {t(key)}
-              </MobileLink>
-            ))}
           </div>
         </ScrollArea>
       </SheetContent>

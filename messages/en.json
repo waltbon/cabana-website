@@ -32,11 +32,7 @@
     "whatWeDo": "What we do",
     "menu": "Menu",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "blogMenu": "Explore the blog",
-    "categories": "Categories",
-    "tags": "Tags",
-    "authors": "Authors"
+    "closeMenu": "Close menu"
   },
   "solution": {
     "tagline": "OUR APPROACH",
