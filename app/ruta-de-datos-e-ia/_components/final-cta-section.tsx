@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 export async function FinalCTASection() {
-  const t = await getRutaIaTranslations("cta");
+  const t = await getRutaDatosIaTranslations("cta");
 
   return (
     <section id="contact" className="bg-background px-4 py-12 md:py-24">
@@ -13,6 +13,7 @@ export async function FinalCTASection() {
             {t("title")}
           </h2>
           <p className="text-lg text-slate-300 max-w-2xl">{t("body")}</p>
+          {/* ClickUp has no "ruta-datos-ia" option yet: keep the "ruta-ia" value until it exists. */}
           <Button asChild size="lg" className="w-full sm:w-auto">
             <Link href="/contact?interes=ruta-ia">
               {t("button")}

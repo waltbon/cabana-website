@@ -4,7 +4,7 @@
   "namespaces": {
     "$comment": "Namespaces de messages/*.json que el lint revisa, con la ruta que los publica. Los namespaces heredados que no están aquí (services, about, solution...) se ignoran hasta que su página se rehaga o se redirija.",
     "inicio": "/",
-    "rutaIa": "/ruta-ia",
+    "rutaDatosIa": "/ruta-de-datos-e-ia",
     "aiFirstMove": "/ai-first-move",
     "loQueHacemos": "/lo-que-hacemos",
     "areasImpacto": "/lo-que-hacemos/*",
@@ -21,37 +21,48 @@
       "id": "ruta-ia-casos-de-uso",
       "pattern": "casos? de uso",
       "locales": ["es"],
-      "namespaces": ["rutaIa"],
+      "namespaces": ["rutaDatosIa"],
       "severity": "error",
-      "reason": "Ruta IA entrega oportunidades, nunca casos de uso (GUIA-TONO, glosario).",
+      "reason": "Ruta de Datos e IA revisa oportunidades, nunca casos de uso (GUIA-TONO, glosario).",
       "use": "oportunidades"
     },
     {
       "id": "ruta-ia-use-cases",
       "pattern": "use cases?",
       "locales": ["en"],
-      "namespaces": ["rutaIa"],
+      "namespaces": ["rutaDatosIa"],
       "severity": "error",
-      "reason": "Ruta IA delivers opportunities, never use cases.",
+      "reason": "Ruta de Datos e IA reviews opportunities, never use cases.",
       "use": "opportunities"
     },
     {
       "id": "ruta-ia-roi",
       "pattern": "ROI|business case|retorno|return on investment",
       "locales": ["es", "en"],
-      "namespaces": ["rutaIa"],
+      "namespaces": ["rutaDatosIa"],
       "severity": "error",
-      "reason": "Ruta IA no entrega business case ni ROI; eso es AI First Move.",
+      "reason": "Ruta de Datos e IA no entrega business case ni ROI; eso es AI First Move.",
       "use": "saber por dónde empezar"
     },
     {
       "id": "ruta-ia-validada",
       "pattern": "confirmadas?|validadas?|garantizadas?|confirmed|validated|guaranteed",
       "locales": ["es", "en"],
-      "namespaces": ["rutaIa"],
+      "namespaces": ["rutaDatosIa"],
       "severity": "warning",
       "reason": "Una oportunidad 'lista' no está confirmada ni validada. Revisar el contexto.",
       "use": "lista para arrancar"
+    },
+    {
+      "id": "ruta-ia-retirada",
+      "pattern": "Ruta IA",
+      "locales": ["es", "en"],
+      "namespaces": ["*", "blog"],
+      "severity": "error",
+      "blogStrict": true,
+      "allNamespaces": true,
+      "reason": "Ruta IA se retiró el 2026-12-23 (D-014).",
+      "use": "Ruta de Datos e IA"
     },
     {
       "id": "afm-poc",
@@ -186,7 +197,7 @@
     },
     {
       "id": "ia-prueba-de-orden",
-      "pattern": "(?:después|luego|más adelante|(?:el|como|un|su) (?:siguiente|próximo) paso(?! (?:es|sería|natural es) (?:AI First Move|Ruta IA))|la siguiente etapa)[^.!?:;\\n]{0,30}?(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])|(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])[^.!?:;\\n]{0,30}?(?:después|luego|más adelante|(?:el|como|un|su) (?:siguiente|próximo) paso(?! (?:es|sería|natural es) (?:AI First Move|Ruta IA))|la siguiente etapa)|(?:cuando (?:sus|los|tengan sus) datos (?:estén|esten) listos|una vez que (?:sus|los) datos (?:estén|esten)|datos listos para (?:la )?IA)[^.!?:;\\n]{0,80}?(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])|(?<!Ruta )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])[^.!?:;\\n]{0,80}?(?:cuando (?:sus|los|tengan sus) datos (?:estén|esten) listos|una vez que (?:sus|los) datos (?:estén|esten)|datos listos para (?:la )?IA)",
+      "pattern": "(?:después|luego|más adelante|(?:el|como|un|su) (?:siguiente|próximo) paso(?! (?:es|sería|natural es) (?:AI First Move|Ruta de Datos e IA))|la siguiente etapa)[^.!?:;\\n]{0,30}?(?<!Ruta )(?<!Ruta de Datos e )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])|(?<!Ruta )(?<!Ruta de Datos e )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])[^.!?:;\\n]{0,30}?(?:después|luego|más adelante|(?:el|como|un|su) (?:siguiente|próximo) paso(?! (?:es|sería|natural es) (?:AI First Move|Ruta de Datos e IA))|la siguiente etapa)|(?:cuando (?:sus|los|tengan sus) datos (?:estén|esten) listos|una vez que (?:sus|los) datos (?:estén|esten)|datos listos para (?:la )?IA)[^.!?:;\\n]{0,80}?(?<!Ruta )(?<!Ruta de Datos e )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])|(?<!Ruta )(?<!Ruta de Datos e )(?<![\\p{L}\\p{N}])IA(?![\\p{L}\\p{N}])[^.!?:;\\n]{0,80}?(?:cuando (?:sus|los|tengan sus) datos (?:estén|esten) listos|una vez que (?:sus|los) datos (?:estén|esten)|datos listos para (?:la )?IA)",
       "locales": [
         "es"
       ],
@@ -195,7 +206,7 @@
         "blog"
       ],
       "severity": "warning",
-      "reason": "Prueba de orden: la frase deja la IA para 'después', 'el siguiente paso' o 'cuando sus datos estén listos'. La IA va en paralelo, desde el inicio (GUIA-TONO v3, Dosis de IA). Ventana corta (30 caracteres; 80 para 'datos listos') y sin 'Ruta IA' ni 'el siguiente paso es AI First Move' para evitar falsos positivos.",
+      "reason": "Prueba de orden: la frase deja la IA para 'después', 'el siguiente paso' o 'cuando sus datos estén listos'. La IA va en paralelo, desde el inicio (GUIA-TONO v3, Dosis de IA). Ventana corta (30 caracteres; 80 para 'datos listos') y sin 'Ruta de Datos e IA' ni 'el siguiente paso es AI First Move' para evitar falsos positivos.",
       "use": "IA desde el inicio, en paralelo a la modernización"
     },
     {
@@ -244,14 +255,7 @@
     "titleSuffix": " | Cabana Data"
   },
 
-  "exceptions": [
-    {
-      "$comment": "La FAQ cita la objeción del brief §3.6 para negarla ('¿Me dan el business case?' → No).",
-      "rule": "ruta-ia-roi",
-      "key": "rutaIa.faq.items.0.question",
-      "decision": "D-001"
-    }
-  ],
+  "exceptions": [],
 
   "meta": {
     "titleMax": 60,

@@ -10,16 +10,16 @@ import { Footer } from "@/components/footer";
 import { Nav } from "@/app/[locale]/_components/nav";
 import { LazyMotionProvider } from "@/components/animations/lazy-motion-provider";
 import { pickMessages, sharedClientNamespaces } from "@/lib/client-messages";
-import { getRutaIaTranslations, RUTA_IA_LOCALE } from "./lib/i18n";
+import { getRutaDatosIaTranslations, RUTA_DATOS_IA_LOCALE } from "./lib/i18n";
 
 const font = Reddit_Sans({ subsets: ["latin"], variable: "--font-sans" });
 
-const SITE_URL = "https://cabanadata.com/ruta-ia";
+const SITE_URL = "https://cabanadata.com/ruta-de-datos-e-ia";
 
 const SITE_ORIGIN = "https://cabanadata.com";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getRutaIaTranslations("meta");
+  const t = await getRutaDatosIaTranslations("meta");
   const images = [
     {
       url: "/opengraph-image.jpeg",
@@ -91,14 +91,14 @@ const authorSchema = {
   worksFor: { "@id": ORGANIZATION_ID },
 };
 
-export default async function RutaIALayout({
+export default async function RutaDatosIaLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   // Same header and footer as the [locale] pages, fixed to Spanish.
-  setRequestLocale(RUTA_IA_LOCALE);
-  const messages = await getMessages({ locale: RUTA_IA_LOCALE });
+  setRequestLocale(RUTA_DATOS_IA_LOCALE);
+  const messages = await getMessages({ locale: RUTA_DATOS_IA_LOCALE });
 
   return (
     <html lang="es" suppressHydrationWarning>
@@ -126,7 +126,7 @@ export default async function RutaIALayout({
           }}
         />
         <NextIntlClientProvider
-          locale={RUTA_IA_LOCALE}
+          locale={RUTA_DATOS_IA_LOCALE}
           messages={pickMessages(messages, sharedClientNamespaces)}
         >
           <ThemeProvider

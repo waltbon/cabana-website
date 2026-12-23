@@ -9,7 +9,7 @@ type Item = { body: string; cta: string };
 
 export async function StartSection() {
   const t = await getTranslations("loQueHacemos.start");
-  const [rutaIa, aiFirstMove] = t.raw("items") as Item[];
+  const [rutaDatosIa, aiFirstMove] = t.raw("items") as Item[];
 
   const cardClass =
     "flex flex-col gap-4 rounded-xl border border-cabana-navy bg-section-dark-2 p-6 md:p-8";
@@ -23,10 +23,10 @@ export async function StartSection() {
           <h2 className="text-2xl text-white md:text-3xl">{t.rich("title", trazoTags)}</h2>
           <div className="flex flex-col gap-4">
             <div className={cardClass}>
-              <p className={bodyClass}>{rutaIa.body}</p>
-              {/* /ruta-ia lives outside [locale] (Spanish only) */}
-              <NextLink href="/ruta-ia" className={linkClass}>
-                {rutaIa.cta}
+              <p className={bodyClass}>{rutaDatosIa.body}</p>
+              {/* /ruta-de-datos-e-ia lives outside [locale] (Spanish only) */}
+              <NextLink href="/ruta-de-datos-e-ia" className={linkClass}>
+                {rutaDatosIa.cta}
                 <ArrowRight className="size-4" aria-hidden />
               </NextLink>
             </div>

@@ -1,15 +1,15 @@
 import { trazoTags } from "@/components/ui/trazo";
-import { BadgePercent, Building2, CalendarClock } from "lucide-react";
+import { Building2, CalendarClock, ListChecks } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 /** Duration and scope (web v2: no price shown). */
 export async function PricingSection() {
-  const t = await getRutaIaTranslations("pricing");
+  const t = await getRutaDatosIaTranslations("pricing");
   const terms = [
     { icon: CalendarClock, text: t("duration"), highlight: false },
     { icon: Building2, text: t("scope"), highlight: false },
-    { icon: BadgePercent, text: t("credit"), highlight: true },
+    { icon: ListChecks, text: t("limits"), highlight: true },
   ];
 
   return (
@@ -29,10 +29,7 @@ export async function PricingSection() {
                 <Icon className="size-5 text-primary" aria-hidden />
               </span>
               <p
-                className={cn(
-                  "text-foreground",
-                  highlight ? "text-[17px] font-medium" : "text-xl font-semibold",
-                )}
+                className="text-xl font-semibold text-foreground"
               >
                 {text}
               </p>

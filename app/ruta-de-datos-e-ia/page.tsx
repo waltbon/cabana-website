@@ -8,18 +8,18 @@ import { PricingSection } from "./_components/pricing-section";
 import { NotForSection } from "./_components/not-for-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
 import { FinalCTASection } from "./_components/final-cta-section";
-import { getRutaIaTranslations } from "./lib/i18n";
+import { getRutaDatosIaTranslations } from "./lib/i18n";
 import { ORGANIZATION_ID, AUTHOR_ID, SERVICE_ID } from "./layout";
 
 const SITE_ORIGIN = "https://cabanadata.com";
-const SITE_URL = `${SITE_ORIGIN}/ruta-ia`;
+const SITE_URL = `${SITE_ORIGIN}/ruta-de-datos-e-ia`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 const WEBPAGE_ID = `${SITE_URL}/#webpage`;
 
-export default async function RutaIAPage() {
+export default async function RutaDatosIaPage() {
   const [tMeta, tFaq] = await Promise.all([
-    getRutaIaTranslations("meta"),
-    getRutaIaTranslations("faq"),
+    getRutaDatosIaTranslations("meta"),
+    getRutaDatosIaTranslations("faq"),
   ]);
   const faqItems = tFaq.raw("items") as FaqItem[];
 
@@ -28,7 +28,7 @@ export default async function RutaIAPage() {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "@id": WEBSITE_ID,
-      name: "Ruta IA",
+      name: "Ruta de Datos e IA",
       url: SITE_URL,
       inLanguage: "es",
       publisher: { "@id": ORGANIZATION_ID },
@@ -44,14 +44,14 @@ export default async function RutaIAPage() {
       isPartOf: { "@id": WEBSITE_ID },
       about: { "@id": SERVICE_ID },
       datePublished: "2026-03-30",
-      dateModified: "2026-11-20",
+      dateModified: "2026-12-23",
       author: { "@id": AUTHOR_ID },
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
       "@id": SERVICE_ID,
-      name: "Ruta IA",
+      name: "Ruta de Datos e IA",
       serviceType: tMeta("serviceType"),
       description: tMeta("description"),
       provider: { "@id": ORGANIZATION_ID },
@@ -78,7 +78,7 @@ export default async function RutaIAPage() {
           name: tMeta("breadcrumbHome"),
           item: SITE_ORIGIN,
         },
-        { "@type": "ListItem", position: 2, name: "Ruta IA", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Ruta de Datos e IA", item: SITE_URL },
       ],
     },
   ];

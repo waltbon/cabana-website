@@ -23,7 +23,7 @@ const LinkedInIcon = ({ className }: { className?: string }) => (
 
 // Footer navigation link keys
 const footerLinkKeys = [
-  { key: "rutaIa", href: "/ruta-ia" },
+  { key: "rutaDatosIa", href: "/ruta-de-datos-e-ia" },
   { key: "whatWeDo", href: "/lo-que-hacemos" },
   // { key: "caseStudies", href: "/case-studies" },
   { key: "about", href: "/como-trabajamos" },
@@ -51,7 +51,7 @@ export const Footer = () => {
       <Section className="py-0 md:py-0">
         <Container className="max-w-7xl px-6">
           {/* Main row: logo · navigation · contact + social */}
-          <div className="flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between">
+          <div className="flex flex-col gap-6 py-8 xl:flex-row xl:items-center xl:justify-between">
             <Link href="/" className="block shrink-0">
               <Image
                 src="/logo-horizontal-dark.svg"
@@ -70,7 +70,7 @@ export const Footer = () => {
               ))}
             </nav>
 
-            <div className="flex items-center justify-between gap-6 md:justify-end">
+            <div className="flex items-center justify-between gap-6 xl:justify-end">
               <div className="flex flex-col gap-1 md:flex-row md:gap-6">
                 <ContactLink
             kind="email"

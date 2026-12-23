@@ -1,5 +1,5 @@
 import { trazoTags } from "@/components/ui/trazo";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 /** Each item reads "Rol: detalle" in the copy; the role is bolded in place
  * so the published text stays identical to it. */
@@ -11,7 +11,7 @@ function splitRole(item: string) {
 }
 
 export async function ClientTimeSection() {
-  const t = await getRutaIaTranslations("clientTime");
+  const t = await getRutaDatosIaTranslations("clientTime");
   const items = (t.raw("items") as string[]).map(splitRole);
 
   return (

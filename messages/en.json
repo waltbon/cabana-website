@@ -13,7 +13,7 @@
     "productDesignDiscovery": "Product Design & Discovery",
     "applicationDevelopment": "Application Development",
     "dashboardsAnalyticsInterfaces": "Dashboards & Analytics Interfaces",
-    "aiReadinessAssessment": "Ruta IA — AI Readiness Assessment",
+    "aiReadinessAssessment": "Ruta de Datos e IA",
     "blog": "Blog",
     "contact": "Contact",
     "getStarted": "Talk to an expert",
@@ -29,7 +29,10 @@
     "capabilities": "Capabilities",
     "capabilitiesOverview": "All capabilities",
     "customAiAgents": "Custom AI Agents",
-    "whatWeDo": "What we do"
+    "whatWeDo": "What we do",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
   "solution": {
     "tagline": "OUR APPROACH",
@@ -104,7 +107,7 @@
   "footer": {
     "tagline": "Cabana Data modernizes companies' data and technology around how their business works, with a data and development team in Costa Rica.",
     "links": {
-      "rutaIa": "Ruta IA",
+      "rutaDatosIa": "Ruta de Datos e IA",
       "services": "Services",
       "caseStudies": "Case Studies",
       "about": "How we work",
@@ -184,9 +187,9 @@
       "aiSystems": {
         "title": "AI and Intelligent Systems",
         "items": {
-          "rutaIa": {
-            "subtitle": "Ruta IA",
-            "description": "Tells you which AI opportunities to start with and whether your data supports them, in 4 weeks plus 30 days of follow-up."
+          "rutaDatosIa": {
+            "subtitle": "Ruta de Datos e IA",
+            "description": "Tells you which business questions and AI opportunities your data supports today, and where to invest first."
           },
           "agentDevelopment": {
             "subtitle": "Agent Development",
@@ -266,7 +269,7 @@
         "tagline": "AI READINESS ASSESSMENT",
         "headline": "Is your company ready for AI?",
         "headlineHighlight": "Find out before you invest.",
-        "description": "Ruta IA is our technical assessment that identifies your top 5 AI opportunities, whether your data supports them and what to fix to enable the rest, in 4 weeks plus 30 days of follow-up.",
+        "description": "Learn which business questions and AI opportunities your data supports today, and where to invest first. 1 week of preparation and 3 of work.",
         "cta": "Get your assessment"
       },
       "problem": {
@@ -320,7 +323,7 @@
       },
       "deliverables": {
         "tagline": "What you receive",
-        "headline": "Your Ruta IA:",
+        "headline": "Your Ruta de Datos e IA:",
         "headlineHighlight": "a concrete deliverable, not a consulting deck",
         "items": {
           "diagnosis": {
@@ -340,18 +343,18 @@
       "trustSignal": {
         "headline": "Built on the most rigorous AI standards",
         "body1": "Cabana Data is in the process of ISO 42001 certification — the international standard for AI management systems. This means our assessment methodology is aligned with the governance, transparency, and accountability requirements that regulators and enterprise clients will demand in the coming years.",
-        "body2": "When you hire Ruta IA, you're not hiring a checklist. You're hiring the rigor of an international framework adapted to the Latin American reality.",
+        "body2": "When you hire Ruta de Datos e IA, you're not hiring a checklist. You're hiring the rigor of an international framework adapted to the Latin American reality.",
         "badge": "Certification in progress"
       },
       "timeline": {
         "headline": "Clear, fast, and no surprises",
-        "duration": "4 weeks + 30 days of follow-up",
+        "duration": "1 week of preparation and 3 of work",
         "durationLabel": "Full assessment",
         "description": "We work with your team in a non-invasive way. No disrupting operations, no unnecessary access to systems. Just the technical interviews and architecture reviews needed to give you an honest assessment."
       },
       "personas": {
-        "tagline": "Who Ruta IA is for",
-        "headline": "Ruta IA is for you if...",
+        "tagline": "Who Ruta de Datos e IA is for",
+        "headline": "Ruta de Datos e IA is for you if...",
         "items": {
           "cto": {
             "badge": "CTO / Technology Director",
@@ -372,12 +375,12 @@
       },
       "cta": {
         "headline": "Your next step in AI starts with clarity, not with bets.",
-        "description": "Book a 30-minute call. No commitment. We'll tell you if Ruta IA makes sense for your company.",
+        "description": "Book a 30-minute call. No commitment. We'll tell you if Ruta de Datos e IA makes sense for your company.",
         "button": "Request an Assessment"
       },
       "seo": {
         "title": "AI Readiness Assessment",
-        "description": "Ruta IA is our technical assessment that identifies your top 5 AI opportunities, whether your data supports them and what to fix to enable the rest, in 4 weeks plus 30 days of follow-up."
+        "description": "Learn which business questions and AI opportunities your data supports today, and where to invest first. 1 week of preparation and 3 of work."
       }
     },
     "dataConsulting": {
@@ -1556,9 +1559,9 @@
         "headlineBlue": "you decide where to start",
         "items": {
           "rutaIA": {
-            "title": "Ruta IA",
-            "whatIsIt": "Not sure if your company is ready to adopt AI? We assess your maturity across 6 dimensions and deliver an executable roadmap.",
-            "link": "View Ruta IA →"
+            "title": "Ruta de Datos e IA",
+            "whatIsIt": "It tells you which business questions and AI opportunities your data supports today, and where to invest first.",
+            "link": "View Ruta de Datos e IA →"
           },
           "agentDevelopment": {
             "title": "Agent Development",
@@ -1566,14 +1569,14 @@
             "link": "View Agent Development page →"
           }
         },
-        "note": "Note: they're independent of each other — going through Ruta IA before building an agent isn't required."
+        "note": "Note: they're independent of each other — going through Ruta de Datos e IA before building an agent isn't required."
       },
       "deliverables": {
         "tagline": "What you receive",
         "headlineDark": "An agent that executes,",
         "headlineBlue": "not just responds",
         "items": {
-          "roadmapOrAgent": "An AI adoption roadmap (if you go through Ruta IA) or a working agent in production (if you go through Agent Development).",
+          "roadmapOrAgent": "An investment roadmap (if you go through Ruta de Datos e IA) or a working agent in production (if you go through Agent Development).",
           "realConnection": "Real connection to your data and systems, with the tools needed to take action.",
           "referenceCases": "Real reference cases — like Dupla, the agent we built for MadGroup."
         }
@@ -1587,7 +1590,7 @@
         "items": {
           "duration": {
             "label": "Duration",
-            "description": "Varies depending on whether it's assessment (Ruta IA: 4 weeks + 30 days of follow-up) or build (Agent Development: depends on complexity)."
+            "description": "Varies by service: Ruta de Datos e IA takes 1 week of preparation and 3 of work; Agent Development depends on complexity."
           },
           "workMode": {
             "label": "Work mode",
@@ -1625,7 +1628,7 @@
         "description": "",
         "items": {
           "needsRutaIA": {
-            "question": "Do we need to do Ruta IA before building an agent?",
+            "question": "Do we need to do Ruta de Datos e IA before building an agent?",
             "answer": "It's not required; if you already know exactly which process to automate, we can go straight to Agent Development."
           },
           "hallucinationRisk": {
@@ -1670,10 +1673,10 @@
     "backToBlog": "Back to blog",
     "keepReading": "Keep reading",
     "cta": {
-      "rutaIa": {
-        "title": "Not sure where to start with AI?",
-        "body": "In 4 weeks, Ruta IA gives you your 5 best AI opportunities, ranked. It also tells you whether your data can support them.",
-        "button": "Explore Ruta IA"
+      "rutaDatosIa": {
+        "title": "Not sure where to start with data and AI?",
+        "body": "Ruta de Datos e IA tells you which business questions and AI opportunities your data supports today, and where to invest first. It takes 1 week of preparation and 3 of work.",
+        "button": "Explore Ruta de Datos e IA"
       },
       "aiFirstMove": {
         "title": "Already know which AI use case you want to build?",
@@ -1830,13 +1833,13 @@
       "description": "Learn how Cabana Data collects, uses, and protects your personal data in accordance with GDPR, CCPA, and applicable data protection laws."
     }
   },
-  "rutaIa": {
+  "rutaDatosIa": {
     "meta": {
-      "title": "Ruta IA: AI assessment for companies | Cabana Data",
-      "description": "In 4 weeks, learn which AI opportunities to start with and whether your data supports them. With 30 days of follow-up.",
-      "ogTitle": "Ruta IA: know where to start with AI",
-      "ogDescription": "Your top 5 AI opportunities, ranked and checked against your data, in 4 weeks.",
-      "serviceType": "AI assessment for companies",
+      "title": "Ruta de Datos e IA: where to invest first | Cabana Data",
+      "description": "Learn which business questions and AI opportunities your data supports today, and where to invest first. 1 week of preparation and 3 of work.",
+      "ogTitle": "Ruta de Datos e IA: know what your data supports today and where to invest first",
+      "ogDescription": "Up to 3 business questions and 3 AI opportunities reviewed with evidence from your own systems. 1 week of preparation and 3 of work.",
+      "serviceType": "Where to start with data and AI",
       "breadcrumbHome": "Home"
     },
     "nav": {
@@ -1845,159 +1848,159 @@
       "toggleMenu": "Open or close the menu"
     },
     "hero": {
-      "eyebrow": "AI assessment for companies",
-      "title": "Ruta IA: the AI assessment that tells you where to start",
-      "subtitle": "In 4 weeks you get your top 5 AI opportunities, ranked: which ones you can start now and what needs fixing to enable the rest.",
+      "eyebrow": "Where to start with data and AI",
+      "title": "Ruta de Datos e IA: know what your data supports today and where to invest first",
+      "subtitle": "Leadership learns which business questions and AI opportunities your data supports today. It also learns what you can keep using, and where to invest first to enable the rest.",
       "facts": [
-        "4 weeks + 30 days of follow-up",
-        "5 prioritized opportunities and a launch plan",
-        "Based on your data and your people"
+        "1 week of preparation and 3 of work",
+        "Up to 3 business questions and 3 AI opportunities",
+        "Evidence from your own systems"
       ],
       "ctaPrimary": "Talk to an expert",
       "ctaSecondary": "See what's included",
-      "imageAlt": "Illustration of a road from a data review to an action plan with ranked AI opportunities."
+      "imageAlt": "Illustration of a road from a data review to a plan with investment priorities."
     },
     "moment": {
-      "title": "When someone asks \"where do we <k>start</k> with AI?\"",
+      "title": "Every area has a different idea of <k>where to start</k>",
       "body": [
-        "The board or headquarters wants progress on AI. Every area has its own idea, and nobody knows which one should come first or whether the data is good enough for any of them.",
-        "In that meeting, the answer is usually an opinion. Ruta IA replaces it with evidence from your own operation: interviews with your people and a direct review of your systems."
+        "Someone asks an important business question and nobody can answer it with reliable data. Or leadership wants to make use of AI and every area proposes something different.",
+        "We put those ideas in order and review your data and your AI opportunities together. The answer comes from your systems and your people, not from opinions."
       ]
     },
     "promise": {
       "title": "What leadership knows <k>at the end</k>",
       "items": [
-        "Which AI opportunities to start with, in order.",
-        "Which ones your data supports today.",
-        "What needs fixing to enable the rest, and in what order."
+        "Which questions and AI opportunities your data supports today.",
+        "Which parts of what you've already built are useful.",
+        "Where to invest first to enable the rest."
       ],
-      "illustrationAlt": "Illustration of a road with four stops: data review, detected blockers, ranked AI opportunities and an action plan."
+      "illustrationAlt": "Illustration of a road with four stops: data review, detected blockers, ranked priorities and an investment plan."
     },
     "deliverables": {
-      "title": "<k>What you get</k> from the AI assessment",
+      "title": "<k>What you get</k> with Ruta de Datos e IA",
       "items": [
         {
-          "title": "AI Opportunity Map",
-          "body": "Your top 5 opportunities, ranked. Each one marked as ready to start, needs remediation or not now, with the business decision it drives, its owner and what blocks it."
+          "title": "A result for each question and opportunity",
+          "body": "Up to 3 of each. We tell you if your data supports it today, if it needs fixes, if it isn't worth doing now or if evidence is missing, and why."
+        },
+        {
+          "title": "AI opportunity workshop",
+          "body": "Your leaders put the ideas in order and the decision-maker chooses up to 3 to evaluate."
         },
         {
           "title": "Executive report",
-          "body": "The health of your data, what blocks AI today and whether the problem leadership thought it had is the real one."
+          "body": "The state of your data, the main blockers and what you already have that is useful."
         },
         {
-          "title": "Remediation roadmap",
-          "body": "What to fix in your data and in what order, based on effort and impact."
+          "title": "Investment roadmap",
+          "body": "What to fix first, the relative effort involved, and what each fix enables."
         },
         {
-          "title": "Readout session",
-          "body": "We present the results to leadership and answer their questions."
+          "title": "Architecture guidance",
+          "body": "2 pages on what to keep, adjust, replace or add."
         },
         {
-          "title": "30-day follow-up",
-          "body": "Two calls, at 7 and 21 days, to support the decision."
+          "title": "Final session",
+          "body": "2 hours with leadership to review the results."
+        },
+        {
+          "title": "Follow-up call",
+          "body": "One call to pick the decision back up."
         }
       ],
-      "note": "\"Ready to start\" means your data doesn't block it. Whether it can be built is confirmed in the next stage."
+      "note": "\"Supports it today\" means there is no blocker in the data. It doesn't mean the solution is already built or that its feasibility has been proven."
     },
     "process": {
-      "title": "How it works: <k>4 weeks</k>, with evidence from your operation",
+      "title": "<k>How it works:</k> 1 week of preparation and 3 of work",
       "steps": [
         {
+          "label": "Preparation",
+          "title": "Kickoff and workshop",
+          "body": "Kickoff, access, business questions and the AI opportunity workshop."
+        },
+        {
           "label": "Week 1",
-          "title": "Kickoff and opportunity workshop",
-          "body": "We bring leadership and area leads together to record each AI idea with the business decision it drives and its owner."
+          "title": "Interviews and systems",
+          "body": "Interviews with your people and a review of your systems."
         },
         {
-          "label": "Weeks 2 and 3",
-          "title": "Interviews and systems review",
-          "body": "We talk with your people and review your systems directly to see what data exists and what state it's in."
+          "label": "Week 2",
+          "title": "Analysis",
+          "body": "Analysis of blockers, questions and opportunities."
         },
         {
-          "label": "Week 4",
-          "title": "Assessment and readout",
-          "body": "We rank the opportunities, build the map and present it to leadership."
-        },
-        {
-          "label": "30 days later",
-          "title": "Follow-up",
-          "body": "Two calls to support the decision on the next step."
+          "label": "Week 3",
+          "title": "Priorities and final session",
+          "body": "Priorities, architecture guidance and the final session with leadership."
         }
       ],
-      "method": "Everything comes from interviews with your people and a review of your systems, not from a generic benchmark."
+      "method": "The 3 weeks start once access is granted, interviews are scheduled and the workshop is done. We use a method based on DAMA-DMBOK, an international data management reference."
     },
     "clientTime": {
       "title": "How much <k>time</k> it asks of your team",
       "intro": "Our team does the heavy lifting. On your side, the time is concentrated in a few sessions:",
       "items": [
-        {
-          "role": "Leadership",
-          "body": "A 60-minute kickoff meeting and the 120-minute readout session."
-        },
-        {
-          "role": "Leadership and area leads",
-          "body": "A 140-minute opportunity workshop."
-        },
-        {
-          "role": "Key people in the operation",
-          "body": "Up to 8 one-on-one interviews."
-        },
-        {
-          "role": "Technology",
-          "body": "Read access to the relevant systems or, if that isn't possible, screen-sharing sessions."
-        }
+        "Leadership: a 60-minute kickoff and the 2-hour final session.",
+        "Leadership and area leads: a 140-minute workshop.",
+        "Key people: up to 4 interviews.",
+        "Technology: read access to the systems or screen-sharing sessions."
       ]
     },
     "pricing": {
       "title": "<k>Clear</k> timeline and scope",
-      "duration": "4 weeks + 30 days of follow-up",
-      "scope": "For 1 or 2 business units",
-      "credit": "If you hire an implementation project within the following 90 days, we credit 50% of what you invested in Ruta IA."
+      "duration": "1 week of preparation and 3 of work",
+      "scope": "One business unit",
+      "limits": "Up to 3 business questions and 3 AI opportunities"
     },
     "notFor": {
-      "title": "When Ruta IA <k>isn't</k> the starting point",
+      "title": "When it <k>isn't</k> the starting point",
       "items": [
-        "If the decision-maker has already chosen the AI idea, the next step is AI First Move.",
-        "If you already have the decision, budget and mandate, a direct project is a better fit.",
-        "If you already know your data gap, a Data Engineering project is a better fit.",
-        "If it involves more than two business units with different architectures, or an industrial plant environment, Ruta IA isn't designed for that scope."
+        "If the decision-maker has already chosen the AI idea, you can start with AI First Move.",
+        "If you already have a project, a budget and someone backing it, we quote it directly.",
+        "If you already know what to fix, a Data modernization project is a better fit.",
+        "If it involves an industrial plant environment, this service doesn't cover it."
       ]
     },
     "faq": {
       "title": "<k>Frequently</k> asked questions",
       "items": [
         {
-          "question": "Do you deliver a business case for each opportunity?",
-          "answer": "No. Ruta IA tells you where to start and whether your data supports it. The investment case is built with real evidence, by taking the first case to production with AI First Move."
+          "question": "Will I have the answers or working AI at the end?",
+          "answer": "Not yet. You'll know what you can build with what you already have and what is missing for the rest."
         },
         {
-          "question": "Our team can make the list of ideas. What does Ruta IA add?",
-          "answer": "The list, yes. What Ruta IA adds is checking it against your data with evidence, and an outside view that can tell leadership its favorite idea isn't ready without internal political cost."
+          "question": "Do you calculate how much I will get back?",
+          "answer": "No. We tell you where to invest first and the relative effort involved."
         },
         {
-          "question": "What if no idea is ready?",
-          "answer": "We tell you, with what needs fixing and in what order. Knowing it in 4 weeks costs less than finding out halfway through a project."
+          "question": "Do you design the architecture or choose tools?",
+          "answer": "No. You get 2 pages of guidance. Detailed design and technology selection are handled separately."
         },
         {
-          "question": "Why pay for an assessment if implementation comes next?",
-          "answer": "Because half of it is credited: if you hire an implementation project within the following 90 days, we credit 50% of what you invested."
+          "question": "What if I'm only interested in AI, or only in data?",
+          "answer": "You can start with either one. If you aren't interested in AI, the workshop is optional."
         },
         {
-          "question": "How much time does it take from my team?",
-          "answer": "A few concentrated sessions: a 60-minute kickoff meeting, a 140-minute workshop, up to 8 one-on-one interviews and a 120-minute readout session."
+          "question": "Our team can make the list of ideas. What do you add?",
+          "answer": "Yes, it can. What we add is an outside view and a check against your systems."
+        },
+        {
+          "question": "What if my data doesn't support anything today?",
+          "answer": "We'll tell you so, along with what to fix and in what order."
         },
         {
           "question": "Do you need access to our systems?",
-          "answer": "We ask for read access to the relevant systems. If that isn't possible, we review the data in screen-sharing sessions with your team."
+          "answer": "We ask for read access. If that isn't possible, we review them in screen-sharing sessions."
         },
         {
-          "question": "Do I have to go through Ruta IA before AI First Move?",
-          "answer": "No. If the decision-maker has already chosen the idea, you can start directly with AI First Move."
+          "question": "Is it required before AI First Move?",
+          "answer": "No. If you've already chosen your AI idea, you can start there directly."
         }
       ]
     },
     "cta": {
-      "title": "Where should your company start with AI?",
-      "body": "In a 20-minute call, an expert reviews your situation and tells you whether Ruta IA is the right starting point for your company.",
+      "title": "Where should you invest first?",
+      "body": "In a free 30-minute conversation, an expert listens to your case and gives you a recommendation on where to start.",
       "button": "Talk to an expert"
     }
   },
@@ -2029,7 +2032,7 @@
         "The decision-maker has already chosen the idea and there's conviction to move forward. What's missing is approval for a big project, and a document won't get it.",
         "The board approves what it sees working. AI First Move gives you that evidence: a real use case in your operation, such as automating the analysis behind a decision that is made by hand today, and the numbers to fund the next ones."
       ],
-      "bridge": "Ruta IA tells you where to start. AI First Move is starting."
+      "bridge": "Ruta de Datos e IA tells you where to invest first. AI First Move gets the use case you've already chosen under way."
     },
     "promise": {
       "title": "What you have <k>at the end</k>",
@@ -2096,7 +2099,7 @@
     "notFor": {
       "title": "When AI First Move <k>isn't</k> the starting point",
       "items": [
-        "If the decision-maker hasn't chosen an idea yet, or there are several unranked ones, the starting point is Ruta IA.",
+        "If the decision-maker hasn't chosen an idea yet, or there are several unranked ones, the starting point is Ruta de Datos e IA.",
         "If you already have the decision, budget and mandate, a direct project is a better fit.",
         "If your data isn't accessible today, a Data modernization project should come first.",
         "If you need a large use case or several at once, we quote it separately."
@@ -2118,8 +2121,8 @@
           "answer": "AI First Move is one use case. A second one is a separate program, with its own scope."
         },
         {
-          "question": "Do I have to do Ruta IA first?",
-          "answer": "No. If the decision-maker has already chosen the idea, you can start directly with AI First Move. If there are several unranked ideas, Ruta IA is the best starting point."
+          "question": "Do I have to do Ruta de Datos e IA first?",
+          "answer": "No. If the decision-maker has already chosen the idea, you can start directly with AI First Move. If there are several unranked ideas, Ruta de Datos e IA is the best starting point."
         },
         {
           "question": "Do you need to build data infrastructure?",
@@ -2133,7 +2136,7 @@
     },
     "cta": {
       "title": "Already have the idea? Let's take it to production.",
-      "body": "In a 20-minute call, an expert reviews your idea and tells you whether it can start now or what still needs to be prepared.",
+      "body": "In a 30-minute call, an expert reviews your idea and tells you whether it can start now or what still needs to be prepared.",
       "button": "Talk to an expert"
     }
   },
@@ -2142,14 +2145,14 @@
       "title": "Custom data and AI consulting | Cabana Data",
       "description": "Data Consulting, Data Engineering, Digital Product and Custom AI Agents: custom data and AI projects for companies with a decision and a budget.",
       "ogTitle": "Cabana Data capabilities: data, applications and AI agents",
-      "ogDescription": "Data and AI projects quoted to scope, by the same team behind Ruta IA and AI First Move.",
+      "ogDescription": "Data and AI projects quoted to scope, by the same team behind Ruta de Datos e IA and AI First Move.",
       "breadcrumbHome": "Home",
       "breadcrumb": "Capabilities"
     },
     "hero": {
       "eyebrow": "Custom projects",
       "title": "Capabilities: data and AI consulting for custom projects",
-      "body": "If you already know what you want to build and the budget is approved, we quote it to scope. It is the same team that delivers Ruta IA and AI First Move.",
+      "body": "If you already know what you want to build and the budget is approved, we quote it to scope. It is the same team that delivers Ruta de Datos e IA and AI First Move.",
       "proof": "More than 50 data pipelines on Google BigQuery running in production.",
       "ctaPrimary": "Book a conversation",
       "ctaSecondary": "See the capabilities"
@@ -2235,7 +2238,7 @@
     },
     "cta": {
       "title": "Tell us what you want to build",
-      "body": "In a 20-minute conversation with whoever owns the investment decision, we review the scope and explain how we would quote it.",
+      "body": "In a 30-minute conversation with whoever owns the investment decision, we review the scope and explain how we would quote it.",
       "button": "Book a conversation"
     },
     "common": {
@@ -2254,7 +2257,7 @@
         "term": "Data consulting to decide with numbers you can trust",
         "subtitle": "When every department arrives with a different number, the tool is not the problem. We organize your data so the company decides with a single version of the numbers.",
         "imageAlt": "Illustration of three people with different charts whose data flows into a single dashboard.",
-        "ctaSecondary": "Data Consulting or Ruta IA?"
+        "ctaSecondary": "Data Consulting or Ruta de Datos e IA?"
       },
       "problems": {
         "title": "When you need data consulting",
@@ -2373,8 +2376,8 @@
           "answer": "Yes. Dashboards and analytics are part of Data Engineering. We build them on integrated data, so the number is the same in every report."
         },
         {
-          "question": "Do I need to do Ruta IA first?",
-          "answer": "No. If you already know your data gap, you can start here directly. If your question is where to start with AI, the starting point is Ruta IA."
+          "question": "Do I need to do Ruta de Datos e IA first?",
+          "answer": "No. If you already know your data gap, you can start here directly. If your question is where to start with AI, the starting point is Ruta de Datos e IA."
         },
         {
           "question": "Do you only work with Google Cloud?",
@@ -2531,7 +2534,7 @@
         },
         {
           "question": "Does my data need to be in order?",
-          "answer": "An agent is only as good as the data it can access. If it isn't ready, start with Data Engineering or, if you don't know where to start, with Ruta IA."
+          "answer": "An agent is only as good as the data it can access. If it isn't ready, start with Data Engineering or, if you don't know where to start, with Ruta de Datos e IA."
         }
       ]
     }
@@ -2627,14 +2630,14 @@
     "services": {
       "items": [
         {
-          "door": "“We want to know where to start with AI.”",
-          "name": "Ruta IA",
-          "summary": "Your best AI opportunities, prioritized, and the plan to get started.",
+          "door": "“We want to know where to start with data and AI.”",
+          "name": "Ruta de Datos e IA",
+          "summary": "Which business questions and AI opportunities your data supports today, and where to invest first.",
           "facts": [
-            "4 weeks + 30 days of follow-up"
+            "1 week of preparation and 3 of work"
           ],
-          "cta": "See Ruta IA",
-          "href": "/ruta-ia"
+          "cta": "See Ruta de Datos e IA",
+          "href": "/ruta-de-datos-e-ia"
         },
         {
           "door": "“We already know what we want to do with AI.”",
@@ -2696,7 +2699,7 @@
     },
     "cta": {
       "title": "Book a first diagnosis with an expert",
-      "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2719,7 +2722,7 @@
       "cta": "Talk to an expert"
     },
     "firstCall": {
-      "title": "In 20 minutes you'll know <k>where to start</k>",
+      "title": "In 30 minutes you'll know <k>where to start</k>",
       "intro": "You talk to an expert from our team, not a salesperson.",
       "items": [
         {
@@ -2870,7 +2873,7 @@
     },
     "cta": {
       "title": "Book a first diagnosis with an expert",
-      "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2928,8 +2931,8 @@
       "title": "Not sure which one fits you <k>first</k>?",
       "items": [
         {
-          "body": "Ruta IA defines it in 4 weeks: your 5 best AI opportunities, prioritized, and the plan to get started.",
-          "cta": "See Ruta IA"
+          "body": "Ruta de Datos e IA tells you what your data supports today and where to invest first. It takes 1 week of preparation and 3 of work.",
+          "cta": "See Ruta de Datos e IA"
         },
         {
           "body": "If you already have an idea chosen, AI First Move takes it to production in 10 weeks.",
@@ -2959,7 +2962,7 @@
       },
       {
         "question": "How is a project in these areas quoted?",
-        "answer": "Custom, based on the scope we define together in the first conversation. To start with AI with a defined scope and timeline, there are Ruta IA and AI First Move."
+        "answer": "Custom, based on the scope we define together in the first conversation. To start with a defined scope and timeline, choose Ruta de Datos e IA or AI First Move."
       },
       {
         "question": "Do you work with our technology team?",
@@ -2972,7 +2975,7 @@
     ],
     "cta": {
       "title": "Book a first diagnosis with an expert",
-      "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     },
     "meta": {
@@ -3066,10 +3069,10 @@
         "title": "What about <k>AI</k>?",
         "body": "You don't need to finish this project to start with AI. You can move forward in parallel.",
         "items": [
-          "If you want to know what to do with AI, Ruta IA defines it in 4 weeks.",
+          "If you want to know which AI opportunities your data supports today, Ruta de Datos e IA tells you.",
           "If you already have an idea chosen, AI First Move puts it into production in 10 weeks."
         ],
-        "ctaRutaIa": "See Ruta IA",
+        "ctaRutaDatosIa": "See Ruta de Datos e IA",
         "ctaAiFirstMove": "See AI First Move"
       },
       "faq": [
@@ -3092,7 +3095,7 @@
       ],
       "cta": {
         "title": "How much time does your team lose today gathering data?",
-        "body": "In a 20-minute call, an expert reviews your sources, gives you a first diagnosis and recommends what to put in order first.",
+        "body": "In a 30-minute call, an expert reviews your sources, gives you a first diagnosis and recommends what to put in order first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3185,10 +3188,10 @@
         "title": "Where to <k>start</k>?",
         "body": "If this is your first AI project, there are two ways to get started.",
         "items": [
-          "If you want to know what to do with AI, Ruta IA defines it in 4 weeks.",
+          "If you want to know which AI opportunities your data supports today, Ruta de Datos e IA tells you.",
           "If you already have an idea chosen, AI First Move puts it into production in 10 weeks."
         ],
-        "ctaRutaIa": "See Ruta IA",
+        "ctaRutaDatosIa": "See Ruta de Datos e IA",
         "ctaAiFirstMove": "See AI First Move"
       },
       "faq": [
@@ -3211,7 +3214,7 @@
       ],
       "cta": {
         "title": "How many times a day does someone interrupt your expert to ask the same thing?",
-        "body": "In a 20-minute call, an expert reviews your case and recommends which knowledge to make available first.",
+        "body": "In a 30-minute call, an expert reviews your case and recommends which knowledge to make available first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3308,10 +3311,10 @@
         "title": "Where to <k>start</k>?",
         "body": "If this is your first AI project, there are two ways to get started.",
         "items": [
-          "If you have several candidate decisions, Ruta IA defines in 4 weeks which one makes the most sense to improve first.",
+          "If you have several candidate decisions, Ruta de Datos e IA tells you which ones your data supports today.",
           "If you've already chosen the decision, AI First Move puts its analysis and recommendation into production in 10 weeks."
         ],
-        "ctaRutaIa": "See Ruta IA",
+        "ctaRutaDatosIa": "See Ruta de Datos e IA",
         "ctaAiFirstMove": "See AI First Move"
       },
       "faq": [
@@ -3334,7 +3337,7 @@
       ],
       "cta": {
         "title": "Which decision in your company still depends on intuition?",
-        "body": "In a 20-minute call, an expert reviews which decision you want to improve and tells you which data to start with.",
+        "body": "In a 30-minute call, an expert reviews which decision you want to improve and tells you which data to start with.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3427,10 +3430,10 @@
         "title": "Where to <k>start</k>?",
         "body": "If this is your first project with AI agents, there are two ways to get started.",
         "items": [
-          "If you have several candidate processes, Ruta IA defines in 4 weeks which one makes the most sense to automate first.",
+          "If you have several candidate processes, Ruta de Datos e IA tells you which ones your data supports today.",
           "If you've already chosen the process, AI First Move puts its analysis and recommendation into production in 10 weeks."
         ],
-        "ctaRutaIa": "See Ruta IA",
+        "ctaRutaDatosIa": "See Ruta de Datos e IA",
         "ctaAiFirstMove": "See AI First Move"
       },
       "faq": [
@@ -3453,7 +3456,7 @@
       ],
       "cta": {
         "title": "How many hours does your team spend preparing decisions?",
-        "body": "In a 20-minute call, an expert reviews your processes and recommends which one to automate first.",
+        "body": "In a 30-minute call, an expert reviews your processes and recommends which one to automate first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3546,10 +3549,10 @@
         "title": "What about <k>AI</k>?",
         "body": "If you don't yet know where AI adds value in your product or your operation, there are two ways to start.",
         "items": [
-          "If you want to know what to do with AI, Ruta IA defines it in 4 weeks.",
+          "If you want to know which AI opportunities your data supports today, Ruta de Datos e IA tells you.",
           "If you already have an idea chosen, AI First Move puts it into production in 10 weeks, on the systems you already have."
         ],
-        "ctaRutaIa": "See Ruta IA",
+        "ctaRutaDatosIa": "See Ruta de Datos e IA",
         "ctaAiFirstMove": "See AI First Move"
       },
       "faq": [
@@ -3572,7 +3575,7 @@
       ],
       "cta": {
         "title": "Which system is holding your team back today?",
-        "body": "In a 20-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+        "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3589,14 +3592,14 @@
   "contacto": {
     "meta": {
       "title": "Contact | Talk to a Cabana Data expert",
-      "description": "Cabana Data is an AI consultancy in Costa Rica. Tell us what you want to solve and book 20 minutes with our team.",
-      "ogTitle": "Talk for 20 minutes with Cabana Data about what you want to solve",
-      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book 20 minutes."
+      "description": "Cabana Data is an AI consultancy in Costa Rica. Tell us what you want to solve and book 30 minutes with our team.",
+      "ogTitle": "Talk for 30 minutes with Cabana Data about what you want to solve",
+      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book 30 minutes."
     },
     "hero": {
       "eyebrow": "Contact",
       "title": "Talk to an expert and leave with a recommendation for your case",
-      "body": "Tell us what you want to solve and choose a time. In 20 minutes, an expert from our team reviews your case, gives you a first diagnosis and tells you where they would start. No commitment."
+      "body": "Tell us what you want to solve and choose a time. In 30 minutes, an expert from our team reviews your case, gives you a first diagnosis and tells you where they would start. No commitment."
     },
     "confianza": {
       "title": "What you get on the call",
@@ -3658,7 +3661,7 @@
       "title": "We received your request, {nombre}",
       "body": "You already have a confirmation in your email. Choose the time of your call. If you answer a few short questions, the expert will have reviewed your case beforehand.",
       "calendario": {
-        "title": "Choose a 20-minute time slot",
+        "title": "Choose a 30-minute time slot",
         "ayuda": "If you prefer not to book now, we will email you the link.",
         "cargando": "Loading the calendar…",
         "alternativa": "Can't see the calendar? Open it in a new tab."
@@ -3692,8 +3695,8 @@
       "cuerpo": [
         "Hello, {nombre}:",
         "We received your request. You told us: «{interes}».",
-        "What happens next. Someone from our team will reply. If you prefer to get ahead, choose a 20-minute time slot now: {enlaceAgenda}",
-        "What the conversation is like. It lasts 20 minutes and you do not need to prepare anything. You tell us what you want to solve and we tell you frankly whether we can help and where we would start. If we are not the right partner, we will tell you that too.",
+        "What happens next. Someone from our team will reply. If you prefer to get ahead, choose a 30-minute time slot now: {enlaceAgenda}",
+        "What the conversation is like. It lasts 30 minutes and you do not need to prepare anything. You tell us what you want to solve and we tell you frankly whether we can help and where we would start. If we are not the right partner, we will tell you that too.",
         "About your data. We use it only to respond to your request. You can ask us to correct or delete it by replying to this email.",
         "If something is urgent, reply directly to this message."
       ],
@@ -3702,10 +3705,10 @@
     },
     "correoPreparacion": {
       "asunto": "Your conversation with Cabana Data: {fecha}",
-      "preheader": "What we will do in the 20 minutes and what you can bring, if you wish.",
+      "preheader": "What we will do in the 30 minutes and what you can bring, if you wish.",
       "cuerpo": [
         "Hello, {nombre}:",
-        "Your 20-minute conversation is booked for {fecha} at {hora} ({zona}). Video call link: {enlaceVideollamada}",
+        "Your 30-minute conversation is booked for {fecha} at {hora} ({zona}). Video call link: {enlaceVideollamada}",
         "What we will do. You tell us about your situation. We tell you whether we can help and where we would start. If it makes sense, we agree on the next step, including scope, timeline and investment.",
         "What you can bring, if you wish. A sentence about the result you are after and, if it exists, the list of ideas you have considered. You do not need to prepare anything else.",
         "Who should join. The person who decides on the investment in this topic. If your technology team can also join, even better.",

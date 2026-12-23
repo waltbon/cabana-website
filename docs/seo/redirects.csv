@@ -5,10 +5,10 @@ origen,destino,motivo
 /es/:path*,/:path*,301 en lugar del 307 actual; locale por defecto sin prefijo
 /services,/lo-que-hacemos,Hub de servicios pasa a Lo que hacemos (web v2)
 /en/services,/en/capabilities,Hub de servicios pasa a Capacidades | slug en PROVISIONAL — pendiente keyword map en
-/services/ai-readiness-assessment,/ruta-ia,Servicio reemplazado por Ruta IA (el CTA actual ya enlaza a /ruta-ia)
-/en/services/ai-readiness-assessment,/en/ai-opportunity-assessment,Servicio reemplazado por Ruta IA (el CTA actual ya enlaza a /ruta-ia) | slug en PROVISIONAL — pendiente keyword map en
-/services/data-health-check,/ruta-ia,Diagnóstico de datos absorbido por Ruta IA ('si los datos soportan las oportunidades'); confirmar con dirección
-/en/services/data-health-check,/en/ai-opportunity-assessment,Diagnóstico de datos absorbido por Ruta IA ('si los datos soportan las oportunidades'); confirmar con dirección | slug en PROVISIONAL — pendiente keyword map en
+/services/ai-readiness-assessment,/ruta-de-datos-e-ia,Servicio reemplazado por Ruta de Datos e IA (D-014)
+/en/services/ai-readiness-assessment,/ruta-de-datos-e-ia,Servicio reemplazado por Ruta de Datos e IA (solo en español)
+/services/data-health-check,/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA (D-016)
+/en/services/data-health-check,/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA (solo en español) (D-016)
 /services/data-analytics-use-case,/ai-first-move,Un caso llevado a producción = AI First Move; confirmar con dirección
 /en/services/data-analytics-use-case,/en/ai-first-move,Un caso llevado a producción = AI First Move; confirmar con dirección | slug en PROVISIONAL — pendiente keyword map en
 /services/data-consulting,/lo-que-hacemos/modernizacion-de-datos,Capacidad a medida (brief §5)
@@ -47,18 +47,18 @@ origen,destino,motivo
 /en/careers,/en/careers,Se conserva; hoy H1 sin traducir
 /privacidad,/privacidad,Legal: se conserva
 /en/privacidad,/en/privacidad,Legal: se conserva (slug en español en /en; evaluar /en/privacy)
-/ruta-ia,/ruta-ia,Sin cambio de URL; pasa a ser la página de servicio canónica
-/en/ruta-ia,/en/ai-opportunity-assessment,Hoy 404 | slug en PROVISIONAL — pendiente keyword map en
+/ruta-ia,/ruta-de-datos-e-ia,Ruta IA retirada el 2026-12-23; la reemplaza Ruta de Datos e IA (D-014)
 /portfolio-item/:path*,/,Residuo WordPress con impresiones en GSC; hoy 308 → 404
 /area-item/:path*,/,Residuo WordPress con impresiones en GSC; hoy 308 → 404
 https://www.cabanadata.com/:path*,https://cabanadata.com/:path*,Ya existe (308); aplicar el mapa también en www para evitar cadenas
 http://cabanadata.com/:path*,https://cabanadata.com/:path*,Ya existe (308 a https)
-https://ruta-ai.cabanadata.com/,https://cabanadata.com/ruta-ia,Subdominio duplica la landing (canonical propio); 20 clics/217 impr. en 16 meses — consolidar en el dominio principal
-https://ruta-ai.cabanadata.com/evaluation,https://cabanadata.com/ruta-ia,Checklist de madurez; alternativa: migrarlo a /blog o a un recurso descargable enlazado desde /ruta-ia. Confirmar
-https://ruta-ai.cabanadata.com/:path*,https://cabanadata.com/ruta-ia,Comodín para el resto del subdominio
+https://ruta-ai.cabanadata.com/,https://cabanadata.com/ruta-de-datos-e-ia,Subdominio duplica la landing (canonical propio); 20 clics/217 impr. en 16 meses — consolidar en el dominio principal
+https://ruta-ai.cabanadata.com/evaluation,https://cabanadata.com/ruta-de-datos-e-ia,Checklist de madurez; alternativa: migrarlo a /blog o a un recurso descargable enlazado desde /ruta-ia. Confirmar
+https://ruta-ai.cabanadata.com/:path*,https://cabanadata.com/ruta-de-datos-e-ia,Comodín para el resto del subdominio
 /capacidades,/lo-que-hacemos,Web v2: Capacidades pasa a Lo que hacemos (copy 6M-02.3)
 /capacidades/consultoria-de-datos,/lo-que-hacemos/modernizacion-de-datos,Web v2: Data Consulting pasa a Modernización de datos (copy 6M-02.3.1)
 /capacidades/ingenieria-de-datos,/lo-que-hacemos/modernizacion-de-datos,Web v2: Data Engineering pasa a Modernización de datos (copy 6M-02.3.1)
 /capacidades/producto-digital,/lo-que-hacemos/productos-digitales,Web v2: Digital Product pasa a Productos digitales (copy 6M-02.3.5)
 /capacidades/agentes-ia-a-medida,/lo-que-hacemos/automatizacion-con-agentes-de-ia,Web v2: Custom AI Agents pasa a Automatización con agentes (copy 6M-02.3.4)
-/en/ruta-ia,/ruta-ia,Ruta IA solo existe en español; el selector de idioma llevaba a un 404 (web v2)
+/en/ruta-ia,/ruta-de-datos-e-ia,Ruta de Datos e IA solo existe en español (D-014)
+/en/ruta-de-datos-e-ia,/ruta-de-datos-e-ia,Ruta de Datos e IA solo existe en español; evita un 404 del selector de idioma

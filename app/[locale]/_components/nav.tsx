@@ -58,7 +58,7 @@ export const Nav = ({ className, children, id }: NavProps) => {
         className="container py-2 flex justify-between items-center"
       >
         <Link
-          className="hover:opacity-75 transition-all flex gap-4 items-center"
+          className="hover:opacity-75 transition-all flex shrink-0 gap-4 items-center"
           href="/"
         >
           <ThemeLogo
@@ -72,7 +72,7 @@ export const Nav = ({ className, children, id }: NavProps) => {
         </Link>
         {children}
         <div className="flex items-center gap-1">
-          <NavigationMenu className="mx-1 hidden md:flex">
+          <NavigationMenu className="mx-1 hidden lg:flex">
             <NavigationMenuList>
               {Object.entries(mainMenu).map(([key, item]) => {
                 if (typeof item === "string") {
@@ -80,7 +80,7 @@ export const Nav = ({ className, children, id }: NavProps) => {
                     <NavigationMenuItem key={key}>
                       <NavigationMenuLink
                         asChild
-                        className={navigationMenuTriggerStyle()}
+                        className={cn(navigationMenuTriggerStyle(), "px-3 xl:px-4")}
                       >
                         <Link href={localizedHref(item, locale)}>{t(key)}</Link>
                       </NavigationMenuLink>

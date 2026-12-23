@@ -96,7 +96,7 @@ export function PrivacyContent() {
             <li>Nombre de la empresa y cargo</li>
             <li>
               Información compartida en formularios de contacto, diagnósticos (p.
-              ej., <em>Ruta IA</em>) o talleres
+              ej., <em>Ruta de Datos e IA</em>) o talleres
             </li>
           </ul>
 
@@ -149,7 +149,7 @@ export function PrivacyContent() {
               <strong className="text-foreground">
                 Diagnósticos y evaluaciones:
               </strong>{" "}
-              Procesar los resultados del diagnóstico <em>Ruta IA</em> y otras
+              Procesar los resultados del servicio <em>Ruta de Datos e IA</em> y otras
               evaluaciones técnicas.
             </li>
             <li>

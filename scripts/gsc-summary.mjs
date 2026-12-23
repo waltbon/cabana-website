@@ -24,7 +24,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 // docs/seo/STRATEGY.md §2: "No-marca" excluye consultas que contienen...
-const BRAND_TERMS = ["cabana", "ruta ia", "ruta ai", "ai first move"];
+const BRAND_TERMS = ["cabana", "ruta ia", "ruta ai", "ruta de datos", "ai first move"];
 
 const args = process.argv.slice(2);
 const asJson = args.includes("--json");

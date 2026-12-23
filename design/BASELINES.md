@@ -26,7 +26,7 @@ Cada fila es una ruta pública del sitio. Un baseline se dibuja **al tocar** la 
 | `PG/privacidad` | `app/[locale]/privacidad/page.tsx` | pendiente | — | — |
 | `PG/services` | `app/[locale]/services/page.tsx` | pendiente | — | Hex sueltos en `_components` de services (6 archivos, sin contar ilustraciones). |
 | `PG/services/data-consulting` | `app/[locale]/services/data-consulting/page.tsx` | pendiente | — | — |
-| `PG/services/data-health-check` | `app/[locale]/services/data-health-check/page.tsx` | pendiente | — | — |
+| `PG/services/data-health-check` | `app/[locale]/services/data-health-check/page.tsx` | pendiente | — | Redirige (301) a `/ruta-de-datos-e-ia` desde 2026-12-23; no requiere baseline |
 | `PG/services/data-analytics-use-case` | `app/[locale]/services/data-analytics-use-case/page.tsx` | pendiente | — | — |
 | `PG/services/digital-product` | `app/[locale]/services/digital-product/page.tsx` | pendiente | — | — |
 | `PG/services/product-design-discovery` | `app/[locale]/services/product-design-discovery/page.tsx` | pendiente | — | — |
@@ -35,7 +35,7 @@ Cada fila es una ruta pública del sitio. Un baseline se dibuja **al tocar** la 
 | `PG/services/data-engineering` | `app/[locale]/services/data-engineering/page.tsx` | pendiente | — | — |
 | `PG/services/custom-ai-agents` | `app/[locale]/services/custom-ai-agents/page.tsx` | pendiente | — | — |
 | `PG/services/ai-readiness-assessment` | `app/[locale]/services/ai-readiness-assessment/page.tsx` | pendiente | — | Hex sueltos en `_components`. |
-| `PG/ruta-ia` | `app/ruta-ia/page.tsx` | desactualizado | `web-v2` | Fuera de `[locale]` (solo español; `/en/ruta-ia` 301 a `/ruta-ia`). Usa el Nav y Footer compartidos. Copy web v2 (6M-02.1) con "Plazo y alcance claros" (tres tarjetas, sin precio) y "Cuánto tiempo pide a su equipo" con el rol en línea. Deuda: el frame no tiene el hero dividido ni las ilustraciones (hero, Promise, card destacado de Deliverables) que sí están en código; referencia en el frame `Ilustraciones`. Hex y gradientes en línea en 5 archivos. 2026-12-21: cambian los botones y el texto del cierre (solo texto). |
+| `PG/ruta-ia` | `app/ruta-de-datos-e-ia/page.tsx` | desactualizado | `web-v2` | Fuera de `[locale]` (solo español; `/en/ruta-ia` 301 a `/ruta-ia`). Usa el Nav y Footer compartidos. Copy web v2 (6M-02.1) con "Plazo y alcance claros" (tres tarjetas, sin precio) y "Cuánto tiempo pide a su equipo" con el rol en línea. Deuda: el frame no tiene el hero dividido ni las ilustraciones (hero, Promise, card destacado de Deliverables) que sí están en código; referencia en el frame `Ilustraciones`. Hex y gradientes en línea en 5 archivos. 2026-12-21: cambian los botones y el texto del cierre (solo texto). 2026-12-23: la página pasa a Ruta de Datos e IA (`/ruta-de-datos-e-ia`); falta renombrar el frame a `PG/ruta-de-datos-e-ia` y rehacerlo: copy nuevo, siete entregables, preparación más tres semanas en el proceso y tercera tarjeta de alcance en lugar del crédito, y "Lo que la dirección sabe" en dos columnas (lista numerada e ilustración). |
 | `PG/ai-first-move` | `app/[locale]/ai-first-move/page.tsx` | desactualizado | `web-v2` | Copy web v2 (6M-02.2) con "Plazo y alcance claros" (dos tarjetas, sin precio). Deuda: el frame no tiene el hero dividido ni las ilustraciones (hero, Promise, card destacado de Deliverables) que sí están en código; referencia en el frame `Ilustraciones`. 2026-12-21: cambian los botones y el texto del cierre (solo texto). |
 
 ## Cambios en curso

@@ -7,7 +7,7 @@ import type { AreaSlug } from "./areas";
 
 export async function BridgeSection({ slug }: { slug: AreaSlug }) {
   const t = await getTranslations(`areasImpacto.${slug}.bridge`);
-  const [rutaIa, aiFirstMove] = t.raw("items") as string[];
+  const [rutaDatosIa, aiFirstMove] = t.raw("items") as string[];
 
   const cardClass =
     "flex flex-col justify-between gap-5 rounded-xl border bg-card p-6 md:p-7";
@@ -23,10 +23,10 @@ export async function BridgeSection({ slug }: { slug: AreaSlug }) {
         </div>
         <div className="grid gap-4 md:grid-cols-2">
           <div className={cardClass}>
-            <p className={textClass}>{rutaIa}</p>
-            {/* /ruta-ia lives outside [locale] (Spanish only) */}
-            <NextLink href="/ruta-ia" className={linkClass}>
-              {t("ctaRutaIa")}
+            <p className={textClass}>{rutaDatosIa}</p>
+            {/* /ruta-de-datos-e-ia lives outside [locale] (Spanish only) */}
+            <NextLink href="/ruta-de-datos-e-ia" className={linkClass}>
+              {t("ctaRutaDatosIa")}
               <ArrowRight className="size-4" aria-hidden />
             </NextLink>
           </div>
