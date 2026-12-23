@@ -22,7 +22,7 @@ const SERVICES_REDIRECTS: [string, string][] = [
   ["/services/application-development", "/lo-que-hacemos/productos-digitales"],
   ["/services/product-design-discovery", "/lo-que-hacemos/productos-digitales"],
   ["/services/custom-ai-agents", "/lo-que-hacemos/automatizacion-con-agentes-de-ia"],
-  ["/services/ai-readiness-assessment", "/ruta-ia"],
+  ["/services/ai-readiness-assessment", "/ruta-de-datos-e-ia"],
   // /capacidades was replaced by /lo-que-hacemos (web v2, copy 6M-02.3)
   ["/capacidades", "/lo-que-hacemos"],
   ["/capacidades/consultoria-de-datos", "/lo-que-hacemos/modernizacion-de-datos"],
@@ -57,7 +57,7 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         has: [{ type: "host", value: "ruta-ai.cabanadata.com" }],
-        destination: "https://cabanadata.com/ruta-ia",
+        destination: "https://cabanadata.com/ruta-de-datos-e-ia",
         permanent: true,
       },
       // /services and /capacidades were replaced by /lo-que-hacemos
@@ -67,15 +67,18 @@ const nextConfig: NextConfig = {
         { source, destination, statusCode: 301 },
         {
           source: `/en${source}`,
-          destination: destination.startsWith("/ruta-ia")
+          destination: destination.startsWith("/ruta-de-datos-e-ia")
             ? destination
             : `/en${destination}`,
           statusCode: 301,
         },
       ]),
-      // Ruta IA is Spanish-only (outside [locale]); the language switcher's
+      // Ruta IA was retired on 2026-12-23 and replaced by Ruta de Datos e IA.
+      { source: "/ruta-ia", destination: "/ruta-de-datos-e-ia", statusCode: 301 },
+      // Ruta de Datos e IA is Spanish-only (outside [locale]); the language switcher's
       // EN link would otherwise 404.
-      { source: "/en/ruta-ia", destination: "/ruta-ia", statusCode: 301 },
+      { source: "/en/ruta-ia", destination: "/ruta-de-datos-e-ia", statusCode: 301 },
+      { source: "/en/ruta-de-datos-e-ia", destination: "/ruta-de-datos-e-ia", statusCode: 301 },
       // Spanish is unprefixed; make /es a permanent redirect instead of
       // next-intl's 307 so search engines consolidate on "/".
       { source: "/es", destination: "/", statusCode: 301 },

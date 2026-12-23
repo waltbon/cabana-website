@@ -1,9 +1,9 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { ArrowRightLeft } from "lucide-react";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 export async function NotForSection() {
-  const t = await getRutaIaTranslations("notFor");
+  const t = await getRutaDatosIaTranslations("notFor");
   const items = t.raw("items") as string[];
 
   return (

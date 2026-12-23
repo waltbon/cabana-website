@@ -2,19 +2,21 @@ import { trazoTags } from "@/components/ui/trazo";
 import {
   FileText,
   Info,
+  Layers,
   Map,
   PhoneCall,
   Presentation,
   Route,
+  Users,
   type LucideIcon,
 } from "lucide-react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 type Deliverable = { title: string; body: string };
 
-const icons: LucideIcon[] = [Map, FileText, Route, Presentation, PhoneCall];
+const icons: LucideIcon[] = [Map, Users, FileText, Route, Layers, Presentation, PhoneCall];
 
 function DeliverableCard({
   item,
@@ -52,7 +54,7 @@ function DeliverableCard({
 }
 
 export async function DeliverablesSection() {
-  const t = await getRutaIaTranslations("deliverables");
+  const t = await getRutaDatosIaTranslations("deliverables");
   const [featured, ...rest] = t.raw("items") as Deliverable[];
 
   return (

@@ -13,7 +13,7 @@
     "productDesignDiscovery": "Product Design & Discovery",
     "applicationDevelopment": "Application Development",
     "dashboardsAnalyticsInterfaces": "Dashboards & Analytics Interfaces",
-    "aiReadinessAssessment": "Ruta IA — Diagnóstico de Preparación",
+    "aiReadinessAssessment": "Ruta de Datos e IA",
     "blog": "Blog",
     "contact": "Contacto",
     "getStarted": "Hablar con un experto",
@@ -104,7 +104,7 @@
   "footer": {
     "tagline": "Cabana Data moderniza los datos y la tecnología de las empresas a la medida de su negocio, con un equipo de datos y desarrollo en Costa Rica.",
     "links": {
-      "rutaIa": "Ruta IA",
+      "rutaDatosIa": "Ruta de Datos e IA",
       "services": "Servicios",
       "caseStudies": "Casos de Éxito",
       "about": "Cómo trabajamos",
@@ -184,9 +184,9 @@
       "aiSystems": {
         "title": "IA y Sistemas Inteligentes",
         "items": {
-          "rutaIa": {
-            "subtitle": "Ruta IA",
-            "description": "Le dice por cuáles oportunidades de IA empezar y si sus datos las soportan, en 4 semanas más 30 días de seguimiento."
+          "rutaDatosIa": {
+            "subtitle": "Ruta de Datos e IA",
+            "description": "Le dice qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero."
           },
           "agentDevelopment": {
             "subtitle": "Agent Development",
@@ -266,7 +266,7 @@
         "tagline": "DIAGNÓSTICO DE PREPARACIÓN PARA IA",
         "headline": "¿Su empresa está lista para la IA?",
         "headlineHighlight": "Descúbrelo antes de invertir.",
-        "description": "Ruta IA es nuestro diagnóstico técnico que identifica sus 5 mejores oportunidades de IA, si sus datos las soportan y qué resolver para habilitar las demás, en 4 semanas más 30 días de seguimiento.",
+        "description": "Sepa qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero. 1 semana de preparación y 3 de trabajo.",
         "cta": "Realice su diagnóstico"
       },
       "problem": {
@@ -320,7 +320,7 @@
       },
       "deliverables": {
         "tagline": "Qué recibe",
-        "headline": "Su Ruta IA:",
+        "headline": "Su Ruta de Datos e IA:",
         "headlineHighlight": "un entregable concreto, no un deck de consultoría",
         "items": {
           "diagnosis": {
@@ -340,18 +340,18 @@
       "trustSignal": {
         "headline": "Construido sobre los estándares más rigurosos de IA",
         "body1": "Cabana Data está en proceso de certificación ISO 42001 — el estándar internacional para sistemas de gestión de IA. Esto significa que nuestra metodología de evaluación está alineada con los requisitos de gobernanza, transparencia y accountability que los reguladores y clientes empresariales exigirán en los próximos años.",
-        "body2": "Cuando contrata Ruta IA, no está contratando un checklist. Está contratando el rigor de un marco internacional adaptado a la realidad latinoamericana.",
+        "body2": "Cuando contrata Ruta de Datos e IA, no está contratando un checklist. Está contratando el rigor de un marco internacional adaptado a la realidad latinoamericana.",
         "badge": "En proceso de certificación"
       },
       "timeline": {
         "headline": "Claro, rápido y sin sorpresas",
-        "duration": "4 semanas + 30 días de seguimiento",
+        "duration": "1 semana de preparación y 3 de trabajo",
         "durationLabel": "Diagnóstico completo",
         "description": "Trabajamos con su equipo de forma no invasiva. Sin interrumpir operaciones, sin acceso innecesario a sistemas. Solo las entrevistas técnicas y revisiones de arquitectura necesarias para darle un diagnóstico honesto."
       },
       "personas": {
-        "tagline": "¿Para quién es Ruta IA?",
-        "headline": "Ruta IA es para usted si...",
+        "tagline": "¿Para quién es Ruta de Datos e IA?",
+        "headline": "Ruta de Datos e IA es para usted si...",
         "items": {
           "cto": {
             "badge": "CTO / Director de Tecnología",
@@ -372,12 +372,12 @@
       },
       "cta": {
         "headline": "Su próximo paso en IA empieza con claridad, no con apuestas.",
-        "description": "Agende una llamada de 30 minutos. Sin compromiso. Le decimos si Ruta IA tiene sentido para su empresa.",
+        "description": "Agende una llamada de 30 minutos. Sin compromiso. Le decimos si Ruta de Datos e IA tiene sentido para su empresa.",
         "button": "Solicitar un Diagnóstico"
       },
       "seo": {
         "title": "Diagnóstico de Preparación para IA",
-        "description": "Ruta IA es nuestro diagnóstico técnico que identifica sus 5 mejores oportunidades de IA, si sus datos las soportan y qué resolver para habilitar las demás, en 4 semanas más 30 días de seguimiento."
+        "description": "Sepa qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero. 1 semana de preparación y 3 de trabajo."
       }
     },
     "dataConsulting": {
@@ -1556,9 +1556,9 @@
         "headlineBlue": "usted decide por dónde empezar",
         "items": {
           "rutaIA": {
-            "title": "Ruta IA",
-            "whatIsIt": "¿No sabe si su empresa está lista para adoptar IA? Evaluamos su madurez en 6 dimensiones y le entregamos un roadmap ejecutable.",
-            "link": "Ver Ruta IA →"
+            "title": "Ruta de Datos e IA",
+            "whatIsIt": "Le dice qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero.",
+            "link": "Ver Ruta de Datos e IA →"
           },
           "agentDevelopment": {
             "title": "Agent Development",
@@ -1566,14 +1566,14 @@
             "link": "Ver página Agent Development →"
           }
         },
-        "note": "Nota: son independientes entre sí — no es obligatorio pasar por Ruta IA antes de construir un agente."
+        "note": "Nota: son independientes entre sí — no es obligatorio pasar por Ruta de Datos e IA antes de construir un agente."
       },
       "deliverables": {
         "tagline": "Qué recibe",
         "headlineDark": "Un agente que ejecuta,",
         "headlineBlue": "no solo responde",
         "items": {
-          "roadmapOrAgent": "Roadmap de adopción de IA (si entras por Ruta IA) o agente funcionando en producción (si entras por Agent Development).",
+          "roadmapOrAgent": "Ruta de inversión (si entras por Ruta de Datos e IA) o agente funcionando en producción (si entras por Agent Development).",
           "realConnection": "Conexión real a sus datos y sistemas, con las herramientas necesarias para actuar.",
           "referenceCases": "Casos de referencia reales — como Dupla, el agente que construimos para MadGroup."
         }
@@ -1587,7 +1587,7 @@
         "items": {
           "duration": {
             "label": "Duración",
-            "description": "Varía según si es diagnóstico (Ruta IA: 4 semanas + 30 días de seguimiento) o construcción (Agent Development: según complejidad)."
+            "description": "Varía según el servicio: Ruta de Datos e IA toma 1 semana de preparación y 3 de trabajo; Agent Development depende de la complejidad."
           },
           "workMode": {
             "label": "Modo de trabajo",
@@ -1625,7 +1625,7 @@
         "description": "",
         "items": {
           "needsRutaIA": {
-            "question": "¿Necesitamos hacer Ruta IA antes de construir un agente?",
+            "question": "¿Necesitamos hacer Ruta de Datos e IA antes de construir un agente?",
             "answer": "No es obligatorio; si ya sabe exactamente qué proceso automatizar, podemos ir directo a Agent Development."
           },
           "hallucinationRisk": {
@@ -1670,10 +1670,10 @@
     "backToBlog": "Volver al blog",
     "keepReading": "Siga leyendo",
     "cta": {
-      "rutaIa": {
-        "title": "¿No sabe por dónde empezar con IA?",
-        "body": "En 4 semanas, Ruta IA le entrega sus 5 mejores oportunidades de IA, ordenadas. También le dice si sus datos las soportan.",
-        "button": "Conocer Ruta IA"
+      "rutaDatosIa": {
+        "title": "¿No sabe por dónde empezar con datos e IA?",
+        "body": "Ruta de Datos e IA le dice qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero. Toma 1 semana de preparación y 3 de trabajo.",
+        "button": "Conocer Ruta de Datos e IA"
       },
       "aiFirstMove": {
         "title": "¿Ya sabe qué caso de IA quiere construir?",
@@ -1830,13 +1830,13 @@
       "description": "Conoce cómo Cabana Data recopila, usa y protege tus datos personales de acuerdo con el RGPD, CCPA y las leyes de protección de datos aplicables."
     }
   },
-  "rutaIa": {
+  "rutaDatosIa": {
     "meta": {
-      "title": "Estrategia de IA para empresas: Ruta IA | Cabana Data",
-      "description": "Sepa en 4 semanas por dónde empezar con IA: sus 5 mejores oportunidades, priorizadas con usted, y el plan para arrancar. Con 30 días de seguimiento.",
-      "ogTitle": "Ruta IA: sepa qué hacer con IA y por dónde empezar",
-      "ogDescription": "Sus 5 mejores oportunidades de IA, priorizadas con usted y con el plan para arrancar, en 4 semanas.",
-      "serviceType": "Estrategia de IA para empresas",
+      "title": "Ruta de Datos e IA: dónde invertir primero | Cabana Data",
+      "description": "Sepa qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero. 1 semana de preparación y 3 de trabajo.",
+      "ogTitle": "Ruta de Datos e IA: sepa qué soportan hoy sus datos y dónde invertir primero",
+      "ogDescription": "Hasta 3 preguntas de negocio y 3 oportunidades de IA revisadas con evidencia de sus propios sistemas. 1 semana de preparación y 3 de trabajo.",
+      "serviceType": "Por dónde empezar con datos e IA",
       "breadcrumbHome": "Inicio"
     },
     "nav": {
@@ -1845,147 +1845,159 @@
       "toggleMenu": "Abrir o cerrar el menú"
     },
     "hero": {
-      "eyebrow": "Estrategia de IA para empresas",
-      "title": "Ruta IA: sepa qué hacer con IA y por dónde empezar",
-      "subtitle": "En 4 semanas descubrimos, ideamos y priorizamos con usted las oportunidades de IA que pueden aportar valor pronto, y le entregamos el plan para arrancar.",
+      "eyebrow": "Por dónde empezar con datos e IA",
+      "title": "Ruta de Datos e IA: sepa qué soportan hoy sus datos y dónde invertir primero",
+      "subtitle": "La dirección sabe cuáles de sus preguntas de negocio y oportunidades de IA soportan hoy sus datos, qué de lo que ya tiene le sirve y dónde invertir primero para habilitar las demás.",
       "facts": [
-        "4 semanas + 30 días de seguimiento",
-        "5 oportunidades priorizadas y un plan de arranque",
-        "Basado en sus datos y su gente"
+        "1 semana de preparación y 3 de trabajo",
+        "Hasta 3 preguntas de negocio y 3 oportunidades de IA",
+        "Evidencia de sus propios sistemas"
       ],
       "ctaPrimary": "Hablar con un experto",
       "ctaSecondary": "Ver qué incluye",
-      "imageAlt": "Ilustración de un camino que va de la revisión de los datos a un plan de acción con las oportunidades de IA ordenadas."
+      "imageAlt": "Ilustración de un camino que va de la revisión de los datos a un plan con las prioridades de inversión."
     },
     "moment": {
-      "title": "Cuando alguien pregunta \"¿por dónde <k>empezamos</k> con IA?\"",
+      "title": "Cada área tiene una idea distinta de <k>por dónde empezar</k>",
       "body": [
-        "La junta o la casa matriz piden resultados con IA, y pronto. Cada área tiene su idea, y nadie sabe cuál aporta más valor ni cuál puede arrancar primero.",
-        "En esa reunión, la respuesta suele ser una opinión. Ruta IA la reemplaza con evidencia de su propia operación: entrevistas a su gente y revisión directa de sus sistemas."
+        "Alguien hace una pregunta importante del negocio y nadie puede responderla con datos confiables. O la dirección quiere aprovechar la IA y cada área propone algo distinto.",
+        "Ordenamos esas ideas y revisamos juntos sus datos y sus oportunidades de IA. La respuesta sale de sus sistemas y su gente, no de opiniones."
       ]
     },
     "promise": {
       "title": "Lo que la dirección sabe <k>al terminar</k>",
       "items": [
-        "Qué oportunidades de IA implementar primero, en orden.",
-        "Cuáles pueden arrancar ya con lo que su empresa tiene hoy.",
-        "Qué hay que preparar para las demás, y en qué orden."
+        "Qué preguntas y oportunidades de IA soportan hoy sus datos.",
+        "Qué de lo que ya construyó le sirve.",
+        "Dónde invertir primero para habilitar las demás."
       ],
-      "illustrationAlt": "Ilustración de un camino con cuatro paradas: revisión de los datos, bloqueos detectados, oportunidades de IA ordenadas y plan de acción."
+      "illustrationAlt": "Ilustración de un camino con cuatro paradas: revisión de los datos, bloqueos detectados, prioridades ordenadas y plan de inversión."
     },
     "deliverables": {
-      "title": "<k>Qué recibe</k> al terminar Ruta IA",
+      "title": "<k>Qué recibe</k> con Ruta de Datos e IA",
       "items": [
         {
-          "title": "Mapa de Oportunidades de IA",
-          "body": "Sus 5 mejores oportunidades ordenadas. Cada una marcada como lista para arrancar, requiere preparación o no ahora, con la decisión de negocio que mueve, su dueño y lo que falta para arrancar."
+          "title": "Un resultado por pregunta y por oportunidad",
+          "body": "Hasta 3 de cada una. Le decimos si sus datos la soportan hoy, si requiere correcciones, si no conviene ahora o si falta evidencia, y por qué."
+        },
+        {
+          "title": "Taller de oportunidades de IA",
+          "body": "Sus líderes ordenan las ideas y quien decide elige hasta 3 para evaluar."
         },
         {
           "title": "Reporte ejecutivo",
-          "body": "Qué puede arrancar ya, qué lo frena hoy y si el problema que la dirección creía tener es el real."
+          "body": "El estado de sus datos, los principales bloqueos y qué le sirve de lo que ya tiene."
         },
         {
-          "title": "Plan de arranque",
-          "body": "Qué hacer primero, qué preparar para las demás y en qué orden, según esfuerzo e impacto."
+          "title": "Ruta de inversión",
+          "body": "Qué corregir primero, con qué esfuerzo relativo y qué habilita cada corrección."
         },
         {
-          "title": "Sesión de devolución",
-          "body": "Presentamos los resultados a la dirección y respondemos sus preguntas."
+          "title": "Orientación de arquitectura",
+          "body": "2 páginas sobre qué conservar, ajustar, reemplazar o completar."
         },
         {
-          "title": "Seguimiento de 30 días",
-          "body": "Dos llamadas, a los 7 y a los 21 días, para acompañar la decisión."
+          "title": "Sesión final",
+          "body": "2 horas con la dirección para revisar los resultados."
+        },
+        {
+          "title": "Llamada de seguimiento",
+          "body": "Una llamada para retomar la decisión."
         }
       ],
-      "note": "\"Lista para arrancar\" significa que nada en su operación la bloquea hoy. La viabilidad de construirla se confirma en la siguiente etapa."
+      "note": "\"La soportan hoy\" significa que no hay un bloqueo en los datos. No significa que la solución ya esté construida ni que su viabilidad esté comprobada."
     },
     "process": {
-      "title": "Cómo funciona: <k>4 semanas</k>, con evidencia de su operación",
+      "title": "<k>Cómo funciona:</k> 1 semana de preparación y 3 de trabajo",
       "steps": [
         {
+          "label": "Preparación",
+          "title": "Arranque y taller",
+          "body": "Arranque, accesos, preguntas de negocio y taller de oportunidades de IA."
+        },
+        {
           "label": "Semana 1",
-          "title": "Idear: taller de oportunidades",
-          "body": "Reunimos a la dirección y a los líderes de área para registrar cada idea de IA con la decisión de negocio que mueve y su dueño."
+          "title": "Entrevistas y sistemas",
+          "body": "Entrevistas a su gente y revisión de sus sistemas."
         },
         {
-          "label": "Semanas 2 y 3",
-          "title": "Descubrir: entrevistas y revisión de sistemas",
-          "body": "Conversamos con su gente y revisamos directamente sus sistemas para entender dónde se pierde tiempo, dinero o criterio, y con qué datos se cuenta."
+          "label": "Semana 2",
+          "title": "Análisis",
+          "body": "Análisis de bloqueos, preguntas y oportunidades."
         },
         {
-          "label": "Semana 4",
-          "title": "Priorizar y planificar",
-          "body": "Ordenamos las oportunidades, armamos el mapa y el plan de arranque, y los presentamos a la dirección."
-        },
-        {
-          "label": "30 días después",
-          "title": "Seguimiento",
-          "body": "Dos llamadas para acompañar la decisión sobre el siguiente paso."
+          "label": "Semana 3",
+          "title": "Prioridades y sesión final",
+          "body": "Prioridades, orientación de arquitectura y sesión final con la dirección."
         }
       ],
-      "method": "Todo sale de entrevistas a su gente y de la revisión de sus sistemas, no de un benchmark genérico."
+      "method": "Las 3 semanas empiezan con los accesos entregados, las entrevistas agendadas y el taller realizado. Usamos un método basado en DAMA-DMBOK, una referencia internacional de gestión de datos."
     },
     "clientTime": {
       "title": "Cuánto <k>tiempo</k> pide a su equipo",
       "intro": "El trabajo pesado lo hace nuestro equipo. De su lado, el tiempo se concentra en pocos espacios:",
       "items": [
-        "Dirección: una reunión de arranque de 60 minutos y la sesión de devolución de 120 minutos.",
-        "Dirección y líderes de área: un taller de oportunidades de 140 minutos.",
-        "Personas clave de la operación: hasta 8 entrevistas individuales.",
-        "Tecnología: acceso de lectura a los sistemas relevantes o, si no es posible, sesiones de pantalla compartida."
+        "Dirección: un arranque de 60 minutos y la sesión final de 2 horas.",
+        "Dirección y líderes de área: un taller de 140 minutos.",
+        "Personas clave: hasta 4 entrevistas.",
+        "Tecnología: acceso de lectura a los sistemas o sesiones de pantalla compartida."
       ]
     },
     "pricing": {
       "title": "Plazo y alcance <k>claros</k>",
-      "duration": "4 semanas + 30 días de seguimiento",
-      "scope": "Para 1 o 2 unidades de negocio",
-      "credit": "Si contrata un proyecto de implementación en los 90 días siguientes, le acreditamos la mitad de lo invertido en Ruta IA."
+      "duration": "1 semana de preparación y 3 de trabajo",
+      "scope": "Una unidad de negocio",
+      "limits": "Hasta 3 preguntas de negocio y 3 oportunidades de IA"
     },
     "notFor": {
-      "title": "Cuándo Ruta IA <k>no es</k> el punto de partida",
+      "title": "Cuándo <k>no es</k> el punto de partida",
       "items": [
-        "Si quien decide ya eligió la idea de IA, el siguiente paso es AI First Move.",
-        "Si ya tiene decisión, presupuesto y mandato, conviene un proyecto directo.",
-        "Si ya sabe cuál es su brecha de datos, conviene un proyecto de Modernización de datos.",
-        "Si involucra más de dos unidades de negocio con arquitecturas distintas, o un entorno industrial de planta, Ruta IA no está diseñado para ese alcance."
+        "Si quien decide ya eligió su caso de IA, puede empezar con AI First Move.",
+        "Si ya tiene proyecto, presupuesto y quien lo respalde, lo cotizamos directamente.",
+        "Si ya sabe qué corregir, conviene un proyecto de Modernización de datos.",
+        "Si se trata de un entorno industrial de planta, este servicio no lo cubre."
       ]
     },
     "faq": {
       "title": "Preguntas <k>frecuentes</k>",
       "items": [
         {
-          "question": "¿Me entregan el business case de cada oportunidad?",
-          "answer": "No. Ruta IA le dice qué hacer primero y por qué. El caso de inversión se construye con evidencia real, al llevar el primer caso a producción con AI First Move."
+          "question": "¿Al final tendré las respuestas o la IA funcionando?",
+          "answer": "No todavía. Sabrá qué puede construir con lo que ya tiene y qué falta para lo demás."
         },
         {
-          "question": "Nuestro equipo puede hacer la lista de ideas. ¿Qué aporta Ruta IA?",
-          "answer": "La lista, sí. Lo que aporta Ruta IA es contrastarla con su operación con evidencia, y una mirada externa que puede decirle a la dirección cuál conviene primero sin costo político interno."
+          "question": "¿Calculan cuánto voy a recuperar?",
+          "answer": "No. Le decimos dónde invertir primero y con qué esfuerzo relativo."
         },
         {
-          "question": "¿Y si ninguna idea puede arrancar ya?",
-          "answer": "Se lo decimos, con lo que hay que preparar y en qué orden. Saberlo en 4 semanas cuesta menos que descubrirlo a mitad de un proyecto."
+          "question": "¿Diseñan la arquitectura o eligen herramientas?",
+          "answer": "No. Recibe una orientación de 2 páginas. El diseño detallado y la selección de tecnología se trabajan aparte."
         },
         {
-          "question": "¿Por qué invertir en Ruta IA si después viene la implementación?",
-          "answer": "Porque la mitad de lo invertido se acredita si contrata un proyecto de implementación en los 90 días siguientes."
+          "question": "¿Y si solo me interesa la IA, o solo los datos?",
+          "answer": "Puede entrar por cualquiera de los dos. Si no le interesa la IA, el taller es opcional."
         },
         {
-          "question": "¿Cuánto tiempo le toma a mi equipo?",
-          "answer": "Pocos espacios concentrados: una reunión de arranque de 60 minutos, un taller de 140 minutos, hasta 8 entrevistas individuales y una sesión de devolución de 120 minutos."
+          "question": "Nuestro equipo puede hacer la lista de ideas. ¿Qué aportan ustedes?",
+          "answer": "La lista, sí. Lo que aportamos es contrastarla con sus sistemas y una mirada externa."
+        },
+        {
+          "question": "¿Y si mis datos no soportan nada hoy?",
+          "answer": "Se lo decimos, con lo que hay que corregir y en qué orden."
         },
         {
           "question": "¿Necesitan acceso a nuestros sistemas?",
-          "answer": "Pedimos acceso de lectura a los sistemas relevantes. Si no es posible, revisamos los datos en sesiones de pantalla compartida con su equipo."
+          "answer": "Pedimos acceso de lectura. Si no es posible, los revisamos en pantalla compartida."
         },
         {
-          "question": "¿Tengo que pasar por Ruta IA antes de AI First Move?",
-          "answer": "No. Si quien decide ya eligió la idea, puede empezar directamente con AI First Move."
+          "question": "¿Es obligatorio antes de AI First Move?",
+          "answer": "No. Si ya eligió su caso de IA, puede empezar directamente ahí."
         }
       ]
     },
     "cta": {
-      "title": "¿Por dónde empezar con IA en su empresa?",
-      "body": "En una llamada de 20 minutos, un experto revisa su situación y le dice si Ruta IA es el punto de partida correcto para su empresa.",
+      "title": "¿Dónde le conviene invertir primero?",
+      "body": "En una conversación gratuita de 30 minutos, un experto escucha su caso y le da una recomendación de por dónde empezar.",
       "button": "Hablar con un experto"
     }
   },
@@ -2017,7 +2029,7 @@
         "Quien decide ya eligió la idea y hay convicción de avanzar. Lo que no hay es aprobación para un proyecto grande, y un documento no la va a conseguir.",
         "La junta aprueba lo que ve funcionando. AI First Move le da esa evidencia: un caso real en su operación, como automatizar el análisis de una decisión que hoy se toma a mano, y los números para financiar los siguientes."
       ],
-      "bridge": "Ruta IA le dice por dónde empezar. AI First Move es empezar."
+      "bridge": "Ruta de Datos e IA le dice dónde invertir primero. AI First Move pone en marcha el caso que ya eligió."
     },
     "promise": {
       "title": "Lo que tiene <k>al terminar</k>",
@@ -2084,7 +2096,7 @@
     "notFor": {
       "title": "Cuándo AI First Move <k>no es</k> el punto de partida",
       "items": [
-        "Si todavía no hay una idea elegida por quien decide, o hay varias sin ordenar, el punto de partida es Ruta IA.",
+        "Si todavía no hay una idea elegida por quien decide, o hay varias sin ordenar, el punto de partida es Ruta de Datos e IA.",
         "Si ya tiene decisión, presupuesto y mandato, conviene un proyecto directo.",
         "Si sus datos no son accesibles hoy, primero conviene un proyecto de Modernización de datos.",
         "Si necesita un caso grande o varios a la vez, lo cotizamos a medida."
@@ -2106,8 +2118,8 @@
           "answer": "AI First Move es un caso. Un segundo caso es un programa aparte, con su propio alcance."
         },
         {
-          "question": "¿Tengo que hacer Ruta IA primero?",
-          "answer": "No. Si quien decide ya eligió la idea, puede empezar directamente con AI First Move. Si hay varias ideas sin ordenar, Ruta IA es el mejor punto de partida."
+          "question": "¿Tengo que hacer Ruta de Datos e IA primero?",
+          "answer": "No. Si quien decide ya eligió la idea, puede empezar directamente con AI First Move. Si hay varias ideas sin ordenar, Ruta de Datos e IA es el mejor punto de partida."
         },
         {
           "question": "¿Necesitan construir infraestructura de datos?",
@@ -2130,14 +2142,14 @@
       "title": "Consultoría de datos e IA a medida | Cabana Data",
       "description": "Data Consulting, Data Engineering, Digital Product y Custom AI Agents: proyectos de datos e IA a medida para empresas con decisión y presupuesto.",
       "ogTitle": "Capacidades de Cabana Data: datos, aplicaciones y agentes de IA",
-      "ogDescription": "Proyectos de datos e IA cotizados a medida, con el mismo equipo de Ruta IA y AI First Move.",
+      "ogDescription": "Proyectos de datos e IA cotizados a medida, con el mismo equipo de Ruta de Datos e IA y AI First Move.",
       "breadcrumbHome": "Inicio",
       "breadcrumb": "Capacidades"
     },
     "hero": {
       "eyebrow": "Proyectos a medida",
       "title": "Capacidades: consultoría de datos e IA para proyectos a medida",
-      "body": "Si ya sabe qué quiere construir y tiene el presupuesto aprobado, lo cotizamos a medida. Es el mismo equipo que entrega Ruta IA y AI First Move.",
+      "body": "Si ya sabe qué quiere construir y tiene el presupuesto aprobado, lo cotizamos a medida. Es el mismo equipo que entrega Ruta de Datos e IA y AI First Move.",
       "proof": "Más de 50 flujos de datos (pipelines) en Google BigQuery funcionando en producción.",
       "ctaPrimary": "Agendar una conversación",
       "ctaSecondary": "Ver las capacidades"
@@ -2242,7 +2254,7 @@
         "term": "Consultoría de datos para decidir con números confiables",
         "subtitle": "Cuando cada área llega a un número distinto, el problema no es la herramienta. Ordenamos sus datos para que la empresa decida con una sola versión de los números.",
         "imageAlt": "Ilustración de tres personas con gráficos distintos cuyos datos llegan a un solo dashboard.",
-        "ctaSecondary": "¿Data Consulting o Ruta IA?"
+        "ctaSecondary": "¿Data Consulting o Ruta de Datos e IA?"
       },
       "problems": {
         "title": "Cuándo hace falta una consultoría de datos",
@@ -2361,8 +2373,8 @@
           "answer": "Sí. Los dashboards y la analítica son parte de Data Engineering. Los construimos sobre datos ya integrados, para que el número sea el mismo en todos los reportes."
         },
         {
-          "question": "¿Tengo que hacer Ruta IA antes?",
-          "answer": "No. Si ya sabe cuál es su brecha de datos, puede empezar directamente aquí. Si su pregunta es por dónde empezar con IA, el punto de partida es Ruta IA."
+          "question": "¿Tengo que hacer Ruta de Datos e IA antes?",
+          "answer": "No. Si ya sabe cuál es su brecha de datos, puede empezar directamente aquí. Si su pregunta es por dónde empezar con IA, el punto de partida es Ruta de Datos e IA."
         },
         {
           "question": "¿Trabajan solo con Google Cloud?",
@@ -2519,7 +2531,7 @@
         },
         {
           "question": "¿Necesito tener mis datos ordenados?",
-          "answer": "El agente es tan bueno como los datos a los que accede. Si no están listos, conviene empezar por Data Engineering o, si no sabe por dónde empezar, por Ruta IA."
+          "answer": "El agente es tan bueno como los datos a los que accede. Si no están listos, conviene empezar por Data Engineering o, si no sabe por dónde empezar, por Ruta de Datos e IA."
         }
       ]
     }
@@ -2615,14 +2627,14 @@
     "services": {
       "items": [
         {
-          "door": "“Queremos saber por dónde empezar con IA.”",
-          "name": "Ruta IA",
-          "summary": "Sus mejores oportunidades de IA, priorizadas, y el plan para arrancar.",
+          "door": "“Queremos saber por dónde empezar con datos e IA.”",
+          "name": "Ruta de Datos e IA",
+          "summary": "Qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero.",
           "facts": [
-            "4 semanas + 30 días de seguimiento"
+            "1 semana de preparación y 3 de trabajo"
           ],
-          "cta": "Ver Ruta IA",
-          "href": "/ruta-ia"
+          "cta": "Ver Ruta de Datos e IA",
+          "href": "/ruta-de-datos-e-ia"
         },
         {
           "door": "“Ya sabemos qué queremos hacer con IA.”",
@@ -2916,8 +2928,8 @@
       "title": "¿No sabe cuál le conviene <k>primero</k>?",
       "items": [
         {
-          "body": "Ruta IA lo define en 4 semanas: sus 5 mejores oportunidades de IA, priorizadas, y el plan para arrancar.",
-          "cta": "Ver Ruta IA"
+          "body": "Ruta de Datos e IA le dice qué soportan hoy sus datos y dónde invertir primero, con 1 semana de preparación y 3 de trabajo.",
+          "cta": "Ver Ruta de Datos e IA"
         },
         {
           "body": "Si ya tiene una idea elegida, AI First Move la pone en producción en 10 semanas.",
@@ -2947,7 +2959,7 @@
       },
       {
         "question": "¿Cómo se cotiza un proyecto en estas áreas?",
-        "answer": "A medida, según el alcance que definimos juntos en la primera conversación. Para empezar con IA con alcance y plazo definidos están Ruta IA y AI First Move."
+        "answer": "A medida, según el alcance que definimos juntos en la primera conversación. Para empezar con alcance y plazo definidos están Ruta de Datos e IA y AI First Move."
       },
       {
         "question": "¿Trabajan con nuestro equipo de tecnología?",
@@ -3054,10 +3066,10 @@
         "title": "¿Y la <k>IA</k>?",
         "body": "No necesita terminar este proyecto para empezar con IA. Puede avanzar en paralelo.",
         "items": [
-          "Si quiere saber qué hacer con IA, Ruta IA lo define en 4 semanas.",
+          "Si quiere saber qué oportunidades de IA soportan hoy sus datos, Ruta de Datos e IA se lo dice.",
           "Si ya tiene una idea elegida, AI First Move la pone en producción en 10 semanas."
         ],
-        "ctaRutaIa": "Ver Ruta IA",
+        "ctaRutaDatosIa": "Ver Ruta de Datos e IA",
         "ctaAiFirstMove": "Ver AI First Move"
       },
       "faq": [
@@ -3173,10 +3185,10 @@
         "title": "¿Por dónde <k>empezar</k>?",
         "body": "Si es su primer proyecto con IA, hay dos formas de arrancar.",
         "items": [
-          "Si quiere saber qué hacer con IA, Ruta IA lo define en 4 semanas.",
+          "Si quiere saber qué oportunidades de IA soportan hoy sus datos, Ruta de Datos e IA se lo dice.",
           "Si ya tiene una idea elegida, AI First Move la pone en producción en 10 semanas."
         ],
-        "ctaRutaIa": "Ver Ruta IA",
+        "ctaRutaDatosIa": "Ver Ruta de Datos e IA",
         "ctaAiFirstMove": "Ver AI First Move"
       },
       "faq": [
@@ -3296,10 +3308,10 @@
         "title": "¿Por dónde <k>empezar</k>?",
         "body": "Si es su primer proyecto con IA, hay dos formas de arrancar.",
         "items": [
-          "Si tiene varias decisiones candidatas, Ruta IA define en 4 semanas cuál conviene mejorar primero.",
+          "Si tiene varias decisiones candidatas, Ruta de Datos e IA le dice cuáles soportan hoy sus datos.",
           "Si ya eligió la decisión, AI First Move pone su análisis y su recomendación en producción en 10 semanas."
         ],
-        "ctaRutaIa": "Ver Ruta IA",
+        "ctaRutaDatosIa": "Ver Ruta de Datos e IA",
         "ctaAiFirstMove": "Ver AI First Move"
       },
       "faq": [
@@ -3415,10 +3427,10 @@
         "title": "¿Por dónde <k>empezar</k>?",
         "body": "Si es su primer proyecto con agentes de IA, hay dos formas de arrancar.",
         "items": [
-          "Si tiene varios procesos candidatos, Ruta IA define en 4 semanas cuál conviene automatizar primero.",
+          "Si tiene varios procesos candidatos, Ruta de Datos e IA le dice cuáles soportan hoy sus datos.",
           "Si ya eligió el proceso, AI First Move pone su análisis y su recomendación en producción en 10 semanas."
         ],
-        "ctaRutaIa": "Ver Ruta IA",
+        "ctaRutaDatosIa": "Ver Ruta de Datos e IA",
         "ctaAiFirstMove": "Ver AI First Move"
       },
       "faq": [
@@ -3534,10 +3546,10 @@
         "title": "¿Y la <k>IA</k>?",
         "body": "Si todavía no sabe dónde aporta valor la IA en su producto o en su operación, hay dos formas de empezar.",
         "items": [
-          "Si quiere saber qué hacer con IA, Ruta IA lo define en 4 semanas.",
+          "Si quiere saber qué oportunidades de IA soportan hoy sus datos, Ruta de Datos e IA se lo dice.",
           "Si ya tiene una idea elegida, AI First Move la pone en producción en 10 semanas, sobre los sistemas que ya tiene."
         ],
-        "ctaRutaIa": "Ver Ruta IA",
+        "ctaRutaDatosIa": "Ver Ruta de Datos e IA",
         "ctaAiFirstMove": "Ver AI First Move"
       },
       "faq": [

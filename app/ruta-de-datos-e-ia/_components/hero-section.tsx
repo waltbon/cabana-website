@@ -1,11 +1,11 @@
-import { BadgeDollarSign, CalendarClock, Database } from "lucide-react";
+import { CalendarClock, Database, ListChecks } from "lucide-react";
 import { ServiceHero } from "@/components/service-hero";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
-const factIcons = [CalendarClock, BadgeDollarSign, Database];
+const factIcons = [CalendarClock, ListChecks, Database];
 
 export async function HeroSection() {
-  const t = await getRutaIaTranslations("hero");
+  const t = await getRutaDatosIaTranslations("hero");
 
   return (
     <ServiceHero

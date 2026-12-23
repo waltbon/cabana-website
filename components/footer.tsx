@@ -23,7 +23,7 @@ const LinkedInIcon = ({ className }: { className?: string }) => (
 
 // Footer navigation link keys
 const footerLinkKeys = [
-  { key: "rutaIa", href: "/ruta-ia" },
+  { key: "rutaDatosIa", href: "/ruta-de-datos-e-ia" },
   { key: "whatWeDo", href: "/lo-que-hacemos" },
   // { key: "caseStudies", href: "/case-studies" },
   { key: "about", href: "/como-trabajamos" },

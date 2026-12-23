@@ -16,7 +16,7 @@ type Service = {
 
 const factIcons = [CalendarRange];
 
-/** Card themes, in item order: light for Ruta IA, brand blue for AI First Move. */
+/** Card themes, in item order: light for Ruta de Datos e IA, brand blue for AI First Move. */
 const themes = [
   {
     card: "bg-cabana-light text-cabana-dark",

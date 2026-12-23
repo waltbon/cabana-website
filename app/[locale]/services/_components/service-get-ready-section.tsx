@@ -20,7 +20,7 @@ const processKeys = [
   { key: "dataConsulting", itemKeys: ["dhc", "duc"] },
   { key: "dataEngineering", itemKeys: null },
   { key: "appsDashboards", itemKeys: ["productDesign", "appDevelopment", "dashboards"] },
-  { key: "aiSystems", itemKeys: ["rutaIa", "agentDevelopment"] },
+  { key: "aiSystems", itemKeys: ["rutaDatosIa", "agentDevelopment"] },
 ] as const;
 
 export function ServiceGetReadySection() {

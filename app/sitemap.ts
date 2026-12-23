@@ -21,7 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${domain}/lo-que-hacemos/productos-digitales`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${domain}/contact`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${domain}/careers`, changeFrequency: "weekly", priority: 0.7 },
-    { url: `${domain}/ruta-ia`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${domain}/ruta-de-datos-e-ia`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${domain}/ai-first-move`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${domain}/privacidad`, changeFrequency: "yearly", priority: 0.3 },
     // case-studies not yet approved by customer — omit until launched

@@ -59,7 +59,7 @@ const buildOrganizationSchema = (description: string) => ({
   },
   areaServed: ["Costa Rica", "Latinoamérica", "Estados Unidos"],
   makesOffer: [
-    { name: "Ruta IA", path: "/ruta-ia" },
+    { name: "Ruta de Datos e IA", path: "/ruta-de-datos-e-ia" },
     { name: "AI First Move", path: "/ai-first-move" },
     // The five impact areas of /lo-que-hacemos (copy 6M-02.0)
     { name: "Modernización de datos", path: "/lo-que-hacemos/modernizacion-de-datos" },

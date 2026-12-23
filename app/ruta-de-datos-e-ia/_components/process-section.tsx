@@ -1,12 +1,12 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 type Step = { label: string; title: string; body: string };
 
 export async function ProcessSection() {
-  const t = await getRutaIaTranslations("process");
+  const t = await getRutaDatosIaTranslations("process");
   const steps = t.raw("steps") as Step[];
 
   return (
@@ -16,11 +16,11 @@ export async function ProcessSection() {
         <ol className="grid gap-10 md:grid-cols-4 md:gap-8">
           {steps.map((step, i) => (
             <li key={step.label} className="flex flex-col gap-4">
-              {/* The last step (follow-up) happens after the 4 weeks */}
+              {/* The first step (preparation) happens before the 3 weeks of work */}
               <span
                 className={cn(
                   "h-1 rounded-full",
-                  i < steps.length - 1 ? "bg-cabana-green" : "bg-white/20"
+                  i === 0 ? "bg-white/20" : "bg-cabana-green"
                 )}
                 aria-hidden
               />
@@ -32,7 +32,7 @@ export async function ProcessSection() {
             </li>
           ))}
         </ol>
-        <p className="text-lg font-medium text-cabana-lime">{t("method")}</p>
+        <p className="text-lg font-medium text-cabana-green">{t("method")}</p>
       </div>
     </section>
   );

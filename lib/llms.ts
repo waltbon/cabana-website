@@ -16,7 +16,7 @@ type Meta = { title: string; description: string };
 /** Only the keys these files read; es.json and en.json differ elsewhere. */
 type Messages = {
   inicio: { meta: Meta };
-  rutaIa: { meta: Meta };
+  rutaDatosIa: { meta: Meta };
   aiFirstMove: { meta: Meta };
   loQueHacemos: { meta: Meta };
   areasImpacto: Record<AreaSlug, { meta: Meta }>;
@@ -41,12 +41,12 @@ function entry(path: string, locale: Locale, meta: Meta) {
   return `- [${title}](${url(path, locale)}): ${meta.description}`;
 }
 
-/** Page list for one locale. Ruta IA is Spanish-only (no /en page). */
+/** Page list for one locale. Ruta de Datos e IA is Spanish-only (no /en page). */
 function pages(locale: Locale) {
   const m = MESSAGES[locale];
   const lines = [
     entry("/", locale, m.inicio.meta),
-    ...(locale === "es" ? [entry("/ruta-ia", locale, m.rutaIa.meta)] : []),
+    ...(locale === "es" ? [entry("/ruta-de-datos-e-ia", locale, m.rutaDatosIa.meta)] : []),
     entry("/ai-first-move", locale, m.aiFirstMove.meta),
     entry("/lo-que-hacemos", locale, m.loQueHacemos.meta),
     ...AREAS.map(({ slug }) =>

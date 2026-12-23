@@ -1,8 +1,8 @@
 import { trazoTags } from "@/components/ui/trazo";
-import { getRutaIaTranslations } from "../lib/i18n";
+import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 export async function MomentSection() {
-  const t = await getRutaIaTranslations("moment");
+  const t = await getRutaDatosIaTranslations("moment");
   const [context, answer] = t.raw("body") as string[];
 
   return (

@@ -100,7 +100,7 @@ La tarea se llama `<Empresa> – <nombre>` (el Asistente la ajusta a `<SIGLA> �
 
 | Desde | Enlace |
 |---|---|
-| Ruta IA | `/contact?interes=ruta-ia` |
+| Ruta de Datos e IA | `/contact?interes=ruta-ia` (se conserva hasta crear `ruta-datos-ia` en ClickUp) |
 | AI First Move | `/contact?interes=ai-first-move` |
 | Lo que hacemos y cada área | `/contact?interes=area` |
 | Inicio, Cómo trabajamos y el menú | `/contact` |
