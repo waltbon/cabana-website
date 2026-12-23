@@ -7,8 +7,8 @@ origen,destino,motivo
 /en/services,/en/capabilities,Hub de servicios pasa a Capacidades | slug en PROVISIONAL — pendiente keyword map en
 /services/ai-readiness-assessment,/ruta-de-datos-e-ia,Servicio reemplazado por Ruta de Datos e IA (D-014)
 /en/services/ai-readiness-assessment,/ruta-de-datos-e-ia,Servicio reemplazado por Ruta de Datos e IA (solo en español)
-/services/data-health-check,/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA; confirmar con dirección
-/en/services/data-health-check,/en/ai-opportunity-assessment,Diagnóstico de datos absorbido por Ruta de Datos e IA; confirmar con dirección | slug en PROVISIONAL — pendiente keyword map en
+/services/data-health-check,/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA (D-016)
+/en/services/data-health-check,/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA (solo en español) (D-016)
 /services/data-analytics-use-case,/ai-first-move,Un caso llevado a producción = AI First Move; confirmar con dirección
 /en/services/data-analytics-use-case,/en/ai-first-move,Un caso llevado a producción = AI First Move; confirmar con dirección | slug en PROVISIONAL — pendiente keyword map en
 /services/data-consulting,/lo-que-hacemos/modernizacion-de-datos,Capacidad a medida (brief §5)

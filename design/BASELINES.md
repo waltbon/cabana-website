@@ -26,7 +26,7 @@ Cada fila es una ruta pública del sitio. Un baseline se dibuja **al tocar** la 
 | `PG/privacidad` | `app/[locale]/privacidad/page.tsx` | pendiente | — | — |
 | `PG/services` | `app/[locale]/services/page.tsx` | pendiente | — | Hex sueltos en `_components` de services (6 archivos, sin contar ilustraciones). |
 | `PG/services/data-consulting` | `app/[locale]/services/data-consulting/page.tsx` | pendiente | — | — |
-| `PG/services/data-health-check` | `app/[locale]/services/data-health-check/page.tsx` | pendiente | — | — |
+| `PG/services/data-health-check` | `app/[locale]/services/data-health-check/page.tsx` | pendiente | — | Redirige (301) a `/ruta-de-datos-e-ia` desde 2026-12-23; no requiere baseline |
 | `PG/services/data-analytics-use-case` | `app/[locale]/services/data-analytics-use-case/page.tsx` | pendiente | — | — |
 | `PG/services/digital-product` | `app/[locale]/services/digital-product/page.tsx` | pendiente | — | — |
 | `PG/services/product-design-discovery` | `app/[locale]/services/product-design-discovery/page.tsx` | pendiente | — | — |

@@ -129,7 +129,7 @@ export default async function DataConsultingPage() {
           {
             title: tOfferings("items.dhc.title"),
             whatIsIt: tOfferings("items.dhc.whatIsIt"),
-            href: "/services/data-health-check",
+            href: "/ruta-de-datos-e-ia",
             linkLabel: tOfferings("items.dhc.link"),
             illustration: <DiagnosticGrid className="h-full w-full p-8" />,
           },

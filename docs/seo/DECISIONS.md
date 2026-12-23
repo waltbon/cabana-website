@@ -23,6 +23,7 @@ Estados: `abierta` · `decidida` · `descartada`.
 | D-013 | URL del formulario de contacto (copy 6M-02.5) | El formulario de dos pasos queda en `/contact` (no `/contacto`) y el paso 2 en `/contact/gracias` (noindex, fuera del sitemap). Se retira el plan de `redirects.csv` que mandaba `/contact` a `/agendar`: no hay redirect. `/en/contact` conserva la misma ruta; desde #95 muestra el copy en inglés. Decidido por dirección | decidida | 2026-11-28 |
 | D-014 | Ruta IA se retira y su página pasa a Ruta de Datos e IA | URL nueva `/ruta-de-datos-e-ia`, con 301 desde `/ruta-ia`, `/en/ruta-ia`, `/services/ai-readiness-assessment` y el subdominio `ruta-ai`. Sigue solo en español (Q20 abierta). Sale el crédito y el title deja de usar "estrategia de IA para empresas", que queda para el post pilar (B-051). El término principal nuevo está por definir. D-001, D-002 y D-003 dejan de aplicar a esta página. Copy y URL aprobados por Walter Bonilla; no se publica hasta ensayar la llamada de venta y revisar el nombre en Costa Rica | decidida | 2026-12-23 |
 | D-015 | Duración de la primera conversación | 30 minutos en todo el sitio, los correos del formulario y ambos idiomas (antes 20). La agenda de Google debe ofrecer horarios de 30 minutos antes de publicar. Decidido por Walter Bonilla | decidida | 2026-12-23 |
+| D-016 | `/services/data-health-check` se retira | 301 a `/ruta-de-datos-e-ia` en ambos idiomas y fuera del sitemap: vendía un diagnóstico de datos que compite con Ruta de Datos e IA. Decidido por Walter Bonilla | decidida | 2026-12-23 |
 
 ## Conflictos heredados de la investigación (`03-resumen.md` §2)
 
@@ -69,7 +70,7 @@ Estados: `abierta` · `decidida` · `descartada`.
 | Q7 | ¿Permiso escrito para nombrar clientes en casos? ¿Casos publicables en inglés? | B-003 | abierta |
 | Q8 | ¿Cuánto tiempo del equipo del cliente toma Ruta IA? (2026-11-20: el copy web v2 lo publica en `rutaIa.clientTime`; dirección confirma si esto la responde) | FAQ Ruta IA | abierta |
 | Q9 | ¿Se crean perfiles en Clutch y Consultancy.org, y se actualiza The Manifest? | B-014 | abierta |
-| Q10 | Redirects por confirmar: `data-health-check` → `/ruta-ia`, `data-analytics-use-case` → `/ai-first-move`, `dashboards-analytics-interfaces` → Data Engineering, `/about` → `/como-trabajamos` (esta parte decidida en D-009, 2026-11-11) | B-004 | abierta |
+| Q10 | Redirects por confirmar: `data-health-check` → `/ruta-de-datos-e-ia` (decidida en D-016), `data-analytics-use-case` → `/ai-first-move`, `dashboards-analytics-interfaces` → Data Engineering, `/about` → `/como-trabajamos` (esta parte decidida en D-009, 2026-11-11) | B-004 | abierta |
 | Q11 | ¿Se mueven los posts de `/posts/<slug>` a `/blog/<slug>`? | — | abierta |
 | Q12 | Dominios de SmartGo360 y Novitec | Competencia | abierta |
 | Q13 | `/services/dashboards-analytics-interfaces` ya responde 301 → `/capacidades/ingenieria-de-datos` en producción (lint `redirects` 2026-11-03, estado `applied`), pero Q10 lo lista como "por confirmar" y `redirects.csv` dice "alternativa: Digital Product; confirmar". ¿Se ratifica el destino Data Engineering o se cambia a Digital Product? Relacionada con Q6 (dónde queda "Dashboards y analítica"). Registrado el 2026-11-03 | Q10 (parte), Q6 | abierta |
