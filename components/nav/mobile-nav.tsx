@@ -39,10 +39,10 @@ export function MobileNav() {
           className="px-0 border w-10 text-base hover:bg-transparent focus-visible:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0 lg:hidden"
         >
           <Menu />
-          <span className="sr-only">Toggle Menu</span>
+          <span className="sr-only">{t("openMenu")}</span>
         </Button>
       </SheetTrigger>
-      <SheetContent side="left" className="pr-0">
+      <SheetContent side="left" className="pr-0" closeLabel={t("closeMenu")}>
         <SheetHeader>
           <SheetTitle className="text-left">
             <MobileLink
@@ -57,7 +57,7 @@ export function MobileNav() {
         </SheetHeader>
         <ScrollArea className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
           <div className="flex flex-col space-y-3">
-            <h3 className="text-small mt-6">Menu</h3>
+            <h3 className="text-small mt-6">{t("menu")}</h3>
             <Separator />
             {Object.entries(mainMenu).map(([key, item]) => {
               if (typeof item === "string") {
@@ -145,11 +145,11 @@ export function MobileNav() {
               <Phone className="size-5" aria-hidden="true" />
               {siteConfig.site_phone}
             </ContactLink>
-            <h3 className="text-small pt-6">Blog Menu</h3>
+            <h3 className="text-small pt-6">{t("blogMenu")}</h3>
             <Separator />
             {Object.entries(contentMenu).map(([key, href]) => (
               <MobileLink key={key} href={href} onOpenChange={setOpen}>
-                {key.charAt(0).toUpperCase() + key.slice(1)}
+                {t(key)}
               </MobileLink>
             ))}
           </div>

@@ -29,7 +29,14 @@
     "capabilities": "Capacidades",
     "capabilitiesOverview": "Todas las capacidades",
     "customAiAgents": "Custom AI Agents",
-    "whatWeDo": "Lo que hacemos"
+    "whatWeDo": "Lo que hacemos",
+    "menu": "Menú",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "blogMenu": "Explorar el blog",
+    "categories": "Categorías",
+    "tags": "Etiquetas",
+    "authors": "Autores"
   },
   "solution": {
     "tagline": "NUESTRO ENFOQUE",
