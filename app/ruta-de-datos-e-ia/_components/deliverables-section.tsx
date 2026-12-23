@@ -1,36 +1,22 @@
 import { trazoTags } from "@/components/ui/trazo";
-import {
-  FileText,
-  Info,
-  Layers,
-  Map,
-  PhoneCall,
-  Presentation,
-  Route,
-  Users,
-  type LucideIcon,
-} from "lucide-react";
+import { Info } from "lucide-react";
 import Image from "next/image";
 import { getRutaDatosIaTranslations } from "../lib/i18n";
 
 type Deliverable = { title: string; body: string };
 
-const icons: LucideIcon[] = [Map, Users, FileText, Route, Layers, Presentation, PhoneCall];
-
 function DeliverableCard({
   item,
-  icon: Icon,
+  number,
   featured,
 }: {
   item: Deliverable;
-  icon: LucideIcon;
+  number: number;
   featured?: boolean;
 }) {
   const copy = (
     <>
-      <span className="icon-wrapper icon-wrapper-md">
-        <Icon className="size-6 text-white" aria-hidden />
-      </span>
+      <span className="text-3xl font-bold text-primary">{String(number).padStart(2, "0")}</span>
       <h3 className="text-foreground">{item.title}</h3>
       <p className="text-muted-foreground">{item.body}</p>
     </>
@@ -64,10 +50,10 @@ export async function DeliverablesSection() {
       <div className="container flex flex-col gap-12">
         <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
         <div className="flex flex-col gap-6">
-          <DeliverableCard item={featured} icon={icons[0]} featured />
+          <DeliverableCard item={featured} number={1} featured />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((item, i) => (
-              <DeliverableCard key={item.title} item={item} icon={icons[i + 1]} />
+              <DeliverableCard key={item.title} item={item} number={i + 2} />
             ))}
           </div>
         </div>
