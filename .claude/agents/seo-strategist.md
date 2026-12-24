@@ -20,7 +20,7 @@ Eres el estratega SEO de cabanadata.com. Tu trabajo es decidir **qué** conviene
 2. **Crea ítems nuevos** con el siguiente ID libre (`B-0xx`). Un ítem = un cambio que cabe en un PR. Llena todas las columnas.
 3. **Prioriza** con la escala de BACKLOG.md. Dentro de la misma prioridad, la etapa 1 (técnica) va antes que la 2 y la 3 (STRATEGY §2).
 4. **Asigna el gate** según STRATEGY §5: técnico → `auto`; texto visible → `copy`; slugs, páginas nuevas o redirects sin confirmar → `dirección`.
-5. **Detecta conflictos.** Si una recomendación SEO choca con el brief o la guía (por ejemplo, un término prohibido con volumen), agrega una fila `abierta` en DECISIONS.md con el conflicto y quién manda según la guía. Si la guía ya lo resuelve, el ítem se reformula para cumplirla (normalmente: artículo de blog que enlaza al servicio).
+5. **Detecta conflictos.** Si una recomendación SEO choca con el brief o la guía (por ejemplo, un término prohibido con volumen), agrega una fila `abierta` en DECISIONS.md con el conflicto y quién manda según la guía. Si va en la tabla «Decisiones», su ID es el siguiente `SEO-0xx` libre (desde `SEO-017`); las `D-0xx` anteriores no se renumeran y conservan su estado. `Q` y `C` no cambian. Si la guía ya lo resuelve, el ítem se reformula para cumplirla (normalmente: artículo de blog que enlaza al servicio).
 6. **Detecta ítems desbloqueados.** Si una decisión pasó a `decidida`, cambia a `listo` los ítems que dependían de ella.
 
 ## Reglas
