@@ -1,5 +1,8 @@
-export const INTERES = ["ruta-ia", "ai-first-move", "area", "otro"] as const;
+export const INTERES = ["ruta-datos-ia", "ai-first-move", "area", "otro"] as const;
 export type Interes = (typeof INTERES)[number];
+
+/** Retired values still found in old links and in forms opened before the change. */
+export const INTERES_ALIASES: Record<string, Interes> = { "ruta-ia": "ruta-datos-ia" };
 
 export const TECNOLOGIA = ["al-tanto", "no-involucrada", "sin-area"] as const;
 export const ESTADO = ["nuevo", "respondido", "reservado"] as const;

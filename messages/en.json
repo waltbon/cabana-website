@@ -2698,8 +2698,8 @@
       "title": "Companies already working with us"
     },
     "cta": {
-      "title": "Book a first diagnosis with an expert",
-      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "title": "Talk to an expert and know where to start",
+      "body": "In a 30-minute call, an expert from our team reviews your case and gives you a recommendation on where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2730,7 +2730,7 @@
           "body": "What you want to solve, which systems you use and what you have tried. You don't need to prepare anything."
         },
         {
-          "title": "You get a first diagnosis",
+          "title": "An expert reviews it with you",
           "body": "We tell you what we see in your case: what can be solved soon and what needs to be prepared."
         },
         {
@@ -2872,8 +2872,8 @@
       ]
     },
     "cta": {
-      "title": "Book a first diagnosis with an expert",
-      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "title": "Talk to an expert and know where to start",
+      "body": "In a 30-minute call, an expert from our team reviews your case and gives you a recommendation on where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2974,8 +2974,8 @@
       }
     ],
     "cta": {
-      "title": "Book a first diagnosis with an expert",
-      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "title": "Talk to an expert and know where to start",
+      "body": "In a 30-minute call, an expert from our team reviews your case and gives you a recommendation on where to start. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     },
     "meta": {
@@ -3095,7 +3095,7 @@
       ],
       "cta": {
         "title": "How much time does your team lose today gathering data?",
-        "body": "In a 30-minute call, an expert reviews your sources, gives you a first diagnosis and recommends what to put in order first.",
+        "body": "In a 30-minute call, an expert reviews your sources and recommends what to put in order first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3575,7 +3575,7 @@
       ],
       "cta": {
         "title": "Which system is holding your team back today?",
-        "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+        "body": "In a 30-minute call, an expert from our team reviews your case and gives you a recommendation on where to start. It helps if whoever decides the investment joins.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3599,13 +3599,13 @@
     "hero": {
       "eyebrow": "Contact",
       "title": "Talk to an expert and leave with a recommendation for your case",
-      "body": "Tell us what you want to solve and choose a time. In 30 minutes, an expert from our team reviews your case, gives you a first diagnosis and tells you where they would start. No commitment."
+      "body": "Tell us what you want to solve and choose a time. In 30 minutes, an expert from our team reviews your case and tells you where they would start. No commitment."
     },
     "confianza": {
       "title": "What you get on the call",
       "items": [
         "A review of your case by the people who design and build the solutions.",
-        "A first diagnosis: what can be solved soon and what needs to be prepared.",
+        "What can be solved soon and what needs to be prepared, based on what you tell us.",
         "A recommendation on where to start and the next step, if it makes sense to move forward.",
         "A frank answer: if we are not the right team, we will tell you."
       ],
@@ -3626,7 +3626,7 @@
       "interes": {
         "label": "What do you want to solve?",
         "options": [
-          "We have several AI ideas and don't know which to choose",
+          "We don't know where to start with data or AI",
           "Leadership has already chosen an idea and we want to take it to production",
           "We have a specific topic in data, knowledge, automation or software",
           "Something else: I prefer to explain it in the conversation"

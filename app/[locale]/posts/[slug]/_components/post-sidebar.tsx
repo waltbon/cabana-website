@@ -13,7 +13,7 @@ const fadeUp = {
 interface PostSidebarProps {
   /** Article slug: becomes `?origen=` on /contact. */
   slug: string;
-  /** Service the article belongs to (`ruta-ia`, `ai-first-move`), if any. */
+  /** Form option for the article's service (`ruta-datos-ia`, `ai-first-move`), if any. */
   interes?: string;
 }
 

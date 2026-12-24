@@ -1,6 +1,7 @@
 import { z } from "zod";
 import {
   INTERES,
+  INTERES_ALIASES,
   PERSONAL_EMAIL_DOMAINS,
   TECNOLOGIA,
 } from "./constants";
@@ -12,10 +13,18 @@ export function parseOrigen(value: unknown): string | undefined {
     : undefined;
 }
 
+/** Current value for a retired one (`ruta-ia`); anything else is returned as is. */
+function resolveInteres(value: unknown) {
+  return typeof value === "string" && Object.hasOwn(INTERES_ALIASES, value)
+    ? INTERES_ALIASES[value]
+    : value;
+}
+
 /** Valid `?interes=` value; anything else is ignored. */
 export function parseInteres(value: unknown) {
-  return (INTERES as readonly string[]).includes(value as string)
-    ? (value as (typeof INTERES)[number])
+  const current = resolveInteres(value);
+  return (INTERES as readonly string[]).includes(current as string)
+    ? (current as (typeof INTERES)[number])
     : undefined;
 }
 
@@ -23,7 +32,7 @@ export const paso1Schema = z.object({
   nombre: z.string().trim().min(2).max(120),
   correo: z.string().trim().toLowerCase().email().max(200),
   empresa: z.string().trim().min(2).max(160),
-  interes: z.enum(INTERES),
+  interes: z.preprocess(resolveInteres, z.enum(INTERES)),
   mensaje: z.string().trim().max(1500).optional(),
   marketing: z.boolean().default(false),
 });

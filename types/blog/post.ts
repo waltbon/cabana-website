@@ -2,7 +2,7 @@ import { PostCategoryType } from "@/data/blog/categories.data";
 import { PostCategory } from "./category";
 import { PostTypeType } from "@/data/blog/post-type.data";
 
-/** Also sent as `?interes=`: "ruta-ia" stays until ClickUp has the "ruta-datos-ia" option. */
+/** Blog service id. The post sidebar turns it into the form's `?interes=` value with `parseInteres`. */
 export type PostService = "ruta-ia" | "ai-first-move";
 
 export interface Post {                                                                                                    

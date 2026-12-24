@@ -2698,8 +2698,8 @@
       "title": "Empresas que ya trabajan con nosotros"
     },
     "cta": {
-      "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "title": "Hable con un experto y sepa por dónde empezar",
+      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso y le da una recomendación de por dónde empezar. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     }
   },
@@ -2730,7 +2730,7 @@
           "body": "Qué quiere resolver, qué sistemas usa y qué ha intentado. No necesita preparar nada."
         },
         {
-          "title": "Recibe un primer diagnóstico",
+          "title": "Un experto la revisa con usted",
           "body": "Le decimos qué vemos en su caso: qué se puede resolver pronto y qué hay que preparar."
         },
         {
@@ -2872,8 +2872,8 @@
       ]
     },
     "cta": {
-      "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "title": "Hable con un experto y sepa por dónde empezar",
+      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso y le da una recomendación de por dónde empezar. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     }
   },
@@ -2974,8 +2974,8 @@
       }
     ],
     "cta": {
-      "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "title": "Hable con un experto y sepa por dónde empezar",
+      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso y le da una recomendación de por dónde empezar. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     },
     "meta": {
@@ -3095,7 +3095,7 @@
       ],
       "cta": {
         "title": "¿Cuánto tiempo pierde hoy su equipo juntando datos?",
-        "body": "En una llamada de 30 minutos, un experto revisa sus fuentes, le da un primer diagnóstico y le recomienda qué ordenar primero.",
+        "body": "En una llamada de 30 minutos, un experto revisa sus fuentes y le recomienda qué ordenar primero.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3575,7 +3575,7 @@
       ],
       "cta": {
         "title": "¿Qué sistema frena hoy a su equipo?",
-        "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+        "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso y le da una recomendación de por dónde empezar. Conviene que participe quien decide la inversión.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3599,13 +3599,13 @@
     "hero": {
       "eyebrow": "Contacto",
       "title": "Hable con un experto y salga con una recomendación para su caso",
-      "body": "Cuéntenos qué quiere resolver y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le dice por dónde empezaría. Sin compromiso."
+      "body": "Cuéntenos qué quiere resolver y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso y le dice por dónde empezaría. Sin compromiso."
     },
     "confianza": {
       "title": "Qué recibe en la llamada",
       "items": [
         "Una lectura de su caso, hecha por quien diseña y construye las soluciones.",
-        "Un primer diagnóstico: qué se puede resolver pronto y qué hay que preparar.",
+        "Qué se puede resolver pronto y qué hay que preparar, según lo que nos cuente.",
         "Una recomendación de por dónde empezar y el siguiente paso, si conviene avanzar.",
         "Una respuesta franca: si no somos el equipo adecuado, se lo decimos."
       ],
@@ -3626,7 +3626,7 @@
       "interes": {
         "label": "¿Qué quiere resolver?",
         "options": [
-          "Tenemos varias ideas de IA y no sabemos cuál elegir",
+          "No sabemos por dónde empezar con datos o IA",
           "La dirección ya eligió una idea y queremos llevarla a producción",
           "Tenemos un tema concreto de datos, conocimiento, automatización o software",
           "Otra cosa: prefiero explicarlo en la conversación"

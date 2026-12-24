@@ -34,7 +34,7 @@ Al enviar el paso 1 la persona acepta el aviso de privacidad (el texto está deb
 
 | Valor guardado | Lo que ve la persona | Servicio |
 |---|---|---|
-| `ruta-ia` | Tenemos varias ideas de IA y no sabemos cuál elegir | Ruta IA |
+| `ruta-datos-ia` | No sabemos por dónde empezar con datos o IA | Ruta de Datos e IA |
 | `ai-first-move` | La dirección ya eligió una idea y queremos llevarla a producción | AI First Move |
 | `area` | Tenemos un tema concreto de datos, conocimiento, automatización o software | Una de las áreas de "Lo que hacemos" |
 | `otro` | Otra cosa: prefiero explicarlo en la conversación | A conversar |
@@ -62,7 +62,7 @@ La persona no los ve ni los llena.
 | `Referrer` | De qué sitio venía | Saber de dónde llegó |
 | `Aceptó aviso de privacidad` y `Versión del aviso` | Fecha y versión del texto que aceptó | Constancia del consentimiento |
 | `Origen del Lead` | `Google Ads` si `utm_source=google` y `utm_medium=cpc`; `Blog` si llegó con `?origen=`; si no, `Formulario web` | Clasificar el lead |
-| `Servicio Comercial` | Según "¿Qué quiere resolver?": `ruta-ia` → Ruta IA, `ai-first-move` → AI First Move, `area` y `otro` → Sin definir | Servicio a proponer |
+| `Servicio Comercial` | Según "¿Qué quiere resolver?": `ruta-datos-ia` → Ruta de Datos e IA, `ai-first-move` → AI First Move, `area` y `otro` → Sin definir | Servicio a proponer |
 | `Campaña Origen` | `utm_campaign`; si falta, el `origen` | Saber qué campaña o contenido trajo el contacto |
 
 La atribución (UTM, origen, página de aterrizaje y referrer) solo se guarda si la persona aceptó las cookies. Si las rechazó, el contacto se guarda sin esos datos.
@@ -80,7 +80,7 @@ Los nombres deben ser exactos. Si falta alguno, el dato se omite y queda en la d
 | Mensaje | Texto largo | Mensaje (si lo escribió) |
 | Cargo | Texto corto | Cargo (paso 2) |
 | Tecnología | Desplegable | `al-tanto`, `no-involucrada` o `sin-area` |
-| Ruta sugerida | Desplegable | `ruta-ia`, `ai-first-move`, `area` u `otro` |
+| Ruta sugerida | Desplegable | `ruta-datos-ia`, `ai-first-move`, `area` u `otro` |
 | Estado del formulario | Desplegable (compartido) | `nuevo`, `respondido` o `reservado` |
 | Correo personal | Casilla | Si el correo es personal |
 | Acepta contenido | Casilla | Si marcó el contenido ocasional |
@@ -91,7 +91,7 @@ Los nombres deben ser exactos. Si falta alguno, el dato se omite y queda en la d
 | Página de aterrizaje | URL | Primera página visitada |
 | Referrer | URL | Sitio de procedencia |
 | Origen del Lead | Desplegable (compartido) | `Google Ads`, `Blog` o `Formulario web` |
-| Servicio Comercial | Desplegable (compartido) | `Ruta IA`, `AI First Move` o `Sin definir` |
+| Servicio Comercial | Desplegable (compartido) | `Ruta de Datos e IA`, `AI First Move` o `Sin definir` |
 | Campaña Origen | Texto corto (compartido) | `utm_campaign` o, si falta, el origen |
 
 La tarea se llama `<Empresa> – <nombre>` (el Asistente la ajusta a `<SIGLA> – <nombre corto>` al convertir el contacto) y lleva etiquetas: `website-lead`, `interes-<valor>` y `correo-personal` (si aplica).
@@ -100,13 +100,13 @@ La tarea se llama `<Empresa> – <nombre>` (el Asistente la ajusta a `<SIGLA> �
 
 | Desde | Enlace |
 |---|---|
-| Ruta de Datos e IA | `/contact?interes=ruta-ia` (se conserva hasta crear `ruta-datos-ia` en ClickUp) |
+| Ruta de Datos e IA | `/contact?interes=ruta-datos-ia` |
 | AI First Move | `/contact?interes=ai-first-move` |
 | Lo que hacemos y cada área | `/contact?interes=area` |
 | Inicio, Cómo trabajamos y el menú | `/contact` |
 | Artículos del blog | `/contact?origen=<slug>` (más `interes=` si el artículo es de un servicio) |
 
-`?interes=` solo acepta los cuatro valores de la tabla; cualquier otro se ignora. `?origen=` acepta letras minúsculas, números y guion, hasta 60 caracteres.
+`?interes=` solo acepta los cuatro valores de la tabla; cualquier otro se ignora. Los enlaces antiguos con `ruta-ia` se leen como `ruta-datos-ia`. `?origen=` acepta letras minúsculas, números y guion, hasta 60 caracteres.
 
 ## Correos
 

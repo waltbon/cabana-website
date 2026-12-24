@@ -8,7 +8,7 @@ Copy: `docs/copy-web-v2/6M-02.5-contact.md` · Diseño: `CH-contacto: pantallas`
 2. `/contact/gracias` exige esa cookie (si falta, redirige a `/contact`). Muestra el calendario (Google Calendar, solo aquí, con carga diferida y espacio reservado) y las preguntas opcionales (`POST /api/contact/preguntas`).
 3. `POST /api/agenda` (webhook, cabecera `x-webhook-secret`) marca el contacto `reservado` y envía el Correo 2.
 
-URLs: `?interes=ruta-ia|ai-first-move|area|otro` y `?origen=<a-z0-9->{1,60}` se validan; cualquier otro valor se ignora. Con parámetros, el canonical sigue siendo `/contact`.
+URLs: `?interes=ruta-datos-ia|ai-first-move|area|otro` y `?origen=<a-z0-9->{1,60}` se validan; cualquier otro valor se ignora (`ruta-ia`, de enlaces antiguos, se lee como `ruta-datos-ia`). Con parámetros, el canonical sigue siendo `/contact`.
 
 ## Variables de entorno
 
@@ -23,11 +23,11 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 | Contacto principal | Texto corto (compartido) | — |
 | Correo del contacto | Email (compartido) | — |
 | Empresa | Texto corto | — |
-| Interés | Desplegable | ruta-ia, ai-first-move, area, otro |
+| Interés | Desplegable | ruta-datos-ia, ai-first-move, area, otro |
 | Mensaje | Texto largo | — |
 | Cargo | Texto corto | — |
 | Tecnología | Desplegable | al-tanto, no-involucrada, sin-area |
-| Ruta sugerida | Desplegable | ruta-ia, ai-first-move, area, otro |
+| Ruta sugerida | Desplegable | ruta-datos-ia, ai-first-move, area, otro |
 | Correo personal | Casilla | — |
 | Estado del formulario | Desplegable (compartido) | nuevo, respondido, reservado |
 | Aceptó aviso de privacidad | Fecha | — |
@@ -38,7 +38,7 @@ Los nombres deben ser exactos; si falta alguno, el sistema lo omite y deja el da
 | Página de aterrizaje | URL | — |
 | Referrer | URL | — |
 | Origen del Lead | Desplegable (compartido) | Google Ads, Blog, Formulario web |
-| Servicio Comercial | Desplegable (compartido) | Ruta IA, AI First Move, Sin definir |
+| Servicio Comercial | Desplegable (compartido) | Ruta de Datos e IA, AI First Move, Sin definir |
 | Campaña Origen | Texto corto (compartido) | utm_campaign u origen |
 
 `ruta_sugerida` es igual a la opción elegida: la pregunta "quién decide" se quitó del paso 2.
