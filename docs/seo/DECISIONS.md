@@ -4,6 +4,12 @@ Registro de conflictos entre SEO y el brief o la guía de tono, y de preguntas q
 
 Estados: `abierta` · `decidida` · `descartada`.
 
+Numeración (Walter Bonilla, 2026-12-24):
+
+- Las decisiones nuevas usan `SEO-0xx`, desde `SEO-017`, y van en la misma tabla, después de `D-016`. No se crean más `D-0xx`: marketing usaba los mismos números.
+- Las `D-001` a `D-016` no se renumeran y conservan su estado. Fuera de este repo se citan con su área: «D-014 de SEO».
+- Las preguntas (`Q`) y los conflictos (`C`) siguen con su numeración.
+
 ## Decisiones
 
 | ID | Tema | Decisión | Estado | Fecha |
