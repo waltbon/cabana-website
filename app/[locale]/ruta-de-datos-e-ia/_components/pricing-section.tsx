@@ -1,11 +1,11 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { Building2, CalendarClock, ListChecks } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { getRutaDatosIaTranslations } from "../lib/i18n";
+import { getTranslations } from "next-intl/server";
 
 /** Duration and scope (web v2: no price shown). */
 export async function PricingSection() {
-  const t = await getRutaDatosIaTranslations("pricing");
+  const t = await getTranslations("rutaDatosIa.pricing");
   const terms = [
     { icon: CalendarClock, text: t("duration"), highlight: false },
     { icon: Building2, text: t("scope"), highlight: false },

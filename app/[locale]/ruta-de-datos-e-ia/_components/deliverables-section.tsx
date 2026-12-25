@@ -1,7 +1,7 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { Info } from "lucide-react";
 import Image from "next/image";
-import { getRutaDatosIaTranslations } from "../lib/i18n";
+import { getTranslations } from "next-intl/server";
 
 type Deliverable = { title: string; body: string };
 
@@ -42,7 +42,7 @@ function DeliverableCard({
 }
 
 export async function DeliverablesSection() {
-  const t = await getRutaDatosIaTranslations("deliverables");
+  const t = await getTranslations("rutaDatosIa.deliverables");
   const [featured, ...rest] = t.raw("items") as Deliverable[];
 
   return (

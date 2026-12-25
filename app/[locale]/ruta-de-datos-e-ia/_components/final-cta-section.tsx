@@ -1,9 +1,9 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
-import { getRutaDatosIaTranslations } from "../lib/i18n";
+import { getTranslations } from "next-intl/server";
 
 export async function FinalCTASection() {
-  const t = await getRutaDatosIaTranslations("cta");
+  const t = await getTranslations("rutaDatosIa.cta");
 
   return (
     <section id="contact" className="bg-background px-4 py-12 md:py-24">

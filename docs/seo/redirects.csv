@@ -6,11 +6,11 @@ origen,destino,motivo
 /services,/lo-que-hacemos,Hub de servicios pasa a Lo que hacemos (web v2)
 /en/services,/en/capabilities,Hub de servicios pasa a Capacidades | slug en PROVISIONAL — pendiente keyword map en
 /services/ai-readiness-assessment,/ruta-de-datos-e-ia,Servicio reemplazado por Ruta de Datos e IA (D-014)
-/en/services/ai-readiness-assessment,/ruta-de-datos-e-ia,Servicio reemplazado por Ruta de Datos e IA (solo en español)
+/en/services/ai-readiness-assessment,/en/ruta-de-datos-e-ia,Servicio reemplazado por Ruta de Datos e IA (SEO-019)
 /services/data-health-check,/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA (D-016)
-/en/services/data-health-check,/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA (solo en español) (D-016)
+/en/services/data-health-check,/en/ruta-de-datos-e-ia,Diagnóstico de datos absorbido por Ruta de Datos e IA (D-016; SEO-019)
 /services/data-analytics-use-case,/ruta-de-datos-e-ia,Oferta anterior retirada; la cubre Ruta de Datos e IA (SEO-017)
-/en/services/data-analytics-use-case,/ruta-de-datos-e-ia,Oferta anterior retirada; la cubre Ruta de Datos e IA (solo en español) (SEO-017)
+/en/services/data-analytics-use-case,/en/ruta-de-datos-e-ia,Oferta anterior retirada; la cubre Ruta de Datos e IA (SEO-017; SEO-019)
 /services/data-consulting,/lo-que-hacemos/modernizacion-de-datos,Capacidad a medida (brief §5)
 /en/services/data-consulting,/en/capabilities/data-consulting,Capacidad a medida (brief §5) | slug en PROVISIONAL — pendiente keyword map en
 /services/data-engineering,/lo-que-hacemos/modernizacion-de-datos,Capacidad a medida (brief §5)
@@ -60,5 +60,4 @@ https://ruta-ai.cabanadata.com/:path*,https://cabanadata.com/ruta-de-datos-e-ia,
 /capacidades/ingenieria-de-datos,/lo-que-hacemos/modernizacion-de-datos,Web v2: Data Engineering pasa a Modernización de datos (copy 6M-02.3.1)
 /capacidades/producto-digital,/lo-que-hacemos/productos-digitales,Web v2: Digital Product pasa a Productos digitales (copy 6M-02.3.5)
 /capacidades/agentes-ia-a-medida,/lo-que-hacemos/automatizacion-con-agentes-de-ia,Web v2: Custom AI Agents pasa a Automatización con agentes (copy 6M-02.3.4)
-/en/ruta-ia,/ruta-de-datos-e-ia,Ruta de Datos e IA solo existe en español (D-014)
-/en/ruta-de-datos-e-ia,/ruta-de-datos-e-ia,Ruta de Datos e IA solo existe en español; evita un 404 del selector de idioma
+/en/ruta-ia,/en/ruta-de-datos-e-ia,Ruta IA retirada; la reemplaza Ruta de Datos e IA (D-014; SEO-019)
