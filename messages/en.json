@@ -1674,7 +1674,7 @@
     "keepReading": "Keep reading",
     "cta": {
       "rutaDatosIa": {
-        "title": "Not sure where to start with data and AI?",
+        "title": "Decide where to invest first, with evidence from your own data",
         "body": "Ruta de Datos e IA tells you which business questions and AI opportunities your data supports today, and where to invest first. It takes 1 week of preparation and 3 of work.",
         "button": "Explore Ruta de Datos e IA"
       },
@@ -1839,7 +1839,7 @@
       "description": "Learn which business questions and AI opportunities your data supports today, and where to invest first. 1 week of preparation and 3 of work.",
       "ogTitle": "Ruta de Datos e IA: know what your data supports today and where to invest first",
       "ogDescription": "Up to 3 business questions and 3 AI opportunities reviewed with evidence from your own systems. 1 week of preparation and 3 of work.",
-      "serviceType": "Where to start with data and AI",
+      "serviceType": "Investment roadmap for data and AI",
       "breadcrumbHome": "Home"
     },
     "nav": {
@@ -1848,7 +1848,7 @@
       "toggleMenu": "Open or close the menu"
     },
     "hero": {
-      "eyebrow": "Where to start with data and AI",
+      "eyebrow": "Investment roadmap for data and AI",
       "title": "Ruta de Datos e IA: know what your data supports today and where to invest first",
       "subtitle": "Leadership learns which business questions and AI opportunities your data supports today. It also learns what you can keep using, and where to invest first to enable the rest.",
       "facts": [
@@ -2000,7 +2000,7 @@
     },
     "cta": {
       "title": "Where should you invest first?",
-      "body": "In a free 30-minute conversation, an expert listens to your case and gives you a recommendation on where to start.",
+      "body": "Tell us what you need to achieve. An expert listens to your case and gives you a recommendation, free of charge.",
       "button": "Talk to an expert"
     }
   },
@@ -2080,7 +2080,7 @@
       "differentiator": "What we build stays running: it ends in production, with your team operating it."
     },
     "principle": {
-      "title": "AI proposes, your team <k>decides</k>",
+      "title": "A person on your team <k>approves</k>",
       "body": "In the first use case, AI reads, recommends or drafts, and a person on your team approves before any action takes effect. That's how it reaches production in 10 weeks without opening a risk you later have to explain to the board.",
       "items": [
         "A person approves before sending, changing records or moving money.",
@@ -2130,13 +2130,13 @@
         },
         {
           "question": "Why does a person approve what the AI proposes?",
-          "answer": "Because it's how you reach production in 10 weeks without opening risks with customers, records or money. In the first use case, AI proposes and your team decides."
+          "answer": "Because it's how you reach production in 10 weeks without opening risks with customers, records or money."
         }
       ]
     },
     "cta": {
       "title": "Already have the idea? Let's take it to production.",
-      "body": "In a 30-minute call, an expert reviews your idea and tells you whether it can start now or what still needs to be prepared.",
+      "body": "An expert reviews your idea and tells you whether it can start now or what still needs to be prepared.",
       "button": "Talk to an expert"
     }
   },
@@ -2542,13 +2542,13 @@
   "inicio": {
     "meta": {
       "title": "Data modernization in Costa Rica | Cabana Data",
-      "description": "We modernize your data and systems around how your business works, without stopping your operation and with AI at work from day one. Team in Costa Rica.",
+      "description": "We modernize your data and systems around how your business works, without stopping your operation. A data, software and AI team in Costa Rica.",
       "ogTitle": "Cabana Data: data and technology modernization, built around your business",
-      "ogDescription": "Organized, governed data, custom applications and AI from day one, with a team that builds alongside yours."
+      "ogDescription": "Organized, governed data, custom applications and custom AI, with a team that builds alongside yours."
     },
     "hero": {
       "title": "Data and technology modernization, built around your business.",
-      "subtitle": "We learn how your business works and modernize your data and systems without stopping your operation, with AI at work from day one wherever it already adds value.",
+      "subtitle": "We learn how your business works and modernize your data and systems without stopping your operation.",
       "imageAlt": "Illustration of a lighthouse on a rock of blocks marked with data, gear and application symbols. A green beam of light shines from its lantern.",
       "cta": "Talk to an expert",
       "ctaSecondary": "See case studies",
@@ -2589,11 +2589,11 @@
           "cta": "See what we do"
         }
       ],
-      "note": "In both, AI comes in from day one wherever it already adds value."
+      "note": "Both can include AI, wherever it adds value to your operation."
     },
     "team": {
       "title": "The person you talk to is the person who writes <k>the code</k>",
-      "body": "Data engineering, data science, AI engineering and full-stack development in a single team in San José, Costa Rica. The same people who understand your business on the first call design and build the solution. No middlemen.",
+      "body": "Data engineering, data science, AI engineering and full-stack development in a single team in San José, Costa Rica. Whoever takes your first call stays on your project through delivery. No middlemen.",
       "fact": "Four specialties, one team",
       "caption": "The Cabana Data team in San José, Costa Rica",
       "imageAlt": "The Cabana Data team at its office in San José, Costa Rica",
@@ -2623,14 +2623,14 @@
       "body": "We design AI around your business so your team can adopt it, govern it securely and evolve it in line with your company's goals."
     },
     "ai": {
-      "title": "AI <k>from day one</k>, not at the end",
-      "intro": "You don't have to finish modernizing to use AI. While we put your data in order, your team starts using it wherever it already adds value.",
+      "title": "Two services to move forward with <k>data and AI</k>",
+      "intro": "Both have a defined scope and timeline. You don't need to finish modernizing your data to use AI.",
       "directEntry": "If you have already chosen the idea, you can start directly with AI First Move."
     },
     "services": {
       "items": [
         {
-          "door": "“We want to know where to start with data and AI.”",
+          "door": "“We want to invest in data and AI based on evidence.”",
           "name": "Ruta de Datos e IA",
           "summary": "Which business questions and AI opportunities your data supports today, and where to invest first.",
           "facts": [
@@ -2698,8 +2698,8 @@
       "title": "Companies already working with us"
     },
     "cta": {
-      "title": "Book a first diagnosis with an expert",
-      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "title": "Tell us what you need to achieve",
+      "body": "We agree on the result and show you how to get there. You talk to an expert from our team and leave the call with a recommendation for your case. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2722,7 +2722,7 @@
       "cta": "Talk to an expert"
     },
     "firstCall": {
-      "title": "In 30 minutes you'll know <k>where to start</k>",
+      "title": "You leave the first call with <k>a recommendation</k>",
       "intro": "You talk to an expert from our team, not a salesperson.",
       "items": [
         {
@@ -2730,12 +2730,12 @@
           "body": "What you want to solve, which systems you use and what you have tried. You don't need to prepare anything."
         },
         {
-          "title": "You get a first diagnosis",
+          "title": "An expert reviews it with you",
           "body": "We tell you what we see in your case: what can be solved soon and what needs to be prepared."
         },
         {
-          "title": "You leave with a recommendation",
-          "body": "Where to start and what the next step would be. If we aren't the right team, we'll tell you."
+          "title": "We agree on how to proceed",
+          "body": "Which path suits you and what the next step would be. If we aren't the right team, we'll tell you."
         }
       ]
     },
@@ -2768,7 +2768,7 @@
     "team": {
       "eyebrow": "Our team",
       "title": "The person you talk to is the person who writes <k>the code</k>",
-      "intro": "Four specialties in a single team in San José, Costa Rica. The same people who understand your business on the first call design, build and support adoption. No middlemen.",
+      "intro": "Four specialties in a single team in San José, Costa Rica. Whoever takes your first call stays on your project through delivery. No middlemen.",
       "proof": [
         "Since 2018 with companies in Costa Rica, Latin America and the United States.",
         "More than 50 data pipelines running in production."
@@ -2872,8 +2872,8 @@
       ]
     },
     "cta": {
-      "title": "Book a first diagnosis with an expert",
-      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "title": "Tell us what you need to achieve",
+      "body": "We agree on the result and show you how to get there. You talk to an expert from our team and leave the call with a recommendation for your case. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     }
   },
@@ -2928,7 +2928,7 @@
       "cardCta": "See how we do it"
     },
     "start": {
-      "title": "Not sure which one fits you <k>first</k>?",
+      "title": "Two ways to <k>move forward</k>",
       "items": [
         {
           "body": "Ruta de Datos e IA tells you what your data supports today and where to invest first. It takes 1 week of preparation and 3 of work.",
@@ -2974,8 +2974,8 @@
       }
     ],
     "cta": {
-      "title": "Book a first diagnosis with an expert",
-      "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+      "title": "Tell us what you need to achieve",
+      "body": "We agree on the result and show you how to get there. You talk to an expert from our team and leave the call with a recommendation for your case. It helps if whoever decides the investment joins.",
       "button": "Talk to an expert"
     },
     "meta": {
@@ -3012,7 +3012,7 @@
           "Integrations that run on their own, with no copying and pasting between systems.",
           "Reports and dashboards that update without intervention.",
           "Clear rules on where each number comes from and who can see it.",
-          "A foundation that speeds up the AI that comes next, without being a prerequisite to start."
+          "A foundation that also serves AI, without being a prerequisite to start with it."
         ]
       },
       "services": {
@@ -3095,7 +3095,7 @@
       ],
       "cta": {
         "title": "How much time does your team lose today gathering data?",
-        "body": "In a 30-minute call, an expert reviews your sources, gives you a first diagnosis and recommends what to put in order first.",
+        "body": "An expert reviews your sources with you and recommends what to put in order first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3214,7 +3214,7 @@
       ],
       "cta": {
         "title": "How many times a day does someone interrupt your expert to ask the same thing?",
-        "body": "In a 30-minute call, an expert reviews your case and recommends which knowledge to make available first.",
+        "body": "An expert reviews your case and recommends which knowledge to make available first.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3337,7 +3337,7 @@
       ],
       "cta": {
         "title": "Which decision in your company still depends on intuition?",
-        "body": "In a 30-minute call, an expert reviews which decision you want to improve and tells you which data to start with.",
+        "body": "An expert reviews which decision you want to improve and tells you which data to start with.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3371,7 +3371,7 @@
         "items": [
           "The analysis and recommendation for each case arrive ready for review.",
           "The information that today is searched for across several systems is gathered on its own.",
-          "AI proposes, your team decides: every recommendation goes through a person before any action is taken.",
+          "Every recommendation goes through a person on your team before any action is taken.",
           "The process is redesigned, not just sped up: fewer steps and fewer handoffs.",
           "Every recommendation and every approval is recorded."
         ]
@@ -3456,13 +3456,13 @@
       ],
       "cta": {
         "title": "How many hours does your team spend preparing decisions?",
-        "body": "In a 30-minute call, an expert reviews your processes and recommends which one to automate first.",
+        "body": "An expert reviews your processes and recommends which one to automate first.",
         "button": "Talk to an expert"
       },
       "meta": {
         "title": "Automation with AI agents | Cabana Data",
         "description": "AI agents that read, analyze and prepare each decision in your processes. Your team reviews and approves. We leave it in production and documented.",
-        "ogTitle": "Automation with AI agents: AI proposes, your team decides",
+        "ogTitle": "Automation with AI agents: your team reviews and approves",
         "ogDescription": "Fewer hours gathering information and more time to decide, with AI agents connected to your systems."
       }
     },
@@ -3547,7 +3547,7 @@
       },
       "bridge": {
         "title": "What about <k>AI</k>?",
-        "body": "If you don't yet know where AI adds value in your product or your operation, there are two ways to start.",
+        "body": "To add AI to your product or your operation, there are two ways to move forward.",
         "items": [
           "If you want to know which AI opportunities your data supports today, Ruta de Datos e IA tells you.",
           "If you already have an idea chosen, AI First Move puts it into production in 10 weeks, on the systems you already have."
@@ -3575,7 +3575,7 @@
       ],
       "cta": {
         "title": "Which system is holding your team back today?",
-        "body": "In a 30-minute call, an expert from our team reviews your case, gives you a first diagnosis and recommends where to start. It helps if whoever decides the investment joins.",
+        "body": "Tell us what you need to achieve. An expert from our team reviews your case and gives you a recommendation. It helps if whoever decides the investment joins.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3592,21 +3592,21 @@
   "contacto": {
     "meta": {
       "title": "Contact | Talk to a Cabana Data expert",
-      "description": "Cabana Data is an AI consultancy in Costa Rica. Tell us what you want to solve and book 30 minutes with our team.",
+      "description": "We modernize your company's data and technology with a team in Costa Rica. Tell us what you want to solve and book 30 minutes with us.",
       "ogTitle": "Talk for 30 minutes with Cabana Data about what you want to solve",
-      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book 30 minutes."
+      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book the call."
     },
     "hero": {
       "eyebrow": "Contact",
       "title": "Talk to an expert and leave with a recommendation for your case",
-      "body": "Tell us what you want to solve and choose a time. In 30 minutes, an expert from our team reviews your case, gives you a first diagnosis and tells you where they would start. No commitment."
+      "body": "Tell us what you need to achieve and choose a time. In 30 minutes, an expert from our team reviews your case and shows you how to get there. No commitment."
     },
     "confianza": {
       "title": "What you get on the call",
       "items": [
         "A review of your case by the people who design and build the solutions.",
-        "A first diagnosis: what can be solved soon and what needs to be prepared.",
-        "A recommendation on where to start and the next step, if it makes sense to move forward.",
+        "What can be solved soon and what needs to be prepared, based on what you tell us.",
+        "A recommendation for your case and the next step, if it makes sense to move forward.",
         "A frank answer: if we are not the right team, we will tell you."
       ],
       "plazo": "Choose your time once you submit the form. If you'd rather we write to you, we reply within one business day."
@@ -3626,7 +3626,7 @@
       "interes": {
         "label": "What do you want to solve?",
         "options": [
-          "We have several AI ideas and don't know which to choose",
+          "We want to move forward with data and AI and define the best path",
           "Leadership has already chosen an idea and we want to take it to production",
           "We have a specific topic in data, knowledge, automation or software",
           "Something else: I prefer to explain it in the conversation"
@@ -3696,7 +3696,7 @@
         "Hello, {nombre}:",
         "We received your request. You told us: «{interes}».",
         "What happens next. Someone from our team will reply. If you prefer to get ahead, choose a 30-minute time slot now: {enlaceAgenda}",
-        "What the conversation is like. It lasts 30 minutes and you do not need to prepare anything. You tell us what you want to solve and we tell you frankly whether we can help and where we would start. If we are not the right partner, we will tell you that too.",
+        "What the conversation is like. You do not need to prepare anything. You tell us what you need to achieve and we tell you frankly whether we can help and which path we recommend. If we are not the right team, we will tell you that too.",
         "About your data. We use it only to respond to your request. You can ask us to correct or delete it by replying to this email.",
         "If something is urgent, reply directly to this message."
       ],
@@ -3705,11 +3705,11 @@
     },
     "correoPreparacion": {
       "asunto": "Your conversation with Cabana Data: {fecha}",
-      "preheader": "What we will do in the 30 minutes and what you can bring, if you wish.",
+      "preheader": "What we will do on the call and what you can bring, if you wish.",
       "cuerpo": [
         "Hello, {nombre}:",
         "Your 30-minute conversation is booked for {fecha} at {hora} ({zona}). Video call link: {enlaceVideollamada}",
-        "What we will do. You tell us about your situation. We tell you whether we can help and where we would start. If it makes sense, we agree on the next step, including scope, timeline and investment.",
+        "What we will do. You tell us about your situation. We tell you whether we can help and which path we recommend. If it makes sense, we agree on the next step, including scope, timeline and investment.",
         "What you can bring, if you wish. A sentence about the result you are after and, if it exists, the list of ideas you have considered. You do not need to prepare anything else.",
         "Who should join. The person who decides on the investment in this topic. If your technology team can also join, even better.",
         "If you need to change the time, use this link: {enlaceCambio}",

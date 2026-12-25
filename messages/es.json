@@ -1674,7 +1674,7 @@
     "keepReading": "Siga leyendo",
     "cta": {
       "rutaDatosIa": {
-        "title": "¿No sabe por dónde empezar con datos e IA?",
+        "title": "Decida dónde invertir primero, con evidencia de sus propios datos",
         "body": "Ruta de Datos e IA le dice qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero. Toma 1 semana de preparación y 3 de trabajo.",
         "button": "Conocer Ruta de Datos e IA"
       },
@@ -1839,16 +1839,16 @@
       "description": "Sepa qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero. 1 semana de preparación y 3 de trabajo.",
       "ogTitle": "Ruta de Datos e IA: sepa qué soportan hoy sus datos y dónde invertir primero",
       "ogDescription": "Hasta 3 preguntas de negocio y 3 oportunidades de IA revisadas con evidencia de sus propios sistemas. 1 semana de preparación y 3 de trabajo.",
-      "serviceType": "Por dónde empezar con datos e IA",
+      "serviceType": "Ruta de inversión en datos e IA",
       "breadcrumbHome": "Inicio"
     },
     "nav": {
       "cta": "Hablar con un experto",
-      "contact": "Contáctanos",
+      "contact": "Contáctenos",
       "toggleMenu": "Abrir o cerrar el menú"
     },
     "hero": {
-      "eyebrow": "Por dónde empezar con datos e IA",
+      "eyebrow": "Ruta de inversión en datos e IA",
       "title": "Ruta de Datos e IA: sepa qué soportan hoy sus datos y dónde invertir primero",
       "subtitle": "La dirección sabe cuáles de sus preguntas de negocio y oportunidades de IA soportan hoy sus datos, qué de lo que ya tiene le sirve y dónde invertir primero para habilitar las demás.",
       "facts": [
@@ -2000,7 +2000,7 @@
     },
     "cta": {
       "title": "¿Dónde le conviene invertir primero?",
-      "body": "En una conversación gratuita de 30 minutos, un experto escucha su caso y le da una recomendación de por dónde empezar.",
+      "body": "Cuéntenos qué necesita lograr. Un experto escucha su caso y le da una recomendación, sin costo.",
       "button": "Hablar con un experto"
     }
   },
@@ -2080,7 +2080,7 @@
       "differentiator": "Lo que construimos se queda funcionando: termina en producción, con su equipo operándolo."
     },
     "principle": {
-      "title": "La IA propone, su equipo <k>decide</k>",
+      "title": "Una persona de su equipo <k>aprueba</k>",
       "body": "En el primer caso, la IA lee, recomienda o redacta, y una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción en 10 semanas sin abrir un riesgo que después tenga que explicar en junta.",
       "items": [
         "Una persona aprueba antes de enviar, modificar registros o mover dinero.",
@@ -2130,13 +2130,13 @@
         },
         {
           "question": "¿Por qué una persona aprueba lo que propone la IA?",
-          "answer": "Porque es la forma de llegar a producción en 10 semanas sin abrir riesgos con clientes, registros o dinero. En el primer caso, la IA propone y su equipo decide."
+          "answer": "Porque es la forma de llegar a producción en 10 semanas sin abrir riesgos con clientes, registros o dinero."
         }
       ]
     },
     "cta": {
       "title": "¿Ya tiene la idea? Llevémosla a producción.",
-      "body": "En una llamada de 30 minutos, un experto revisa su idea y le dice si puede arrancar ya o qué falta preparar.",
+      "body": "Un experto revisa su idea y le dice si puede arrancar ya o qué falta preparar.",
       "button": "Hablar con un experto"
     }
   },
@@ -2542,13 +2542,13 @@
   "inicio": {
     "meta": {
       "title": "Modernización de datos en Costa Rica | Cabana Data",
-      "description": "Modernizamos sus datos y sus sistemas a la medida de su negocio, sin detener su operación y con la IA trabajando desde el inicio. Equipo en Costa Rica.",
+      "description": "Modernizamos sus datos y sus sistemas a la medida de su negocio, sin detener su operación. Un equipo de datos, software e IA en Costa Rica.",
       "ogTitle": "Cabana Data: modernización de datos y tecnología, a la medida de su negocio",
-      "ogDescription": "Datos ordenados y gobernados, aplicaciones a la medida e IA desde el inicio, con un equipo que construye con el suyo."
+      "ogDescription": "Datos ordenados y gobernados, aplicaciones e IA a la medida, con un equipo que construye con el suyo."
     },
     "hero": {
       "title": "Modernización de datos y tecnología, hecha a la medida de su negocio.",
-      "subtitle": "Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación, con la IA trabajando desde el inicio donde ya aporta valor.",
+      "subtitle": "Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación.",
       "imageAlt": "Ilustración de un faro sobre una roca de bloques con símbolos de datos, engranaje y aplicación. De su linterna sale un haz de luz verde.",
       "cta": "Hablar con un experto",
       "ctaSecondary": "Ver casos",
@@ -2589,11 +2589,11 @@
           "cta": "Ver lo que hacemos"
         }
       ],
-      "note": "En las dos, la IA entra desde el inicio donde ya aporta valor."
+      "note": "Las dos pueden incluir IA, donde aporte valor a su operación."
     },
     "team": {
       "title": "Quien conversa con usted es quien escribe <k>el código</k>",
-      "body": "Ingeniería de datos, ciencia de datos, ingeniería de IA y desarrollo full-stack en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera llamada diseñan y construyen la solución. Sin intermediarios.",
+      "body": "Ingeniería de datos, ciencia de datos, ingeniería de IA y desarrollo full-stack en un solo equipo en San José, Costa Rica. Quien le atiende en la primera llamada sigue en su proyecto hasta la entrega. Sin intermediarios.",
       "fact": "Cuatro especialidades, un solo equipo",
       "caption": "El equipo de Cabana Data en San José, Costa Rica",
       "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
@@ -2623,14 +2623,14 @@
       "body": "Diseñamos la IA a la medida de su negocio para que su equipo la adopte, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa."
     },
     "ai": {
-      "title": "IA <k>desde el inicio</k>, no al final",
-      "intro": "No tiene que esperar a terminar de modernizar para usar IA. Mientras ordenamos sus datos, su equipo empieza a usarla donde ya aporta valor.",
+      "title": "Dos servicios para avanzar con <k>datos e IA</k>",
+      "intro": "Los dos tienen alcance y plazo definidos. No necesita terminar de modernizar sus datos para usar IA.",
       "directEntry": "Si ya tiene la idea elegida, puede empezar directo con AI First Move."
     },
     "services": {
       "items": [
         {
-          "door": "“Queremos saber por dónde empezar con datos e IA.”",
+          "door": "“Queremos invertir en datos e IA con evidencia.”",
           "name": "Ruta de Datos e IA",
           "summary": "Qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero.",
           "facts": [
@@ -2698,8 +2698,8 @@
       "title": "Empresas que ya trabajan con nosotros"
     },
     "cta": {
-      "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "title": "Cuéntenos qué necesita lograr",
+      "body": "Acordamos el resultado y le mostramos cómo llegar. Le atiende un experto de nuestro equipo, y sale de la llamada con una recomendación para su caso. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     }
   },
@@ -2722,7 +2722,7 @@
       "cta": "Hablar con un experto"
     },
     "firstCall": {
-      "title": "En 30 minutos sabe <k>por dónde empezar</k>",
+      "title": "De la primera llamada sale con <k>una recomendación</k>",
       "intro": "Habla con un experto de nuestro equipo, no con un vendedor.",
       "items": [
         {
@@ -2730,12 +2730,12 @@
           "body": "Qué quiere resolver, qué sistemas usa y qué ha intentado. No necesita preparar nada."
         },
         {
-          "title": "Recibe un primer diagnóstico",
+          "title": "Un experto la revisa con usted",
           "body": "Le decimos qué vemos en su caso: qué se puede resolver pronto y qué hay que preparar."
         },
         {
-          "title": "Sale con una recomendación",
-          "body": "Por dónde empezar y cuál sería el siguiente paso. Si no somos el equipo adecuado, se lo decimos."
+          "title": "Acordamos cómo seguir",
+          "body": "Qué camino le conviene y cuál sería el siguiente paso. Si no somos el equipo adecuado, se lo decimos."
         }
       ]
     },
@@ -2768,7 +2768,7 @@
     "team": {
       "eyebrow": "Nuestro equipo",
       "title": "Quien conversa con usted es quien escribe <k>el código</k>",
-      "intro": "Cuatro especialidades en un solo equipo en San José, Costa Rica. Las mismas personas que entienden su negocio en la primera llamada diseñan, construyen y acompañan la adopción. Sin intermediarios.",
+      "intro": "Cuatro especialidades en un solo equipo en San José, Costa Rica. Quien le atiende en la primera llamada sigue en su proyecto hasta la entrega. Sin intermediarios.",
       "proof": [
         "Desde 2018 con empresas de Costa Rica, Latinoamérica y Estados Unidos.",
         "Más de 50 flujos de datos funcionando en producción."
@@ -2872,8 +2872,8 @@
       ]
     },
     "cta": {
-      "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "title": "Cuéntenos qué necesita lograr",
+      "body": "Acordamos el resultado y le mostramos cómo llegar. Le atiende un experto de nuestro equipo, y sale de la llamada con una recomendación para su caso. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     }
   },
@@ -2928,7 +2928,7 @@
       "cardCta": "Ver cómo lo hacemos"
     },
     "start": {
-      "title": "¿No sabe cuál le conviene <k>primero</k>?",
+      "title": "Dos formas de <k>avanzar</k>",
       "items": [
         {
           "body": "Ruta de Datos e IA le dice qué soportan hoy sus datos y dónde invertir primero, con 1 semana de preparación y 3 de trabajo.",
@@ -2974,8 +2974,8 @@
       }
     ],
     "cta": {
-      "title": "Agende un primer diagnóstico con un experto",
-      "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+      "title": "Cuéntenos qué necesita lograr",
+      "body": "Acordamos el resultado y le mostramos cómo llegar. Le atiende un experto de nuestro equipo, y sale de la llamada con una recomendación para su caso. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
     },
     "meta": {
@@ -3012,7 +3012,7 @@
           "Integraciones que corren solas, sin copiar y pegar entre sistemas.",
           "Reportes y tableros que se actualizan sin intervención.",
           "Reglas claras sobre de dónde sale cada número y quién puede verlo.",
-          "Una base que acelera la IA que venga después, sin ser condición para empezar."
+          "Una base que también sirve para la IA, sin ser condición para empezar con ella."
         ]
       },
       "services": {
@@ -3095,7 +3095,7 @@
       ],
       "cta": {
         "title": "¿Cuánto tiempo pierde hoy su equipo juntando datos?",
-        "body": "En una llamada de 30 minutos, un experto revisa sus fuentes, le da un primer diagnóstico y le recomienda qué ordenar primero.",
+        "body": "Un experto revisa sus fuentes con usted y le recomienda qué ordenar primero.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3214,7 +3214,7 @@
       ],
       "cta": {
         "title": "¿Cuántas veces al día alguien interrumpe a su experto para preguntar lo mismo?",
-        "body": "En una llamada de 30 minutos, un experto revisa su caso y le recomienda qué conocimiento poner a disposición primero.",
+        "body": "Un experto revisa su caso y le recomienda qué conocimiento poner a disposición primero.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3337,7 +3337,7 @@
       ],
       "cta": {
         "title": "¿Qué decisión de su empresa todavía depende de la intuición?",
-        "body": "En una llamada de 30 minutos, un experto revisa qué decisión quiere mejorar y le dice con qué datos conviene empezar.",
+        "body": "Un experto revisa qué decisión quiere mejorar y le dice con qué datos conviene empezar.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3371,7 +3371,7 @@
         "items": [
           "El análisis y la recomendación de cada caso llegan listos para revisar.",
           "La información que hoy se busca en varios sistemas se reúne sola.",
-          "La IA propone, su equipo decide: cada recomendación pasa por una persona antes de actuar.",
+          "Cada recomendación pasa por una persona de su equipo antes de actuar.",
           "El proceso se rediseña, no solo se acelera: menos pasos y menos traspasos.",
           "Cada recomendación y cada aprobación quedan registradas."
         ]
@@ -3456,13 +3456,13 @@
       ],
       "cta": {
         "title": "¿Cuántas horas dedica su equipo a preparar decisiones?",
-        "body": "En una llamada de 30 minutos, un experto revisa sus procesos y le recomienda cuál automatizar primero.",
+        "body": "Un experto revisa sus procesos y le recomienda cuál automatizar primero.",
         "button": "Hablar con un experto"
       },
       "meta": {
         "title": "Automatización con agentes de IA | Cabana Data",
         "description": "Agentes de IA que leen, analizan y preparan cada decisión en sus procesos. Su equipo revisa y aprueba. Lo dejamos en producción y documentado.",
-        "ogTitle": "Automatización con agentes de IA: la IA propone, su equipo decide",
+        "ogTitle": "Automatización con agentes de IA: su equipo revisa y aprueba",
         "ogDescription": "Menos horas reuniendo información y más tiempo para decidir, con agentes de IA conectados a sus sistemas."
       }
     },
@@ -3547,7 +3547,7 @@
       },
       "bridge": {
         "title": "¿Y la <k>IA</k>?",
-        "body": "Si todavía no sabe dónde aporta valor la IA en su producto o en su operación, hay dos formas de empezar.",
+        "body": "Para sumar IA a su producto o a su operación, hay dos formas de avanzar.",
         "items": [
           "Si quiere saber qué oportunidades de IA soportan hoy sus datos, Ruta de Datos e IA se lo dice.",
           "Si ya tiene una idea elegida, AI First Move la pone en producción en 10 semanas, sobre los sistemas que ya tiene."
@@ -3575,7 +3575,7 @@
       ],
       "cta": {
         "title": "¿Qué sistema frena hoy a su equipo?",
-        "body": "En una llamada de 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le recomienda por dónde empezar. Conviene que participe quien decide la inversión.",
+        "body": "Cuéntenos qué necesita lograr. Un experto de nuestro equipo revisa su caso y le da una recomendación. Conviene que participe quien decide la inversión.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3594,19 +3594,19 @@
       "title": "Contacto | Hable con un experto de Cabana Data",
       "description": "Modernizamos los datos y la tecnología de su empresa con un equipo en Costa Rica. Cuéntenos qué quiere resolver y reserve 30 minutos con nosotros.",
       "ogTitle": "Converse 30 minutos con Cabana Data sobre lo que quiere resolver",
-      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos 30 minutos."
+      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos la llamada."
     },
     "hero": {
       "eyebrow": "Contacto",
       "title": "Hable con un experto y salga con una recomendación para su caso",
-      "body": "Cuéntenos qué quiere resolver y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso, le da un primer diagnóstico y le dice por dónde empezaría. Sin compromiso."
+      "body": "Cuéntenos qué necesita lograr y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso y le muestra cómo llegar. Sin compromiso."
     },
     "confianza": {
       "title": "Qué recibe en la llamada",
       "items": [
         "Una lectura de su caso, hecha por quien diseña y construye las soluciones.",
-        "Un primer diagnóstico: qué se puede resolver pronto y qué hay que preparar.",
-        "Una recomendación de por dónde empezar y el siguiente paso, si conviene avanzar.",
+        "Qué se puede resolver pronto y qué hay que preparar, según lo que nos cuente.",
+        "Una recomendación para su caso y el siguiente paso, si conviene avanzar.",
         "Una respuesta franca: si no somos el equipo adecuado, se lo decimos."
       ],
       "plazo": "Elija su horario al enviar el formulario. Si prefiere que le escribamos, le respondemos en un día hábil."
@@ -3626,7 +3626,7 @@
       "interes": {
         "label": "¿Qué quiere resolver?",
         "options": [
-          "Tenemos varias ideas de IA y no sabemos cuál elegir",
+          "Queremos avanzar con datos e IA y definir el mejor camino",
           "La dirección ya eligió una idea y queremos llevarla a producción",
           "Tenemos un tema concreto de datos, conocimiento, automatización o software",
           "Otra cosa: prefiero explicarlo en la conversación"
@@ -3696,7 +3696,7 @@
         "Hola, {nombre}:",
         "Recibimos su solicitud. Usted nos indicó: «{interes}».",
         "Qué sigue. Una persona de nuestro equipo le responde. Si prefiere adelantarse, elija ya un horario de 30 minutos: {enlaceAgenda}",
-        "Cómo es la conversación. Dura 30 minutos y no necesita preparar nada. Nos cuenta qué quiere resolver y le decimos con franqueza si podemos ayudarle y por dónde empezaríamos. Si no somos el aliado adecuado, también se lo decimos.",
+        "Cómo es la conversación. No necesita preparar nada. Nos cuenta qué necesita lograr y le decimos con franqueza si podemos ayudarle y qué camino le recomendamos. Si no somos el equipo adecuado, también se lo decimos.",
         "Sobre sus datos. Los usamos solo para responder su solicitud. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
         "Si algo es urgente, responda directamente a este mensaje."
       ],
@@ -3705,11 +3705,11 @@
     },
     "correoPreparacion": {
       "asunto": "Su conversación con Cabana Data: {fecha}",
-      "preheader": "Qué haremos en los 30 minutos y qué puede traer, si quiere.",
+      "preheader": "Qué haremos en la llamada y qué puede traer, si quiere.",
       "cuerpo": [
         "Hola, {nombre}:",
         "Su conversación de 30 minutos quedó reservada para el {fecha} a las {hora} ({zona}). Enlace de la videollamada: {enlaceVideollamada}",
-        "Qué haremos. Usted nos cuenta su situación. Le decimos si podemos ayudarle y por dónde empezaríamos. Si conviene, acordamos el siguiente paso, incluido el alcance, el plazo y la inversión.",
+        "Qué haremos. Usted nos cuenta su situación. Le decimos si podemos ayudarle y qué camino le recomendamos. Si conviene, acordamos el siguiente paso, incluido el alcance, el plazo y la inversión.",
         "Qué puede traer, si quiere. Una frase sobre el resultado que busca y, si ya existe, la lista de ideas que han considerado. No necesita preparar nada más.",
         "Quién conviene que participe. Quien decide la inversión en este tema. Si su área de tecnología también puede unirse, mejor.",
         "Si necesita cambiar el horario, use este enlace: {enlaceCambio}",

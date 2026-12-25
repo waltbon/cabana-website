@@ -118,7 +118,7 @@ export function leadTags(p: { interes: string; correoPersonal: boolean }) {
 }
 
 const SERVICIO_COMERCIAL: Record<string, string> = {
-  "ruta-ia": "Ruta IA",
+  "ruta-datos-ia": "Ruta de Datos e IA",
   "ai-first-move": "AI First Move",
   area: "Sin definir",
   otro: "Sin definir",

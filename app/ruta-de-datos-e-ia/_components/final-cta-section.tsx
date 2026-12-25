@@ -13,9 +13,8 @@ export async function FinalCTASection() {
             {t("title")}
           </h2>
           <p className="text-lg text-slate-300 max-w-2xl">{t("body")}</p>
-          {/* ClickUp has no "ruta-datos-ia" option yet: keep the "ruta-ia" value until it exists. */}
           <Button asChild size="lg" className="w-full sm:w-auto">
-            <Link href="/contact?interes=ruta-ia">
+            <Link href="/contact?interes=ruta-datos-ia">
               {t("button")}
             </Link>
           </Button>

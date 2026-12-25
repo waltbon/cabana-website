@@ -8,6 +8,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getAllPostSlugs, getPostBySlug, getCategoryBySlug, getAuthorByName, getPosts, formatPostDate } from "@/lib/blog";
 import { getPostService } from "@/lib/blog-services";
+import { parseInteres } from "@/lib/contact/schema";
 import { PostCard, PostThumbnail } from "@/components/posts/post-card";
 import { CTASection } from "@/components/capacidades/cta-section";
 import MdxLayout from "@/components/mdx-layout";
@@ -121,7 +122,7 @@ export default async function Page({
         <div className="container max-w-6xl">
           <div className="grid lg:grid-cols-[minmax(0,720px)_340px] lg:justify-between gap-12 items-start">
             <MdxLayout><Post components={{ h1: MdxH1 }} /></MdxLayout>
-            <PostSidebar slug={post.slug} interes={post.service} />
+            <PostSidebar slug={post.slug} interes={parseInteres(post.service)} />
           </div>
         </div>
       </section>

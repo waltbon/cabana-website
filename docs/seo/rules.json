@@ -164,7 +164,7 @@
       "namespaces": ["*", "blog"],
       "severity": "error",
       "reason": "IA nunca como adjetivo de relleno (GUIA-TONO v3, Dosis de IA).",
-      "use": "IA desde el inicio, en paralelo, donde ya aporta valor"
+      "use": "IA donde aporte valor a su operación"
     },
     {
       "id": "marca-consultoria-ia",
@@ -206,8 +206,8 @@
         "blog"
       ],
       "severity": "warning",
-      "reason": "Prueba de orden: la frase deja la IA para 'después', 'el siguiente paso' o 'cuando sus datos estén listos'. La IA va en paralelo, desde el inicio (GUIA-TONO v3, Dosis de IA). Ventana corta (30 caracteres; 80 para 'datos listos') y sin 'Ruta de Datos e IA' ni 'el siguiente paso es AI First Move' para evitar falsos positivos.",
-      "use": "IA desde el inicio, en paralelo a la modernización"
+      "reason": "Prueba de orden: la frase deja la IA para 'después', 'el siguiente paso' o 'cuando sus datos estén listos'. No hace falta terminar de modernizar los datos para usar IA (GUIA-TONO v3, Dosis de IA; MKT-062). Ventana corta (30 caracteres; 80 para 'datos listos') y sin 'Ruta de Datos e IA' ni 'el siguiente paso es AI First Move' para evitar falsos positivos.",
+      "use": "No necesita terminar de modernizar sus datos para usar IA"
     },
     {
       "id": "marca-relleno",
