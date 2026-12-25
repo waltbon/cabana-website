@@ -391,4 +391,13 @@
     .icon-wrapper-gradient {
         background: linear-gradient(135deg, var(--color-cabana-blue), var(--color-cabana-green));
     }
+
+    /* Same stroke as components/ui/trazo.tsx for keywords that wrap: one per
+       line. A data URI cannot read tokens: %2357ff8f is --color-cabana-green. */
+    .trazo-multilinea {
+        padding-bottom: 6px;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 9.5C28 5.5 52 4 78 6.5S130 11.5 156 8.5C172 6.6 186 5.4 197 6' fill='none' stroke='%2357ff8f' stroke-width='4' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 100% / 100% 12px no-repeat;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+    }
 }

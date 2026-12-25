@@ -13,13 +13,13 @@ export function HeroSection() {
               Únase al equipo
             </span>
             <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight text-white md:text-5xl lg:text-6xl lg:leading-[1.05]">
-              Construya algo{" "}
-              <span className="text-gradient-cabana">que importe</span>
+              Trabaje en proyectos de{" "}
+              <span className="text-gradient-cabana">datos, software{"\u00a0"}e{"\u00a0"}IA</span>
             </h1>
             <p className="max-w-xl text-base leading-relaxed text-white/70 md:text-lg">
-              En Cabana Data trabajamos rápido, con estándares altos, y con
-              clientes reales que dependen de lo que hacemos. Si eso le llama la
-              atención, hay un lugar para usted aquí.
+              Construimos soluciones que nuestros clientes usan todos los días
+              en su operación. Trabajamos en equipo y con estándares altos.
+              Conozca las posiciones abiertas.
             </p>
           </div>
         </FadeIn>

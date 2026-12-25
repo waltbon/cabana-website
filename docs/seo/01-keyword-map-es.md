@@ -8,6 +8,8 @@ Fecha: 25 oct 2026 · Fases 1 y 2 · Solo investigación (no es copy final)
 
 > **Actualización 2026-12-20 (GUIA-TONO v3.0, Q24).** La marca pasa a "modernización de datos y tecnología, hecha a la medida de su negocio". **Inicio ya sigue v3**: término principal "modernización de datos", título "Modernización de datos en Costa Rica | Cabana Data" (Q24, Inicio v3, #102). **El resto del mapa está en revisión** y sigue en v2 hasta el copy v3 de marketing de cada página. Decidido por Walter el 2026-12-20 (`DECISIONS.md`): `/lo-que-hacemos/modernizacion-de-datos` pasa a "ingeniería de datos Costa Rica" (C22); los términos de Cómo trabajamos, Lo que hacemos y Casos se definen con su copy v3 (C23); el inglés espera su guía (C24); habrá una página por tecnología: BigQuery, Power BI, Microsoft Fabric (C25, falta investigación de keywords); "diagnóstico de IA" sale del mapa (C27); sin precio (Q1). Los secundarios de Inicio en la tabla de abajo ("consultoría de IA…") son v2: no se usan.
 
+> **Actualización 2026-12-25 (SEO-018).** Cambian los H1 de Lo que hacemos, cuatro áreas y Contacto (textos más formales, MKT-067 de marketing). Los términos principales de la tabla no cambian. Las cuatro áreas conservan su término al inicio del H1. El H1 de Lo que hacemos nombra "datos", "aplicaciones" e "IA", pero no la frase exacta del término. Se mide en B-073.
+
 ---
 
 ## 1. Resumen por página

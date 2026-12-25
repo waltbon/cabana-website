@@ -7,7 +7,7 @@
 En **Cabana Data** acompañamos a nuestros clientes en todo el ciclo de vida de sus
 soluciones tecnológicas: desde la definición técnica hasta la entrega, el soporte y
 la evolución continua. Trabajamos rápido, con estándares altos, y con clientes que
-eventualmente aprenden a hablar de tú a tú con nosotros en lo técnico.
+participan en las decisiones técnicas.
 
 Estamos buscando a la persona que será el **puente entre nuestros clientes y nuestros
 equipos técnicos** — alguien que entienda lo suficiente de tecnología para participar
@@ -18,7 +18,7 @@ que está en buenas manos.
 
 ## ¿Qué hará?
 
-- Gestionar una cartera de **4 a 6 cuentas simultáneas**: implementaciones de software,
+- Gestionar una **cartera de cuentas**: implementaciones de software,
   soporte continuo, consultoría técnica y desarrollo a la medida.
 - Ser el **punto de contacto principal** para los clientes a su cargo — desde el kick-off hasta
   el cierre, y en todo lo que venga después.

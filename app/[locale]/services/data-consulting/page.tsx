@@ -136,7 +136,7 @@ export default async function DataConsultingPage() {
           {
             title: tOfferings("items.duc.title"),
             whatIsIt: tOfferings("items.duc.whatIsIt"),
-            href: "/services/data-analytics-use-case",
+            href: "/ruta-de-datos-e-ia",
             linkLabel: tOfferings("items.duc.link"),
             illustration: <PriorityRoadmap className="h-full w-full p-8" />,
           },

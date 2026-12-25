@@ -7,7 +7,6 @@ import { Link } from "@/i18n/navigation";
 import { AREAS } from "../lo-que-hacemos/[area]/_components/areas";
 
 type Door = {
-  question: string;
   title: string;
   body: string;
   areas: string[];
@@ -45,7 +44,6 @@ export async function DoorsSection() {
               className="grid gap-6 rounded-xl border bg-section-light p-4 sm:p-6 md:p-8 xl:row-span-3 xl:p-6 xl:grid-rows-subgrid"
             >
               <div className="flex flex-col gap-2 md:gap-3">
-                <p className="font-semibold italic text-primary md:text-lg">{door.question}</p>
                 <h3 className="text-foreground">{door.title}</h3>
                 <p className="text-muted-foreground">{door.body}</p>
               </div>

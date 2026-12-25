@@ -216,7 +216,7 @@
       "namespaces": ["*", "blog"],
       "severity": "error",
       "reason": "La confianza se prueba con un hecho, no se declara; el equipo no se describe como pequeño ni boutique (GUIA-TONO v3, glosario).",
-      "use": "hechos, casos, personas con nombre / quien conversa con usted es quien construye"
+      "use": "hechos, casos, personas con nombre / quien le atiende en la primera llamada sigue en su proyecto hasta la entrega"
     },
     {
       "id": "marca-dependencia",

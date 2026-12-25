@@ -1,4 +1,7 @@
-import type { ReactNode } from "react";
+import { Children, type ReactNode } from "react";
+
+/** Longer keywords do not fit in one line on mobile, so they are allowed to wrap. */
+const MAX_NOWRAP_CHARS = 22;
 
 /**
  * Keyword of a section title underlined with a hand-drawn green stroke
@@ -6,6 +9,17 @@ import type { ReactNode } from "react";
  * the keyword is marked as <k>…</k> in messages/*.json.
  */
 export function Trazo({ children }: { children: ReactNode }) {
+  // Long keywords wrap, with the same stroke under each line (app/globals.css).
+  // Words of one or two letters stay with the next one: no stroke under a lone "a".
+  const text = Children.toArray(children).join("");
+  if (text.length > MAX_NOWRAP_CHARS) {
+    return (
+      <span className="trazo-multilinea">
+        {text.replace(/(^|\s)(\p{L}{1,2}) /gu, "$1$2\u00a0")}
+      </span>
+    );
+  }
+
   return (
     <span className="relative inline-block whitespace-nowrap">
       {children}

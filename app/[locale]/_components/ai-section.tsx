@@ -72,7 +72,7 @@ export async function AiSection() {
                 )}
               >
                 <div className="flex items-start justify-between gap-4">
-                  <span className={cn("font-semibold italic", theme.accent)}>{item.door}</span>
+                  <span className={cn("font-semibold", theme.accent)}>{item.door}</span>
                   <ArrowUpRight className="size-7 shrink-0" aria-hidden />
                 </div>
                 {theme.image && (
