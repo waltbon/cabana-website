@@ -89,6 +89,7 @@ export default async function Home({
     <>
       <JsonLd schemas={[buildOrganizationSchema(tFooter("tagline"))]} />
       <HeroSection />
+      <ClientsSection />
       <DoorsSection />
       <TeamSection />
       <MethodSection />
@@ -96,8 +97,7 @@ export default async function Home({
       <CasesSection />
       <TechSection />
       <FitSection />
-      <ClientsSection />
-      <CTASection namespace="inicio.cta" className="bg-section-light" />
+      <CTASection namespace="inicio.cta" />
     </>
   );
 }

@@ -123,7 +123,7 @@ NEXT_PUBLIC_GA_ID="G-..."     # Google Analytics measurement ID
 Design tokens are implemented in `app/globals.css`. The design source of truth is `design/design-system.pen`.
 
 ### `.pen` Design File
-- `design/design-system.pen` holds the design system (`Foundations` and `Components` frames), page baselines (`PG/<route>`) and change screens (`CH-<slug>/...`)
+- `design/design-system.pen` has three pages: `Design system` (`Foundations`, `Components`, `Ilustraciones`), `Páginas` (page baselines, `PG/<route>`) and `Cambios` (change screens, `CH-<slug>/...`)
 - The file is encrypted: access it only through the `pencil` MCP tools, never with Read or Grep
 - **Read `design/DESIGN-RULES.md` before designing or implementing any UI** — it is the single source of UI rules (tokens, components, naming, design-to-code mapping, checklist)
 - `design/BASELINES.md` tracks each route's baseline status and design debt; update it when a baseline is drawn or a change is merged

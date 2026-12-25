@@ -11,7 +11,11 @@ Design system y pantallas: `design/design-system.pen` (archivo cifrado: se acced
 ## 1. Fuente de verdad
 
 - `design/design-system.pen` es el **único archivo de diseño**. Contiene el **design system** (tokens y componentes reutilizables), los **baselines de página** (cómo se ve hoy cada ruta en producción, sección 1.2) y las **pantallas de cada cambio** (lo propuesto, sección 1.1).
-- El design system vive en dos frames de primer nivel: `Foundations` (colores, tipografía, gradientes) y `Components` (primitivos y bloques de layout, sección 4.1).
+- El archivo tiene tres páginas (canvas), en este orden:
+  1. `Design system`: `Foundations` (colores, tipografía, gradientes), `Components` (primitivos y bloques de layout, sección 4.1) e `Ilustraciones`.
+  2. `Páginas`: los contenedores `Página: /<segmento>` con los baselines, en una fila.
+  3. `Cambios`: los contenedores `CH-<slug>: pantallas`. Arriba, los que están en curso o falta pasar a su baseline; abajo, los que ya se pueden borrar.
+- Ningún componente queda suelto en el canvas: todo componente reutilizable vive dentro de `Components`, en su grupo.
 - Jerarquía: el brief o la tarea de ClickUp manda sobre el diseño (el `.pen`), y el diseño manda sobre el código.
 - Si el código contradice el frame, se corrige el código o se corrige el frame (con su razón). Nunca se resuelve en silencio.
 - El código existente (`app/globals.css`, `components/ui/*`) es la implementación vigente de los tokens y componentes. Si `.pen` y código difieren, aplica la sección 9.
@@ -19,7 +23,7 @@ Design system y pantallas: `design/design-system.pen` (archivo cifrado: se acced
 
 ### 1.1 Frames de un cambio
 
-- Cada cambio de UI (página nueva, rediseño de sección, landing) tiene un contenedor de primer nivel `CH-<slug>: pantallas`, donde `<slug>` es un nombre corto en kebab-case (ej. `CH-ruta-ia: pantallas`). Si viene de una tarea de ClickUp, el slug la identifica en la descripción de la tarea.
+- Cada cambio de UI (página nueva, rediseño de sección, landing) tiene un contenedor de primer nivel `CH-<slug>: pantallas` en la página `Cambios`, donde `<slug>` es un nombre corto en kebab-case (ej. `CH-ruta-ia: pantallas`). Si viene de una tarea de ClickUp, el slug la identifica en la descripción de la tarea.
 - Cada pantalla es un frame con nombre `CH-<slug>/Pantalla (estado)`; el estado se omite para el estado base (ej. `CH-ruta-ia/Landing`, `CH-ruta-ia/Landing (formulario enviado)`).
 - Cada pantalla tiene variante de escritorio (1440 px) y móvil (390 px). El frame sin sufijo es escritorio; el móvil agrega `móvil` en el paréntesis (ej. `CH-ruta-ia/Landing (móvil)`).
 - Lo que se repite en varias páginas **sube al design system**: se convierte en componente reutilizable con nombre `Familia/Variante`, se agrega a la sección 4.1 y al código en el mismo cambio.
@@ -32,7 +36,7 @@ Un baseline es el dibujo de una ruta **tal como está hoy en producción** (rama
 **Nombres** (la clave es la ruta del código):
 
 - Ruta: la carpeta de `page.tsx` bajo `app/[locale]/`, sin `[locale]` ni `page.tsx`, con segmentos dinámicos tal cual (`[slug]`). La raíz se llama `index`. Rutas fuera de `[locale]` (ej. `app/ruta-ia/`) usan su carpeta.
-- Contenedor de primer nivel por sección (primer segmento): `Página: /<segmento>` (ej. `Página: /services`, `Página: /index`).
+- Contenedor de primer nivel por sección (primer segmento), en la página `Páginas`: `Página: /<segmento>` (ej. `Página: /services`, `Página: /index`).
 - Un frame por ruta: `PG/<ruta>` (ej. `PG/services/data-engineering`, `PG/posts/[slug]`).
 - Estados y móvil con el mismo sufijo que la sección 1.1: `PG/contact (enviado)`, `PG/contact (enviado, móvil)`.
 - Elementos sin ruta propia (menú móvil, modal, sheet): `PG/<ruta> · <Nombre>` (ej. `PG/index · Menú móvil`).
@@ -135,7 +139,8 @@ Frame `Components` del `.pen`:
 | `Post Card` | — (imagen, categoría, título, extracto, fecha) | `components/posts/post-card.tsx` |
 | `Icon Wrapper` | `sm`, `md`, `lg`, `gradient` | utilidades `.icon-wrapper-*` en `globals.css` |
 | `Feature Item` | `Numbered` (línea con acento `cabana-green` + número en `primary`; el número se puede ocultar), `Icon` (icono lucide en recuadro con borde de 1 px junto al título) | `components/feature-item.tsx` |
-| `Nav` | — | `components/nav/*`, `menu.config.ts` |
+| `Nav` | `Con franja de contacto` (correo y teléfono sobre el menú) | `app/[locale]/_components/nav.tsx`, `components/nav/*`, `menu.config.ts` |
+| `Tooltip` | — | `components/ui/tooltip.tsx` |
 | `Section Header` | — (pretítulo, título, subtítulo) | `_components` de cada página |
 | `CTA Block` | — | `_components/cta-section.tsx` por página |
 | `Footer` | — | `components/footer.tsx` |
