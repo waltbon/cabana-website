@@ -34,7 +34,7 @@ Al enviar el paso 1 la persona acepta el aviso de privacidad (el texto está deb
 
 | Valor guardado | Lo que ve la persona | Servicio |
 |---|---|---|
-| `ruta-datos-ia` | No sabemos por dónde empezar con datos o IA | Ruta de Datos e IA |
+| `ruta-datos-ia` | Queremos avanzar con datos e IA y definir el mejor camino | Ruta de Datos e IA |
 | `ai-first-move` | La dirección ya eligió una idea y queremos llevarla a producción | AI First Move |
 | `area` | Tenemos un tema concreto de datos, conocimiento, automatización o software | Una de las áreas de "Lo que hacemos" |
 | `otro` | Otra cosa: prefiero explicarlo en la conversación | A conversar |
