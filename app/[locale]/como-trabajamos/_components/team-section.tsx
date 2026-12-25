@@ -73,7 +73,7 @@ export async function TeamSection() {
           </figure>
           <div className="relative aspect-[4/5] w-40 overflow-hidden rounded-xl lg:w-50 lg:justify-self-end">
             <Image
-              src="/como-trabajamos/walter-bonilla-retrato.webp"
+              src="/como-trabajamos/walter-bonilla-foto.webp"
               alt={t("founderImageAlt")}
               fill
               sizes="(min-width: 1024px) 200px, 160px"

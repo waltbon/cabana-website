@@ -22,7 +22,7 @@ const doorAreas = [
 ];
 const doorHrefs = ["/lo-que-hacemos/modernizacion-de-datos", "/lo-que-hacemos"];
 
-/** Two entry points: data, or a concrete need (design: CH-inicio-v3). */
+/** Two entry points side by side: data, or a concrete need (design: PG/index). */
 export async function DoorsSection() {
   const [t, tAreas] = await Promise.all([
     getTranslations("inicio.doors"),
@@ -37,42 +37,36 @@ export async function DoorsSection() {
     <section className="bg-background py-16 md:py-24">
       <div className="container flex flex-col gap-10 md:gap-12">
         <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
-        <div className="flex flex-col gap-4 md:gap-6">
+        {/* Subgrid keeps intro, areas and link aligned across both doors */}
+        <div className="grid gap-6 xl:grid-cols-2 xl:grid-rows-[auto_1fr_auto]">
           {doors.map((door, d) => (
             <article
               key={door.title}
-              className="grid gap-6 rounded-xl border bg-section-light p-6 md:p-8 lg:p-10 xl:grid-cols-[320px_1fr] xl:gap-10"
+              className="grid gap-6 rounded-xl border bg-section-light p-4 sm:p-6 md:p-8 xl:row-span-3 xl:p-6 xl:grid-rows-subgrid"
             >
-              <div className="flex flex-col gap-3">
-                <p className="font-semibold italic text-primary">{door.question}</p>
+              <div className="flex flex-col gap-2 md:gap-3">
+                <p className="font-semibold italic text-primary md:text-lg">{door.question}</p>
                 <h3 className="text-foreground">{door.title}</h3>
                 <p className="text-muted-foreground">{door.body}</p>
-                <Link
-                  href={doorHrefs[d]}
-                  className="mt-2 inline-flex items-center gap-2 self-start rounded-sm font-semibold text-primary hover:underline focus-visible:ring-2 focus-visible:ring-ring xl:mt-auto"
-                >
-                  {door.cta}
-                  <ArrowRight className="size-4" aria-hidden />
-                </Link>
               </div>
-              <ul
-                className={
-                  doorAreas[d].length === 3
-                    ? "grid gap-4 sm:grid-cols-3"
-                    : "grid gap-4 sm:grid-cols-2"
-                }
-              >
+              <ul className="grid auto-rows-fr gap-3">
                 {door.areas.map((area, i) => (
                   <li key={area} className="flex">
-                    <AreaCard
+                    <AreaRow
                       name={area}
                       slug={doorAreas[d][i]}
                       change={changeOf(doorAreas[d][i])}
-                      cta={tAreas("cardCta")}
                     />
                   </li>
                 ))}
               </ul>
+              <Link
+                href={doorHrefs[d]}
+                className="inline-flex items-center gap-2 self-start justify-self-start rounded-sm font-semibold text-primary hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                {door.cta}
+                <ArrowRight className="size-4" aria-hidden />
+              </Link>
             </article>
           ))}
         </div>
@@ -85,41 +79,32 @@ export async function DoorsSection() {
   );
 }
 
-/** Area card (cards B, CH-inicio-h2-cards): big doodle, name, one-line change, footer link. */
-function AreaCard({
-  name,
-  slug,
-  change,
-  cta,
-}: {
-  name: string;
-  slug: string;
-  change?: string;
-  cta: string;
-}) {
+/** Area row: doodle on the left, name and one-line change, arrow. The whole row is the link. */
+function AreaRow({ name, slug, change }: { name: string; slug: string; change?: string }) {
   return (
     <Link
       href={`/lo-que-hacemos/${slug}`}
-      className="group flex w-full flex-col overflow-hidden rounded-xl border bg-background shadow-xs transition-all hover:border-primary hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
+      className="group flex w-full overflow-hidden rounded-xl border bg-background shadow-xs transition-all hover:border-primary hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
     >
-      <span className="relative h-44 w-full bg-section-slate p-4 md:h-49">
-        <IlustracionAnimada
-          slug={slug as IlustracionSlug}
-          src={`/home/areas/${slug}.webp`}
-          sizes="(min-width: 1024px) 320px, (min-width: 640px) 33vw, 100vw"
-          fit="contain"
-        />
+      <span className="relative min-h-36 w-28 shrink-0 bg-section-slate transition-colors group-hover:bg-cabana-light sm:w-44">
+        <span className="absolute inset-2 sm:inset-3">
+          <IlustracionAnimada
+            slug={slug as IlustracionSlug}
+            src={`/home/areas/${slug}.webp`}
+            sizes="(min-width: 640px) 176px, 112px"
+            fit="contain"
+          />
+        </span>
       </span>
-      <span className="flex flex-1 flex-col gap-2 p-5">
-        <span className="text-lg font-bold leading-snug text-foreground transition-colors group-hover:text-primary">
+      <span className="flex min-w-0 flex-1 flex-col justify-center gap-1 px-3.5 py-3 sm:gap-2 sm:px-5 sm:py-4">
+        <span className="text-balance font-bold leading-snug text-foreground transition-colors group-hover:text-primary sm:text-lg sm:leading-snug">
           {name}
         </span>
         {change && <span className="text-sm text-muted-foreground">{change}</span>}
-        <span className="mt-auto flex items-center justify-between gap-2 pt-3 text-sm font-semibold text-primary">
-          <span className="group-hover:underline">{cta}</span>
-          <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-cabana-light transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-            <ArrowUpRight className="size-4" aria-hidden />
-          </span>
+      </span>
+      <span className="hidden items-center pr-5 sm:flex">
+        <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-cabana-light text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+          <ArrowUpRight className="size-4" aria-hidden />
         </span>
       </span>
     </Link>
