@@ -51,9 +51,6 @@ function withAttribution(request: NextRequest, response: NextResponse | undefine
 }
 
 export function proxy(request: NextRequest) {
-  if (request.nextUrl.pathname.startsWith("/ruta-de-datos-e-ia")) {
-    return withAttribution(request, undefined);
-  }
   const intlRequest = withoutAcceptLanguage(request);
   if (SPANISH_ONLY.test(request.nextUrl.pathname)) {
     return withAttribution(request, spanishOnlyMiddleware(intlRequest));
@@ -68,7 +65,6 @@ export const config = {
     // - _next (Next.js internals)
     // - static files (with extensions)
     // - llms.txt files
-    // - ruta-de-datos-e-ia (standalone landing page, outside next-intl routing)
-    "/((?!api|_next|.*\\.[^/]+$|llms\\.txt|llms-full\\.txt|ruta-de-datos-e-ia).*)",
+    "/((?!api|_next|.*\\.[^/]+$|llms\\.txt|llms-full\\.txt).*)",
   ],
 };

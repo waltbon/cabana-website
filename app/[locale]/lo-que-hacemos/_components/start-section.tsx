@@ -1,6 +1,5 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { IlustracionAnimada } from "@/components/ilustraciones/ilustracion-animada";
-import NextLink from "next/link";
 import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -24,11 +23,10 @@ export async function StartSection() {
           <div className="flex flex-col gap-4">
             <div className={cardClass}>
               <p className={bodyClass}>{rutaDatosIa.body}</p>
-              {/* /ruta-de-datos-e-ia lives outside [locale] (Spanish only) */}
-              <NextLink href="/ruta-de-datos-e-ia" className={linkClass}>
+              <Link href="/ruta-de-datos-e-ia" className={linkClass}>
                 {rutaDatosIa.cta}
                 <ArrowRight className="size-4" aria-hidden />
-              </NextLink>
+              </Link>
             </div>
             <div className={cardClass}>
               <p className={bodyClass}>{aiFirstMove.body}</p>
