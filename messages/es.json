@@ -9,7 +9,6 @@
     "dataEngineering": "Data Engineering",
     "customAIAgents": "Agentes de IA a la Medida",
     "dataHealthCheck": "Data Health Check",
-    "dataAnalyticsUseCase": "Data Analytics Use Case",
     "productDesignDiscovery": "Product Design & Discovery",
     "applicationDevelopment": "Application Development",
     "dashboardsAnalyticsInterfaces": "Dashboards & Analytics Interfaces",
@@ -667,148 +666,6 @@
       "seo": {
         "title": "Diagnóstico de Salud de Datos",
         "description": "Evaluamos 6 dimensiones de su infraestructura de datos y le decimos, con evidencia, qué tan lista está su empresa para escalar."
-      }
-    },
-    "dataAnalyticsUseCase": {
-      "hero": {
-        "tagline": "CASOS DE USO DE ANALÍTICA DE DATOS",
-        "headlineDark": "Usted tiene los datos.",
-        "headlineBlue": "Falta saber qué preguntarles.",
-        "description": "Convertimos sus preguntas de negocio reales en una ruta priorizada y ejecutable para su equipo.",
-        "cta": "Defina sus casos de uso",
-        "imageAlt": "Casos de uso de analítica de datos"
-      },
-      "problem": {
-        "tagline": "Por qué tener datos no es lo mismo que usarlos",
-        "headline": "Acumular datos no es tener dirección",
-        "items": {
-          "noOwner": {
-            "title": "Iniciativas sin dueño de negocio claro",
-            "description": "Proyectos de datos que arrancan desde TI, sin que un área de negocio haya definido qué decisión necesita mejorar."
-          },
-          "everythingPriority": {
-            "title": "Todo parece prioritario, nada se prioriza",
-            "description": "Sin un método objetivo para decidir qué caso de uso atacar primero, todo compite por atención al mismo tiempo."
-          },
-          "noQuickWins": {
-            "title": "Meses de trabajo sin nada tangible que mostrar",
-            "description": "Proyectos de datos que prometen transformación a largo plazo, sin quick wins que generen confianza en el camino."
-          },
-          "trendDriven": {
-            "title": "Arquitectura definida por moda, no por necesidad real",
-            "description": "Se elige una plataforma o stack sin un gap analysis real de lo que el caso de uso concreto requiere."
-          }
-        }
-      },
-      "process": {
-        "tagline": "Un sistema de 4 fases, no un taller aislado",
-        "headlineDark": "De la pregunta de negocio",
-        "headlineBlue": "a la ruta técnica",
-        "steps": {
-          "workshop": {
-            "title": "Taller",
-            "description": "Taller estructurado para extraer las preguntas de negocio reales que su equipo necesita responder, no las que asume el área de TI."
-          },
-          "definition": {
-            "title": "Definición",
-            "description": "Documentamos cada caso de uso en una ficha formal, con contexto de negocio, requerimientos de datos y resultado esperado — validado y aprobado por su equipo."
-          },
-          "roadmap": {
-            "title": "Roadmap",
-            "description": "Priorizamos objetivamente por impacto y viabilidad, garantizando al menos un quick win ejecutable en las primeras semanas."
-          },
-          "architecture": {
-            "title": "Arquitectura",
-            "description": "Definimos la ruta técnica exacta: qué stack, qué esfuerzo y qué brechas hay que cerrar para construirlo."
-          }
-        }
-      },
-      "deliverables": {
-        "tagline": "Qué recibe",
-        "headlineDark": "Una ruta ejecutable,",
-        "headlineBlue": "no una lista de ideas",
-        "items": {
-          "card": "Ficha del caso por cada caso de uso — documento formal con la pregunta de negocio, los datos necesarios y el resultado esperado.",
-          "roadmap": "Roadmap priorizado — casos de uso clasificados en quick win, mediano plazo y estratégico.",
-          "architecture": "Propuesta de arquitectura — stack recomendado, gap analysis y esfuerzo estimado, lista para pasar a Data Engineering."
-        },
-        "imageAlt": "Entregables de Casos de Uso de Analítica de Datos"
-      },
-      "credibility": {
-        "headline": "Prueba de rigor: DAMA-DMBOK",
-        "description": "No está contratando una lluvia de ideas. Está contratando un método alineado a un estándar internacional de gestión de datos, con priorización objetiva y trazable."
-      },
-      "logistics": {
-        "tagline": "Logística de fricción cero",
-        "items": {
-          "duration": {
-            "label": "Duración",
-            "description": "Workshop de 2-4 horas, con documentación y priorización en las semanas siguientes."
-          },
-          "workMode": {
-            "label": "Modo de trabajo",
-            "description": "Basado en talleres con sus stakeholders de negocio — no requiere acceso permanente a sistemas ni interrumpe operaciones."
-          }
-        }
-      },
-      "personas": {
-        "tagline": "Para quién es",
-        "headline": "¿Se reconoce aquí?",
-        "items": {
-          "cto": {
-            "title": "CTO / Head de Datos",
-            "description": "Tiene la infraestructura pero necesita que el negocio defina qué construir primero."
-          },
-          "coo": {
-            "title": "COO",
-            "description": "Sabe que hay valor en los datos de la empresa, pero nadie lo ha traducido en un plan concreto."
-          },
-          "scattered": {
-            "title": "Empresa con datos dispersos entre áreas",
-            "description": "Cada equipo tiene sus propias métricas y nadie ha priorizado qué resolver primero a nivel organizacional."
-          }
-        }
-      },
-      "cta": {
-        "headline": "Deje de acumular datos sin dirección. Empiece con una pregunta de negocio real.",
-        "description": "",
-        "cta": "Defina sus casos de uso"
-      },
-      "faq": {
-        "tagline": "Preguntas frecuentes",
-        "headline": "Preguntas",
-        "headlineHighlight": "Frecuentes",
-        "description": "",
-        "items": {
-          "needsDHC": {
-            "question": "¿Necesito haber hecho un Data Health Check antes?",
-            "answer": "No es obligatorio. Si ya sabe que su infraestructura es sólida, puede empezar directo aquí; si no está seguro, el taller inicial incluye una validación rápida."
-          },
-          "replacesConsultant": {
-            "question": "¿Esto reemplaza a un consultor de estrategia de datos?",
-            "answer": "No es una lluvia de ideas genérica: cada caso de uso queda documentado, priorizado objetivamente y con una ruta técnica concreta, no solo una recomendación abstracta."
-          },
-          "duration": {
-            "question": "¿Cuánto dura el proceso completo?",
-            "answer": "El taller inicial toma de 2 a 4 horas; la documentación y priorización de los casos de uso toma algunas semanas adicionales, según cuántos se prioricen."
-          },
-          "splitPhases": {
-            "question": "¿Puedo contratar solo el workshop, o solo la arquitectura?",
-            "answer": "Las 4 fases se venden como un solo sistema — cada una alimenta directamente a la siguiente, así que no se dividen por separado."
-          },
-          "afterRoadmap": {
-            "question": "¿Qué pasa después de recibir el roadmap?",
-            "answer": "Puede avanzar directamente a Data Engineering con la ruta técnica ya definida, o tomarse el tiempo que necesite antes de decidir."
-          },
-          "cost": {
-            "question": "¿Cuánto cuesta?",
-            "answer": "Se cotiza a medida, según cuántos casos de uso se prioricen; lo definimos en la primera conversación."
-          }
-        }
-      },
-      "seo": {
-        "title": "Casos de Uso de Analítica de Datos",
-        "description": "Convertimos sus preguntas de negocio reales en una ruta priorizada y ejecutable para su equipo."
       }
     },
     "digitalProduct": {
@@ -1830,7 +1687,7 @@
   "privacidad": {
     "seo": {
       "title": "Política de Privacidad",
-      "description": "Conoce cómo Cabana Data recopila, usa y protege tus datos personales de acuerdo con el RGPD, CCPA y las leyes de protección de datos aplicables."
+      "description": "Conozca cómo Cabana Data recopila, usa y protege sus datos personales de acuerdo con el RGPD, CCPA y las leyes de protección de datos aplicables."
     }
   },
   "rutaDatosIa": {
@@ -1861,10 +1718,10 @@
       "imageAlt": "Ilustración de un camino que va de la revisión de los datos a un plan con las prioridades de inversión."
     },
     "moment": {
-      "title": "Cada área tiene una idea distinta de <k>por dónde empezar</k>",
+      "title": "Cada área propone <k>una prioridad distinta</k>",
       "body": [
-        "Alguien hace una pregunta importante del negocio y nadie puede responderla con datos confiables. O la dirección quiere aprovechar la IA y cada área propone algo distinto.",
-        "Ordenamos esas ideas y revisamos juntos sus datos y sus oportunidades de IA. La respuesta sale de sus sistemas y su gente, no de opiniones."
+        "La dirección hace una pregunta importante del negocio y no hay datos confiables para responderla. O quiere aprovechar la IA y cada área propone algo distinto.",
+        "Ordenamos esas ideas y revisamos juntos sus datos y sus oportunidades de IA. La respuesta sale de sus sistemas y su gente."
       ]
     },
     "promise": {
@@ -1938,7 +1795,7 @@
     },
     "clientTime": {
       "title": "Cuánto <k>tiempo</k> pide a su equipo",
-      "intro": "El trabajo pesado lo hace nuestro equipo. De su lado, el tiempo se concentra en pocos espacios:",
+      "intro": "La mayor parte del trabajo la hace nuestro equipo. De su lado, el tiempo se concentra en pocos espacios:",
       "items": [
         "Dirección: un arranque de 60 minutos y la sesión final de 2 horas.",
         "Dirección y líderes de área: un taller de 140 minutos.",
@@ -1966,7 +1823,7 @@
       "items": [
         {
           "question": "¿Al final tendré las respuestas o la IA funcionando?",
-          "answer": "No todavía. Sabrá qué puede construir con lo que ya tiene y qué falta para lo demás."
+          "answer": "Todavía no. Sabrá qué puede construir con lo que ya tiene y qué falta para lo demás."
         },
         {
           "question": "¿Calculan cuánto voy a recuperar?",
@@ -1999,8 +1856,8 @@
       ]
     },
     "cta": {
-      "title": "¿Dónde le conviene invertir primero?",
-      "body": "Cuéntenos qué necesita lograr. Un experto escucha su caso y le da una recomendación, sin costo.",
+      "title": "Cuéntenos qué necesita lograr",
+      "body": "Un experto escucha su caso y le da una recomendación, sin costo.",
       "button": "Hablar con un experto"
     }
   },
@@ -2027,10 +1884,10 @@
       "imageAlt": "Ilustración de un camino del caso de uso en producción, operado por su equipo, al caso de inversión presentado ante la junta."
     },
     "moment": {
-      "title": "Cuando ya saben por dónde empezar, pero falta <k>la aprobación</k>",
+      "title": "Cuando el caso está elegido y falta <k>la aprobación</k>",
       "body": [
-        "Quien decide ya eligió la idea y hay convicción de avanzar. Lo que no hay es aprobación para un proyecto grande, y un documento no la va a conseguir.",
-        "La junta aprueba lo que ve funcionando. AI First Move le da esa evidencia: un caso real en su operación, como automatizar el análisis de una decisión que hoy se toma a mano, y los números para financiar los siguientes."
+        "Quien decide ya eligió el caso. Falta la aprobación de un proyecto más grande, y para darla la junta necesita evidencia.",
+        "AI First Move le da esa evidencia: un caso real en su operación y los números para financiar los siguientes. Por ejemplo, automatizar el análisis de una decisión que hoy se toma a mano."
       ],
       "bridge": "Ruta de Datos e IA le dice dónde invertir primero. AI First Move pone en marcha el caso que ya eligió."
     },
@@ -2047,7 +1904,7 @@
       "items": [
         {
           "title": "Un caso de uso en producción",
-          "body": "Construido con su equipo dentro del trabajo. Al terminar, su gente queda capaz de operarlo."
+          "body": "Construido con la participación de su equipo. Al terminar, su gente queda capaz de operarlo."
         },
         {
           "title": "La definición del caso",
@@ -2069,7 +1926,7 @@
         {
           "label": "Ciclo 1 · Semanas 1 a 7",
           "title": "Construcción",
-          "body": "En la primera semana confirmamos que el caso es viable con sus datos. Después lo construimos con su equipo técnico adentro y lo ponemos en producción."
+          "body": "En la primera semana confirmamos que el caso es viable con sus datos. Después lo construimos con la participación de su equipo técnico y lo ponemos en producción."
         },
         {
           "label": "Ciclo 2 · Semanas 8 a 10",
@@ -2109,8 +1966,8 @@
       "title": "Preguntas <k>frecuentes</k>",
       "items": [
         {
-          "question": "¿No es caro para un solo caso de uso?",
-          "answer": "No está comprando un caso de uso: está comprando la aprobación del programa completo. El caso funcionando y el caso de inversión son lo que convence a la junta de financiar los siguientes."
+          "question": "¿Por qué invertir en un solo caso de uso?",
+          "answer": "Porque el caso funcionando y el caso de inversión son la evidencia que su junta necesita para evaluar los siguientes."
         },
         {
           "question": "¿Cuánta gente de mi equipo tiene que participar?",
@@ -2135,8 +1992,8 @@
       ]
     },
     "cta": {
-      "title": "¿Ya tiene la idea? Llevémosla a producción.",
-      "body": "Un experto revisa su idea y le dice si puede arrancar ya o qué falta preparar.",
+      "title": "Llevemos a producción el caso que ya eligió",
+      "body": "Un experto revisa su caso y le dice si puede empezar ya o qué falta preparar.",
       "button": "Hablar con un experto"
     }
   },
@@ -2565,12 +2422,11 @@
       ]
     },
     "doors": {
-      "title": "¿Por dónde quiere <k>empezar?</k>",
+      "title": "Qué modernizamos en <k>su empresa</k>",
       "items": [
         {
-          "question": "“Sabemos que nuestros datos tienen que cambiar.”",
           "title": "Sus datos, ordenados y gobernados",
-          "body": "Una sola fuente confiable, con reglas claras sobre quién usa qué y cómo, que se sostiene sin depender de una persona.",
+          "body": "Con reglas claras sobre quién usa qué datos y cómo, y procesos que no dependen de una sola persona.",
           "areas": [
             "Modernización de datos",
             "Ciencia de datos y machine learning"
@@ -2578,9 +2434,8 @@
           "cta": "Ver modernización de datos"
         },
         {
-          "question": "“Tenemos una necesidad concreta que resolver.”",
-          "title": "Una necesidad concreta, resuelta a la medida",
-          "body": "Una aplicación web o móvil, una automatización o una iniciativa de IA, construida con la lógica de su negocio y conectada a sus sistemas.",
+          "title": "Aplicaciones, automatización e IA a la medida",
+          "body": "Construidas con la lógica de su negocio y conectadas a sus sistemas.",
           "areas": [
             "Productos digitales con IA integrada",
             "Automatización con agentes de IA",
@@ -2589,12 +2444,12 @@
           "cta": "Ver lo que hacemos"
         }
       ],
-      "note": "Las dos pueden incluir IA, donde aporte valor a su operación."
+      "note": "Cualquiera de estos proyectos puede incluir IA, donde aporte valor a su operación."
     },
     "team": {
-      "title": "Quien conversa con usted es quien escribe <k>el código</k>",
-      "body": "Ingeniería de datos, ciencia de datos, ingeniería de IA y desarrollo full-stack en un solo equipo en San José, Costa Rica. Quien le atiende en la primera llamada sigue en su proyecto hasta la entrega. Sin intermediarios.",
-      "fact": "Cuatro especialidades, un solo equipo",
+      "title": "Un solo equipo, de la primera llamada a <k>la entrega</k>",
+      "body": "Ingeniería de datos, ciencia de datos, ingeniería de IA y desarrollo full-stack, en San José, Costa Rica. Quien le atiende en la primera llamada sigue en su proyecto hasta la entrega. Sin intermediarios.",
+      "fact": "Cuatro especialidades",
       "location": "Curridabat, San José, Costa Rica",
       "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
       "link": "Conocer al equipo"
@@ -2620,17 +2475,17 @@
     },
     "principle": {
       "title": "IA a la medida, que su empresa adopta y gobierna",
-      "body": "Diseñamos la IA a la medida de su negocio para que su equipo la adopte, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa."
+      "body": "La diseñamos para que su equipo la use, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa."
     },
     "ai": {
-      "title": "Dos servicios para avanzar con <k>datos e IA</k>",
-      "intro": "Los dos tienen alcance y plazo definidos. No necesita terminar de modernizar sus datos para usar IA.",
-      "directEntry": "Si ya tiene la idea elegida, puede empezar directo con AI First Move."
+      "title": "Servicios de datos e IA con <k>alcance y plazo definidos</k>",
+      "intro": "No necesita terminar de modernizar sus datos para usar IA.",
+      "directEntry": "Ruta de Datos e IA no es requisito para contratar AI First Move."
     },
     "services": {
       "items": [
         {
-          "door": "“Queremos invertir en datos e IA con evidencia.”",
+          "door": "Para decidir dónde invertir",
           "name": "Ruta de Datos e IA",
           "summary": "Qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero.",
           "facts": [
@@ -2640,7 +2495,7 @@
           "href": "/ruta-de-datos-e-ia"
         },
         {
-          "door": "“Ya sabemos qué queremos hacer con IA.”",
+          "door": "Para llevar a producción un caso ya elegido",
           "name": "AI First Move",
           "summary": "El primer caso de uso en producción, operado por su equipo, con el caso de inversión para los siguientes.",
           "facts": [
@@ -2652,9 +2507,8 @@
       ]
     },
     "cases": {
-      "eyebrow": "En producción, no en presentaciones",
-      "title": "Resultados que su operación <k>nota</k>",
-      "intro": "Su equipo queda capaz de seguir sin nosotros. Aun así, nuestros clientes principales han seguido trabajando con nosotros por años.",
+      "title": "Resultados en <k>la operación</k> de nuestros clientes",
+      "intro": "Cada equipo queda capaz de seguir sin nosotros, y los clientes principales han elegido continuar por años.",
       "anchor": {
         "industry": "Servicios de marketing",
         "title": "El proceso de datos funciona solo",
@@ -2692,7 +2546,7 @@
     },
     "fit": {
       "title": "Para empresas que ya decidieron <k>modernizarse</k>",
-      "body": "Trabajamos con direcciones que decidieron dar un paso serio en datos y tecnología y quieren hacerlo bien: con un equipo multidisciplinario, con su gente adentro y con resultados que se ven en la operación."
+      "body": "Trabajamos con gerencias generales y direcciones de tecnología que buscan un equipo multidisciplinario, la participación de su gente y resultados visibles en la operación."
     },
     "clients": {
       "title": "Empresas que ya trabajan con nosotros"
@@ -2716,14 +2570,14 @@
       "title": "Una modernización que su empresa adopta",
       "body": [
         "La tecnología cambia una empresa cuando su gente la usa. Por eso cada proyecto parte de los objetivos de su negocio, se construye con su equipo y termina con una empresa capaz de operarlo.",
-        "Cada recomendación sale de su gente y de sus sistemas, no de un benchmark genérico. Y cada solución queda funcionando en su operación, no en una presentación."
+        "Cada recomendación sale de su gente y de sus sistemas, y cada solución queda funcionando en su operación."
       ],
       "imageAlt": "Balanza en la que una pila de bloques de datos pesa más que unos globos de diálogo vacíos, con dos personas al pie",
       "cta": "Hablar con un experto"
     },
     "firstCall": {
-      "title": "De la primera llamada sale con <k>una recomendación</k>",
-      "intro": "Habla con un experto de nuestro equipo, no con un vendedor.",
+      "title": "La primera llamada termina con <k>una recomendación</k>",
+      "intro": "Le atiende siempre una persona técnica de nuestro equipo.",
       "items": [
         {
           "title": "Usted nos cuenta su situación",
@@ -2761,14 +2615,14 @@
         },
         {
           "title": "Le decimos lo que no está listo",
-          "body": "Si una idea no puede arrancar ya, se lo decimos, con lo que hay que preparar y en qué orden. Es parte de la evidencia, no una mala noticia."
+          "body": "Si una idea no puede empezar ya, se lo decimos, con lo que hay que preparar y en qué orden."
         }
       ]
     },
     "team": {
       "eyebrow": "Nuestro equipo",
-      "title": "Quien conversa con usted es quien escribe <k>el código</k>",
-      "intro": "Cuatro especialidades en un solo equipo en San José, Costa Rica. Quien le atiende en la primera llamada sigue en su proyecto hasta la entrega. Sin intermediarios.",
+      "title": "Un solo equipo, de la primera llamada a <k>la entrega</k>",
+      "intro": "Cuatro especialidades, en San José, Costa Rica. Quien le atiende en la primera llamada sigue en su proyecto hasta la entrega. Sin intermediarios.",
       "proof": [
         "Desde 2018 con empresas de Costa Rica, Latinoamérica y Estados Unidos.",
         "Más de 50 flujos de datos funcionando en producción."
@@ -2835,7 +2689,7 @@
       "items": [
         "La arquitectura y la seguridad se definen y se aprueban con usted.",
         "Trabajamos sobre los sistemas y los datos que ya tiene, con las tecnologías que su equipo puede mantener.",
-        "Su equipo participa en la construcción; su empresa no recibe una caja negra.",
+        "Su equipo participa en la construcción y conoce la solución por dentro.",
         "Cada entrega queda documentada: qué se construyó, cómo funciona y cómo se opera.",
         "Su equipo queda capaz de operar y extender lo construido. Si decide seguir, priorizamos juntos lo siguiente."
       ]
@@ -2843,7 +2697,7 @@
     "principle": {
       "eyebrow": "Adopción de IA con supervisión humana",
       "title": "IA a la medida, que su empresa <k>adopta y gobierna</k>",
-      "body": "Diseñamos la IA a la medida de su negocio para que su equipo la adopte, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa.",
+      "body": "La diseñamos para que su equipo la use, la gobierne de forma segura y la haga evolucionar según los objetivos de su empresa.",
       "items": [
         "Una persona aprueba antes de enviar, modificar registros o mover dinero.",
         "Automatizar una decisión significa automatizar su análisis y su recomendación. La decisión sigue siendo de su empresa.",
@@ -2853,8 +2707,8 @@
     },
     "continuity": {
       "eyebrow": "Después de entregar",
-      "title": "Su empresa queda <k>capaz</k> de seguir sin nosotros. Nuestros clientes principales han elegido continuar.",
-      "body": "Lo construido queda en manos de su gente, documentado y en producción. Cuando aparece la siguiente necesidad, la resuelve un equipo que ya conoce su negocio.",
+      "title": "Su empresa queda capaz de seguir <k>sin nosotros</k>",
+      "body": "Lo construido queda en manos de su gente, documentado y en producción. Nuestros clientes principales han elegido continuar: cuando aparece la siguiente necesidad, la resuelve un equipo que ya conoce su negocio.",
       "proof": [
         "Más de 3 años con una empresa de bebidas y distribución.",
         "2 años de trabajo continuo con una empresa de servicios de marketing."
@@ -2882,12 +2736,12 @@
     "breadcrumb": "Lo que hacemos",
     "hero": {
       "eyebrow": "Lo que hacemos",
-      "title": "Lo que hacemos: cinco cambios que llevamos a producción en su empresa",
-      "subtitle": "Cada área describe cómo opera su empresa antes y después. Todo termina en producción, documentado y operado por su equipo.",
+      "title": "Datos, aplicaciones e IA que llevamos a producción en su empresa",
+      "subtitle": "Trabajamos en cinco áreas. Cada proyecto termina en producción, documentado y operado por su equipo.",
       "cta": "Hablar con un experto"
     },
     "areas": {
-      "title": "Cinco áreas, un mismo criterio: que funcione en <k>su operación</k>",
+      "title": "Áreas de impacto en <k>su empresa</k>",
       "items": [
         {
           "name": "Modernización de datos",
@@ -2898,7 +2752,7 @@
         },
         {
           "name": "Conocimiento empresarial disponible",
-          "moment": "El conocimiento vive en documentos, correos y en la cabeza de pocas personas.",
+          "moment": "El conocimiento está en documentos, correos y la experiencia de pocas personas.",
           "change": "Su gente consulta políticas, procesos y datos en lenguaje natural, con la fuente citada.",
           "metric": "De 90 minutos a 30 segundos para encontrar una respuesta en cientos de estudios",
           "href": "/lo-que-hacemos/conocimiento-empresarial"
@@ -2919,7 +2773,7 @@
         },
         {
           "name": "Productos digitales con IA integrada",
-          "moment": "Un sistema antiguo frena la operación, o quiere lanzar un producto digital nuevo.",
+          "moment": "Un sistema antiguo frena la operación, o la empresa quiere lanzar un producto digital nuevo.",
           "change": "Una aplicación a la medida, especificada desde sus procesos, con IA donde aporta valor.",
           "metric": "De 3 fuentes a 1 para dar seguimiento a la cuota de ventas",
           "href": "/lo-que-hacemos/productos-digitales"
@@ -2928,7 +2782,7 @@
       "cardCta": "Ver cómo lo hacemos"
     },
     "start": {
-      "title": "Dos formas de <k>avanzar</k>",
+      "title": "Servicios de datos e IA con <k>alcance y plazo definidos</k>",
       "items": [
         {
           "body": "Ruta de Datos e IA le dice qué soportan hoy sus datos y dónde invertir primero, con 1 semana de preparación y 3 de trabajo.",
@@ -2981,7 +2835,7 @@
     "meta": {
       "title": "Soluciones de IA y datos para empresas | Cabana Data",
       "description": "Modernización de datos, conocimiento empresarial, machine learning, agentes de IA y productos digitales, llevados a producción con su equipo.",
-      "ogTitle": "Lo que hacemos: cinco cambios que llevamos a producción",
+      "ogTitle": "Lo que hacemos: datos, aplicaciones e IA en producción",
       "ogDescription": "Cómo opera su empresa antes y después de trabajar con nosotros, en cinco áreas."
     }
   },
@@ -2989,7 +2843,7 @@
     "modernizacion-de-datos": {
       "hero": {
         "eyebrow": "Modernización de datos",
-        "title": "Modernización de datos: decida con datos al día, no con los de la semana pasada",
+        "title": "Modernización de datos para decidir con información al día",
         "subtitle": "Llevamos sus datos a una sola fuente confiable en la nube, con integraciones automáticas y analítica que se actualiza sola, operada por su equipo.",
         "facts": [
           "Data warehouse en la nube",
@@ -2999,9 +2853,9 @@
         "cta": "Hablar con un experto"
       },
       "moment": {
-        "title": "Cuando cada área llega con su <k>propio número</k>",
+        "title": "Cuando cada área tiene <k>su propia cifra</k>",
         "body": [
-          "Los reportes se arman a mano en hojas de cálculo. Los sistemas no se hablan y cada área llega a la reunión con una cifra distinta.",
+          "Los reportes se arman a mano en hojas de cálculo. Los sistemas no están conectados y cada área llega a la reunión con una cifra distinta.",
           "La dirección decide con datos de la semana pasada, y el equipo pasa más tiempo juntando información que analizándola."
         ]
       },
@@ -3049,7 +2903,7 @@
           },
           {
             "title": "Construimos con su equipo",
-            "body": "Montamos el data warehouse, las integraciones y los tableros, con su área de tecnología adentro."
+            "body": "Montamos el data warehouse, las integraciones y los tableros, con la participación de su área de tecnología."
           },
           {
             "title": "Dejamos operando",
@@ -3066,7 +2920,7 @@
         "body": "Llevamos toda su estructura analítica a Google BigQuery y automatizamos la integración de datos esencial de su cadena de valor."
       },
       "bridge": {
-        "title": "¿Y la <k>IA</k>?",
+        "title": "Cómo incorporar <k>IA</k>",
         "body": "No necesita terminar este proyecto para empezar con IA. Puede avanzar en paralelo.",
         "items": [
           "Si quiere saber qué oportunidades de IA soportan hoy sus datos, Ruta de Datos e IA se lo dice.",
@@ -3094,7 +2948,7 @@
         }
       ],
       "cta": {
-        "title": "¿Cuánto tiempo pierde hoy su equipo juntando datos?",
+        "title": "Cuéntenos qué necesita lograr",
         "body": "Un experto revisa sus fuentes con usted y le recomienda qué ordenar primero.",
         "button": "Hablar con un experto"
       },
@@ -3108,7 +2962,7 @@
     "conocimiento-empresarial": {
       "hero": {
         "eyebrow": "Conocimiento empresarial disponible",
-        "title": "Conocimiento empresarial disponible: respuestas con fuente, sin interrumpir a nadie",
+        "title": "Conocimiento empresarial disponible para todo su equipo",
         "subtitle": "Conectamos un asistente de IA a sus documentos internos y sistemas para que su gente consulte lo que la empresa sabe en lenguaje natural, con la fuente citada y los permisos de cada persona respetados.",
         "facts": [
           "Asistentes internos con IA",
@@ -3118,7 +2972,7 @@
         "cta": "Hablar con un experto"
       },
       "moment": {
-        "title": "Cuando lo que la empresa sabe vive en <k>pocas cabezas</k>",
+        "title": "Cuando el conocimiento depende de <k>pocas personas</k>",
         "body": [
           "Las políticas, los procedimientos y los contratos están repartidos en carpetas, correos y sistemas. Encontrar una respuesta exige saber a quién preguntar.",
           "Cada consulta interrumpe a alguien con experiencia, y una persona nueva tarda meses en ser productiva."
@@ -3168,7 +3022,7 @@
           },
           {
             "title": "Construimos con su equipo",
-            "body": "Conectamos el asistente a sus documentos y sistemas con su área de tecnología adentro."
+            "body": "Conectamos el asistente a sus documentos y sistemas con la participación de su área de tecnología."
           },
           {
             "title": "Dejamos operando",
@@ -3185,8 +3039,8 @@
         "body": "Construimos un asistente de IA que ubica la información relevante en cientos de estudios de la firma y sintetiza la respuesta, citando el estudio y la diapositiva de donde sale. Lo usan 130 personas cada día."
       },
       "bridge": {
-        "title": "¿Por dónde <k>empezar</k>?",
-        "body": "Si es su primer proyecto con IA, hay dos formas de arrancar.",
+        "title": "Servicios de datos e IA con <k>alcance y plazo definidos</k>",
+        "body": "Si es su primer proyecto con IA, hay dos servicios para avanzar.",
         "items": [
           "Si quiere saber qué oportunidades de IA soportan hoy sus datos, Ruta de Datos e IA se lo dice.",
           "Si ya tiene una idea elegida, AI First Move la pone en producción en 10 semanas."
@@ -3213,7 +3067,7 @@
         }
       ],
       "cta": {
-        "title": "¿Cuántas veces al día alguien interrumpe a su experto para preguntar lo mismo?",
+        "title": "Cuéntenos qué necesita lograr",
         "body": "Un experto revisa su caso y le recomienda qué conocimiento poner a disposición primero.",
         "button": "Hablar con un experto"
       },
@@ -3227,7 +3081,7 @@
     "ciencia-de-datos-y-machine-learning": {
       "hero": {
         "eyebrow": "Ciencia de datos y machine learning",
-        "title": "Ciencia de datos y machine learning: decisiones con predicción, no con intuición",
+        "title": "Ciencia de datos y machine learning para respaldar sus decisiones con predicciones",
         "subtitle": "Llevamos modelos predictivos y alertas a su operación, enfocados en decisiones concretas y monitoreados en el tiempo. Del problema de negocio al modelo en producción.",
         "facts": [
           "Pronóstico y modelos predictivos",
@@ -3237,7 +3091,7 @@
         "cta": "Hablar con un experto"
       },
       "moment": {
-        "title": "Cuando decisiones importantes dependen de la <k>intuición</k>",
+        "title": "Cuando decisiones importantes dependen del <k>análisis manual</k>",
         "body": [
           "Cuánto producir, qué cliente está por irse, dónde hay un riesgo o un error que nadie ve. Son decisiones que se toman con análisis manual o con la experiencia de pocas personas.",
           "La información para anticiparlas suele existir, pero nadie alcanza a analizarla a tiempo."
@@ -3274,7 +3128,7 @@
           },
           {
             "title": "Visión por computadora",
-            "body": "Revise imágenes o video para detectar defectos, contar o clasificar sin hacerlo a ojo."
+            "body": "Revise imágenes o video para detectar defectos, contar o clasificar de forma automática."
           }
         ]
       },
@@ -3291,7 +3145,7 @@
           },
           {
             "title": "Construimos con su equipo",
-            "body": "Entrenamos y validamos el modelo con sus datos, con su área de tecnología adentro."
+            "body": "Entrenamos y validamos el modelo con sus datos, con la participación de su área de tecnología."
           },
           {
             "title": "Dejamos operando",
@@ -3302,14 +3156,14 @@
       "case": {
         "eyebrow": "Caso",
         "industry": "Mercadeo digital",
-        "title": "Ajustar campañas con <k>predicción</k>, no a ojo",
+        "title": "Ajustes de campaña respaldados con <k>predicción</k>",
         "metric": "De 12-25% a 3-5%",
         "metricLabel": "de desviación al anticipar el resultado de una campaña en curso",
         "body": "Construimos un modelo que predice cómo se comportará una campaña al ajustar sus variables, con base en su histórico y un modelo de datos enriquecido. Sus analistas deciden cada ajuste con esa predicción."
       },
       "bridge": {
-        "title": "¿Por dónde <k>empezar</k>?",
-        "body": "Si es su primer proyecto con IA, hay dos formas de arrancar.",
+        "title": "Servicios de datos e IA con <k>alcance y plazo definidos</k>",
+        "body": "Si es su primer proyecto con IA, hay dos servicios para avanzar.",
         "items": [
           "Si tiene varias decisiones candidatas, Ruta de Datos e IA le dice cuáles soportan hoy sus datos.",
           "Si ya eligió la decisión, AI First Move pone su análisis y su recomendación en producción en 10 semanas."
@@ -3336,7 +3190,7 @@
         }
       ],
       "cta": {
-        "title": "¿Qué decisión de su empresa todavía depende de la intuición?",
+        "title": "Cuéntenos qué necesita lograr",
         "body": "Un experto revisa qué decisión quiere mejorar y le dice con qué datos conviene empezar.",
         "button": "Hablar con un experto"
       },
@@ -3350,7 +3204,7 @@
     "automatizacion-con-agentes-de-ia": {
       "hero": {
         "eyebrow": "Automatización con agentes de IA",
-        "title": "Automatización con agentes de IA: menos horas preparando decisiones, más tiempo para tomarlas",
+        "title": "Automatización con agentes de IA para preparar las decisiones de su equipo",
         "subtitle": "Diseñamos agentes de IA personalizados que leen, analizan y cruzan la información de sus sistemas para preparar cada decisión. Su equipo revisa y aprueba.",
         "facts": [
           "Rediseño del flujo de trabajo",
@@ -3360,7 +3214,7 @@
         "cta": "Hablar con un experto"
       },
       "moment": {
-        "title": "Cuando su equipo pasa el día revisando, clasificando y <k>conciliando</k>",
+        "title": "Cuando el trabajo repetitivo también exige <k>criterio</k>",
         "body": [
           "Revisar solicitudes, clasificar documentos, conciliar información entre sistemas, preparar respuestas. Son tareas repetitivas, pero exigen criterio, y por eso siguen haciéndose a mano.",
           "Las personas que mejor conocen el negocio pasan horas reuniendo información, y les queda poco tiempo para analizarla y decidir."
@@ -3410,7 +3264,7 @@
           },
           {
             "title": "Construimos con su equipo",
-            "body": "Conectamos los agentes a sus sistemas con su área de tecnología adentro."
+            "body": "Conectamos los agentes a sus sistemas con la participación de su área de tecnología."
           },
           {
             "title": "Dejamos operando",
@@ -3424,11 +3278,11 @@
         "title": "El historial de campañas, listo <k>en minutos</k>",
         "metric": "De 20 a 2 minutos",
         "metricLabel": "para reunir el historial de campañas antes de diseñar una nueva",
-        "body": "Antes de diseñar una campaña, el equipo reunía a mano el historial de las anteriores. Ahora un agente de IA lo prepara y el equipo arranca con el contexto completo."
+        "body": "Antes de diseñar una campaña, el equipo reunía a mano el historial de las anteriores. Ahora un agente de IA lo prepara y el equipo empieza con el contexto completo."
       },
       "bridge": {
-        "title": "¿Por dónde <k>empezar</k>?",
-        "body": "Si es su primer proyecto con agentes de IA, hay dos formas de arrancar.",
+        "title": "Servicios de datos e IA con <k>alcance y plazo definidos</k>",
+        "body": "Si es su primer proyecto con agentes de IA, hay dos servicios para avanzar.",
         "items": [
           "Si tiene varios procesos candidatos, Ruta de Datos e IA le dice cuáles soportan hoy sus datos.",
           "Si ya eligió el proceso, AI First Move pone su análisis y su recomendación en producción en 10 semanas."
@@ -3455,7 +3309,7 @@
         }
       ],
       "cta": {
-        "title": "¿Cuántas horas dedica su equipo a preparar decisiones?",
+        "title": "Cuéntenos qué necesita lograr",
         "body": "Un experto revisa sus procesos y le recomienda cuál automatizar primero.",
         "button": "Hablar con un experto"
       },
@@ -3470,7 +3324,7 @@
       "hero": {
         "eyebrow": "Productos digitales con IA integrada",
         "title": "Productos digitales con IA integrada: software a la medida, especificado desde sus procesos",
-        "subtitle": "Construimos la aplicación que su operación necesita, o modernizamos el sistema que hoy la frena, con la IA como parte del diseño y no como un parche posterior.",
+        "subtitle": "Construimos la aplicación que su operación necesita, o modernizamos el sistema que hoy la frena, con la IA como parte del diseño.",
         "facts": [
           "Especificación antes de construir",
           "Desarrollo web a la medida",
@@ -3482,13 +3336,13 @@
         "title": "Cuando el sistema <k>frena</k> la operación",
         "body": [
           "Un sistema antiguo obliga a su equipo a trabajar alrededor de él: datos en hojas de cálculo, pasos a mano y cambios que nadie se atreve a hacer.",
-          "O la empresa quiere lanzar un producto digital nuevo, y agregar la IA al final sale caro y funciona mal."
+          "O la empresa quiere lanzar un producto digital nuevo, y la IA debe considerarse desde el diseño."
         ]
       },
       "change": {
         "title": "Lo que <k>cambia</k> en su empresa",
         "items": [
-          "Una aplicación hecha para sus procesos reales, no al revés.",
+          "Una aplicación hecha a la medida de sus procesos reales.",
           "La IA integrada desde el diseño, donde aporta valor.",
           "Un solo modelo de datos para todas las personas que usan el sistema.",
           "El sistema antiguo se reemplaza por etapas, sin detener la operación.",
@@ -3546,7 +3400,7 @@
         "body": "Construimos una aplicación con un único modelo de datos para agentes de ventas, supervisores y gerencia. Todos ven el mismo número, desde un solo lugar."
       },
       "bridge": {
-        "title": "¿Y la <k>IA</k>?",
+        "title": "Cómo incorporar <k>IA</k>",
         "body": "Para sumar IA a su producto o a su operación, hay dos formas de avanzar.",
         "items": [
           "Si quiere saber qué oportunidades de IA soportan hoy sus datos, Ruta de Datos e IA se lo dice.",
@@ -3574,8 +3428,8 @@
         }
       ],
       "cta": {
-        "title": "¿Qué sistema frena hoy a su equipo?",
-        "body": "Cuéntenos qué necesita lograr. Un experto de nuestro equipo revisa su caso y le da una recomendación. Conviene que participe quien decide la inversión.",
+        "title": "Cuéntenos qué necesita lograr",
+        "body": "Acordamos el resultado y le mostramos cómo llegar. Un experto de nuestro equipo revisa su caso y le da una recomendación. Conviene que participe quien decide la inversión.",
         "button": "Hablar con un experto"
       },
       "meta": {
@@ -3598,8 +3452,8 @@
     },
     "hero": {
       "eyebrow": "Contacto",
-      "title": "Hable con un experto y salga con una recomendación para su caso",
-      "body": "Cuéntenos qué necesita lograr y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso y le muestra cómo llegar. Sin compromiso."
+      "title": "Hable con un experto y reciba una recomendación para su caso",
+      "body": "Cuéntenos qué necesita lograr y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso y le muestra cómo llegar."
     },
     "confianza": {
       "title": "Qué recibe en la llamada",

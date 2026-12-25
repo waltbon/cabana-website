@@ -2,7 +2,6 @@ import { trazoTags } from "@/components/ui/trazo";
 import { getTranslations } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { Badge } from "@/components/ui/badge";
 
 type Case = {
   industry: string;
@@ -34,9 +33,6 @@ export async function CasesSection() {
     <section id="casos" className="scroll-mt-20 bg-section-dark py-16 md:py-24">
       <div className="container flex flex-col gap-10 md:gap-12">
         <div className="flex flex-col gap-4">
-          <Badge variant="pretitle" className="self-start">
-            {t("eyebrow")}
-          </Badge>
           <h2 className="text-white">{t.rich("title", trazoTags)}</h2>
           <p className="text-lg text-slate-300">{t("intro")}</p>
         </div>

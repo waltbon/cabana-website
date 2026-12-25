@@ -24,6 +24,7 @@ const SERVICES_REDIRECTS: [string, string][] = [
   ["/services/custom-ai-agents", "/lo-que-hacemos/automatizacion-con-agentes-de-ia"],
   ["/services/ai-readiness-assessment", "/ruta-de-datos-e-ia"],
   ["/services/data-health-check", "/ruta-de-datos-e-ia"],
+  ["/services/data-analytics-use-case", "/ruta-de-datos-e-ia"],
   // /capacidades was replaced by /lo-que-hacemos (web v2, copy 6M-02.3)
   ["/capacidades", "/lo-que-hacemos"],
   ["/capacidades/consultoria-de-datos", "/lo-que-hacemos/modernizacion-de-datos"],

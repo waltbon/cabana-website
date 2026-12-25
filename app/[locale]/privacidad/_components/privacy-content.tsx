@@ -218,7 +218,7 @@ export function PrivacyContent() {
             Cabana Data utiliza infraestructura basada en{" "}
             <strong>Google Cloud Platform (GCP)</strong>, incluyendo{" "}
             <strong>BigQuery</strong> y <strong>Dataform</strong>. Google LLC puede
-            procesar datos en servidores ubicados fuera de tu país de residencia.
+            procesar datos en servidores ubicados fuera de su país de residencia.
             Estas transferencias se realizan bajo mecanismos legales adecuados, como
             las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea o el
             Marco de Privacidad de Datos UE-EE.UU.
@@ -295,8 +295,8 @@ export function PrivacyContent() {
             <li>Personalizar la experiencia (cookies de preferencias)</li>
           </ul>
           <p className="text-muted-foreground leading-relaxed mt-3">
-            Puedes gestionar o revocar tu consentimiento de cookies en cualquier
-            momento a través de la configuración de tu navegador o del panel de
+            Puede gestionar o revocar su consentimiento de cookies en cualquier
+            momento a través de la configuración de su navegador o del panel de
             preferencias de cookies disponible en nuestro sitio.
           </p>
 

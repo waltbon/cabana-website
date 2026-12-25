@@ -9,7 +9,6 @@
     "dataEngineering": "Data Engineering",
     "customAIAgents": "Custom AI Agents",
     "dataHealthCheck": "Data Health Check",
-    "dataAnalyticsUseCase": "Data Analytics Use Case",
     "productDesignDiscovery": "Product Design & Discovery",
     "applicationDevelopment": "Application Development",
     "dashboardsAnalyticsInterfaces": "Dashboards & Analytics Interfaces",
@@ -667,148 +666,6 @@
       "seo": {
         "title": "Data Health Check",
         "description": "We assess 6 dimensions of your data infrastructure and tell you, with evidence, how ready your company is to scale."
-      }
-    },
-    "dataAnalyticsUseCase": {
-      "hero": {
-        "tagline": "DATA ANALYTICS USE CASES",
-        "headlineDark": "You have the data.",
-        "headlineBlue": "You're missing what to ask it.",
-        "description": "We turn your real business questions into a prioritized path your team can execute.",
-        "cta": "Define your use cases",
-        "imageAlt": "Data analytics use cases"
-      },
-      "problem": {
-        "tagline": "Why having data isn't the same as using it",
-        "headline": "Accumulating data isn't the same as having direction",
-        "items": {
-          "noOwner": {
-            "title": "Initiatives with no clear business owner",
-            "description": "Data projects that start from IT, without a business area having defined what decision needs to improve."
-          },
-          "everythingPriority": {
-            "title": "Everything looks like a priority, nothing gets prioritized",
-            "description": "Without an objective method for deciding which use case to tackle first, everything competes for attention at the same time."
-          },
-          "noQuickWins": {
-            "title": "Months of work with nothing tangible to show",
-            "description": "Data projects that promise long-term transformation, with no quick wins to build confidence along the way."
-          },
-          "trendDriven": {
-            "title": "Architecture chosen by trend, not real need",
-            "description": "A platform or stack is chosen without a real gap analysis of what the actual use case requires."
-          }
-        }
-      },
-      "process": {
-        "tagline": "A 4-phase system, not an isolated workshop",
-        "headlineDark": "From the business question",
-        "headlineBlue": "to the technical path",
-        "steps": {
-          "workshop": {
-            "title": "Workshop",
-            "description": "A structured workshop to surface the real business questions your team needs answered, not the ones IT assumes."
-          },
-          "definition": {
-            "title": "Definition",
-            "description": "We document each use case in a formal card, with business context, data requirements, and expected outcome — validated and approved by your team."
-          },
-          "roadmap": {
-            "title": "Roadmap",
-            "description": "We prioritize objectively by impact and feasibility, guaranteeing at least one executable quick win in the first few weeks."
-          },
-          "architecture": {
-            "title": "Architecture",
-            "description": "We define the exact technical path: what stack, what effort, and what gaps need to close to build it."
-          }
-        }
-      },
-      "deliverables": {
-        "tagline": "What you receive",
-        "headlineDark": "An executable path,",
-        "headlineBlue": "not a list of ideas",
-        "items": {
-          "card": "A use case sheet for each use case — a formal document with the business question, the data required, and the expected outcome.",
-          "roadmap": "A prioritized roadmap — use cases classified as quick win, medium term, or strategic.",
-          "architecture": "An architecture proposal — recommended stack, gap analysis, and estimated effort, ready to move into Data Engineering."
-        },
-        "imageAlt": "Data Analytics Use Case deliverables"
-      },
-      "credibility": {
-        "headline": "Proof of rigor: DAMA-DMBOK",
-        "description": "You're not hiring a brainstorm. You're hiring a method aligned with an international data management standard, with objective and traceable prioritization."
-      },
-      "logistics": {
-        "tagline": "Zero-friction logistics",
-        "items": {
-          "duration": {
-            "label": "Duration",
-            "description": "A 2-4 hour workshop, with documentation and prioritization in the following weeks."
-          },
-          "workMode": {
-            "label": "Work mode",
-            "description": "Based on workshops with your business stakeholders — no permanent system access required, and no disruption to operations."
-          }
-        }
-      },
-      "personas": {
-        "tagline": "Who it's for",
-        "headline": "Do you recognize yourself here?",
-        "items": {
-          "cto": {
-            "title": "CTO / Head of Data",
-            "description": "Has the infrastructure but needs the business to define what to build first."
-          },
-          "coo": {
-            "title": "COO",
-            "description": "Knows there's value in the company's data, but no one has translated it into a concrete plan."
-          },
-          "scattered": {
-            "title": "Company with data scattered across departments",
-            "description": "Each team has its own metrics and no one has prioritized what to solve first at the organizational level."
-          }
-        }
-      },
-      "cta": {
-        "headline": "Stop accumulating data with no direction. Start with a real business question.",
-        "description": "",
-        "cta": "Define your use cases"
-      },
-      "faq": {
-        "tagline": "Frequently asked questions",
-        "headline": "Frequently",
-        "headlineHighlight": "Asked Questions",
-        "description": "",
-        "items": {
-          "needsDHC": {
-            "question": "Do I need to have done a Data Health Check first?",
-            "answer": "It's not required. If you already know your infrastructure is solid, you can start here directly; if you're not sure, the opening workshop includes a quick validation."
-          },
-          "replacesConsultant": {
-            "question": "Does this replace a data strategy consultant?",
-            "answer": "This isn't a generic brainstorm: every use case is documented, objectively prioritized, and paired with a concrete technical path, not just an abstract recommendation."
-          },
-          "duration": {
-            "question": "How long does the whole process take?",
-            "answer": "The initial workshop takes 2 to 4 hours; documenting and prioritizing the use cases takes a few additional weeks, depending on how many are prioritized."
-          },
-          "splitPhases": {
-            "question": "Can I hire just the workshop, or just the architecture?",
-            "answer": "The 4 phases are sold as a single system — each one directly feeds the next, so they aren't split up separately."
-          },
-          "afterRoadmap": {
-            "question": "What happens after we receive the roadmap?",
-            "answer": "You can move straight into Data Engineering with the technical path already defined, or take whatever time you need before deciding."
-          },
-          "cost": {
-            "question": "How much does it cost?",
-            "answer": "It's quoted case by case, depending on how many use cases are prioritized; we define it in the first conversation."
-          }
-        }
-      },
-      "seo": {
-        "title": "Data Analytics Use Cases",
-        "description": "We turn your real business questions into a prioritized path your team can execute."
       }
     },
     "digitalProduct": {
@@ -1861,10 +1718,10 @@
       "imageAlt": "Illustration of a road from a data review to a plan with investment priorities."
     },
     "moment": {
-      "title": "Every area has a different idea of <k>where to start</k>",
+      "title": "Every area proposes <k>a different priority</k>",
       "body": [
-        "Someone asks an important business question and nobody can answer it with reliable data. Or leadership wants to make use of AI and every area proposes something different.",
-        "We put those ideas in order and review your data and your AI opportunities together. The answer comes from your systems and your people, not from opinions."
+        "Leadership asks an important business question and there is no reliable data to answer it. Or it wants to make use of AI and every area proposes something different.",
+        "We put those ideas in order and review your data and your AI opportunities together. The answer comes from your systems and your people."
       ]
     },
     "promise": {
@@ -1938,7 +1795,7 @@
     },
     "clientTime": {
       "title": "How much <k>time</k> it asks of your team",
-      "intro": "Our team does the heavy lifting. On your side, the time is concentrated in a few sessions:",
+      "intro": "Our team does most of the work. On your side, the time is concentrated in a few sessions:",
       "items": [
         "Leadership: a 60-minute kickoff and the 2-hour final session.",
         "Leadership and area leads: a 140-minute workshop.",
@@ -1999,8 +1856,8 @@
       ]
     },
     "cta": {
-      "title": "Where should you invest first?",
-      "body": "Tell us what you need to achieve. An expert listens to your case and gives you a recommendation, free of charge.",
+      "title": "Tell us what you need to achieve",
+      "body": "An expert listens to your case and gives you a recommendation, free of charge.",
       "button": "Talk to an expert"
     }
   },
@@ -2027,10 +1884,10 @@
       "imageAlt": "Illustration of a road from a use case in production, run by your team, to an investment case presented to the board."
     },
     "moment": {
-      "title": "When you know where to start, but <k>approval</k> is missing",
+      "title": "When the use case is chosen and <k>approval</k> is pending",
       "body": [
-        "The decision-maker has already chosen the idea and there's conviction to move forward. What's missing is approval for a big project, and a document won't get it.",
-        "The board approves what it sees working. AI First Move gives you that evidence: a real use case in your operation, such as automating the analysis behind a decision that is made by hand today, and the numbers to fund the next ones."
+        "The decision-maker has already chosen the use case. Approval for a larger project is pending, and the board needs evidence to give it.",
+        "AI First Move gives you that evidence: a real use case in your operation and the numbers to fund the next ones. For example, automating the analysis behind a decision that is made by hand today."
       ],
       "bridge": "Ruta de Datos e IA tells you where to invest first. AI First Move gets the use case you've already chosen under way."
     },
@@ -2047,7 +1904,7 @@
       "items": [
         {
           "title": "A use case in production",
-          "body": "Built with your team as part of the work. At the end, your people can operate it."
+          "body": "Built with your team's participation. At the end, your people can operate it."
         },
         {
           "title": "The use case definition",
@@ -2069,7 +1926,7 @@
         {
           "label": "Cycle 1 · Weeks 1 to 7",
           "title": "Build",
-          "body": "In the first week we confirm the use case is viable with your data. Then we build it with your technical team inside and put it in production."
+          "body": "In the first week we confirm the use case is viable with your data. Then we build it with the participation of your technical team and put it in production."
         },
         {
           "label": "Cycle 2 · Weeks 8 to 10",
@@ -2109,8 +1966,8 @@
       "title": "<k>Frequently</k> asked questions",
       "items": [
         {
-          "question": "Isn't it expensive for a single use case?",
-          "answer": "You're not buying a use case: you're buying approval for the whole program. The working use case and the investment case are what convince the board to fund the next ones."
+          "question": "Why invest in a single use case?",
+          "answer": "Because the working use case and the investment case are the evidence your board needs to evaluate the next ones."
         },
         {
           "question": "How many people from my team need to take part?",
@@ -2135,8 +1992,8 @@
       ]
     },
     "cta": {
-      "title": "Already have the idea? Let's take it to production.",
-      "body": "An expert reviews your idea and tells you whether it can start now or what still needs to be prepared.",
+      "title": "Let's take the use case you've chosen to production",
+      "body": "An expert reviews your use case and tells you whether it can start now or what still needs to be prepared.",
       "button": "Talk to an expert"
     }
   },
@@ -2565,12 +2422,11 @@
       ]
     },
     "doors": {
-      "title": "Where do you want to <k>start?</k>",
+      "title": "What we modernize in <k>your company</k>",
       "items": [
         {
-          "question": "“We know our data has to change.”",
           "title": "Your data, organized and governed",
-          "body": "A single trusted source, with clear rules on who uses what and how, that holds up without depending on one person.",
+          "body": "With clear rules on who uses which data and how, and processes that don't depend on a single person.",
           "areas": [
             "Data modernization",
             "Data science and machine learning"
@@ -2578,9 +2434,8 @@
           "cta": "See data modernization"
         },
         {
-          "question": "“We have a specific need to solve.”",
-          "title": "A specific need, solved around your business",
-          "body": "A web or mobile application, an automation or an AI initiative, built on your business logic and connected to your systems.",
+          "title": "Custom applications, automation and AI",
+          "body": "Built on your business logic and connected to your systems.",
           "areas": [
             "Digital products with built-in AI",
             "Automation with AI agents",
@@ -2589,12 +2444,12 @@
           "cta": "See what we do"
         }
       ],
-      "note": "Both can include AI, wherever it adds value to your operation."
+      "note": "Any of these projects can include AI, wherever it adds value to your operation."
     },
     "team": {
-      "title": "The person you talk to is the person who writes <k>the code</k>",
-      "body": "Data engineering, data science, AI engineering and full-stack development in a single team in San José, Costa Rica. Whoever takes your first call stays on your project through delivery. No middlemen.",
-      "fact": "Four specialties, one team",
+      "title": "One team, from the first call to <k>delivery</k>",
+      "body": "Data engineering, data science, AI engineering and full-stack development, in San José, Costa Rica. Whoever takes your first call stays on your project through delivery. No middlemen.",
+      "fact": "Four specialties",
       "location": "Curridabat, San José, Costa Rica",
       "imageAlt": "The Cabana Data team at its office in San José, Costa Rica",
       "link": "Meet the team"
@@ -2620,17 +2475,17 @@
     },
     "principle": {
       "title": "Custom AI that your company adopts and governs",
-      "body": "We design AI around your business so your team can adopt it, govern it securely and evolve it in line with your company's goals."
+      "body": "We design it so your team can use it, govern it securely and evolve it in line with your company's goals."
     },
     "ai": {
-      "title": "Two services to move forward with <k>data and AI</k>",
-      "intro": "Both have a defined scope and timeline. You don't need to finish modernizing your data to use AI.",
-      "directEntry": "If you have already chosen the idea, you can start directly with AI First Move."
+      "title": "Data and AI services with <k>a defined scope and timeline</k>",
+      "intro": "You don't need to finish modernizing your data to use AI.",
+      "directEntry": "Ruta de Datos e IA is not a prerequisite for AI First Move."
     },
     "services": {
       "items": [
         {
-          "door": "“We want to invest in data and AI based on evidence.”",
+          "door": "To decide where to invest",
           "name": "Ruta de Datos e IA",
           "summary": "Which business questions and AI opportunities your data supports today, and where to invest first.",
           "facts": [
@@ -2640,7 +2495,7 @@
           "href": "/ruta-de-datos-e-ia"
         },
         {
-          "door": "“We already know what we want to do with AI.”",
+          "door": "To take a chosen use case to production",
           "name": "AI First Move",
           "summary": "The first use case in production, run by your team, with the investment case for the next ones.",
           "facts": [
@@ -2652,9 +2507,8 @@
       ]
     },
     "cases": {
-      "eyebrow": "In production, not in slide decks",
-      "title": "Results your operation <k>notices</k>",
-      "intro": "Your team ends up able to continue without us. Even so, our main clients have kept working with us for years.",
+      "title": "Results in our clients' <k>operations</k>",
+      "intro": "Each team ends up able to continue without us, and our main clients have chosen to stay for years.",
       "anchor": {
         "industry": "Marketing services",
         "title": "The data process runs on its own",
@@ -2692,7 +2546,7 @@
     },
     "fit": {
       "title": "For companies that have already decided to <k>modernize</k>",
-      "body": "We work with leadership teams that decided to take a serious step in data and technology and want to do it right: with a multidisciplinary team, with their people involved and with results that show in the operation."
+      "body": "We work with general managers and technology leaders who want a multidisciplinary team, the involvement of their people and results that show in the operation."
     },
     "clients": {
       "title": "Companies already working with us"
@@ -2716,14 +2570,14 @@
       "title": "A modernization your company adopts",
       "body": [
         "Technology changes a company when its people use it. That is why every project starts from your business goals, is built with your team and ends with a company able to run it.",
-        "Every recommendation comes from your people and your systems, not from a generic benchmark. And every solution ends up working in your operation, not in a presentation."
+        "Every recommendation comes from your people and your systems, and every solution ends up working in your operation."
       ],
       "imageAlt": "A balance scale where a stack of data blocks outweighs a few empty speech bubbles, with two people at its base",
       "cta": "Talk to an expert"
     },
     "firstCall": {
-      "title": "You leave the first call with <k>a recommendation</k>",
-      "intro": "You talk to an expert from our team, not a salesperson.",
+      "title": "The first call ends with <k>a recommendation</k>",
+      "intro": "You always talk to a technical person from our team.",
       "items": [
         {
           "title": "You tell us your situation",
@@ -2761,14 +2615,14 @@
         },
         {
           "title": "We tell you what isn't ready",
-          "body": "If an idea can't start yet, we tell you, along with what needs to be prepared and in what order. It's part of the evidence, not bad news."
+          "body": "If an idea can't start yet, we tell you, along with what needs to be prepared and in what order."
         }
       ]
     },
     "team": {
       "eyebrow": "Our team",
-      "title": "The person you talk to is the person who writes <k>the code</k>",
-      "intro": "Four specialties in a single team in San José, Costa Rica. Whoever takes your first call stays on your project through delivery. No middlemen.",
+      "title": "One team, from the first call to <k>delivery</k>",
+      "intro": "Four specialties, in San José, Costa Rica. Whoever takes your first call stays on your project through delivery. No middlemen.",
       "proof": [
         "Since 2018 with companies in Costa Rica, Latin America and the United States.",
         "More than 50 data pipelines running in production."
@@ -2835,7 +2689,7 @@
       "items": [
         "Architecture and security are defined and approved with you.",
         "We work on the systems and data you already have, with technologies your team can maintain.",
-        "Your team takes part in the build; your company doesn't receive a black box.",
+        "Your team takes part in the build and knows the solution from the inside.",
         "Every delivery is documented: what was built, how it works and how it's run.",
         "Your team ends up able to run and extend what we built. If you decide to continue, we set the next priorities together."
       ]
@@ -2843,7 +2697,7 @@
     "principle": {
       "eyebrow": "AI adoption with human oversight",
       "title": "Custom AI that your company <k>adopts and governs</k>",
-      "body": "We design AI around your business so your team can adopt it, govern it securely and evolve it in line with your company's goals.",
+      "body": "We design it so your team can use it, govern it securely and evolve it in line with your company's goals.",
       "items": [
         "A person approves before sending, changing records or moving money.",
         "Automating a decision means automating its analysis and recommendation. The decision is still your company's.",
@@ -2853,8 +2707,8 @@
     },
     "continuity": {
       "eyebrow": "After delivery",
-      "title": "Your company ends up <k>able</k> to continue without us. Our main clients have chosen to keep working with us.",
-      "body": "What we build stays in the hands of your people, documented and in production. When the next need comes up, a team that already knows your business takes care of it.",
+      "title": "Your company ends up able to continue <k>without us</k>",
+      "body": "What we build stays in the hands of your people, documented and in production. Our main clients have chosen to continue: when the next need comes up, a team that already knows their business takes care of it.",
       "proof": [
         "More than 3 years with a beverage and distribution company.",
         "2 years of continuous work with a marketing services company."
@@ -2882,12 +2736,12 @@
     "breadcrumb": "What we do",
     "hero": {
       "eyebrow": "What we do",
-      "title": "What we do: five changes we take to production in your company",
-      "subtitle": "Each area describes how your company operates before and after. Everything ends in production, documented and run by your team.",
+      "title": "Data, applications and AI that we take to production in your company",
+      "subtitle": "We work in five areas. Every project ends in production, documented and run by your team.",
       "cta": "Talk to an expert"
     },
     "areas": {
-      "title": "Five areas, one criterion: that it works in <k>your operation</k>",
+      "title": "Impact areas in <k>your company</k>",
       "items": [
         {
           "name": "Data modernization",
@@ -2898,7 +2752,7 @@
         },
         {
           "name": "Enterprise knowledge, available",
-          "moment": "Knowledge lives in documents, emails and in the heads of a few people.",
+          "moment": "Knowledge sits in documents, emails and the experience of a few people.",
           "change": "Your people query policies, processes and data in natural language, with the source cited.",
           "metric": "From 90 minutes to 30 seconds to find an answer across hundreds of studies",
           "href": "/lo-que-hacemos/conocimiento-empresarial"
@@ -2919,7 +2773,7 @@
         },
         {
           "name": "Digital products with built-in AI",
-          "moment": "A legacy system slows down the operation, or you want to launch a new digital product.",
+          "moment": "A legacy system slows down the operation, or the company wants to launch a new digital product.",
           "change": "A custom application, specified from your processes, with AI where it adds value.",
           "metric": "From 3 sources to 1 to track the sales quota",
           "href": "/lo-que-hacemos/productos-digitales"
@@ -2928,7 +2782,7 @@
       "cardCta": "See how we do it"
     },
     "start": {
-      "title": "Two ways to <k>move forward</k>",
+      "title": "Data and AI services with <k>a defined scope and timeline</k>",
       "items": [
         {
           "body": "Ruta de Datos e IA tells you what your data supports today and where to invest first. It takes 1 week of preparation and 3 of work.",
@@ -2981,7 +2835,7 @@
     "meta": {
       "title": "AI and data solutions for companies | Cabana Data",
       "description": "Data modernization, enterprise knowledge, machine learning, AI agents and digital products, taken to production with your team.",
-      "ogTitle": "What we do: five changes we take to production",
+      "ogTitle": "What we do: data, applications and AI in production",
       "ogDescription": "How your company operates before and after working with us, in five areas."
     }
   },
@@ -2989,7 +2843,7 @@
     "modernizacion-de-datos": {
       "hero": {
         "eyebrow": "Data modernization",
-        "title": "Data modernization: decide with up-to-date data, not last week's",
+        "title": "Data modernization to decide with up-to-date information",
         "subtitle": "We bring your data into a single trusted source in the cloud, with automated integrations and analytics that update on their own, run by your team.",
         "facts": [
           "Cloud data warehouse",
@@ -2999,9 +2853,9 @@
         "cta": "Talk to an expert"
       },
       "moment": {
-        "title": "When every department shows up with its <k>own number</k>",
+        "title": "When every department has <k>its own figure</k>",
         "body": [
-          "Reports are built by hand in spreadsheets. Systems don't talk to each other, and every department arrives at the meeting with a different figure.",
+          "Reports are built by hand in spreadsheets. Systems aren't connected, and every department arrives at the meeting with a different figure.",
           "Leadership decides with last week's data, and the team spends more time gathering information than analyzing it."
         ]
       },
@@ -3066,7 +2920,7 @@
         "body": "We moved their entire analytics structure to Google BigQuery and automated the integration of the essential data in their value chain."
       },
       "bridge": {
-        "title": "What about <k>AI</k>?",
+        "title": "How to bring in <k>AI</k>",
         "body": "You don't need to finish this project to start with AI. You can move forward in parallel.",
         "items": [
           "If you want to know which AI opportunities your data supports today, Ruta de Datos e IA tells you.",
@@ -3094,7 +2948,7 @@
         }
       ],
       "cta": {
-        "title": "How much time does your team lose today gathering data?",
+        "title": "Tell us what you need to achieve",
         "body": "An expert reviews your sources with you and recommends what to put in order first.",
         "button": "Talk to an expert"
       },
@@ -3108,7 +2962,7 @@
     "conocimiento-empresarial": {
       "hero": {
         "eyebrow": "Enterprise knowledge, available",
-        "title": "Enterprise knowledge, available: answers with sources, without interrupting anyone",
+        "title": "Enterprise knowledge, available to your whole team",
         "subtitle": "We connect an AI assistant to your internal documents and systems so your people can query what the company knows in natural language, with the source cited and each person's permissions respected.",
         "facts": [
           "Internal AI assistants",
@@ -3118,7 +2972,7 @@
         "cta": "Talk to an expert"
       },
       "moment": {
-        "title": "When what the company knows lives in a <k>few people's heads</k>",
+        "title": "When knowledge depends on <k>a few people</k>",
         "body": [
           "Policies, procedures and contracts are scattered across folders, emails and systems. Finding an answer requires knowing whom to ask.",
           "Every question interrupts someone experienced, and a new hire takes months to become productive."
@@ -3185,8 +3039,8 @@
         "body": "We built an AI assistant that locates the relevant information across hundreds of the firm's studies and synthesizes the answer, citing the study and the slide it comes from. 130 people use it every day."
       },
       "bridge": {
-        "title": "Where to <k>start</k>?",
-        "body": "If this is your first AI project, there are two ways to get started.",
+        "title": "Data and AI services with <k>a defined scope and timeline</k>",
+        "body": "If this is your first AI project, there are two services to move forward.",
         "items": [
           "If you want to know which AI opportunities your data supports today, Ruta de Datos e IA tells you.",
           "If you already have an idea chosen, AI First Move puts it into production in 10 weeks."
@@ -3213,7 +3067,7 @@
         }
       ],
       "cta": {
-        "title": "How many times a day does someone interrupt your expert to ask the same thing?",
+        "title": "Tell us what you need to achieve",
         "body": "An expert reviews your case and recommends which knowledge to make available first.",
         "button": "Talk to an expert"
       },
@@ -3227,7 +3081,7 @@
     "ciencia-de-datos-y-machine-learning": {
       "hero": {
         "eyebrow": "Data science and machine learning",
-        "title": "Data science and machine learning: decisions based on prediction, not intuition",
+        "title": "Data science and machine learning to support your decisions with predictions",
         "subtitle": "We bring predictive models and alerts into your operation, focused on specific decisions and monitored over time. From the business problem to the model in production.",
         "facts": [
           "Forecasting and predictive models",
@@ -3237,7 +3091,7 @@
         "cta": "Talk to an expert"
       },
       "moment": {
-        "title": "When important decisions depend on <k>intuition</k>",
+        "title": "When important decisions depend on <k>manual analysis</k>",
         "body": [
           "How much to produce, which customer is about to leave, where there's a risk or an error no one sees. These are decisions made with manual analysis or the experience of a few people.",
           "The information to anticipate them usually exists, but no one manages to analyze it in time."
@@ -3274,7 +3128,7 @@
           },
           {
             "title": "Computer vision",
-            "body": "Review images or video to detect defects, count or classify without doing it by eye."
+            "body": "Review images or video to detect defects, count or classify automatically."
           }
         ]
       },
@@ -3302,14 +3156,14 @@
       "case": {
         "eyebrow": "Case",
         "industry": "Digital marketing",
-        "title": "Adjusting campaigns with <k>prediction</k>, not by eye",
+        "title": "Campaign adjustments backed by <k>prediction</k>",
         "metric": "From 12-25% to 3-5%",
         "metricLabel": "deviation when anticipating the outcome of an ongoing campaign",
         "body": "We built a model that predicts how a campaign will perform when its variables are adjusted, based on its history and an enriched data model. Their analysts make each adjustment with that prediction."
       },
       "bridge": {
-        "title": "Where to <k>start</k>?",
-        "body": "If this is your first AI project, there are two ways to get started.",
+        "title": "Data and AI services with <k>a defined scope and timeline</k>",
+        "body": "If this is your first AI project, there are two services to move forward.",
         "items": [
           "If you have several candidate decisions, Ruta de Datos e IA tells you which ones your data supports today.",
           "If you've already chosen the decision, AI First Move puts its analysis and recommendation into production in 10 weeks."
@@ -3336,7 +3190,7 @@
         }
       ],
       "cta": {
-        "title": "Which decision in your company still depends on intuition?",
+        "title": "Tell us what you need to achieve",
         "body": "An expert reviews which decision you want to improve and tells you which data to start with.",
         "button": "Talk to an expert"
       },
@@ -3350,7 +3204,7 @@
     "automatizacion-con-agentes-de-ia": {
       "hero": {
         "eyebrow": "Automation with AI agents",
-        "title": "Automation with AI agents: fewer hours preparing decisions, more time to make them",
+        "title": "Automation with AI agents to prepare your team's decisions",
         "subtitle": "We design custom AI agents that read, analyze and cross-check the information in your systems to prepare each decision. Your team reviews and approves.",
         "facts": [
           "Workflow redesign",
@@ -3360,7 +3214,7 @@
         "cta": "Talk to an expert"
       },
       "moment": {
-        "title": "When your team spends the day reviewing, classifying and <k>reconciling</k>",
+        "title": "When repetitive work also requires <k>judgment</k>",
         "body": [
           "Reviewing requests, classifying documents, reconciling information across systems, preparing responses. These tasks are repetitive, but they require judgment, and that's why they're still done by hand.",
           "The people who know the business best spend hours gathering information, and have little time left to analyze it and decide."
@@ -3427,8 +3281,8 @@
         "body": "Before designing a campaign, the team gathered the history of previous ones by hand. Now an AI agent prepares it and the team starts with the full context."
       },
       "bridge": {
-        "title": "Where to <k>start</k>?",
-        "body": "If this is your first project with AI agents, there are two ways to get started.",
+        "title": "Data and AI services with <k>a defined scope and timeline</k>",
+        "body": "If this is your first project with AI agents, there are two services to move forward.",
         "items": [
           "If you have several candidate processes, Ruta de Datos e IA tells you which ones your data supports today.",
           "If you've already chosen the process, AI First Move puts its analysis and recommendation into production in 10 weeks."
@@ -3455,7 +3309,7 @@
         }
       ],
       "cta": {
-        "title": "How many hours does your team spend preparing decisions?",
+        "title": "Tell us what you need to achieve",
         "body": "An expert reviews your processes and recommends which one to automate first.",
         "button": "Talk to an expert"
       },
@@ -3470,7 +3324,7 @@
       "hero": {
         "eyebrow": "Digital products with built-in AI",
         "title": "Digital products with built-in AI: custom software, specified from your processes",
-        "subtitle": "We build the application your operation needs, or modernize the system that is holding it back today, with AI as part of the design and not as an afterthought patch.",
+        "subtitle": "We build the application your operation needs, or modernize the system that is holding it back today, with AI as part of the design.",
         "facts": [
           "Specification before building",
           "Custom web development",
@@ -3482,13 +3336,13 @@
         "title": "When the system <k>holds back</k> the operation",
         "body": [
           "An old system forces your team to work around it: data in spreadsheets, manual steps and changes no one dares to make.",
-          "Or the company wants to launch a new digital product, and adding AI at the end turns out expensive and works poorly."
+          "Or the company wants to launch a new digital product, and AI has to be considered from the design stage."
         ]
       },
       "change": {
         "title": "What <k>changes</k> in your company",
         "items": [
-          "An application built for your real processes, not the other way around.",
+          "An application built around your real processes.",
           "AI built in from the design stage, where it adds value.",
           "A single data model for everyone who uses the system.",
           "The old system is replaced in stages, without stopping the operation.",
@@ -3546,7 +3400,7 @@
         "body": "We built an application with a single data model for sales reps, supervisors and management. Everyone sees the same number, from one place."
       },
       "bridge": {
-        "title": "What about <k>AI</k>?",
+        "title": "How to bring in <k>AI</k>",
         "body": "To add AI to your product or your operation, there are two ways to move forward.",
         "items": [
           "If you want to know which AI opportunities your data supports today, Ruta de Datos e IA tells you.",
@@ -3574,8 +3428,8 @@
         }
       ],
       "cta": {
-        "title": "Which system is holding your team back today?",
-        "body": "Tell us what you need to achieve. An expert from our team reviews your case and gives you a recommendation. It helps if whoever decides the investment joins.",
+        "title": "Tell us what you need to achieve",
+        "body": "We agree on the result and show you how to get there. An expert from our team reviews your case and gives you a recommendation. It helps if whoever decides the investment joins.",
         "button": "Talk to an expert"
       },
       "meta": {
@@ -3598,8 +3452,8 @@
     },
     "hero": {
       "eyebrow": "Contact",
-      "title": "Talk to an expert and leave with a recommendation for your case",
-      "body": "Tell us what you need to achieve and choose a time. In 30 minutes, an expert from our team reviews your case and shows you how to get there. No commitment."
+      "title": "Talk to an expert and get a recommendation for your case",
+      "body": "Tell us what you need to achieve and choose a time. In 30 minutes, an expert from our team reviews your case and shows you how to get there."
     },
     "confianza": {
       "title": "What you get on the call",
