@@ -2795,11 +2795,11 @@
       ]
     },
     "method": {
-      "title": "El <k>mismo método</k> en cada proyecto",
+      "title": "Una modernización que su equipo <k>adopta</k>",
       "items": [
-        "Especificamos antes de construir, desde sus procesos reales.",
+        "Definimos juntos: talleres con su gente para entender cómo trabaja su negocio antes de construir.",
         "Construimos con su equipo, con la arquitectura que su área de tecnología aprueba.",
-        "Entregamos en producción, documentado para que su gente lo opere.",
+        "Su equipo queda capaz: la adopción y la gobernanza quedan listas, y todo documentado.",
         "IA a la medida, que su empresa adopta y gobierna."
       ],
       "link": "Ver cómo trabajamos"
@@ -2816,11 +2816,11 @@
       },
       {
         "question": "¿Cómo se cotiza un proyecto en estas áreas?",
-        "answer": "A medida, según el alcance que definimos juntos en la primera conversación. Para empezar con alcance y plazo definidos están Ruta de Datos e IA y AI First Move."
+        "answer": "A la medida, según el alcance que definimos juntos en la primera conversación. Para empezar con IA con alcance y plazo definidos están Ruta de Datos e IA y AI First Move."
       },
       {
         "question": "¿Trabajan con nuestro equipo de tecnología?",
-        "answer": "Sí. Construimos con su equipo, con la arquitectura que su área de tecnología aprueba, y lo dejamos documentado para que lo operen."
+        "answer": "Sí. Construimos con su equipo, con la arquitectura que su área de tecnología aprueba, y lo dejamos documentado para que su equipo quede capaz de operarlo."
       },
       {
         "question": "¿Puedo combinar varias áreas?",
@@ -2870,11 +2870,11 @@
         ]
       },
       "services": {
-        "title": "Construimos su <k>arquitectura de datos</k> y la ingeniería que la sostiene",
+        "title": "Qué construimos: su <k>arquitectura de datos</k> y la ingeniería que la sostiene",
         "items": [
           {
             "title": "Data warehouse en la nube",
-            "body": "Centralizamos sus datos en Google BigQuery o en la plataforma que mejor se ajuste a su operación."
+            "body": "Centralizamos sus datos en Google BigQuery, AWS o Microsoft Fabric, según su operación y lo que su equipo puede mantener."
           },
           {
             "title": "Integraciones automáticas",
@@ -2886,7 +2886,7 @@
           },
           {
             "title": "Tableros para la dirección",
-            "body": "Convertimos los datos en tableros (dashboards) que su equipo usa a diario para decidir."
+            "body": "Convertimos los datos en tableros (dashboards), en Power BI u otra herramienta, que su equipo usa a diario para decidir."
           }
         ]
       },
@@ -2894,8 +2894,8 @@
         "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
-            "title": "Entendemos",
-            "body": "Primero hacemos consultoría de datos: revisamos sus sistemas y conversamos con quienes usan los datos para decidir."
+            "title": "Definimos juntos",
+            "body": "Empezamos con consultoría de datos: en talleres con quienes usan los datos para decidir, revisamos sus sistemas y qué números importan."
           },
           {
             "title": "Especificamos",
@@ -2906,8 +2906,8 @@
             "body": "Montamos el data warehouse, las integraciones y los tableros, con la participación de su área de tecnología."
           },
           {
-            "title": "Dejamos operando",
-            "body": "Entregamos en producción y documentado. Su equipo queda capaz de mantenerlo y extenderlo."
+            "title": "Su equipo queda capaz",
+            "body": "Entregamos en producción y documentado, con la gobernanza lista para que su equipo lo mantenga y lo extienda."
           }
         ]
       },
@@ -2936,7 +2936,7 @@
         },
         {
           "question": "¿Solo trabajan con Google BigQuery?",
-          "answer": "Es la plataforma que más usamos. Elegimos la que mejor se ajuste a su operación y a lo que su área de tecnología puede mantener."
+          "answer": "Es la que más usamos. También trabajamos con AWS y Microsoft Fabric; elegimos según su operación y lo que su área de tecnología puede mantener."
         },
         {
           "question": "¿Quién mantiene la solución después?",
@@ -3013,8 +3013,8 @@
         "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
-            "title": "Entendemos",
-            "body": "Identificamos qué consultas se repiten, quién las responde hoy y dónde está la información."
+            "title": "Definimos juntos",
+            "body": "En talleres con su gente identificamos qué consultas se repiten, quién las responde hoy y dónde está la información."
           },
           {
             "title": "Especificamos",
@@ -3025,7 +3025,7 @@
             "body": "Conectamos el asistente a sus documentos y sistemas con la participación de su área de tecnología."
           },
           {
-            "title": "Dejamos operando",
+            "title": "Su equipo queda capaz",
             "body": "Entregamos en producción, con la calidad medida y documentado. Su equipo queda capaz de operarlo y sumar fuentes."
           }
         ]
@@ -3136,8 +3136,8 @@
         "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
-            "title": "Entendemos",
-            "body": "Partimos de la decisión de negocio que se quiere mejorar y de quién la toma."
+            "title": "Definimos juntos",
+            "body": "En talleres con su gente partimos de la decisión de negocio que se quiere mejorar y de quién la toma."
           },
           {
             "title": "Especificamos",
@@ -3148,7 +3148,7 @@
             "body": "Entrenamos y validamos el modelo con sus datos, con la participación de su área de tecnología."
           },
           {
-            "title": "Dejamos operando",
+            "title": "Su equipo queda capaz",
             "body": "Lo integramos en la operación, monitoreado y documentado, con el proceso para reentrenarlo. Su equipo puede operarlo, o lo acompañamos nosotros."
           }
         ]
@@ -3255,8 +3255,8 @@
         "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
-            "title": "Entendemos",
-            "body": "Acompañamos el proceso como ocurre hoy y medimos dónde se va el tiempo."
+            "title": "Definimos juntos",
+            "body": "Acompañamos el proceso con quienes lo ejecutan y medimos dónde se va el tiempo."
           },
           {
             "title": "Especificamos",
@@ -3267,7 +3267,7 @@
             "body": "Conectamos los agentes a sus sistemas con la participación de su área de tecnología."
           },
           {
-            "title": "Dejamos operando",
+            "title": "Su equipo queda capaz",
             "body": "Entregamos en producción, monitoreado y documentado. Su equipo queda capaz de operarlo y ajustarlo."
           }
         ]
@@ -3327,7 +3327,7 @@
         "subtitle": "Construimos la aplicación que su operación necesita, o modernizamos el sistema que hoy la frena, con la IA como parte del diseño.",
         "facts": [
           "Especificación antes de construir",
-          "Desarrollo web a la medida",
+          "Aplicaciones web y móviles a la medida",
           "Modernización de sistemas legacy"
         ],
         "cta": "Hablar con un experto"
@@ -3357,7 +3357,7 @@
             "body": "Documentamos procesos, reglas de negocio y pantallas antes de escribir código, para que lo construido sea lo que su operación necesita."
           },
           {
-            "title": "Desarrollo web a la medida",
+            "title": "Aplicaciones web y móviles a la medida",
             "body": "Construimos la aplicación con tecnologías estándar que su área de tecnología puede mantener."
           },
           {
@@ -3374,8 +3374,8 @@
         "title": "Cómo <k>lo hacemos</k>",
         "steps": [
           {
-            "title": "Entendemos",
-            "body": "Conversamos con quienes usan el sistema y revisamos los procesos y datos que lo alimentan."
+            "title": "Definimos juntos",
+            "body": "En talleres con quienes usan el sistema revisamos los procesos y los datos que lo alimentan."
           },
           {
             "title": "Especificamos",
@@ -3386,7 +3386,7 @@
             "body": "Desarrollamos por entregas, con su área de tecnología revisando la arquitectura."
           },
           {
-            "title": "Dejamos operando",
+            "title": "Su equipo queda capaz",
             "body": "Entregamos en producción y documentado. Su equipo queda capaz de mantenerlo y extenderlo."
           }
         ]

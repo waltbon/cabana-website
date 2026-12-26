@@ -2795,11 +2795,11 @@
       ]
     },
     "method": {
-      "title": "The <k>same method</k> in every project",
+      "title": "A modernization your team <k>adopts</k>",
       "items": [
-        "We specify before we build, based on your real processes.",
+        "We define it together: workshops with your people to understand how your business works before we build.",
         "We build with your team, with the architecture your technology department approves.",
-        "We deliver in production, documented so your people can run it.",
+        "Your team ends up capable: adoption and governance are in place, and everything is documented.",
         "Custom AI that your company adopts and governs."
       ],
       "link": "See how we work"
@@ -2816,11 +2816,11 @@
       },
       {
         "question": "How is a project in these areas quoted?",
-        "answer": "Custom, based on the scope we define together in the first conversation. To start with a defined scope and timeline, choose Ruta de Datos e IA or AI First Move."
+        "answer": "Custom, based on the scope we define together in the first conversation. To start with AI on a defined scope and timeline, choose Ruta de Datos e IA or AI First Move."
       },
       {
         "question": "Do you work with our technology team?",
-        "answer": "Yes. We build with your team, with the architecture your technology department approves, and we leave it documented so they can run it."
+        "answer": "Yes. We build with your team, with the architecture your technology department approves, and we leave it documented so your team can run it."
       },
       {
         "question": "Can I combine several areas?",
@@ -2870,11 +2870,11 @@
         ]
       },
       "services": {
-        "title": "We build your <k>data architecture</k> and the engineering that supports it",
+        "title": "What we build: your <k>data architecture</k> and the engineering that supports it",
         "items": [
           {
             "title": "Cloud data warehouse",
-            "body": "We centralize your data in Google BigQuery or on the platform that best fits your operation."
+            "body": "We centralize your data in Google BigQuery, AWS or Microsoft Fabric, based on your operation and what your team can maintain."
           },
           {
             "title": "Automated integrations",
@@ -2886,7 +2886,7 @@
           },
           {
             "title": "Dashboards for leadership",
-            "body": "We turn data into dashboards your team uses every day to make decisions."
+            "body": "We turn data into dashboards, in Power BI or another tool, that your team uses every day to make decisions."
           }
         ]
       },
@@ -2894,8 +2894,8 @@
         "title": "How we <k>do it</k>",
         "steps": [
           {
-            "title": "We understand",
-            "body": "First, we act as data consultants: we review your systems and talk with the people who use the data to make decisions."
+            "title": "We define it together",
+            "body": "We start with data consulting: in workshops with the people who use the data to decide, we review your systems and which numbers matter."
           },
           {
             "title": "We specify",
@@ -2906,8 +2906,8 @@
             "body": "We set up the data warehouse, the integrations and the dashboards, with your IT department involved."
           },
           {
-            "title": "We leave it running",
-            "body": "We deliver it in production and documented. Your team is able to maintain and extend it."
+            "title": "Your team ends up capable",
+            "body": "We deliver it in production and documented, with governance in place so your team can maintain and extend it."
           }
         ]
       },
@@ -2936,7 +2936,7 @@
         },
         {
           "question": "Do you only work with Google BigQuery?",
-          "answer": "It's the platform we use most. We choose the one that best fits your operation and what your IT department can maintain."
+          "answer": "It's the one we use most. We also work with AWS and Microsoft Fabric; we choose based on your operation and what your IT department can maintain."
         },
         {
           "question": "Who maintains the solution afterward?",
@@ -3013,8 +3013,8 @@
         "title": "How we <k>do it</k>",
         "steps": [
           {
-            "title": "We understand",
-            "body": "We identify which questions come up repeatedly, who answers them today and where the information is."
+            "title": "We define it together",
+            "body": "In workshops with your people, we identify which questions come up repeatedly, who answers them today and where the information is."
           },
           {
             "title": "We specify",
@@ -3025,7 +3025,7 @@
             "body": "We connect the assistant to your documents and systems with your IT department involved."
           },
           {
-            "title": "We leave it running",
+            "title": "Your team ends up capable",
             "body": "We deliver it in production, with measured quality and documented. Your team is able to operate it and add sources."
           }
         ]
@@ -3136,8 +3136,8 @@
         "title": "How we <k>do it</k>",
         "steps": [
           {
-            "title": "We understand",
-            "body": "We start from the business decision you want to improve and who makes it."
+            "title": "We define it together",
+            "body": "In workshops with your people, we start from the business decision you want to improve and who makes it."
           },
           {
             "title": "We specify",
@@ -3148,7 +3148,7 @@
             "body": "We train and validate the model with your data, with your IT department involved."
           },
           {
-            "title": "We leave it running",
+            "title": "Your team ends up capable",
             "body": "We integrate it into the operation, monitored and documented, with the process to retrain it. Your team can operate it, or we can support it."
           }
         ]
@@ -3255,8 +3255,8 @@
         "title": "How we <k>do it</k>",
         "steps": [
           {
-            "title": "We understand",
-            "body": "We follow the process as it happens today and measure where the time goes."
+            "title": "We define it together",
+            "body": "We follow the process with the people who carry it out and measure where the time goes."
           },
           {
             "title": "We specify",
@@ -3267,7 +3267,7 @@
             "body": "We connect the agents to your systems with your IT department involved."
           },
           {
-            "title": "We leave it running",
+            "title": "Your team ends up capable",
             "body": "We deliver it in production, monitored and documented. Your team is able to operate and adjust it."
           }
         ]
@@ -3327,7 +3327,7 @@
         "subtitle": "We build the application your operation needs, or modernize the system that is holding it back today, with AI as part of the design.",
         "facts": [
           "Specification before building",
-          "Custom web development",
+          "Custom web and mobile applications",
           "Legacy system modernization"
         ],
         "cta": "Talk to an expert"
@@ -3357,7 +3357,7 @@
             "body": "We document processes, business rules and screens before writing code, so what gets built is what your operation needs."
           },
           {
-            "title": "Custom web development",
+            "title": "Custom web and mobile applications",
             "body": "We build the application with standard technologies your IT department can maintain."
           },
           {
@@ -3374,8 +3374,8 @@
         "title": "How we <k>do it</k>",
         "steps": [
           {
-            "title": "We understand",
-            "body": "We talk with the people who use the system and review the processes and data that feed it."
+            "title": "We define it together",
+            "body": "In workshops with the people who use the system, we review the processes and the data that feed it."
           },
           {
             "title": "We specify",
@@ -3386,7 +3386,7 @@
             "body": "We develop in increments, with your IT department reviewing the architecture."
           },
           {
-            "title": "We leave it running",
+            "title": "Your team ends up capable",
             "body": "We deliver it in production and documented. Your team is able to maintain and extend it."
           }
         ]
