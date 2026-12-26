@@ -41,12 +41,12 @@ function entry(path: string, locale: Locale, meta: Meta) {
   return `- [${title}](${url(path, locale)}): ${meta.description}`;
 }
 
-/** Page list for one locale. Ruta de Datos e IA is Spanish-only (no /en page). */
+/** Page list for one locale. */
 function pages(locale: Locale) {
   const m = MESSAGES[locale];
   const lines = [
     entry("/", locale, m.inicio.meta),
-    ...(locale === "es" ? [entry("/ruta-de-datos-e-ia", locale, m.rutaDatosIa.meta)] : []),
+    entry("/ruta-de-datos-e-ia", locale, m.rutaDatosIa.meta),
     entry("/ai-first-move", locale, m.aiFirstMove.meta),
     entry("/lo-que-hacemos", locale, m.loQueHacemos.meta),
     ...AREAS.map(({ slug }) =>

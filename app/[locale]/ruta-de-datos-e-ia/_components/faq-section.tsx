@@ -5,12 +5,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { getRutaDatosIaTranslations } from "../lib/i18n";
+import { getTranslations } from "next-intl/server";
 
 export type FaqItem = { question: string; answer: string };
 
 export async function FaqSection() {
-  const t = await getRutaDatosIaTranslations("faq");
+  const t = await getTranslations("rutaDatosIa.faq");
   const items = t.raw("items") as FaqItem[];
 
   return (

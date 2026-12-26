@@ -74,7 +74,7 @@ export default async function ComoTrabajamosPage({
       url: pageUrl,
       inLanguage: locale,
       about: [
-        { name: "Ruta de Datos e IA", path: "/ruta-de-datos-e-ia" },
+        { name: "Ruta de Datos e IA", path: localePath(locale, "/ruta-de-datos-e-ia") },
         { name: "AI First Move", path: localePath(locale, "/ai-first-move") },
         { name: tServices("breadcrumb"), path: localePath(locale, "/lo-que-hacemos") },
       ].map(({ name, path }) => ({ "@type": "Service", name, url: `${domain}${path}` })),

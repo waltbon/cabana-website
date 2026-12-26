@@ -1,9 +1,9 @@
 import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
-import { getRutaDatosIaTranslations } from "../lib/i18n";
+import { getTranslations } from "next-intl/server";
 
 export async function PromiseSection() {
-  const t = await getRutaDatosIaTranslations("promise");
+  const t = await getTranslations("rutaDatosIa.promise");
   const items = t.raw("items") as string[];
 
   return (

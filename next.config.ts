@@ -69,18 +69,13 @@ const nextConfig: NextConfig = {
         { source, destination, statusCode: 301 },
         {
           source: `/en${source}`,
-          destination: destination.startsWith("/ruta-de-datos-e-ia")
-            ? destination
-            : `/en${destination}`,
+          destination: `/en${destination}`,
           statusCode: 301,
         },
       ]),
       // Ruta IA was retired on 2026-12-23 and replaced by Ruta de Datos e IA.
       { source: "/ruta-ia", destination: "/ruta-de-datos-e-ia", statusCode: 301 },
-      // Ruta de Datos e IA is Spanish-only (outside [locale]); the language switcher's
-      // EN link would otherwise 404.
-      { source: "/en/ruta-ia", destination: "/ruta-de-datos-e-ia", statusCode: 301 },
-      { source: "/en/ruta-de-datos-e-ia", destination: "/ruta-de-datos-e-ia", statusCode: 301 },
+      { source: "/en/ruta-ia", destination: "/en/ruta-de-datos-e-ia", statusCode: 301 },
       // Spanish is unprefixed; make /es a permanent redirect instead of
       // next-intl's 307 so search engines consolidate on "/".
       { source: "/es", destination: "/", statusCode: 301 },

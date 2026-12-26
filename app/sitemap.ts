@@ -27,6 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // English locale (/en/ prefix)
     { url: `${domain}/en`, changeFrequency: "monthly", priority: 1 },
     { url: `${domain}/en/how-we-work`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${domain}/en/ruta-de-datos-e-ia`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${domain}/en/ai-first-move`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${domain}/en/lo-que-hacemos`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${domain}/en/lo-que-hacemos/modernizacion-de-datos`, changeFrequency: "monthly", priority: 0.8 },

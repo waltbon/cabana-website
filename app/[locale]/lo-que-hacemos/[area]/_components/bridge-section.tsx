@@ -1,5 +1,4 @@
 import { trazoTags } from "@/components/ui/trazo";
-import NextLink from "next/link";
 import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -24,11 +23,10 @@ export async function BridgeSection({ slug }: { slug: AreaSlug }) {
         <div className="grid gap-4 md:grid-cols-2">
           <div className={cardClass}>
             <p className={textClass}>{rutaDatosIa}</p>
-            {/* /ruta-de-datos-e-ia lives outside [locale] (Spanish only) */}
-            <NextLink href="/ruta-de-datos-e-ia" className={linkClass}>
+            <Link href="/ruta-de-datos-e-ia" className={linkClass}>
               {t("ctaRutaDatosIa")}
               <ArrowRight className="size-4" aria-hidden />
-            </NextLink>
+            </Link>
           </div>
           <div className={cardClass}>
             <p className={textClass}>{aiFirstMove}</p>

@@ -1,12 +1,12 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { getRutaDatosIaTranslations } from "../lib/i18n";
+import { getTranslations } from "next-intl/server";
 
 type Step = { label: string; title: string; body: string };
 
 export async function ProcessSection() {
-  const t = await getRutaDatosIaTranslations("process");
+  const t = await getTranslations("rutaDatosIa.process");
   const steps = t.raw("steps") as Step[];
 
   return (
