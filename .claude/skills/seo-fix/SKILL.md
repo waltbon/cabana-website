@@ -54,11 +54,12 @@ Los tres deben pasar. Confirma que el hallazgo del ítem ya no aparece en la sal
 ## 6 · PR
 
 1. En `docs/seo/BACKLOG.md`, cambia el estado del ítem a `en PR`. El enlace se agrega después de crear el PR.
-2. Commit con mensaje convencional que cite el ítem: `fix(seo): <qué> (B-xxx)`.
-3. `git push -u origin <rama>` y `gh pr create` con:
+2. Si Walter decidió una regla nueva durante el ítem, regístrala en este mismo PR en la segunda tabla de «Decisiones» de `docs/seo/DECISIONS.md`. Aprobar los textos de un ítem no es una regla y no se registra.
+3. Commit con mensaje convencional que cite el ítem: `fix(seo): <qué> (B-xxx)`.
+4. `git push -u origin <rama>` y `gh pr create` con:
    - título: el mismo del commit;
    - cuerpo: ítem y evidencia, qué cambió, salida de seo-lint antes → después, resultado de `pnpm build` y, si hubo copy, el veredicto de brand-guardian y la aprobación del usuario.
-4. Pon el enlace del PR en la fila del backlog, haz commit y push.
+5. Pon el enlace del PR en la fila del backlog, haz commit y push.
 
 ## 7 · Responder
 

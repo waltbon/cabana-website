@@ -168,6 +168,19 @@ Design tokens are implemented in `app/globals.css`. The design source of truth i
 - `/seo-weekly` measures (lint live, Search Console, drift) and updates the backlog via the `seo-strategist` agent; `/seo-fix [B-xxx]` implements one backlog item per PR via `seo-implementer` (+ `brand-guardian` for visible copy)
 - Agents never resolve brief/guide conflicts and never change slugs or visible copy without a recorded decision or explicit human approval
 
+### Decision Log
+
+Rules for this area decided by Walter are recorded in `docs/seo/DECISIONS.md` with ID `SEO-0xx`. The file is part of the contract read by Cabito (the supervisor repo), so keep the column names exactly as they are.
+
+- Add the row when Walter decides, in the same PR that applies the decision. From `SEO-020` on, use the second table: ID, date, decision, reason, who decided, source and status. Write rows in Spanish
+- A proposal is never recorded as `decidida`. If it is waiting for an answer it goes in as `abierta`, and only Walter closes it
+- If no reason was given, write «no consta». Never invent one
+- The log only grows: if a decision changes, add a new one and set the previous one to `reemplazada por <ID>`
+- Before assigning a number, also check branches and open PRs
+- Approvals, exceptions and escalations for a single case do not go here: they stay in their ClickUp task or the project brief
+- Decisions that bind several repos are recorded by Cabito; only cite them here
+- Public repo: no prices, clients, strategy, secrets or contact details
+
 ## Content Guidelines
 
 `docs/content/` holds the guide documents for site content (tone of voice, etc.). The marketing brief is NOT in the repo: its source of truth is a Google Doc (ID and how to read it in `docs/content/BRIEF-MARKETING.md`); fetch it with the Google Docs connector and pass the extracted text path to subagents that need it. **Read and follow them before writing or editing any copy** — page text, `messages/es.json` / `messages/en.json`, blog posts, CTAs and SEO metadata. If a guide conflicts with existing copy, the guide wins; flag the conflict instead of resolving it silently.
