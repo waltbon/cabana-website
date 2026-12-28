@@ -2,12 +2,13 @@
 
 Registro de conflictos entre SEO y el brief o la guía de tono, y de preguntas que solo dirección puede responder. Los agentes agregan filas con estado `abierta`; nunca las cierran. Una decisión cerrada se cita desde el backlog o desde `rules.json` por su ID.
 
-Estados: `abierta` · `decidida` · `descartada`.
+Estados: `abierta` · `decidida` · `descartada` · `reemplazada por <ID>`. `decidida` equivale a `vigente` en el registro común de los repos de Cabana.
 
 Numeración (Walter Bonilla, 2026-12-24):
 
-- Las decisiones nuevas usan `SEO-0xx`, desde `SEO-017`, y van en la misma tabla, después de `D-016`. No se crean más `D-0xx`: marketing usaba los mismos números.
-- Las `D-001` a `D-016` no se renumeran y conservan su estado. Fuera de este repo se citan con su área: «D-014 de SEO».
+- Las decisiones nuevas usan `SEO-0xx`. Desde `SEO-020` van en la segunda tabla de «Decisiones», con las columnas del registro común (Walter Bonilla, 2026-12-26). No se crean más `D-0xx`: marketing usaba los mismos números.
+- Antes de asignar un número, revisar también las ramas y los PR abiertos. Los números no se reutilizan.
+- Las `D-001` a `D-016` y las `SEO-017` a `SEO-019` conservan su número y su tabla. Fuera de este repo se citan con su área: «D-014 de SEO».
 - Las preguntas (`Q`) y los conflictos (`C`) siguen con su numeración.
 
 ## Decisiones
@@ -33,6 +34,19 @@ Numeración (Walter Bonilla, 2026-12-24):
 | SEO-017 | `/services/data-analytics-use-case` se retira (cierra Q10) | 301 a `/ruta-de-datos-e-ia` en ambos idiomas (Ruta de Datos e IA solo existe en español), fuera del sitemap y con la página eliminada. Era la última página de la oferta anterior y competía con Ruta de Datos e IA. Reemplaza el destino `/ai-first-move` propuesto en Q10. MKT-071 de marketing. Decidido por Walter Bonilla | decidida | 2026-12-25 |
 | SEO-018 | H1 más formales en Lo que hacemos, cuatro áreas y Contacto (MKT-067 de marketing) | Cambian los H1 en español e inglés; title, meta description y slugs siguen igual (en Lo que hacemos cambia además el `ogTitle`). Revisión contra el mapa de keywords: las cuatro áreas conservan su término al inicio; Lo que hacemos pasa a "Datos, aplicaciones e IA que llevamos a producción en su empresa", que nombra datos e IA (el anterior no los nombraba) aunque no la frase exacta "soluciones de IA y datos para empresas"; Contacto no compite por un término. El término de Modernización de datos sigue pendiente de C22. Medir en B-073. Textos aprobados por Walter Bonilla | decidida | 2026-12-25 |
 | SEO-019 | Ruta de Datos e IA tiene página en inglés (cierra Q20) | Se publica `/en/ruta-de-datos-e-ia` con el texto en inglés que ya estaba en `messages/en.json`, con hreflang es/en y en el sitemap. Los 301 de `/en/ruta-ia` y de las páginas `/en/services/*` que cubre este servicio apuntan ahora a ella. La página en inglés la pidió Walter Bonilla. El slug es **provisional**: conserva el nombre del servicio, como las demás páginas en inglés con slug en español, y Q2 sigue abierta para `/en/ai-opportunity-assessment` | decidida (slug provisional) | 2026-12-25 |
+
+### Desde `SEO-020`
+
+- `Fecha`: día en que se decidió, AAAA-MM-DD; en una `abierta`, el día en que se planteó.
+- `Decisión`: qué queda decidido; en una `abierta`, la pregunta.
+- `Motivo`: por qué. Si no se dijo, «no consta»; no se inventa.
+- `Decidió`: la persona. Solo queda vacío en una `abierta`.
+- `Fuente`: dónde consta (sesión y fecha, documento, PR o tarea).
+- Si una decisión cambia, se agrega otra y la anterior, de cualquiera de las dos tablas, pasa a `reemplazada por <ID>`.
+- Este repo es público: sin precios, clientes ni estrategia.
+
+| ID | Fecha | Decisión | Motivo | Decidió | Fuente | Estado |
+|---|---|---|---|---|---|---|
 
 ## Conflictos heredados de la investigación (`03-resumen.md` §2)
 

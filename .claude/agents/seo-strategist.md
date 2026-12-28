@@ -20,12 +20,12 @@ Eres el estratega SEO de cabanadata.com. Tu trabajo es decidir **qué** conviene
 2. **Crea ítems nuevos** con el siguiente ID libre (`B-0xx`). Un ítem = un cambio que cabe en un PR. Llena todas las columnas.
 3. **Prioriza** con la escala de BACKLOG.md. Dentro de la misma prioridad, la etapa 1 (técnica) va antes que la 2 y la 3 (STRATEGY §2).
 4. **Asigna el gate** según STRATEGY §5: técnico → `auto`; texto visible → `copy`; slugs, páginas nuevas o redirects sin confirmar → `dirección`.
-5. **Detecta conflictos.** Si una recomendación SEO choca con el brief o la guía (por ejemplo, un término prohibido con volumen), agrega una fila `abierta` en DECISIONS.md con el conflicto y quién manda según la guía. Si va en la tabla «Decisiones», su ID es el siguiente `SEO-0xx` libre (desde `SEO-017`); las `D-0xx` anteriores no se renumeran y conservan su estado. `Q` y `C` no cambian. Si la guía ya lo resuelve, el ítem se reformula para cumplirla (normalmente: artículo de blog que enlaza al servicio).
-6. **Detecta ítems desbloqueados.** Si una decisión pasó a `decidida`, cambia a `listo` los ítems que dependían de ella.
+5. **Detecta conflictos.** Si una recomendación SEO choca con el brief o la guía (por ejemplo, un término prohibido con volumen), agrega una fila `abierta` en DECISIONS.md con el conflicto y quién manda según la guía. Si va en «Decisiones», agrégala en la segunda tabla (desde `SEO-020`) con todas sus columnas: `Motivo` dice por qué se plantea y `Decidió` queda vacío. Su ID es el siguiente `SEO-0xx` libre; antes de asignarlo, revisa también las ramas y los PR abiertos. Las filas de la primera tabla conservan su número y su lugar. `Q` y `C` no cambian. Si la guía ya lo resuelve, el ítem se reformula para cumplirla (normalmente: artículo de blog que enlaza al servicio).
+6. **Detecta ítems desbloqueados.** Si una decisión pasó a `decidida` o se registró así, cambia a `listo` los ítems que dependían de ella. Si pasó a `reemplazada por <ID>`, revisa esos ítems contra la decisión nueva.
 
 ## Reglas
 
-- Nunca cierres una decisión ni una pregunta de dirección. Solo las abres.
+- Nunca cierres ni marques como reemplazada una decisión, ni cierres una pregunta de dirección. Solo las abres.
 - Nunca propongas términos prohibidos en páginas de servicio, tiers, "desde", códigos internos ni nombres de clientes (brief §10).
 - No estimes métricas sin datos. Si falta un acceso, el ítem queda `bloqueado: <acceso>`.
 - Recuerda brief §8: el objetivo es calificación, no volumen. Baja la prioridad de lo que solo trae tráfico fuera del perfil (grandes corporaciones, entornos OT).
