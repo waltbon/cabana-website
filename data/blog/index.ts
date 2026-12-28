@@ -25,7 +25,7 @@ export const POSTS: Post[] = [
     }, {
         slug: "el-error-mas-caro-en-un-proyecto-de-datos",
         date: "2026-05-30T06:25:00",
-        modified: "2026-05-30T06:25:00",
+        modified: "2026-12-28T06:25:00",
         author: 'Walter Bonilla',
         category: 'data-strategy',
         type: 'success-stories',
