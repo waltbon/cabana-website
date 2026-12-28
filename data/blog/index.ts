@@ -15,13 +15,13 @@ export const POSTS: Post[] = [
     {
         slug: "inversion-en-ia",
         date: "2026-05-07T06:25:00",
-        modified: "2026-05-07T06:25:00",
+        modified: "2026-12-28T06:25:00",
         author: 'Walter Bonilla',
         category: 'data-strategy',
         type: 'opinion',
-        title: "Invertir en IA sin ordenar sus datos sale caro",
-        excerpt: "Implementar IA sobre datos desordenados deja a la empresa en el mismo lugar, o peor. Estos son los 3 riesgos y los 2 caminos que vemos hoy.",
-        featuredMediaSourceUrl: '/blog/inversion-en-ia.webp',
+        title: "Invertir en IA sin esperar a datos perfectos",
+        excerpt: "Su empresa puede invertir en IA mientras moderniza sus datos. Vea 3 preguntas para elegir el caso y 3 riesgos que conviene controlar.",
+        featuredMediaSourceUrl: null,
     }, {
         slug: "el-error-mas-caro-en-un-proyecto-de-datos",
         date: "2026-05-30T06:25:00",
