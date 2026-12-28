@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { FileText } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 
 import { Badge } from "@/components/ui/badge";
@@ -18,10 +17,17 @@ export function PostThumbnail({
   sizes?: string;
   priority?: boolean;
 }) {
+  const isAi = post.category === "ai";
+
   return (
     <div
       className={cn(
-        "relative w-full overflow-hidden rounded-xl bg-cabana-dark flex items-center justify-center",
+        "@container relative w-full overflow-hidden rounded-xl",
+        post.featuredMediaSourceUrl
+          ? "border border-border bg-background"
+          : isAi
+            ? "bg-cabana-dark text-cabana-green"
+            : "bg-cabana-light text-cabana-blue",
         className
       )}
     >
@@ -35,7 +41,12 @@ export function PostThumbnail({
           priority={priority}
         />
       ) : (
-        <FileText className="size-8 text-cabana-green" aria-hidden="true" />
+        <span
+          className="absolute inset-x-0 bottom-0 p-3 text-lg font-bold leading-tight @3xs:p-5 @3xs:text-2xl @xs:p-6 @xs:text-4xl"
+          aria-hidden="true"
+        >
+          {post.coverWord}
+        </span>
       )}
     </div>
   );

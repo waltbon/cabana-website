@@ -1525,7 +1525,12 @@
     "categoriesLabel": "Filter by category",
     "featured": "Latest",
     "readArticle": "Read article",
-    "moreArticles": "More articles",
+    "needs": {
+      "decide": "Decide where to invest first",
+      "prepare": "Review data and architecture",
+      "justify": "Build the investment case",
+      "produce": "Take AI to production"
+    },
     "empty": "No articles found",
     "authorLinkedin": "{name} on LinkedIn (opens in a new tab)",
     "authorRoles": {

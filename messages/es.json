@@ -1525,7 +1525,12 @@
     "categoriesLabel": "Filtrar por categoría",
     "featured": "Más reciente",
     "readArticle": "Leer artículo",
-    "moreArticles": "Más artículos",
+    "needs": {
+      "decide": "Decidir dónde invertir primero",
+      "prepare": "Revisar datos y arquitectura",
+      "justify": "Preparar el caso de inversión",
+      "produce": "Llevar IA a producción"
+    },
     "empty": "No se encontraron artículos",
     "authorLinkedin": "{name} en LinkedIn (se abre en una pestaña nueva)",
     "authorRoles": {

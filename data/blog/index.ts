@@ -3,6 +3,8 @@ import { type Post } from "@/types/blog/post";
 export const POSTS: Post[] = [
     {
         slug: "infraestructura-que-no-esta-lista-para-ia",
+        need: "prepare",
+        coverWord: "Infraestructura",
         date: "2026-05-17T06:25:00",
         modified: "2026-05-17T06:25:00",
         author: 'Walter Bonilla',
@@ -14,6 +16,8 @@ export const POSTS: Post[] = [
     },
     {
         slug: "inversion-en-ia",
+        need: "prepare",
+        coverWord: "Inversión",
         date: "2026-05-07T06:25:00",
         modified: "2026-12-28T06:25:00",
         author: 'Walter Bonilla',
@@ -24,6 +28,8 @@ export const POSTS: Post[] = [
         featuredMediaSourceUrl: null,
     }, {
         slug: "el-error-mas-caro-en-un-proyecto-de-datos",
+        need: "prepare",
+        coverWord: "Dashboard",
         date: "2026-05-30T06:25:00",
         modified: "2026-05-30T06:25:00",
         author: 'Walter Bonilla',
@@ -34,6 +40,8 @@ export const POSTS: Post[] = [
         featuredMediaSourceUrl: '/blog/el-error-mas-caro-en-un-proyecto-de-datos.webp',
     }, {
         slug: "metodologia-aer",
+        need: "prepare",
+        coverWord: "Arquitectura",
         date: "2026-06-02T06:25:00",
         modified: "2026-06-02T06:25:00",
         author: "Walter Bonilla",
@@ -49,6 +57,8 @@ export const POSTS: Post[] = [
         },
     }, {
         slug: "por-donde-empezar-con-ia",
+        need: "decide",
+        coverWord: "Empezar",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",
@@ -60,6 +70,8 @@ export const POSTS: Post[] = [
         service: "ruta-ia",
     }, {
         slug: "casos-de-uso-de-ia",
+        need: "decide",
+        coverWord: "Priorizar",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",
@@ -71,6 +83,8 @@ export const POSTS: Post[] = [
         service: "ruta-ia",
     }, {
         slug: "piloto-vs-produccion-ia",
+        need: "produce",
+        coverWord: "Piloto",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",
@@ -82,6 +96,8 @@ export const POSTS: Post[] = [
         service: "ai-first-move",
     }, {
         slug: "business-case-de-ia",
+        need: "justify",
+        coverWord: "Junta",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",
@@ -93,6 +109,8 @@ export const POSTS: Post[] = [
         service: "ai-first-move",
     }, {
         slug: "roi-de-ia",
+        need: "justify",
+        coverWord: "ROI",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",
@@ -104,6 +122,8 @@ export const POSTS: Post[] = [
         service: "ai-first-move",
     }, {
         slug: "agentes-de-ia-supervision-humana",
+        need: "produce",
+        coverWord: "Agentes",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",
@@ -115,6 +135,8 @@ export const POSTS: Post[] = [
         service: "ai-first-move",
     }, {
         slug: "estrategia-de-ia-para-empresas",
+        need: "decide",
+        coverWord: "Estrategia",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",
@@ -126,6 +148,8 @@ export const POSTS: Post[] = [
         service: "ruta-ia",
     }, {
         slug: "empresa-lista-para-ia-checklist",
+        need: "decide",
+        coverWord: "Checklist",
         date: "2026-11-15T06:25:00",
         modified: "2026-11-15T06:25:00",
         author: "Walter Bonilla",

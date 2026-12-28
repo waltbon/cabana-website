@@ -5,10 +5,10 @@ export async function PostsHeader() {
   const t = await getTranslations("blog");
 
   return (
-    <section className="bg-section-light px-4 pt-16 pb-12 md:pt-24 md:pb-16">
+    <section className="bg-section-light px-4 pt-10 pb-8 md:pt-14 md:pb-12">
       <div className="container flex flex-col items-center gap-4 text-center">
         <Badge variant="pretitle">{t("pretitle")}</Badge>
-        <h1 className="text-4xl md:text-7xl max-w-4xl">{t("heading")}</h1>
+        <h1 className="text-3xl md:text-5xl max-w-4xl">{t("heading")}</h1>
         <p className="text-base md:text-lg text-muted-foreground max-w-2xl">
           {t("subtitle")}
         </p>
