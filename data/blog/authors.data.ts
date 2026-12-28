@@ -4,6 +4,7 @@ export const AUTHORS: PostAuthor[] = [
     {
         slug: 'walter-bonilla',
         name: 'Walter Bonilla',
+        photo: '/como-trabajamos/walter-bonilla-foto.webp',
     },
     {
         slug: 'eduardo-villafuerte',

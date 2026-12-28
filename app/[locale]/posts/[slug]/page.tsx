@@ -95,6 +95,8 @@ export default async function Page({
   const date = formatPostDate(post.date, locale);
   const category = getCategoryBySlug(post.category);
   const author = getAuthorByName(post.author);
+  const authorRoleKey = `authorRoles.${author?.slug}`;
+  const authorRole = author && t.has(authorRoleKey) ? t(authorRoleKey) : undefined;
   const service = getPostService(post.service);
   const related = getPosts().filter((p) => p.slug !== post.slug).slice(0, 3);
 
@@ -116,7 +118,7 @@ export default async function Page({
         inLanguage="es"
       />
 
-      <PostHeader post={post} date={date} categoryName={category?.name} backLabel={t("backToBlog")} />
+      <PostHeader post={post} author={author} authorRole={authorRole} date={date} categoryName={category?.name} backLabel={t("backToBlog")} />
 
       <section className="px-4 pt-10 pb-16 md:pt-16 md:pb-24">
         <div className="container max-w-6xl">

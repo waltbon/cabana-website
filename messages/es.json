@@ -1527,6 +1527,9 @@
     "readArticle": "Leer artículo",
     "moreArticles": "Más artículos",
     "empty": "No se encontraron artículos",
+    "authorRoles": {
+      "walter-bonilla": "Fundador y Líder Técnico, Cabana Data"
+    },
     "backToBlog": "Volver al blog",
     "keepReading": "Siga leyendo",
     "cta": {

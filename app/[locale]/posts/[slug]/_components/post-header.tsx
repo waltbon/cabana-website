@@ -1,17 +1,23 @@
+import Image from "next/image";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Badge } from "@/components/ui/badge";
 import { PostThumbnail } from "@/components/posts/post-card";
 import { cn } from "@/lib/utils";
 import type { Post } from "@/types/blog/post";
+import type { PostAuthor } from "@/types/blog/author";
 
 export function PostHeader({
   post,
+  author,
+  authorRole,
   date,
   categoryName,
   backLabel,
 }: {
   post: Post;
+  author?: PostAuthor;
+  authorRole?: string;
   date: string;
   categoryName?: string;
   backLabel: string;
@@ -22,10 +28,10 @@ export function PostHeader({
     <section className="bg-section-light px-4 pt-10 pb-10 md:pt-16 md:pb-16">
       <div
         className={cn(
-          "container gap-8 lg:gap-12",
+          "container max-w-6xl gap-8 lg:gap-12",
           hasImage
-            ? "max-w-6xl grid lg:grid-cols-[minmax(0,1fr)_minmax(0,45%)] lg:items-center"
-            : "max-w-5xl flex flex-col",
+            ? "grid lg:grid-cols-[minmax(0,1fr)_minmax(0,45%)] lg:items-center"
+            : "flex flex-col",
         )}
       >
         <div className="flex flex-col gap-5 md:gap-6">
@@ -65,16 +71,29 @@ export function PostHeader({
           )}
 
           <div className="flex items-center gap-3">
-            <div
-              className="flex size-9 shrink-0 items-center justify-center rounded-full bg-cabana-navy text-sm font-bold text-white"
-              aria-hidden="true"
-            >
-              {post.author?.charAt(0).toUpperCase()}
-            </div>
+            {author?.photo ? (
+              <Image
+                src={author.photo}
+                alt={author.name}
+                width={56}
+                height={56}
+                className="size-14 shrink-0 rounded-full object-cover"
+              />
+            ) : (
+              <div
+                className="flex size-14 shrink-0 items-center justify-center rounded-full bg-cabana-navy text-lg font-bold text-white"
+                aria-hidden="true"
+              >
+                {post.author?.charAt(0).toUpperCase()}
+              </div>
+            )}
             <div className="flex flex-col text-sm">
               <span className="font-semibold text-foreground">
                 {post.author}
               </span>
+              {authorRole && (
+                <span className="text-muted-foreground">{authorRole}</span>
+              )}
               <time dateTime={post.date} className="text-muted-foreground">
                 {date}
               </time>
