@@ -1527,6 +1527,10 @@
     "readArticle": "Read article",
     "moreArticles": "More articles",
     "empty": "No articles found",
+    "authorLinkedin": "{name} on LinkedIn (opens in a new tab)",
+    "authorRoles": {
+      "walter-bonilla": "Founder and Technical Lead, Cabana Data"
+    },
     "backToBlog": "Back to blog",
     "keepReading": "Keep reading",
     "cta": {
