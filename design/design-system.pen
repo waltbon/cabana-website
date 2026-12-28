@@ -52385,6 +52385,1529 @@
           "children": [
             {
               "type": "frame",
+              "id": "aEqzd",
+              "name": "CH-blog-cta/Elegida índice y cierre con el autor",
+              "width": 1440,
+              "fill": "$background",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "WdTxA",
+                  "type": "ref",
+                  "ref": "AXR1d",
+                  "name": "Nav",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "JWSOc",
+                  "name": "Post Header",
+                  "width": "fill_container",
+                  "fill": "$section-light",
+                  "gap": 48,
+                  "padding": [
+                    64,
+                    144
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mmGnx",
+                      "name": "Text column",
+                      "width": 1000,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UIecL",
+                          "name": "Back link",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "vL11y",
+                              "name": "Arrow",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "arrow-left",
+                              "fill": "$primary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DnAZv",
+                              "name": "Label",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "Volver al blog"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iBGLC",
+                          "name": "Badges",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "rKOJL",
+                              "type": "ref",
+                              "ref": "Md4FH",
+                              "name": "Category",
+                              "descendants": {
+                                "KNPt8": {
+                                  "content": "Estrategia de datos"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "or6nz",
+                          "name": "H1",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 60,
+                          "fontWeight": "700",
+                          "lineHeight": 1.1,
+                          "content": "Invertir en IA sin esperar a datos perfectos",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vyPbV",
+                          "name": "Excerpt",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 20,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Su empresa puede invertir en IA mientras moderniza sus datos. Vea 3 preguntas para elegir el caso y 3 riesgos que conviene controlar.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EbwOk",
+                          "name": "Author + Date",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Cw6aV",
+                              "name": "Avatar",
+                              "width": 56,
+                              "height": 56,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "../public/como-trabajamos/walter-bonilla-foto.webp",
+                                "mode": "cover"
+                              },
+                              "cornerRadius": "$radius-full",
+                              "justifyContent": "center",
+                              "alignItems": "center"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "YkyRn",
+                              "name": "Author text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "PnMuI",
+                                  "name": "Author row",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "eOEuj",
+                                      "name": "Author",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Walter Bonilla"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "RIAs9",
+                                      "name": "LinkedIn",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "linkedin",
+                                      "fill": "$primary"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "IyBcg",
+                                  "name": "Role",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Fundador y Líder Técnico, Cabana Data"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "w3AuwG",
+                                  "name": "Date",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal",
+                                  "content": "7 may 2026"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vqXap",
+                  "name": "Article Body",
+                  "width": "fill_container",
+                  "gap": 92,
+                  "padding": [
+                    64,
+                    144,
+                    96,
+                    144
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Hdc0J",
+                      "name": "Article (Prose)",
+                      "width": 720,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L29Q5L",
+                          "name": "Intro",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "fontStyle": "italic",
+                          "lineHeight": 1.75,
+                          "content": "Una empresa puede invertir en IA mientras ordena sus datos. Puede empezar con un caso de uso cuyos datos ya existen y son accesibles, y avanzar con la modernización al mismo tiempo.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "K9MsdY",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J4hte",
+                          "name": "P1",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Con un caso bien elegido, una empresa puede tener su primera solución de IA en producción en 10 semanas, trabajando con datos que ya tiene. Para eso hace falta definir tres cosas al inicio: qué decisión o tarea mejora, qué datos usa y quién aprueba lo que la IA recomienda.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SVIuo",
+                          "name": "P2",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Lo que suele retrasar ese resultado es el orden en que se toman las decisiones. A veces las herramientas de IA llegan antes de definir qué datos van a usar, y el equipo descubre los problemas cuando ya está construyendo.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I5Nkvz",
+                          "name": "Blockquote",
+                          "width": "fill_container",
+                          "stroke": "$cabana-green",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            16,
+                            20
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "AF9iv",
+                              "name": "Quote",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "fontStyle": "italic",
+                              "lineHeight": 1.75,
+                              "content": "Los datos y la IA pueden avanzar al mismo tiempo. Un caso empieza con los datos que ya lo soportan, mientras la modernización corrige los demás.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "gPPgN",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bv42P",
+                          "name": "H3 Riesgos",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3,
+                          "content": "Tres riesgos que se controlan caso por caso",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lDbKw",
+                          "name": "P3",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Trabajar sobre un caso concreto reduce los datos, accesos y sistemas que hay que revisar, y hace más manejables tres riesgos.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cJvgR",
+                          "name": "P4",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Decisiones sobre información incorrecta. Un modelo que recibe datos duplicados o incompletos puede dar resultados que parecen confiables y no lo son. Por eso se revisan los datos que ese caso va a usar, y una persona que conoce el negocio aprueba cada recomendación.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "pppi9",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PdNLW",
+                          "name": "H3 Preguntas",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3,
+                          "content": "Tres preguntas para elegir el caso",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "E7AAE",
+                          "name": "P5",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Estas tres preguntas ayudan a reconocer un caso que puede avanzar pronto, y se pueden conversar en una sola reunión con las áreas involucradas.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NHDxu",
+                          "name": "Truncation note",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "[… continúa el artículo]",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "qeXXk",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KSBUI",
+                          "name": "Cierre Ruta de Datos e IA",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vXQqW",
+                              "name": "Servicio",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "700",
+                              "lineHeight": 1.75,
+                              "content": "Ruta de Datos e IA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Dv3tW",
+                              "name": "Título servicio",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Sepa qué soportan hoy sus datos y dónde invertir primero",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Pu4dU",
+                              "name": "Enlace servicio",
+                              "width": "fill_container",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.75,
+                              "content": "Conocer Ruta de Datos e IA →",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "d6RzA",
+                          "name": "Cierre con el autor",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "fill": "$section-light",
+                          "cornerRadius": "$radius-xl",
+                          "gap": 24,
+                          "padding": 32,
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "aftty",
+                              "name": "Foto autor",
+                              "width": 88,
+                              "height": 88,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "../public/como-trabajamos/walter-bonilla-foto.webp",
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Un1s7",
+                              "name": "Contenido",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "v6VtYt",
+                                  "name": "Autor y cargo",
+                                  "width": "fill_container",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.45,
+                                  "content": "Walter Bonilla · Fundador y Líder Técnico",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "gRFBb",
+                                  "name": "Título cierre",
+                                  "width": "fill_container",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 24,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.33,
+                                  "content": "¿Quiere saber qué puede hacer con IA y sus datos?",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "QQrGJ",
+                                  "name": "Descripción cierre",
+                                  "width": "fill_container",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5,
+                                  "content": "Cuéntenos en qué punto está. Una persona de nuestro equipo se pondrá en contacto con usted.",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "id": "yVtvD",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Agende una conversación"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZODq9",
+                      "name": "Índice del artículo",
+                      "width": 300,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IoUGi",
+                          "name": "Índice título",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "En este artículo"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VRlY0",
+                          "name": "Secciones",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": {
+                            "left": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "u7drWu",
+                              "name": "Sección 1",
+                              "width": "fill_container",
+                              "stroke": "$primary",
+                              "strokeWidth": {
+                                "left": 2
+                              },
+                              "strokeAlignment": "inner",
+                              "padding": [
+                                8,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Gmsv1",
+                                  "name": "Sección 1 texto",
+                                  "width": "fill_container",
+                                  "fill": "$primary",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.45,
+                                  "content": "Tres riesgos que se controlan caso por caso",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "drGp6",
+                              "name": "Sección 2",
+                              "width": "fill_container",
+                              "padding": [
+                                8,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "IkcRn",
+                                  "name": "Sección 2 texto",
+                                  "width": "fill_container",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.45,
+                                  "content": "Tres preguntas para elegir el caso",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "hkKfq",
+                              "name": "Sección 3",
+                              "width": "fill_container",
+                              "padding": [
+                                8,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "k02sCb",
+                                  "name": "Sección 3 texto",
+                                  "width": "fill_container",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.45,
+                                  "content": "Cómo avanzan los datos y la IA al mismo tiempo",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "GZE2Z",
+                              "name": "Sección 4",
+                              "width": "fill_container",
+                              "padding": [
+                                8,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "zxpM4",
+                                  "name": "Sección 4 texto",
+                                  "width": "fill_container",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.45,
+                                  "content": "Mi perspectiva",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cdKpV",
+                          "name": "Enlace contacto",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lRjyG",
+                              "name": "Enlace texto",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "Agende una conversación"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "nCeP1",
+                              "name": "Flecha",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$primary"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pfyqK",
+                  "name": "More Posts",
+                  "width": "fill_container",
+                  "fill": "$section-light",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    96,
+                    120
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LiK1r",
+                      "name": "H2",
+                      "fill": "$foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 36,
+                      "fontWeight": "700",
+                      "content": "Siga leyendo"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yEcMv",
+                      "name": "Grid Row",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "id": "lwrbh",
+                          "type": "ref",
+                          "ref": "tiBKG",
+                          "name": "Post Card",
+                          "width": "fill_container",
+                          "descendants": {
+                            "NL49n/KNPt8": {
+                              "content": "Arquitectura de software"
+                            },
+                            "Uc5np": {
+                              "content": "Metodología AER – Arquitectura traducida a nivel de negocio para tomar decisiones"
+                            },
+                            "yB5dH": {
+                              "content": "Un cliente llegó con años de marcos de trabajo propios, un equipo que ya usaba IA en su operación diaria, y una pregunta que ninguna llamada de 30 minutos iba a responder."
+                            },
+                            "p4MUPq": {
+                              "content": "2 jun 2026"
+                            }
+                          }
+                        },
+                        {
+                          "id": "G96y0",
+                          "type": "ref",
+                          "ref": "tiBKG",
+                          "name": "Post Card",
+                          "width": "fill_container",
+                          "descendants": {
+                            "NL49n/KNPt8": {
+                              "content": "Estrategia de datos"
+                            },
+                            "Uc5np": {
+                              "content": "El error más caro en un proyecto de datos no es técnico"
+                            },
+                            "yB5dH": {
+                              "content": "Los clientes llegan pidiendo un dashboard. Casi siempre, el problema real es otro."
+                            },
+                            "p4MUPq": {
+                              "content": "30 may 2026"
+                            }
+                          }
+                        },
+                        {
+                          "id": "onaEj",
+                          "type": "ref",
+                          "ref": "tiBKG",
+                          "name": "Post Card",
+                          "width": "fill_container",
+                          "descendants": {
+                            "nKysu": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "../public/blog/inversion-en-ia.png",
+                                "mode": "cover"
+                              }
+                            },
+                            "qrLAZ": {
+                              "enabled": false
+                            },
+                            "NL49n/KNPt8": {
+                              "content": "Estrategia de datos"
+                            },
+                            "Uc5np": {
+                              "content": "Están invirtiendo en IA. Están cometiendo el error más caro del año."
+                            },
+                            "yB5dH": {
+                              "content": "La presión por adoptar inteligencia artificial es real. Pero la forma en que la mayoría lo está haciendo hoy las va a dejar en el mismo lugar."
+                            },
+                            "p4MUPq": {
+                              "content": "7 may 2026"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "R3AwW",
+                  "type": "ref",
+                  "ref": "arSuf",
+                  "name": "Footer",
+                  "width": "fill_container"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "O3phg",
+              "name": "CH-blog-cta/Elegida índice y cierre con el autor (móvil)",
+              "width": 390,
+              "fill": "$background",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "S5DhU",
+                  "type": "ref",
+                  "ref": "XAxjV",
+                  "name": "Nav Móvil",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "h47DM",
+                  "name": "Post Header",
+                  "width": "fill_container",
+                  "fill": "$section-light",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    40,
+                    24,
+                    32,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kzgs3",
+                      "name": "Back link",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "LJo5G",
+                          "name": "Arrow",
+                          "width": 16,
+                          "height": 16,
+                          "library": "lucide",
+                          "icon": "arrow-left",
+                          "fill": "$primary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BrJeQ",
+                          "name": "Label",
+                          "fill": "$primary",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "Volver al blog"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iXenP",
+                      "name": "Badges",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "N2Lch",
+                          "type": "ref",
+                          "ref": "Md4FH",
+                          "name": "Category",
+                          "descendants": {
+                            "KNPt8": {
+                              "content": "Estrategia de datos"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "bwvyd",
+                      "name": "H1",
+                      "width": "fill_container",
+                      "fill": "$foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 30,
+                      "fontWeight": "700",
+                      "lineHeight": 1.15,
+                      "content": "Invertir en IA sin esperar a datos perfectos",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iEMtg",
+                      "name": "Excerpt",
+                      "width": "fill_container",
+                      "fill": "$muted-foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "Su empresa puede invertir en IA mientras moderniza sus datos. Vea 3 preguntas para elegir el caso y 3 riesgos que conviene controlar.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q25gs",
+                      "name": "Author + Date",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "G2FZRm",
+                          "name": "Avatar",
+                          "width": 56,
+                          "height": 56,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../public/como-trabajamos/walter-bonilla-foto.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-full",
+                          "justifyContent": "center",
+                          "alignItems": "center"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jaxEf",
+                          "name": "Author text",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "lXoUG",
+                              "name": "Author row",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "x1LhHk",
+                                  "name": "Author",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "600",
+                                  "content": "Walter Bonilla"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "zEOaP",
+                                  "name": "LinkedIn",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "linkedin",
+                                  "fill": "$primary"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "imjwU",
+                              "name": "Role",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Fundador y Líder Técnico, Cabana Data"
+                            },
+                            {
+                              "type": "text",
+                              "id": "bi6lE",
+                              "name": "Date",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "7 may 2026"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fZZrc",
+                  "name": "Article Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    24,
+                    64,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zSRSW",
+                      "name": "Article (Prose)",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hiIpV",
+                          "name": "Índice plegado",
+                          "width": "fill_container",
+                          "height": 48,
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "cornerRadius": "$radius-md",
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mwXTD",
+                              "name": "Índice plegado texto",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "En este artículo"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "E8EqhF",
+                              "name": "Abrir",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "chevron-down",
+                              "fill": "$muted-foreground"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "kx2hB",
+                          "name": "Intro",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "fontStyle": "italic",
+                          "lineHeight": 1.75,
+                          "content": "Una empresa puede invertir en IA mientras ordena sus datos. Puede empezar con un caso de uso cuyos datos ya existen y son accesibles, y avanzar con la modernización al mismo tiempo.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "R3Ni9",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Upv9J",
+                          "name": "P1",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Con un caso bien elegido, una empresa puede tener su primera solución de IA en producción en 10 semanas, trabajando con datos que ya tiene. Para eso hace falta definir tres cosas al inicio: qué decisión o tarea mejora, qué datos usa y quién aprueba lo que la IA recomienda.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FFFZe",
+                          "name": "P2",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Lo que suele retrasar ese resultado es el orden en que se toman las decisiones. A veces las herramientas de IA llegan antes de definir qué datos van a usar, y el equipo descubre los problemas cuando ya está construyendo.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vdqrW",
+                          "name": "Blockquote",
+                          "width": "fill_container",
+                          "stroke": "$cabana-green",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            16,
+                            20
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "q9A7NR",
+                              "name": "Quote",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "fontStyle": "italic",
+                              "lineHeight": 1.75,
+                              "content": "Los datos y la IA pueden avanzar al mismo tiempo. Un caso empieza con los datos que ya lo soportan, mientras la modernización corrige los demás.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "czwr1",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "text",
+                          "id": "b4PySe",
+                          "name": "H3 Riesgos",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 24,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3,
+                          "content": "Tres riesgos que se controlan caso por caso",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qel8y",
+                          "name": "P3",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Trabajar sobre un caso concreto reduce los datos, accesos y sistemas que hay que revisar, y hace más manejables tres riesgos.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "H942iJ",
+                          "name": "P4",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Decisiones sobre información incorrecta. Un modelo que recibe datos duplicados o incompletos puede dar resultados que parecen confiables y no lo son. Por eso se revisan los datos que ese caso va a usar, y una persona que conoce el negocio aprueba cada recomendación.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "bnijk",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "text",
+                          "id": "w6fM9",
+                          "name": "H3 Preguntas",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 24,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3,
+                          "content": "Tres preguntas para elegir el caso",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ELkqQ",
+                          "name": "P5",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "Estas tres preguntas ayudan a reconocer un caso que puede avanzar pronto, y se pueden conversar en una sola reunión con las áreas involucradas.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DSCcA",
+                          "name": "Truncation note",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.75,
+                          "content": "[… continúa el artículo]",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "b0ybp",
+                          "name": "HR",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$border"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xM12l",
+                          "name": "Cierre Ruta de Datos e IA",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Zeucn",
+                              "name": "Servicio",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "700",
+                              "lineHeight": 1.75,
+                              "content": "Ruta de Datos e IA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "PYYpg",
+                              "name": "Título servicio",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Sepa qué soportan hoy sus datos y dónde invertir primero",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "MZGu4",
+                              "name": "Enlace servicio",
+                              "width": "fill_container",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.75,
+                              "content": "Conocer Ruta de Datos e IA →",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Ar1Nk",
+                          "name": "Cierre con el autor",
+                          "width": "fill_container",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "fill": "$section-light",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "qLI9T",
+                              "name": "Foto autor",
+                              "width": 64,
+                              "height": 64,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "../public/como-trabajamos/walter-bonilla-foto.webp",
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "n6F2UB",
+                              "name": "Contenido",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Q3RXu",
+                                  "name": "Autor y cargo",
+                                  "width": "fill_container",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.45,
+                                  "content": "Walter Bonilla · Fundador y Líder Técnico",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "JB3at",
+                                  "name": "Título cierre",
+                                  "width": "fill_container",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 24,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.33,
+                                  "content": "¿Quiere saber qué puede hacer con IA y sus datos?",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "w1rnEb",
+                                  "name": "Descripción cierre",
+                                  "width": "fill_container",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5,
+                                  "content": "Cuéntenos en qué punto está. Una persona de nuestro equipo se pondrá en contacto con usted.",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "id": "Wj17i",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Agende una conversación"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bRuim",
+                  "name": "More Posts",
+                  "width": "fill_container",
+                  "fill": "$section-light",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    64,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "r6dekW",
+                      "name": "H2",
+                      "fill": "$foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 28,
+                      "fontWeight": "700",
+                      "content": "Siga leyendo"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GYjgs",
+                      "name": "Grid Row",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 32,
+                      "children": [
+                        {
+                          "id": "nydlB",
+                          "type": "ref",
+                          "ref": "tiBKG",
+                          "name": "Post Card",
+                          "width": "fill_container",
+                          "descendants": {
+                            "nKysu": {
+                              "height": 192
+                            },
+                            "NL49n/KNPt8": {
+                              "content": "Arquitectura de software"
+                            },
+                            "Uc5np": {
+                              "content": "Metodología AER – Arquitectura traducida a nivel de negocio para tomar decisiones"
+                            },
+                            "yB5dH": {
+                              "content": "Un cliente llegó con años de marcos de trabajo propios, un equipo que ya usaba IA en su operación diaria, y una pregunta que ninguna llamada de 30 minutos iba a responder."
+                            },
+                            "p4MUPq": {
+                              "content": "2 jun 2026"
+                            }
+                          }
+                        },
+                        {
+                          "id": "JuuG9",
+                          "type": "ref",
+                          "ref": "tiBKG",
+                          "name": "Post Card",
+                          "width": "fill_container",
+                          "descendants": {
+                            "nKysu": {
+                              "height": 192
+                            },
+                            "NL49n/KNPt8": {
+                              "content": "Estrategia de datos"
+                            },
+                            "Uc5np": {
+                              "content": "El error más caro en un proyecto de datos no es técnico"
+                            },
+                            "yB5dH": {
+                              "content": "Los clientes llegan pidiendo un dashboard. Casi siempre, el problema real es otro."
+                            },
+                            "p4MUPq": {
+                              "content": "30 may 2026"
+                            }
+                          }
+                        },
+                        {
+                          "id": "tX6PI",
+                          "type": "ref",
+                          "ref": "tiBKG",
+                          "name": "Post Card",
+                          "width": "fill_container",
+                          "descendants": {
+                            "nKysu": {
+                              "height": 192,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "../public/blog/inversion-en-ia.png",
+                                "mode": "cover"
+                              }
+                            },
+                            "qrLAZ": {
+                              "enabled": false
+                            },
+                            "NL49n/KNPt8": {
+                              "content": "Estrategia de datos"
+                            },
+                            "Uc5np": {
+                              "content": "Están invirtiendo en IA. Están cometiendo el error más caro del año."
+                            },
+                            "yB5dH": {
+                              "content": "La presión por adoptar inteligencia artificial es real. Pero la forma en que la mayoría lo está haciendo hoy las va a dejar en el mismo lugar."
+                            },
+                            "p4MUPq": {
+                              "content": "7 may 2026"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "G971FC",
+                  "type": "ref",
+                  "ref": "arSuf",
+                  "name": "Footer",
+                  "width": "fill_container"
+                }
+              ]
+            },
+            {
+              "type": "frame",
               "id": "yxz5m",
               "name": "CH-blog-cta/Opción A índice",
               "width": 1440,
