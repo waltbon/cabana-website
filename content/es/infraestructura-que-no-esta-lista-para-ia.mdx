@@ -1,72 +1,61 @@
-> **No es una crítica.** Es el diagnóstico más común que encontramos cuando llegamos a hablar con equipos técnicos que quieren dar el siguiente paso. La buena noticia: tiene solución.
+*La infraestructura de una empresa puede modernizarse mientras su primer caso de IA avanza. Para lograrlo conviene separar dos cosas: lo que ese caso necesita hoy y lo que la operación completa necesita para crecer.*
 
 ---
 
-### La situación
+Cuando la dirección pide resultados con IA, la conversación llega pronto al área de tecnología, que conoce mejor que nadie los sistemas que sostienen la operación. Ahí aparece una duda razonable: si la infraestructura actual, que creció junto con el negocio durante años, puede soportar lo que se le está pidiendo ahora.
 
-La presión llega desde arriba. La junta directiva escuchó que la competencia está modernizando sus operaciones con IA. El CEO quiere resultados visibles. Y el CTO — que entiende mejor que nadie lo que hay debajo del capó — sabe que lo que tienen hoy no va a aguantar lo que les están pidiendo.
+La respuesta depende de qué se quiere hacer. Un caso de IA bien delimitado usa una parte pequeña de los datos y los sistemas de la empresa, y es posible que los datos de esa parte ya existan y sean accesibles. El resto de la infraestructura puede modernizarse al mismo tiempo, con su propio plan y sin detener la operación.
 
-No porque el equipo no sea capaz. Sino porque nadie construyó la infraestructura pensando en esto.
-
-Es el escenario más común que encontramos: empresas con operaciones reales, equipos comprometidos y voluntad genuina de mejorar — pero con una base tecnológica que fue creciendo de forma orgánica, parcheando lo que se rompía, sin una estrategia de datos detrás.
-
-> "Queremos automatizar este proceso. Actualmente una persona le dedica cuatro horas al día." — *Primera reunión, casi siempre.*
+> **Un caso de IA necesita que funcione la parte de la infraestructura que va a usar. El resto se moderniza en paralelo, por el valor que tiene para la operación.**
 
 ---
 
-### Lo que encontramos cuando revisamos
+### Lo que solemos encontrar al revisar
 
-Cuando llegamos a revisar la infraestructura de una empresa que quiere implementar IA, hay un patrón que se repite con una consistencia que ya no nos sorprende:
+Cuando revisamos la infraestructura de una empresa que quiere avanzar con IA, hay situaciones que se repiten. Son el resultado normal de un negocio que creció más rápido que sus sistemas, y casi siempre hay un equipo que ha hecho un buen trabajo para mantener todo funcionando:
 
-#### El patrón más común
-* Procesos críticos que dependen de una o dos personas que saben cómo hacerlos funcionar — sin documentación, sin respaldo
-* Datos que viven en hojas de Excel que alguien actualiza manualmente, en lugar de una base de datos estructurada
-* Reportes que colapsan o tardan minutos en cargar porque la fuente no está optimizada para consultas de análisis
-* Manipulación manual de datos para "estabilizar" el proceso antes de que llegue al cliente o a la dirección
-* Sin una estrategia de datos formal — cada área resuelve por su cuenta
+* Procesos críticos que dependen de una o dos personas, sin documentación ni respaldo.
+* Datos importantes en hojas de cálculo que alguien actualiza a mano.
+* Reportes que tardan en cargar, porque la fuente se diseñó para registrar operaciones y no para analizarlas.
+* Ajustes manuales a los datos antes de que lleguen al cliente o a la dirección.
+* Soluciones distintas en cada área para el mismo problema.
 
-Lo que hace difícil este diagnóstico no es técnico. Es humano. Estas estructuras funcionaron durante años. Las personas que las sostienen trabajan duro para que funcionen. El problema no es la voluntad — es que el volumen, la velocidad y las expectativas del negocio simplemente superaron lo que la infraestructura fue diseñada para soportar.
-
----
-
-### Por qué esto frena la IA antes de empezar
-
-La inteligencia artificial no es una capa que se agrega encima de lo que ya existe. Es un sistema que depende completamente de la calidad y estructura de los datos que lo alimentan — y de una infraestructura que pueda moverlos de forma confiable, a escala y sin intervención manual constante.
-
-Cuando esa base no está, ocurre algo predecible: el proyecto de IA arranca, genera expectativa, y eventualmente choca con la realidad operativa. Los datos no están donde deberían. Los pipelines no existen o son frágiles. El modelo produce resultados que nadie puede validar porque nadie confía en los datos de entrada.
-
-> 💡 *"Hemos notado que muchos no se anticipan. Se esperan a que el caso explote."*
-
-Y cuando explota, el costo no es solo técnico. Es la confianza del equipo en el proyecto, la credibilidad del área de tecnología ante la dirección, y el tiempo perdido en desmantelar lo que se construyó mal.
+Ninguna de estas situaciones impide por sí sola avanzar con IA. Lo que importa es saber cuáles tocan los datos del caso que la empresa quiere construir, porque de eso depende que pueda avanzar ya. Las demás se atienden en la modernización, a su propio ritmo.
 
 ---
 
-### Lo que sí es posible — y más rápido de lo que parece
+### Tres cambios que valen por sí mismos
 
-Acá está la parte que queremos que quede clara: este no es un problema sin salida. Y tampoco implica tirar todo lo que existe y empezar desde cero.
+Estos tres cambios mejoran la operación desde que se hacen, haya o no un proyecto de IA de por medio. Por eso pueden avanzar en paralelo, y cada uno amplía lo que la empresa puede construir.
 
-Lo que sí implica es tener un diagnóstico honesto de dónde está la infraestructura hoy, y un plan que priorice los cambios con mayor impacto primero. En la práctica, eso significa tres movimientos concretos:
+**Llevar las fuentes críticas a una base de datos para análisis.** Pasar la información clave de las hojas de cálculo a una plataforma como Google BigQuery le da a la empresa una sola versión de sus números. Ese mismo principio sirve en una aplicación a la medida: una empresa de bebidas y distribución pasó de 3 fuentes a 1 para dar seguimiento a su cuota de ventas, con un único modelo de datos para agentes, supervisores y gerencia.
 
-#### ¿Por dónde empezar?
-* **Sacar los datos de los Excels.** Migrar las fuentes críticas a una base de datos optimizada para análisis — como BigQuery — es el cambio que más impacto genera en el menor tiempo. Los reportes que tardaban minutos empiezan a responder en segundos. La manipulación manual desaparece.
-* **Documentar y automatizar los procesos clave.** Si el conocimiento de cómo funciona el proceso vive solo en la cabeza de alguien, ese proceso no se puede escalar ni automatizar. El primer paso es sacarlo de ahí y convertirlo en algo reproducible.
-* **Construir pipelines de datos confiables.** No todos de golpe — pero sí los que alimentan las decisiones más importantes del negocio. Una arquitectura de datos bien diseñada es la diferencia entre un proyecto de IA que funciona y uno que promete pero no entrega.
+**Documentar y automatizar los procesos clave.** Cuando un proceso vive en la experiencia de una sola persona, cualquier ausencia se convierte en un riesgo. Documentarlo permite automatizar las partes repetitivas y libera a esa persona para el trabajo que necesita su criterio. También deja claras las reglas y las excepciones, que son justo lo que una solución de IA debe respetar.
 
-> ### ¿Cuál es la oportunidad real?
-> Las empresas que resuelven esto hoy no solo están preparando su infraestructura para IA. Están construyendo una ventaja operativa que sus competidores — los que siguen parcheando — no van a poder replicar fácilmente. La brecha entre quienes tienen bases sólidas y quienes no se va a hacer cada vez más evidente.
+**Construir integraciones de datos confiables.** Las integraciones mueven la información entre sistemas sin intervención manual. Conviene empezar por las que alimentan las decisiones más importantes del negocio y sumar las demás por etapas, con controles que avisen cuando algo falla. Así la dirección trabaja con datos al día y el equipo de tecnología dedica menos tiempo a correcciones manuales.
 
 ---
 
-### La pregunta correcta
+### Cómo ordenar el trabajo sin frenar la IA
 
-No es "¿estamos listos para IA?". Es "¿sabemos exactamente en qué estado está nuestra infraestructura hoy — y qué necesitamos resolver primero para que los proyectos que queremos ejecutar realmente funcionen?"
+El punto de encuentro entre los dos frentes es [el caso de IA que la empresa elija](/posts/inversion-en-ia). Con el caso definido, el área de tecnología puede revisar tres cosas concretas: qué datos usa, de qué sistemas salen y quién puede verlos. Esa revisión es mucho más corta que evaluar toda la infraestructura, y da una lista precisa de lo que hay que resolver.
 
-Esa claridad vale más que cualquier herramienta. Y es el punto de partida de todo lo que viene después.
+Si los datos de ese caso ya existen y son accesibles, puede comenzar. En AI First Move, la semana 1 comprueba si el caso es viable con los datos y sistemas actuales, y el programa completo toma 10 semanas. Si el caso necesita algo que hoy no existe, como una integración nueva, ese trabajo entra en la modernización de datos y la empresa puede avanzar mientras tanto con otro caso cuyos datos ya existan.
+
+En los dos frentes, su área de tecnología aprueba la arquitectura y su equipo construye con nosotros. Eso reduce el riesgo de que la solución de IA quede aislada del resto de los sistemas, y deja al equipo capaz de sostener lo que se hizo.
 
 ---
 
-### 🛠️ ¿Por dónde empezar con IA si su infraestructura no está lista?
+### Qué llevar a la dirección
+
+La pregunta de si la infraestructura soporta la IA es demasiado amplia para responderla con un sí o un no. Recomendamos llevar a la dirección una respuesta concreta: este caso usa datos que ya tenemos, estos cambios mejoran la operación completa, y así se reparten en el tiempo. Con esa claridad, la dirección tiene lo que necesita para evaluar ambas cosas y seguir el avance de cada una.
+
+---
+
+**Ruta de Datos e IA**
 #### Sepa qué soportan hoy sus datos y dónde invertir primero
 Ruta de Datos e IA le dice qué preguntas de negocio y oportunidades de IA soportan hoy sus datos, y dónde invertir primero. Toma 1 semana de preparación y 3 de trabajo.
 
-👉 [**Conocer Ruta de Datos e IA →**](/ruta-de-datos-e-ia)
+[**Conocer Ruta de Datos e IA ➔**](/ruta-de-datos-e-ia)
+
+Si ya definió qué modernizar, [conozca nuestro trabajo en modernización de datos](/lo-que-hacemos/modernizacion-de-datos).
