@@ -1,9 +1,9 @@
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 
-import { PostCard } from "@/components/posts/post-card";
 import { SearchInput } from "@/components/posts/search-input";
 import { CTASection } from "@/components/capacidades/cta-section";
+import { POST_NEEDS } from "@/data/blog/needs.data";
 import { getPosts } from "@/lib/blog";
 import { POST_SERVICES } from "@/lib/blog-services";
 import { siteConfig } from "@/site.config";
@@ -11,6 +11,7 @@ import { siteConfig } from "@/site.config";
 import { PostsHeader } from "./_components/posts-header";
 import { CategoryChips } from "./_components/category-chips";
 import { FeaturedPost } from "./_components/featured-post";
+import { PostNeedGroup } from "./_components/post-need-group";
 
 export async function generateMetadata({
   params,
@@ -55,6 +56,10 @@ export default async function Page({
   const t = await getTranslations("blog");
 
   const [featured, ...rest] = getPosts({ category, search });
+  const groups = POST_NEEDS.map((need) => ({
+    need,
+    posts: rest.filter((post) => post.need === need),
+  })).filter(({ posts }) => posts.length > 0);
   const cta = POST_SERVICES["ruta-ia"];
 
   return (
@@ -72,16 +77,9 @@ export default async function Page({
             <>
               <FeaturedPost post={featured} locale={locale} />
 
-              {rest.length > 0 && (
-                <div className="flex flex-col gap-6">
-                  <h2 className="text-2xl">{t("moreArticles")}</h2>
-                  <div className="grid gap-8 md:grid-cols-3 md:gap-6">
-                    {rest.map((post) => (
-                      <PostCard key={post.slug} post={post} locale={locale} />
-                    ))}
-                  </div>
-                </div>
-              )}
+              {groups.map(({ need, posts }) => (
+                <PostNeedGroup key={need} title={t(`needs.${need}`)} posts={posts} />
+              ))}
             </>
           ) : (
             <div className="flex h-24 w-full items-center justify-center rounded-xl border bg-section-light">

@@ -1525,7 +1525,12 @@
     "categoriesLabel": "Filtrar por categoría",
     "featured": "Más reciente",
     "readArticle": "Leer artículo",
-    "moreArticles": "Más artículos",
+    "needs": {
+      "decide": "Decidir por dónde empezar",
+      "prepare": "Preparar datos y arquitectura",
+      "justify": "Convencer a la junta",
+      "produce": "Llevar IA a producción"
+    },
     "empty": "No se encontraron artículos",
     "authorLinkedin": "{name} en LinkedIn (se abre en una pestaña nueva)",
     "authorRoles": {

@@ -1525,7 +1525,12 @@
     "categoriesLabel": "Filter by category",
     "featured": "Latest",
     "readArticle": "Read article",
-    "moreArticles": "More articles",
+    "needs": {
+      "decide": "Decide where to start",
+      "prepare": "Prepare data and architecture",
+      "justify": "Make the case to the board",
+      "produce": "Take AI to production"
+    },
     "empty": "No articles found",
     "authorLinkedin": "{name} on LinkedIn (opens in a new tab)",
     "authorRoles": {

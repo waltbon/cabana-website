@@ -13,12 +13,12 @@ export async function FeaturedPost({ post, locale }: { post: Post; locale: strin
   return (
     <Link
       href={`/posts/${post.slug}`}
-      className="group grid items-center gap-6 lg:grid-cols-[minmax(0,640px)_1fr] lg:gap-12"
+      className="group grid items-center gap-4 rounded-xl border border-border bg-section-light p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-12 lg:p-12"
     >
       <PostThumbnail
         post={post}
-        className="aspect-video [&_svg]:size-12"
-        sizes="(min-width: 1024px) 640px, 100vw"
+        className="aspect-video lg:order-last"
+        sizes="(min-width: 1024px) 320px, 100vw"
         priority
       />
       <div className="flex flex-col gap-4">
