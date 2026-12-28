@@ -58285,7 +58285,7 @@
             {
               "type": "frame",
               "id": "GdPnk",
-              "name": "CH-blog-listado/Elegida por necesidad con miniaturas",
+              "name": "CH-blog-listado/Elegida por necesidad",
               "width": 1440,
               "fill": "$background",
               "layout": "vertical",
@@ -58626,31 +58626,6 @@
                                   ]
                                 }
                               ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "P63MP",
-                              "name": "Miniatura",
-                              "width": 320,
-                              "height": 180,
-                              "fill": "$cabana-dark",
-                              "cornerRadius": "$radius-md",
-                              "padding": 24,
-                              "alignItems": "end",
-                              "clip": true,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "UckNU",
-                                  "name": "Palabra clave",
-                                  "fill": "$cabana-green",
-                                  "fontFamily": "$font-sans",
-                                  "fontSize": 40,
-                                  "fontWeight": "700",
-                                  "lineHeight": 1.1,
-                                  "content": "Empezar"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -58702,31 +58677,6 @@
                               "gap": 24,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "RuQhT",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "dVwli",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Priorizar"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "Ku7aX",
@@ -58785,31 +58735,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "zokMd",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-light",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "WfhXO",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-blue",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Estrategia"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "kfcqi",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -58864,31 +58789,6 @@
                               "gap": 24,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "mhPL3",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "Tsqnu",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Checklist"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "faaLe",
@@ -58989,31 +58889,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "M7wQMe",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "hP4px",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Infraestructura"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "fhF5q",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -59068,23 +58943,6 @@
                               "gap": 24,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "K3Ebt",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "stroke": "$border",
-                                  "strokeWidth": 1,
-                                  "fill": {
-                                    "type": "image",
-                                    "enabled": true,
-                                    "url": "../public/blog/metodologia-aer.webp",
-                                    "mode": "cover"
-                                  },
-                                  "cornerRadius": "$radius-md",
-                                  "clip": true
-                                },
                                 {
                                   "type": "frame",
                                   "id": "qiY5i",
@@ -59143,23 +59001,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "wFnXf",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "stroke": "$border",
-                                  "strokeWidth": 1,
-                                  "fill": {
-                                    "type": "image",
-                                    "enabled": true,
-                                    "url": "../public/blog/el-error-mas-caro-en-un-proyecto-de-datos.webp",
-                                    "mode": "cover"
-                                  },
-                                  "cornerRadius": "$radius-md",
-                                  "clip": true
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "vhkeg",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -59214,31 +59055,6 @@
                               "gap": 24,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "uSlG0",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-light",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "CnsYg",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-blue",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Inversión"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "gexaB",
@@ -59339,31 +59155,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "vlGub",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "LCBx0",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Junta"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "U2f8bm",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -59418,31 +59209,6 @@
                               "gap": 24,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "r4NFu6",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "wuzUY",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "ROI"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "Edm20",
@@ -59543,31 +59309,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "hbD7d",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "t7lag",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Piloto"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "A9tUGM",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -59622,31 +59363,6 @@
                               "gap": 24,
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "aHn8m",
-                                  "name": "Miniatura",
-                                  "width": 176,
-                                  "height": 99,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 12,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "nVeK6",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Agentes"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "Fs4g3",
@@ -59744,7 +59460,7 @@
             {
               "type": "frame",
               "id": "tUrVH",
-              "name": "CH-blog-listado/Elegida por necesidad con miniaturas (móvil)",
+              "name": "CH-blog-listado/Elegida por necesidad (móvil)",
               "width": 390,
               "fill": "$background",
               "layout": "vertical",
@@ -59973,31 +59689,6 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "RFGqL",
-                              "name": "Miniatura",
-                              "width": "fill_container",
-                              "height": 160,
-                              "fill": "$cabana-dark",
-                              "cornerRadius": "$radius-md",
-                              "padding": 16,
-                              "alignItems": "end",
-                              "clip": true,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "Egvss",
-                                  "name": "Palabra clave",
-                                  "fill": "$cabana-green",
-                                  "fontFamily": "$font-sans",
-                                  "fontSize": 32,
-                                  "fontWeight": "700",
-                                  "lineHeight": 1.1,
-                                  "content": "Empezar"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
                               "id": "hw9J7",
                               "name": "Texto",
                               "width": "fill_container",
@@ -60168,31 +59859,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "k5vKL",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "SNsFV",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Priorizar"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "j2SyF",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -60240,31 +59906,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "P4UUuu",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-light",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "WxDLI",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-blue",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Estrategia"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "IZJm0",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -60310,31 +59951,6 @@
                               ],
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "ySY6n",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "EfaQ5",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Checklist"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "Ym7Lv",
@@ -60426,31 +60042,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "z6XPYN",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "Hr6Ct",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Infraestructura"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "L5bg1",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -60496,23 +60087,6 @@
                               ],
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "ITGnB",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "stroke": "$border",
-                                  "strokeWidth": 1,
-                                  "fill": {
-                                    "type": "image",
-                                    "enabled": true,
-                                    "url": "../public/blog/metodologia-aer.webp",
-                                    "mode": "cover"
-                                  },
-                                  "cornerRadius": "$radius-md",
-                                  "clip": true
-                                },
                                 {
                                   "type": "frame",
                                   "id": "Ap3sJ",
@@ -60562,23 +60136,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "eeDjT",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "stroke": "$border",
-                                  "strokeWidth": 1,
-                                  "fill": {
-                                    "type": "image",
-                                    "enabled": true,
-                                    "url": "../public/blog/el-error-mas-caro-en-un-proyecto-de-datos.webp",
-                                    "mode": "cover"
-                                  },
-                                  "cornerRadius": "$radius-md",
-                                  "clip": true
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "WQLAG",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -60624,31 +60181,6 @@
                               ],
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "mNgaa",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-light",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "PiXUj",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-blue",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Inversión"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "MdoL6",
@@ -60740,31 +60272,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "xALm9",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "fFsWW",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Junta"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "fcC6e",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -60810,31 +60317,6 @@
                               ],
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "NPGPA",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "M2kfCA",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "ROI"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "Hozec",
@@ -60926,31 +60408,6 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "iPWSY",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "IEEcy",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Piloto"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "WAiCB",
                                   "name": "Texto",
                                   "width": "fill_container",
@@ -60996,31 +60453,6 @@
                               ],
                               "alignItems": "center",
                               "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "v7efk",
-                                  "name": "Miniatura",
-                                  "width": 112,
-                                  "height": 63,
-                                  "fill": "$cabana-dark",
-                                  "cornerRadius": "$radius-md",
-                                  "padding": 8,
-                                  "alignItems": "end",
-                                  "clip": true,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "NshAJ",
-                                      "name": "Palabra clave",
-                                      "fill": "$cabana-green",
-                                      "fontFamily": "$font-sans",
-                                      "fontSize": 12,
-                                      "fontWeight": "700",
-                                      "lineHeight": 1.1,
-                                      "content": "Agentes"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "frame",
                                   "id": "kcM1x",

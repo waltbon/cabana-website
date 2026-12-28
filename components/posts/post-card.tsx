@@ -42,7 +42,7 @@ export function PostThumbnail({
         />
       ) : (
         <span
-          className="absolute inset-x-0 bottom-0 p-2 text-xs font-bold leading-tight @min-[10rem]:p-3 @min-[10rem]:text-lg @3xs:p-5 @3xs:text-2xl @xs:p-6 @xs:text-4xl"
+          className="absolute inset-x-0 bottom-0 p-3 text-lg font-bold leading-tight @3xs:p-5 @3xs:text-2xl @xs:p-6 @xs:text-4xl"
           aria-hidden="true"
         >
           {post.coverWord}
