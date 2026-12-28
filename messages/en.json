@@ -1545,11 +1545,14 @@
         "button": "Explore AI First Move"
       }
     },
-    "postSidebar": {
+    "toc": {
+      "title": "In this article",
+      "contact": "Book a conversation"
+    },
+    "authorCta": {
       "heading": "Want to know what AI can do with your data?",
       "description": "Tell us where you stand. Someone from our team will contact you.",
-      "submitLabel": "Book a conversation",
-      "disclaimer": "No obligation"
+      "button": "Book a conversation"
     }
   },
   "common": {

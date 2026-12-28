@@ -1545,11 +1545,14 @@
         "button": "Conocer AI First Move"
       }
     },
-    "postSidebar": {
+    "toc": {
+      "title": "En este artículo",
+      "contact": "Agende una conversación"
+    },
+    "authorCta": {
       "heading": "¿Quiere saber qué puede hacer con IA y sus datos?",
       "description": "Cuéntenos en qué punto está. Una persona de nuestro equipo se pondrá en contacto con usted.",
-      "submitLabel": "Agende una conversación",
-      "disclaimer": "Sin compromiso"
+      "button": "Agende una conversación"
     }
   },
   "common": {

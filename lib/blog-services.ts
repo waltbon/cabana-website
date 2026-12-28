@@ -5,5 +5,3 @@ export const POST_SERVICES: Record<PostService, { key: "rutaDatosIa" | "aiFirstM
   "ruta-ia": { key: "rutaDatosIa", href: "/ruta-de-datos-e-ia" },
   "ai-first-move": { key: "aiFirstMove", href: "/ai-first-move" },
 };
-
-export const getPostService = (service?: PostService) => POST_SERVICES[service ?? "ruta-ia"];

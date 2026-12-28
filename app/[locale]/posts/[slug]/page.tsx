@@ -1,5 +1,5 @@
 
-import type { ComponentProps } from "react";
+import { Children, isValidElement, type ComponentProps, type ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import { ArticleSchema } from "@/components/seo/article-schema";
 import { siteConfig } from "@/site.config";
@@ -7,12 +7,12 @@ import { siteConfig } from "@/site.config";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getAllPostSlugs, getPostBySlug, getCategoryBySlug, getAuthorByName, getPosts, formatPostDate } from "@/lib/blog";
-import { getPostService } from "@/lib/blog-services";
+import { getPostToc, slugifyHeading } from "@/lib/post-toc";
 import { parseInteres } from "@/lib/contact/schema";
 import { PostCard, PostThumbnail } from "@/components/posts/post-card";
-import { CTASection } from "@/components/capacidades/cta-section";
 import MdxLayout from "@/components/mdx-layout";
-import { PostSidebar } from "./_components/post-sidebar";
+import { PostToc } from "./_components/post-toc";
+import { PostAuthorCta } from "./_components/post-author-cta";
 import { PostHeader } from "./_components/post-header";
 
 export async function generateStaticParams() {
@@ -78,6 +78,22 @@ function MdxH1(props: ComponentProps<"h2">) {
   return <h2 {...props} />;
 }
 
+const headingText = (node: ReactNode): string =>
+  Children.toArray(node)
+    .map((child) =>
+      isValidElement<{ children?: ReactNode }>(child) ? headingText(child.props.children) : String(child),
+    )
+    .join("");
+
+/** Section headings carry an id so the article index can link to them. */
+function MdxH2(props: ComponentProps<"h2">) {
+  return <h2 id={slugifyHeading(headingText(props.children))} className="scroll-mt-28" {...props} />;
+}
+
+function MdxH3(props: ComponentProps<"h3">) {
+  return <h3 id={slugifyHeading(headingText(props.children))} className="scroll-mt-28" {...props} />;
+}
+
 export default async function Page({
   params,
 }: {
@@ -97,7 +113,11 @@ export default async function Page({
   const author = getAuthorByName(post.author);
   const authorRoleKey = `authorRoles.${author?.slug}`;
   const authorRole = author && t.has(authorRoleKey) ? t(authorRoleKey) : undefined;
-  const service = getPostService(post.service);
+  const toc = await getPostToc(post.slug);
+  const contactQuery = new URLSearchParams({ origen: post.slug });
+  const interes = parseInteres(post.service);
+  if (interes) contactQuery.set("interes", interes);
+  const contactHref = `/contact?${contactQuery.toString()}`;
   const related = getPosts().filter((p) => p.slug !== post.slug).slice(0, 3);
 
   // Strip HTML for plain text description
@@ -123,8 +143,11 @@ export default async function Page({
       <section className="px-4 pt-10 pb-16 md:pt-16 md:pb-24">
         <div className="container max-w-6xl">
           <div className="grid lg:grid-cols-[minmax(0,720px)_340px] lg:justify-between gap-12 items-start">
-            <MdxLayout><Post components={{ h1: MdxH1 }} /></MdxLayout>
-            <PostSidebar slug={post.slug} interes={parseInteres(post.service)} />
+            <PostToc items={toc} contactHref={contactHref} />
+            <div className="min-w-0">
+              <MdxLayout><Post components={{ h1: MdxH1, h2: MdxH2, h3: MdxH3 }} /></MdxLayout>
+              <PostAuthorCta author={author} authorRole={authorRole} contactHref={contactHref} />
+            </div>
           </div>
         </div>
       </section>
@@ -141,12 +164,6 @@ export default async function Page({
           </div>
         </section>
       )}
-
-      <CTASection
-        namespace={`blog.cta.${service.key}`}
-        href={service.href}
-        className="bg-section-light pt-0 md:pt-0"
-      />
     </>
   );
 }
