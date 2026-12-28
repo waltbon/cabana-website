@@ -1527,6 +1527,7 @@
     "readArticle": "Leer artículo",
     "moreArticles": "Más artículos",
     "empty": "No se encontraron artículos",
+    "authorLinkedin": "{name} en LinkedIn (se abre en una pestaña nueva)",
     "authorRoles": {
       "walter-bonilla": "Fundador y Líder Técnico, Cabana Data"
     },

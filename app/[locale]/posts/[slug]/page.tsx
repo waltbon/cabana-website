@@ -118,7 +118,7 @@ export default async function Page({
         inLanguage="es"
       />
 
-      <PostHeader post={post} author={author} authorRole={authorRole} date={date} categoryName={category?.name} backLabel={t("backToBlog")} />
+      <PostHeader post={post} author={author} authorRole={authorRole} linkedinLabel={t("authorLinkedin", { name: post.author })} date={date} categoryName={category?.name} backLabel={t("backToBlog")} />
 
       <section className="px-4 pt-10 pb-16 md:pt-16 md:pb-24">
         <div className="container max-w-6xl">

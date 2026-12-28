@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Badge } from "@/components/ui/badge";
+import { LinkedInIcon } from "@/components/icons/linkedin";
 import { PostThumbnail } from "@/components/posts/post-card";
 import { cn } from "@/lib/utils";
 import type { Post } from "@/types/blog/post";
@@ -11,6 +12,7 @@ export function PostHeader({
   post,
   author,
   authorRole,
+  linkedinLabel,
   date,
   categoryName,
   backLabel,
@@ -18,6 +20,7 @@ export function PostHeader({
   post: Post;
   author?: PostAuthor;
   authorRole?: string;
+  linkedinLabel?: string;
   date: string;
   categoryName?: string;
   backLabel: string;
@@ -88,9 +91,22 @@ export function PostHeader({
               </div>
             )}
             <div className="flex flex-col text-sm">
-              <span className="font-semibold text-foreground">
-                {post.author}
-              </span>
+              {author?.linkedin ? (
+                <a
+                  href={author.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={linkedinLabel}
+                  className="inline-flex items-center gap-1.5 self-start rounded-sm font-semibold text-foreground hover:text-primary hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  {post.author}
+                  <LinkedInIcon className="size-4 text-primary" />
+                </a>
+              ) : (
+                <span className="font-semibold text-foreground">
+                  {post.author}
+                </span>
+              )}
               {authorRole && (
                 <span className="text-muted-foreground">{authorRole}</span>
               )}

@@ -5,6 +5,7 @@ export const AUTHORS: PostAuthor[] = [
         slug: 'walter-bonilla',
         name: 'Walter Bonilla',
         photo: '/como-trabajamos/walter-bonilla-foto.webp',
+        linkedin: 'https://www.linkedin.com/in/waltbon/',
     },
     {
         slug: 'eduardo-villafuerte',
