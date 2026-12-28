@@ -9,7 +9,7 @@ export const POSTS: Post[] = [
         category: 'ai',
         type: 'opinion',
         title: "Infraestructura para IA: 3 cambios en paralelo",
-        excerpt: "Su infraestructura puede modernizarse mientras su primer caso de IA avanza. Vea qué revisar, 3 cambios que valen por sí mismos y cómo ordenar el trabajo.",
+        excerpt: "Su infraestructura puede modernizarse mientras su primer caso de IA avanza. Vea qué revisar, 3 cambios que mejoran la operación y cómo ordenar el trabajo.",
         featuredMediaSourceUrl: null,
     },
     {
