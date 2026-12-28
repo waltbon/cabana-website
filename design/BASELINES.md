@@ -21,8 +21,8 @@ Cada fila es una ruta pública del sitio. Un baseline se dibuja **al tocar** la 
 | `PG/contact` | `app/[locale]/contact/page.tsx` | pendiente | — | Dibujar estados del formulario: base, enviando, enviado, error. |
 | `PG/careers` | `app/[locale]/careers/page.tsx` | pendiente | — | — |
 | `PG/careers/[id]` | `app/[locale]/careers/[id]/page.tsx` | pendiente | — | — |
-| `PG/posts` | `app/[locale]/posts/page.tsx` | dibujado | `2dab7f6` | Estados dibujados: con resultados y sin resultados (escritorio y móvil). Títulos de posts existentes con tuteo/voseo (fuera de alcance del rediseño). |
-| `PG/posts/[slug]` | `app/[locale]/posts/[slug]/page.tsx` | desactualizado | `2dab7f6` | Falta pasar el encabezado dividido y la barra lateral solo con CTA (en código desde #63; referencia en `CH-posts-slug`). Dibujado con `infraestructura-que-no-esta-lista-para-ia` (artículo truncado) y sidebar/CTA de Ruta IA; la variante de AI First Move no tiene frame. Falta la foto, el cargo y el enlace a LinkedIn del autor en el encabezado (pedido de Walter, 2026-12-28). `MdxLayout` mantiene tamaños propios de headings (h2 36, h3 30) fuera de la escala global. |
+| `PG/posts` | `app/[locale]/posts/page.tsx` | dibujado | `17370b3` | Actualizado el 2026-12-28 con el listado por necesidad del lector (#124): encabezado bajo, artículo más reciente sin portada y cuatro grupos sin miniaturas. Estados: con resultados y sin resultados (escritorio y móvil). El filtro por categoría no tiene frame. El Footer móvil es una copia suelta (ver Deuda global). |
+| `PG/posts/[slug]` | `app/[locale]/posts/[slug]/page.tsx` | dibujado | `23e45f1` | Actualizado el 2026-12-28 con el índice del artículo y el cierre con el autor (#122), el autor con foto, cargo y LinkedIn (#119) y las portadas con palabra clave en "Siga leyendo" (#124). Dibujado con `inversion-en-ia` (artículo truncado). Sin frame: encabezado con imagen (posts con portada) e índice móvil desplegado. `MdxLayout` mantiene tamaños propios de headings (h2 36, h3 30) fuera de la escala global. |
 | `PG/privacidad` | `app/[locale]/privacidad/page.tsx` | pendiente | — | — |
 | `PG/services` | `app/[locale]/services/page.tsx` | pendiente | — | Hex sueltos en `_components` de services (6 archivos, sin contar ilustraciones). |
 | `PG/services/data-consulting` | `app/[locale]/services/data-consulting/page.tsx` | pendiente | — | — |
@@ -39,13 +39,10 @@ Cada fila es una ruta pública del sitio. Un baseline se dibuja **al tocar** la 
 
 ## Cambios
 
-Página `Cambios` del `.pen`. Al 2026-12-25 no hay propuestas activas: los contenedores que quedan ya están en producción. Los de Inicio (`puertas`, `equipo` y `marcas`) se borraron al pasar a `PG/index`. Un `CH` se borra cuando su baseline está al día.
+Página `Cambios` del `.pen`. Al 2026-12-28 no hay propuestas activas: los contenedores que quedan ya están en producción. Los de Inicio (`puertas`, `equipo` y `marcas`) se borraron al pasar a `PG/index`, y los del blog (`posts-slug`, `blog-cta` y `blog-listado`) al pasar a `PG/posts` y `PG/posts/[slug]`. Un `CH` se borra cuando su baseline está al día.
 
 | Contenedor | Qué propone | Estado |
 |---|---|---|
-| `CH-posts-slug: pantallas` | Encabezado del post dividido (texto a la izquierda, imagen a la derecha) y barra lateral genérica en lugar del formulario de Ruta IA. Propuesta A (formulario compacto, en la página completa), B (solo CTA) y C (nombre y correo). En código quedaron el encabezado dividido y la propuesta B. | En producción (#63). Falta actualizar `PG/posts/[slug]`; después, borrar el `CH`. |
-| `CH-blog-cta: pantallas` | Alternativas a la tarjeta fija de contacto en `/posts/[slug]`: A (índice del artículo con un enlace de contacto), B (una columna y cierre con el autor, sin bloque oscuro final) y C (una columna e invitación dentro del texto). Escritorio y móvil; A incluye el estado leyendo. El encabezado incluye la foto, el cargo y LinkedIn del PR 119. | Propuesto (2026-12-28). Walter eligió A con el cierre de B (`Elegida índice y cierre con el autor`); en código en `feat/blog-indice-y-cierre`. |
-| `CH-blog-listado: pantallas` | Alternativas al listado `/posts`, donde 10 de 12 artículos comparten la misma portada oscura: A (portadas con palabra clave), B (lista editorial sin imágenes) y C (artículos agrupados por necesidad del lector). Las tres usan un encabezado más bajo; A y B agregan "Ver más artículos". Escritorio y móvil. | Propuesto (2026-12-28). Walter eligió C sin miniaturas (`Elegida por necesidad`); en código en `feat/blog-listado-por-necesidad`. |
 | `CH-lqh-areas: pantallas` | `/lo-que-hacemos`, tarjetas de área: ilustración a la izquierda, momento → cambio al centro y panel oscuro con la cifra a la derecha. Hover dibujado en la 02. | En producción (#88). Falta actualizar `PG/lo-que-hacemos`; después, borrar el `CH`. |
 | `CH-contacto: pantallas` | Formulario de contacto en dos pasos (6M-02.5): paso 1 en `/contact` (escritorio, móvil y cinco estados), paso 2 en `/contact/gracias` (escritorio, móvil y cuatro estados) los dos correos a 600 px y el banner de cookies (`contacto/cookies/banner/*`, texto propuesto). Componentes nuevos en `Components → Contact Form Kit`. `PG/contact` no se dibuja: la página se reemplaza completa. | En producción (#94, #95, #96). Falta crear `PG/contact` y `PG/contact/gracias` con lo que quedó en código; después, borrar el `CH`. |
 
@@ -76,4 +73,4 @@ Afecta a todo el sitio. Se resuelve con un cambio propio, no al dibujar baseline
 
 ---
 
-Último repaso de la sección Cambios: 2026-12-25 (archivo reorganizado en tres páginas). Último repaso de las rutas: web v2 (2026-11-20).
+Último repaso de la sección Cambios: 2026-12-28 (blog). Último repaso de las rutas: web v2 (2026-11-20).
