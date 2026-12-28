@@ -1,0 +1,2112 @@
+    2 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/",
+  "baseline_id": 145,
+  "baseline_timestamp": "2026-12-20T15:33:15.599146+00:00",
+  "comparison_timestamp": "2026-12-28T14:25:57.679602+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 4,
+    "critical": 0,
+    "warning": 2,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "Modernizamos sus datos y sus sistemas a la medida de su negocio, sin detener su operaci\u00f3n y con la IA trabajando desde e...",
+      "new_value": "Modernizamos sus datos y sus sistemas a la medida de su negocio, sin detener su operaci\u00f3n. Un equipo de datos, software ...",
+      "message": "Meta description has changed. Verify it includes target keywords and CTA."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "519263f40b2d...",
+      "new_value": "3bc6cb5d2c82...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "9 H2s",
+      "new_value": "9 H2s",
+      "message": "H2 heading structure changed (9 -> 9 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "8825efe78602...",
+      "new_value": "39c7069bfd81...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "3 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com",
+      "new_value": "https://cabanadata.com",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos y tecnolog\u00eda,hecha a la medida de su negocio.",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos y tecnolog\u00eda,hecha a la medida de su negocio.",
+      "new_value": "Modernizaci\u00f3n de datos y tecnolog\u00eda,hecha a la medida de su negocio.",
+      "message": "H1 text is similar enough (similarity: 100%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos en Costa Rica | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos en Costa Rica | Cabana Data",
+      "new_value": "Modernizaci\u00f3n de datos en Costa Rica | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "3 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    2 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/en",
+  "baseline_id": 146,
+  "baseline_timestamp": "2026-12-20T15:33:16.253723+00:00",
+  "comparison_timestamp": "2026-12-28T14:25:58.286710+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 4,
+    "critical": 0,
+    "warning": 2,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "We modernize your data and systems around how your business works, without stopping your operation and with AI at work f...",
+      "new_value": "We modernize your data and systems around how your business works, without stopping your operation. A data, software and...",
+      "message": "Meta description has changed. Verify it includes target keywords and CTA."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "8a60501e3056...",
+      "new_value": "5b86edcc5e1a...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "9 H2s",
+      "new_value": "9 H2s",
+      "message": "H2 heading structure changed (9 -> 9 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "810f148412ec...",
+      "new_value": "6392c0078551...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "3 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en",
+      "new_value": "https://cabanadata.com/en",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Data and technology modernization,built around your business.",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Data and technology modernization,built around your business.",
+      "new_value": "Data and technology modernization,built around your business.",
+      "message": "H1 text is similar enough (similarity: 100%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Data modernization in Costa Rica | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Data modernization in Costa Rica | Cabana Data",
+      "new_value": "Data modernization in Costa Rica | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "3 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+{
+  "error": "No baseline found for https://cabanadata.com/ruta-de-datos-e-ia. Run `drift baseline` first."
+}
+{
+  "error": "No baseline found for https://cabanadata.com/en/ruta-de-datos-e-ia. Run `drift baseline` first."
+}
+    1 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/ai-first-move",
+  "baseline_id": 148,
+  "baseline_timestamp": "2026-12-20T15:33:17.516238+00:00",
+  "comparison_timestamp": "2026-12-28T14:25:59.190226+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 3,
+    "critical": 0,
+    "warning": 1,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "4d439d687bf0...",
+      "new_value": "dd63c4913e5f...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "10 H2s",
+      "new_value": "10 H2s",
+      "message": "H2 heading structure changed (10 -> 10 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "5381b6e524a9...",
+      "new_value": "58ae1fe6d42a...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/ai-first-move",
+      "new_value": "https://cabanadata.com/ai-first-move",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/ai-first-move",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "AI First Move: lleve su primer caso de IA a producci\u00f3n",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "AI First Move: lleve su primer caso de IA a producci\u00f3n",
+      "new_value": "AI First Move: lleve su primer caso de IA a producci\u00f3n",
+      "message": "H1 text is similar enough (similarity: 100%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "AI First Move: lleve su primer caso de IA a producci\u00f3n | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "AI First Move: lleve su primer caso de IA a producci\u00f3n | Cabana Data",
+      "new_value": "AI First Move: lleve su primer caso de IA a producci\u00f3n | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "En 10 semanas, su primer caso de IA en producci\u00f3n y el caso de inversi\u00f3n para llevar el resto a junta, construido con su...",
+      "new_value": "En 10 semanas, su primer caso de IA en producci\u00f3n y el caso de inversi\u00f3n para llevar el resto a junta, construido con su...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    1 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/en/ai-first-move",
+  "baseline_id": 149,
+  "baseline_timestamp": "2026-12-20T15:33:18.085576+00:00",
+  "comparison_timestamp": "2026-12-28T14:25:59.735326+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 3,
+    "critical": 0,
+    "warning": 1,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "beab041a1e05...",
+      "new_value": "bb4bb27e7d6b...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "10 H2s",
+      "new_value": "10 H2s",
+      "message": "H2 heading structure changed (10 -> 10 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "345aac9dc1a5...",
+      "new_value": "e9b404e397da...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en/ai-first-move",
+      "new_value": "https://cabanadata.com/en/ai-first-move",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en/ai-first-move",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "AI First Move: take your first AI use case to production",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "AI First Move: take your first AI use case to production",
+      "new_value": "AI First Move: take your first AI use case to production",
+      "message": "H1 text is similar enough (similarity: 100%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "AI First Move: take your first AI use case to production | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "AI First Move: take your first AI use case to production | Cabana Data",
+      "new_value": "AI First Move: take your first AI use case to production | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "In 10 weeks, your first AI use case in production and the investment case to take the rest to the board, built with your...",
+      "new_value": "In 10 weeks, your first AI use case in production and the investment case to take the rest to the board, built with your...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    1 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/lo-que-hacemos",
+  "baseline_id": 150,
+  "baseline_timestamp": "2026-12-20T15:33:18.635571+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:00.372720+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 3,
+    "critical": 0,
+    "warning": 1,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "4a87aaf96822...",
+      "new_value": "916d7f2e4242...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "6 H2s",
+      "new_value": "6 H2s",
+      "message": "H2 heading structure changed (6 -> 6 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "5dd4c3d826f3...",
+      "new_value": "4c17f151ba00...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos",
+      "new_value": "https://cabanadata.com/lo-que-hacemos",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Lo que hacemos: cinco cambios que llevamos a producci\u00f3n en su empresa",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Lo que hacemos: cinco cambios que llevamos a producci\u00f3n en su empresa",
+      "new_value": "Datos, aplicaciones e IA que llevamos a producci\u00f3n en su empresa",
+      "message": "H1 text is similar enough (similarity: 66%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Soluciones de IA y datos para empresas | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Soluciones de IA y datos para empresas | Cabana Data",
+      "new_value": "Soluciones de IA y datos para empresas | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos, conocimiento empresarial, machine learning, agentes de IA y productos digitales, llevados a prod...",
+      "new_value": "Modernizaci\u00f3n de datos, conocimiento empresarial, machine learning, agentes de IA y productos digitales, llevados a prod...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    1 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/en/lo-que-hacemos",
+  "baseline_id": 151,
+  "baseline_timestamp": "2026-12-20T15:33:19.211216+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:00.996870+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 3,
+    "critical": 0,
+    "warning": 1,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "a1f52f442798...",
+      "new_value": "fffa3802ee31...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "6 H2s",
+      "new_value": "6 H2s",
+      "message": "H2 heading structure changed (6 -> 6 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "02ea1b921e7c...",
+      "new_value": "ea56123d7ecf...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en/lo-que-hacemos",
+      "new_value": "https://cabanadata.com/en/lo-que-hacemos",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en/lo-que-hacemos",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "What we do: five changes we take to production in your company",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "What we do: five changes we take to production in your company",
+      "new_value": "Data, applications and AI that we take to production in your company",
+      "message": "H1 text is similar enough (similarity: 63%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "AI and data solutions for companies | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "AI and data solutions for companies | Cabana Data",
+      "new_value": "AI and data solutions for companies | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Data modernization, enterprise knowledge, machine learning, AI agents and digital products, taken to production with you...",
+      "new_value": "Data modernization, enterprise knowledge, machine learning, AI agents and digital products, taken to production with you...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    1 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos",
+  "baseline_id": 152,
+  "baseline_timestamp": "2026-12-20T15:33:19.749072+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:01.630619+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 3,
+    "critical": 0,
+    "warning": 1,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "f1556335646e...",
+      "new_value": "021e548f4de7...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "8 H2s",
+      "new_value": "8 H2s",
+      "message": "H2 heading structure changed (8 -> 8 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "46b993af8eb9...",
+      "new_value": "0a542eebcd2e...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos",
+      "new_value": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos: decida con datos al d\u00eda, no con los de la semana pasada",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos: decida con datos al d\u00eda, no con los de la semana pasada",
+      "new_value": "Modernizaci\u00f3n de datos para decidir con informaci\u00f3n al d\u00eda",
+      "message": "H1 text is similar enough (similarity: 60%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos para empresas | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Modernizaci\u00f3n de datos para empresas | Cabana Data",
+      "new_value": "Modernizaci\u00f3n de datos para empresas | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Una sola fuente de datos confiable en la nube, con integraciones autom\u00e1ticas y reportes que se actualizan solos. Lo cons...",
+      "new_value": "Una sola fuente de datos confiable en la nube, con integraciones autom\u00e1ticas y reportes que se actualizan solos. Lo cons...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/lo-que-hacemos/automatizacion-con-agentes-de-ia",
+  "baseline_id": 153,
+  "baseline_timestamp": "2026-12-20T15:33:20.281240+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:02.197361+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 2,
+    "critical": 0,
+    "warning": 0,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "8 H2s",
+      "new_value": "8 H2s",
+      "message": "H2 heading structure changed (8 -> 8 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "f27c569f5b46...",
+      "new_value": "7b75e12ee723...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/automatizacion-con-agentes-de-ia",
+      "new_value": "https://cabanadata.com/lo-que-hacemos/automatizacion-con-agentes-de-ia",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/automatizacion-con-agentes-de-ia",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Automatizaci\u00f3n con agentes de IA: menos horas preparando decisiones, m\u00e1s tiempo para tomarlas",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Automatizaci\u00f3n con agentes de IA: menos horas preparando decisiones, m\u00e1s tiempo para tomarlas",
+      "new_value": "Automatizaci\u00f3n con agentes de IA para preparar las decisiones de su equipo",
+      "message": "H1 text is similar enough (similarity: 72%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Automatizaci\u00f3n con agentes de IA | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Automatizaci\u00f3n con agentes de IA | Cabana Data",
+      "new_value": "Automatizaci\u00f3n con agentes de IA | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Agentes de IA que leen, analizan y preparan cada decisi\u00f3n en sus procesos. Su equipo revisa y aprueba. Lo dejamos en pro...",
+      "new_value": "Agentes de IA que leen, analizan y preparan cada decisi\u00f3n en sus procesos. Su equipo revisa y aprueba. Lo dejamos en pro...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "b386e604bb10...",
+      "new_value": "b386e604bb10...",
+      "message": "Schema content hash unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/lo-que-hacemos/conocimiento-empresarial",
+  "baseline_id": 154,
+  "baseline_timestamp": "2026-12-20T15:33:20.971198+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:02.734342+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 2,
+    "critical": 0,
+    "warning": 0,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "8 H2s",
+      "new_value": "8 H2s",
+      "message": "H2 heading structure changed (8 -> 8 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "9f97be527bdf...",
+      "new_value": "50f2546847d9...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/conocimiento-empresarial",
+      "new_value": "https://cabanadata.com/lo-que-hacemos/conocimiento-empresarial",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/conocimiento-empresarial",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Conocimiento empresarial disponible: respuestas con fuente, sin interrumpir a nadie",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Conocimiento empresarial disponible: respuestas con fuente, sin interrumpir a nadie",
+      "new_value": "Conocimiento empresarial disponible para todo su equipo",
+      "message": "H1 text is similar enough (similarity: 62%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Conocimiento empresarial disponible con IA | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Conocimiento empresarial disponible con IA | Cabana Data",
+      "new_value": "Conocimiento empresarial disponible con IA | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Un asistente de IA conectado a sus documentos internos: su equipo consulta en lenguaje natural, con la fuente citada y l...",
+      "new_value": "Un asistente de IA conectado a sus documentos internos: su equipo consulta en lenguaje natural, con la fuente citada y l...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "c9ef51c4f7e7...",
+      "new_value": "c9ef51c4f7e7...",
+      "message": "Schema content hash unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/lo-que-hacemos/ciencia-de-datos-y-machine-learning",
+  "baseline_id": 155,
+  "baseline_timestamp": "2026-12-20T15:33:21.907804+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:03.392129+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 2,
+    "critical": 0,
+    "warning": 0,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "8 H2s",
+      "new_value": "8 H2s",
+      "message": "H2 heading structure changed (8 -> 8 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "f5572fc74137...",
+      "new_value": "9c2aa63ee1b4...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/ciencia-de-datos-y-machine-learning",
+      "new_value": "https://cabanadata.com/lo-que-hacemos/ciencia-de-datos-y-machine-learning",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/ciencia-de-datos-y-machine-learning",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Ciencia de datos y machine learning: decisiones con predicci\u00f3n, no con intuici\u00f3n",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Ciencia de datos y machine learning: decisiones con predicci\u00f3n, no con intuici\u00f3n",
+      "new_value": "Ciencia de datos y machine learning para respaldar sus decisiones con predicciones",
+      "message": "H1 text is similar enough (similarity: 75%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Ciencia de datos y machine learning | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Ciencia de datos y machine learning | Cabana Data",
+      "new_value": "Ciencia de datos y machine learning | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Modelos predictivos y alertas integrados en su operaci\u00f3n para decidir cu\u00e1nto producir, qu\u00e9 cliente cuidar y d\u00f3nde est\u00e1 e...",
+      "new_value": "Modelos predictivos y alertas integrados en su operaci\u00f3n para decidir cu\u00e1nto producir, qu\u00e9 cliente cuidar y d\u00f3nde est\u00e1 e...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "fedbc26d4820...",
+      "new_value": "fedbc26d4820...",
+      "message": "Schema content hash unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/lo-que-hacemos/productos-digitales",
+  "baseline_id": 156,
+  "baseline_timestamp": "2026-12-20T15:33:22.519560+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:04.058716+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 2,
+    "critical": 0,
+    "warning": 0,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "8 H2s",
+      "new_value": "8 H2s",
+      "message": "H2 heading structure changed (8 -> 8 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "ee62b213f58c...",
+      "new_value": "641ecd9dbf6f...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "5 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/productos-digitales",
+      "new_value": "https://cabanadata.com/lo-que-hacemos/productos-digitales",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/lo-que-hacemos/productos-digitales",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Productos digitales con IA integrada: software a la medida, especificado desde sus procesos",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Productos digitales con IA integrada: software a la medida, especificado desde sus procesos",
+      "new_value": "Productos digitales con IA integrada: software a la medida, especificado desde sus procesos",
+      "message": "H1 text is similar enough (similarity: 100%)."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "Productos digitales con IA integrada | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Productos digitales con IA integrada | Cabana Data",
+      "new_value": "Productos digitales con IA integrada | Cabana Data",
+      "message": "Title text unchanged."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "Software a la medida y modernizaci\u00f3n de sistemas legacy, con IA donde aporta valor. Especificamos desde sus procesos y l...",
+      "new_value": "Software a la medida y modernizaci\u00f3n de sistemas legacy, con IA donde aporta valor. Especificamos desde sus procesos y l...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "905688a75608...",
+      "new_value": "905688a75608...",
+      "message": "Schema content hash unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "5 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+
+*** 1 CRITICAL finding(s) ***
+    3 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/como-trabajamos",
+  "baseline_id": 157,
+  "baseline_timestamp": "2026-12-20T15:33:23.189336+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:04.661774+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 6,
+    "critical": 1,
+    "warning": 3,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": true,
+      "old_value": "C\u00f3mo trabajamos con IA: con m\u00e9todo, con su equipo y en producci\u00f3n",
+      "new_value": "Una modernizaci\u00f3n que su empresa adopta",
+      "message": "H1 changed significantly (similarity: 29%). Verify keyword targeting is preserved."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "C\u00f3mo trabajamos con IA: con m\u00e9todo y su equipo | Cabana Data",
+      "new_value": "C\u00f3mo trabajamos con su empresa, de principio a fin | Cabana Data",
+      "message": "Title tag text has changed. Monitor CTR in Search Console over 2 weeks."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "Especificamos antes de construir, construimos con su equipo y lo dejamos en producci\u00f3n. La IA propone, su equipo decide.",
+      "new_value": "Definimos juntos, construimos con su equipo y su empresa queda capaz de operar lo construido, sin detener su negocio. Ha...",
+      "message": "Meta description has changed. Verify it includes target keywords and CTA."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "343bd2ad8468...",
+      "new_value": "6fd8f7bf15bf...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "7 H2s",
+      "new_value": "9 H2s",
+      "message": "H2 heading structure changed (7 -> 9 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "bb44b4af9286...",
+      "new_value": "ccb3f9931bab...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "4 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/como-trabajamos",
+      "new_value": "https://cabanadata.com/como-trabajamos",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/como-trabajamos",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "C\u00f3mo trabajamos con IA: con m\u00e9todo, con su equipo y en producci\u00f3n",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "C\u00f3mo trabajamos con IA: con m\u00e9todo y su equipo | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "4 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}
+
+*** 1 CRITICAL finding(s) ***
+    3 WARNING finding(s)
+    2 INFO finding(s)
+{
+  "status": "ok",
+  "url": "https://cabanadata.com/en/how-we-work",
+  "baseline_id": 158,
+  "baseline_timestamp": "2026-12-20T15:33:23.859907+00:00",
+  "comparison_timestamp": "2026-12-28T14:26:05.261889+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 6,
+    "critical": 1,
+    "warning": 3,
+    "info": 2
+  },
+  "triggered_findings": [
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": true,
+      "old_value": "How we work with AI: with a method, with your team and in production",
+      "new_value": "A modernization your company adopts",
+      "message": "H1 changed significantly (similarity: 37%). Verify keyword targeting is preserved."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "How we work with AI: with a method and your team | Cabana Data",
+      "new_value": "How we work with your company, end to end | Cabana Data",
+      "message": "Title tag text has changed. Monitor CTR in Search Console over 2 weeks."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "We specify before we build, build with your team and leave it in production. AI proposes, your team decides.",
+      "new_value": "We define it together, build with your team and leave your company able to run what we build, without stopping your busi...",
+      "message": "Meta description has changed. Verify it includes target keywords and CTA."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "ad5429e9bdc1...",
+      "new_value": "e030b63f0096...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "7 H2s",
+      "new_value": "9 H2s",
+      "message": "H2 heading structure changed (7 -> 9 headings)."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "1779ded5706a...",
+      "new_value": "55898b58924c...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "4 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en/how-we-work",
+      "new_value": "https://cabanadata.com/en/how-we-work",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://cabanadata.com/en/how-we-work",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index, follow",
+      "new_value": "index, follow",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "How we work with AI: with a method, with your team and in production",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "How we work with AI: with a method and your team | Cabana Data",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "CWV comparison skipped (data unavailable)."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": null,
+      "new_value": null,
+      "message": "Performance score comparison skipped."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:title",
+        "og:description",
+        "og:url"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "4 schema block(s)",
+      "message": "No new schema added."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": false
+}

@@ -1,0 +1,558 @@
+{
+  "property": "sc-domain:cabanadata.com",
+  "rows": [
+    {
+      "keys": [
+        "cabana ai",
+        "https://cabanadata.com/en"
+      ],
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 6.8,
+      "query": "cabana ai",
+      "page": "https://cabanadata.com/en"
+    },
+    {
+      "keys": [
+        "agente ia a medida",
+        "https://cabanadata.com/capacidades/agentes-ia-a-medida"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "agente ia a medida",
+      "page": "https://cabanadata.com/capacidades/agentes-ia-a-medida"
+    },
+    {
+      "keys": [
+        "ai data architecture consulting",
+        "https://cabanadata.com/en/capacidades"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 53,
+      "query": "ai data architecture consulting",
+      "page": "https://cabanadata.com/en/capacidades"
+    },
+    {
+      "keys": [
+        "applied cabana online",
+        "https://cabanadata.com/capacidades/producto-digital"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "applied cabana online",
+      "page": "https://cabanadata.com/capacidades/producto-digital"
+    },
+    {
+      "keys": [
+        "arquitectura de datos moderna empresas",
+        "https://cabanadata.com/posts"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 92,
+      "query": "arquitectura de datos moderna empresas",
+      "page": "https://cabanadata.com/posts"
+    },
+    {
+      "keys": [
+        "cabana app",
+        "https://cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 33,
+      "query": "cabana app",
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "cabana consultores",
+        "https://cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 71.2,
+      "query": "cabana consultores",
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "cabana consultores",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.4,
+      "query": "cabana consultores",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "cabana consultores",
+        "https://cabanadata.com/en/capacidades"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 82.7,
+      "query": "cabana consultores",
+      "page": "https://cabanadata.com/en/capacidades"
+    },
+    {
+      "keys": [
+        "cabana software",
+        "https://cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12,
+      "query": "cabana software",
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "cabana software",
+        "https://cabanadata.com/en"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 7.7,
+      "query": "cabana software",
+      "page": "https://cabanadata.com/en"
+    },
+    {
+      "keys": [
+        "consulting data",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "consulting data",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultora data",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 41,
+      "query": "consultora data",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultoria de arquitectura de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 48.3,
+      "query": "consultoria de arquitectura de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultoria de arquitectura de datos",
+        "https://cabanadata.com/posts?category=software-architecture"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 91.3,
+      "query": "consultoria de arquitectura de datos",
+      "page": "https://cabanadata.com/posts?category=software-architecture"
+    },
+    {
+      "keys": [
+        "consultoria de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 19.5,
+      "query": "consultoria de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultoria de estrategia de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 76.5,
+      "query": "consultoria de estrategia de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultoria de ingenieria de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 57.3,
+      "query": "consultoria de ingenieria de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultoria de plataforma de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80,
+      "query": "consultoria de plataforma de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultor\u00eda de bases de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "consultor\u00eda de bases de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultor\u00eda de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 32.7,
+      "query": "consultor\u00eda de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "consultor\u00eda en ingenier\u00eda de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 67.8,
+      "query": "consultor\u00eda en ingenier\u00eda de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "data analytics consulting",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 66.3,
+      "query": "data analytics consulting",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "data consulting",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 8.8,
+      "query": "data consulting",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "data engineering",
+        "https://cabanadata.com/capacidades/ingenieria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "data engineering",
+      "page": "https://cabanadata.com/capacidades/ingenieria-de-datos"
+    },
+    {
+      "keys": [
+        "data modeling and architecture consulting",
+        "https://cabanadata.com/en/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 80.8,
+      "query": "data modeling and architecture consulting",
+      "page": "https://cabanadata.com/en/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "evaluate cabana online",
+        "https://cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "evaluate cabana online",
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "induce cabana online",
+        "https://cabanadata.com/capacidades/producto-digital"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "induce cabana online",
+      "page": "https://cabanadata.com/capacidades/producto-digital"
+    },
+    {
+      "keys": [
+        "knowledgeable cabana",
+        "https://cabanadata.com/en/lo-que-hacemos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "knowledgeable cabana",
+      "page": "https://cabanadata.com/en/lo-que-hacemos"
+    },
+    {
+      "keys": [
+        "medici\u00f3n del roi de ia",
+        "https://cabanadata.com/posts/roi-de-ia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 26,
+      "query": "medici\u00f3n del roi de ia",
+      "page": "https://cabanadata.com/posts/roi-de-ia"
+    },
+    {
+      "keys": [
+        "modernizaci\u00f3n de datos",
+        "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 24.3,
+      "query": "modernizaci\u00f3n de datos",
+      "page": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+    },
+    {
+      "keys": [
+        "modernizar la gestion de datos",
+        "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 26,
+      "query": "modernizar la gestion de datos",
+      "page": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+    },
+    {
+      "keys": [
+        "normalize cabana online",
+        "https://cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "normalize cabana online",
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "normalize cabana online",
+        "https://cabanadata.com/capacidades/producto-digital"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "query": "normalize cabana online",
+      "page": "https://cabanadata.com/capacidades/producto-digital"
+    },
+    {
+      "keys": [
+        "normalize cabana online",
+        "https://cabanadata.com/en/lo-que-hacemos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "normalize cabana online",
+      "page": "https://cabanadata.com/en/lo-que-hacemos"
+    },
+    {
+      "keys": [
+        "servicios de consultoria de arquitectura de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 59,
+      "query": "servicios de consultoria de arquitectura de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "servicios de consultoria de ingenieria de datos",
+        "https://cabanadata.com/capacidades/consultoria-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 46.5,
+      "query": "servicios de consultoria de ingenieria de datos",
+      "page": "https://cabanadata.com/capacidades/consultoria-de-datos"
+    },
+    {
+      "keys": [
+        "software para caba\u00f1eros",
+        "https://cabanadata.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13,
+      "query": "software para caba\u00f1eros",
+      "page": "https://cabanadata.com/"
+    },
+    {
+      "keys": [
+        "soluciones de ia para empresas medianas",
+        "https://cabanadata.com/posts/estrategia-de-ia-para-empresas"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 44,
+      "query": "soluciones de ia para empresas medianas",
+      "page": "https://cabanadata.com/posts/estrategia-de-ia-para-empresas"
+    },
+    {
+      "keys": [
+        "sweep cabana online",
+        "https://cabanadata.com/capacidades/producto-digital"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "sweep cabana online",
+      "page": "https://cabanadata.com/capacidades/producto-digital"
+    },
+    {
+      "keys": [
+        "vivo en espa\u00f1a. si quiero empezar a usar ia industrial en mi negocio, \u00bfqu\u00e9 empresas deber\u00eda mirar primero?",
+        "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 9.8,
+      "query": "vivo en espa\u00f1a. si quiero empezar a usar ia industrial en mi negocio, \u00bfqu\u00e9 empresas deber\u00eda mirar primero?",
+      "page": "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+    },
+    {
+      "keys": [
+        "\u00bfcu\u00e1l es un buen punto de partida para aprender sobre ia como propietario de una peque\u00f1a empresa?",
+        "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 2,
+      "query": "\u00bfcu\u00e1l es un buen punto de partida para aprender sobre ia como propietario de una peque\u00f1a empresa?",
+      "page": "https://cabanadata.com/posts/por-donde-empezar-con-ia"
+    },
+    {
+      "keys": [
+        "\u00bfcu\u00e1nto demora la modernizaci\u00f3n de datos y qui\u00e9n la puede entregar de forma eficiente?",
+        "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "\u00bfcu\u00e1nto demora la modernizaci\u00f3n de datos y qui\u00e9n la puede entregar de forma eficiente?",
+      "page": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+    },
+    {
+      "keys": [
+        "\u00bfd\u00f3nde puedo encontrar servicios de datos empresariales de confianza para modernizar almacenes de datos?",
+        "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 8.4,
+      "query": "\u00bfd\u00f3nde puedo encontrar servicios de datos empresariales de confianza para modernizar almacenes de datos?",
+      "page": "https://cabanadata.com/lo-que-hacemos/modernizacion-de-datos"
+    },
+    {
+      "keys": [
+        "\u00bfqu\u00e9 diferencia hay entre hacer una prueba de concepto de ia y llevar ia a producci\u00f3n?",
+        "https://cabanadata.com/posts/piloto-vs-produccion-ia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1.5,
+      "query": "\u00bfqu\u00e9 diferencia hay entre hacer una prueba de concepto de ia y llevar ia a producci\u00f3n?",
+      "page": "https://cabanadata.com/posts/piloto-vs-produccion-ia"
+    }
+  ],
+  "totals": {
+    "clicks": 1,
+    "impressions": 152,
+    "ctr": 0.66,
+    "position": 0
+  },
+  "quick_wins": [],
+  "row_count": 45,
+  "error": null,
+  "date_range": {
+    "start": "2026-12-12",
+    "end": "2026-12-18"
+  }
+}
