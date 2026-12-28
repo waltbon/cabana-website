@@ -1526,9 +1526,9 @@
     "featured": "Latest",
     "readArticle": "Read article",
     "needs": {
-      "decide": "Decide where to start",
-      "prepare": "Prepare data and architecture",
-      "justify": "Make the case to the board",
+      "decide": "Decide where to invest first",
+      "prepare": "Review data and architecture",
+      "justify": "Build the investment case",
       "produce": "Take AI to production"
     },
     "empty": "No articles found",

@@ -1526,9 +1526,9 @@
     "featured": "Más reciente",
     "readArticle": "Leer artículo",
     "needs": {
-      "decide": "Decidir por dónde empezar",
-      "prepare": "Preparar datos y arquitectura",
-      "justify": "Convencer a la junta",
+      "decide": "Decidir dónde invertir primero",
+      "prepare": "Revisar datos y arquitectura",
+      "justify": "Preparar el caso de inversión",
       "produce": "Llevar IA a producción"
     },
     "empty": "No se encontraron artículos",

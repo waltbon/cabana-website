@@ -58683,7 +58683,7 @@
                           "fontSize": 28,
                           "fontWeight": "700",
                           "lineHeight": 1.2,
-                          "content": "Decidir por dónde empezar",
+                          "content": "Decidir dónde invertir primero",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -58968,7 +58968,7 @@
                           "fontSize": 28,
                           "fontWeight": "700",
                           "lineHeight": 1.2,
-                          "content": "Preparar datos y arquitectura",
+                          "content": "Revisar datos y arquitectura",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -59318,7 +59318,7 @@
                           "fontSize": 28,
                           "fontWeight": "700",
                           "lineHeight": 1.2,
-                          "content": "Convencer a la junta",
+                          "content": "Preparar el caso de inversión",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -60144,7 +60144,7 @@
                           "fontSize": 24,
                           "fontWeight": "700",
                           "lineHeight": 1.2,
-                          "content": "Decidir por dónde empezar",
+                          "content": "Decidir dónde invertir primero",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -60402,7 +60402,7 @@
                           "fontSize": 24,
                           "fontWeight": "700",
                           "lineHeight": 1.2,
-                          "content": "Preparar datos y arquitectura",
+                          "content": "Revisar datos y arquitectura",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -60716,7 +60716,7 @@
                           "fontSize": 24,
                           "fontWeight": "700",
                           "lineHeight": 1.2,
-                          "content": "Convencer a la junta",
+                          "content": "Preparar el caso de inversión",
                           "textGrowth": "fixed-width"
                         },
                         {
