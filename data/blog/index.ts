@@ -4,13 +4,13 @@ export const POSTS: Post[] = [
     {
         slug: "infraestructura-que-no-esta-lista-para-ia",
         date: "2026-05-17T06:25:00",
-        modified: "2026-05-17T06:25:00",
+        modified: "2026-12-28T06:25:00",
         author: 'Walter Bonilla',
         category: 'ai',
         type: 'opinion',
-        title: "¿Su infraestructura está lista para IA?",
-        excerpt: "La junta pide resultados con IA y la infraestructura actual no los aguanta. Estos son los 3 cambios que conviene hacer primero.",
-        featuredMediaSourceUrl: '/blog/infraestructura-que-no-esta-lista-para-ia.webp',
+        title: "Infraestructura para IA: 3 cambios en paralelo",
+        excerpt: "Su infraestructura puede modernizarse mientras su primer caso de IA avanza. Vea qué revisar, 3 cambios que mejoran la operación y cómo ordenar el trabajo.",
+        featuredMediaSourceUrl: null,
     },
     {
         slug: "inversion-en-ia",
