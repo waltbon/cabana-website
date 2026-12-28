@@ -136,7 +136,7 @@ Frame `Components` del `.pen`:
 | `Input Field` | — (label + input) | `components/ui/input.tsx`, `label.tsx`, `form.tsx` |
 | `Select` | — (trigger con valor y chevron) | `components/ui/select.tsx` |
 | `Card` | — (icono, título, descripción) | `components/ui/card.tsx` |
-| `Post Card` | — (imagen, categoría, título, extracto, fecha) | `components/posts/post-card.tsx` |
+| `Post Card` | — (imagen o palabra clave, categoría, título, extracto, fecha) | `components/posts/post-card.tsx` |
 | `Icon Wrapper` | `sm`, `md`, `lg`, `gradient` | utilidades `.icon-wrapper-*` en `globals.css` |
 | `Feature Item` | `Numbered` (línea con acento `cabana-green` + número en `primary`; el número se puede ocultar), `Icon` (icono lucide en recuadro con borde de 1 px junto al título) | `components/feature-item.tsx` |
 | `Nav` | `Con franja de contacto` (correo y teléfono sobre el menú) | `app/[locale]/_components/nav.tsx`, `components/nav/*`, `menu.config.ts` |
