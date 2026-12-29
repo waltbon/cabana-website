@@ -3,13 +3,9 @@ import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
 import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
-import { PromiseSection } from "./_components/promise-section";
+import { SolutionSection } from "./_components/solution-section";
 import { DeliverablesSection } from "./_components/deliverables-section";
 import { ProcessSection } from "./_components/process-section";
-import { PrincipleSection } from "./_components/principle-section";
-import { ClientTimeSection } from "./_components/client-time-section";
-import { PricingSection } from "./_components/pricing-section";
-import { NotForSection } from "./_components/not-for-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
 import { FinalCTASection } from "./_components/final-cta-section";
 
@@ -121,13 +117,9 @@ export default async function AIFirstMovePage({
       ))}
       <HeroSection />
       <MomentSection />
-      <PromiseSection />
+      <SolutionSection />
       <DeliverablesSection />
       <ProcessSection />
-      <PrincipleSection />
-      <ClientTimeSection />
-      <PricingSection />
-      <NotForSection />
       <FaqSection />
       <FinalCTASection />
     </>
