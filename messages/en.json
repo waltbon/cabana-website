@@ -1955,137 +1955,138 @@
   },
   "aiFirstMove": {
     "meta": {
-      "title": "AI First Move: take your first AI use case to production | Cabana Data",
-      "description": "In 10 weeks, your first AI use case in production and the investment case to take the rest to the board, built with your team.",
-      "ogTitle": "AI First Move: your first AI use case, working",
-      "ogDescription": "An AI use case in production, built with your team, and the evidence to fund the next ones.",
+      "title": "AI First Move: first AI use case in production | Cabana Data",
+      "description": "An engineering service that takes one AI use case to production in 10 weeks, with specialists in architecture, data and AI.",
+      "ogTitle": "AI First Move: the first AI use case in production, custom-built",
+      "ogDescription": "A custom AI solution, integrated into the operation and ready to grow.",
       "serviceType": "First AI use case in production",
       "breadcrumbHome": "Home"
     },
     "hero": {
-      "eyebrow": "First AI use case in production",
-      "title": "AI First Move: take your first AI use case to production",
-      "subtitle": "In 10 weeks you have the first use case running and the investment case to take the rest to the board, built with your team and with numbers from your own operation.",
+      "eyebrow": "Custom AI, built by specialists",
+      "title": "AI First Move: the first AI use case in production, custom-built",
+      "subtitle": "AI First Move is an engineering service that takes one AI use case from definition to daily operation. It lasts 10 weeks and ends with the solution running and the evidence to decide on the next investment.",
       "facts": [
-        "10 weeks, in two cycles",
-        "Built with your team, with data that already exists",
-        "Ends in production, run by your team"
+        "Solutions architecture, data engineering and AI development",
+        "One use case, from start to finish",
+        "10 weeks"
       ],
       "ctaPrimary": "Talk to an expert",
-      "ctaSecondary": "See what's included",
+      "ctaSecondary": "See the solution",
       "imageAlt": "Illustration of a road from a use case in production, run by your team, to an investment case presented to the board."
     },
     "moment": {
-      "title": "When the use case is chosen and <k>approval</k> is pending",
-      "body": [
-        "The decision-maker has already chosen the use case. Approval for a larger project is pending, and the board needs evidence to give it.",
-        "AI First Move gives you that evidence: a real use case in your operation and the numbers to fund the next ones. For example, automating the analysis behind a decision that is made by hand today."
-      ],
-      "bridge": "Ruta de Datos e IA tells you where to invest first. AI First Move gets the use case you've already chosen under way."
+      "eyebrow": "The problem",
+      "title": "Putting an AI use case into operation takes <k>more than a model</k>",
+      "body": "Once the use case is chosen, the engineering work begins. Data has to be brought together from several systems and documents, results have to be something a person can review, and the solution has to be ready for more people to use over time. Each part requires a different specialty, and all of them must work on the same use case."
     },
-    "promise": {
-      "title": "What you have <k>at the end</k>",
+    "solution": {
+      "eyebrow": "The solution",
+      "title": "An AI solution <k>integrated into the operation</k>, with control and room to grow",
+      "intro": "The solution brings together information spread across systems and documents, analyzes it and delivers an answer or a recommendation with its supporting evidence. The decision-maker receives it ready to use, reviews it and decides what to do.",
       "items": [
-        "An AI use case running in production, operated by your team.",
-        "An investment case you can defend before the board or headquarters, with numbers from your own operation."
+        {
+          "title": "Custom-built",
+          "body": "The design starts from each company's data, rules and way of working."
+        },
+        {
+          "title": "With control",
+          "body": "Use is internal, and a person approves before anything is sent, a record is changed or money is moved."
+        },
+        {
+          "title": "Ready to grow",
+          "body": "The delivery includes the architecture and the steps to extend it."
+        }
+      ]
+    },
+    "example": {
+      "body": [
+        "For example, an engineering and construction company keeps thousands of contracts, specifications and site reports as PDFs, many of them scanned. A keyword search doesn't find what is inside an image or what was written in different terms.",
+        "The solution extracts the text from those files, organizes it by topic and prepares it so that a language model can search it by meaning. An engineer asks: \"How were water leaks resolved on previous projects?\" She receives an answer with the related passages and the document and page each one came from."
       ],
-      "illustrationAlt": "Illustration of a road from a use case in production, run by your team, to an investment case presented to the board."
+      "label": "Illustrative example. Not an actual client."
     },
     "deliverables": {
-      "title": "What you <k>get</k>",
+      "eyebrow": "What you get",
+      "title": "A <k>working solution</k> and the basis for the next investment",
       "items": [
         {
           "title": "A use case in production",
-          "body": "Built with your team's participation. At the end, your people can operate it."
+          "body": "The solution is in use, and the company's team is able to operate it."
         },
         {
-          "title": "The use case definition",
-          "body": "The scope of the use case, documented and approved with you before building."
+          "title": "An investment case for the next stage",
+          "body": "This is the document that explains what is worth building after the first use case, with a broader, longer-term view. It includes the architecture, the effort, the order of the steps and the estimated return. It is prepared with the results of the first use case, so the board can evaluate a larger investment with evidence from the company itself."
         },
         {
-          "title": "The investment case",
-          "body": "Target architecture, effort, sequence and estimated return, calculated on the real evidence from the use case built."
-        },
-        {
-          "title": "Preparation to present it",
-          "body": "A session to prepare whoever will present the investment case inside the company."
+          "title": "Presentation to leadership or the board",
+          "body": "In a working session with the person who will present the investment case, we define what to show, how to explain the results and how to support the proposed investment."
         }
       ]
     },
     "process": {
-      "title": "How it works: two cycles, <k>10 weeks</k>",
-      "cycles": [
+      "eyebrow": "How it works",
+      "title": "<k>10 weeks</k>, from definition to investment case",
+      "steps": [
         {
-          "label": "Cycle 1 · Weeks 1 to 7",
-          "title": "Build",
-          "body": "In the first week we confirm the use case is viable with your data. Then we build it with the participation of your technical team and put it in production."
+          "title": "Definition",
+          "body": "We check with real data whether the use case is viable, and the scope is agreed."
         },
         {
-          "label": "Cycle 2 · Weeks 8 to 10",
+          "title": "Build",
+          "body": "The solution is developed together with a technical person from the company and put into production."
+        },
+        {
           "title": "Investment case",
-          "body": "We turn the evidence from the use case built into the argument to fund the next ones, and we prepare whoever will present it."
+          "body": "The results are analyzed and the next investment is defined, ready to be presented."
+        }
+      ]
+    },
+    "team": {
+      "title": "The team",
+      "intro": "Four specialties work on the same use case:",
+      "items": [
+        {
+          "title": "Solutions architect",
+          "body": "Defines the use case, designs the solution and prepares the investment case."
+        },
+        {
+          "title": "Data engineer",
+          "body": "Connects and prepares the information, and takes the solution to production."
+        },
+        {
+          "title": "AI developer",
+          "body": "Builds the analysis, the answers and the tool where people consult them."
+        },
+        {
+          "title": "Delivery lead",
+          "body": "Coordinates the timeline, the reviews and the communication."
         }
       ],
-      "differentiator": "What we build stays running: it ends in production, with your team operating it."
-    },
-    "principle": {
-      "title": "A person on your team <k>approves</k>",
-      "body": "In the first use case, AI reads, recommends or drafts, and a person on your team approves before any action takes effect. That's how it reaches production in 10 weeks without opening a risk you later have to explain to the board.",
-      "items": [
-        "A person approves before sending, changing records or moving money.",
-        "It's used by people in your company, not by customers or third parties."
-      ]
-    },
-    "clientTime": {
-      "title": "How much <k>time</k> it asks of your team",
-      "body": "One technical person, a few hours a week. Our team does the build, and your technical person takes part so they can operate the use case."
-    },
-    "pricing": {
-      "title": "<k>Clear</k> timeline and scope",
-      "duration": "10 weeks, in two cycles",
-      "scope": "One small or medium use case, with data that already exists and is accessible"
-    },
-    "notFor": {
-      "title": "When AI First Move <k>isn't</k> the starting point",
-      "items": [
-        "If the decision-maker hasn't chosen an idea yet, or there are several unranked ones, the starting point is Ruta de Datos e IA.",
-        "If you already have the decision, budget and mandate, a direct project is a better fit.",
-        "If your data isn't accessible today, a Data modernization project should come first.",
-        "If you need a large use case or several at once, we quote it separately."
-      ]
+      "continuity": "Whoever takes the first call stays on the project to the end.",
+      "proofTitle": "Another AI solution we built",
+      "proof": "An assistant for a marketing consultancy. Finding an answer across hundreds of studies went from 90 minutes to 30 seconds, and 130 people use it every day."
     },
     "faq": {
       "title": "<k>Frequently</k> asked questions",
       "items": [
         {
-          "question": "Why invest in a single use case?",
-          "answer": "Because the working use case and the investment case are the evidence your board needs to evaluate the next ones."
+          "question": "How is it different from a simple automation?",
+          "answer": "A simple automation connects tools and follows fixed rules. AI First Move solves a use case that needs prepared data from several systems or documents, custom AI logic and a tool for using it every day."
         },
         {
-          "question": "How many people from my team need to take part?",
-          "answer": "One technical person, a few hours a week. Our team does the build."
+          "question": "Is Ruta de Datos e IA needed first?",
+          "answer": "No. AI First Move is for companies that have already chosen the use case. When there are several ideas and one still has to be chosen, Ruta de Datos e IA shows which ones the data supports today and where to invest first."
         },
         {
-          "question": "Can you include a second use case?",
-          "answer": "AI First Move is one use case. A second one is a separate program, with its own scope."
-        },
-        {
-          "question": "Do I have to do Ruta de Datos e IA first?",
-          "answer": "No. If the decision-maker has already chosen the idea, you can start directly with AI First Move. If there are several unranked ideas, Ruta de Datos e IA is the best starting point."
-        },
-        {
-          "question": "Do you need to build data infrastructure?",
-          "answer": "No. The use case uses data that already exists and is accessible. If your data isn't ready, a Data modernization project should come first."
-        },
-        {
-          "question": "Why does a person approve what the AI proposes?",
-          "answer": "Because it's how you reach production in 10 weeks without opening risks with customers, records or money."
+          "question": "What if a larger project is already approved?",
+          "answer": "We quote it directly, as a custom project."
         }
       ]
     },
     "cta": {
       "title": "Let's take the use case you've chosen to production",
-      "body": "An expert reviews your use case and tells you whether it can start now or what still needs to be prepared.",
+      "body": "On the call, an expert reviews the use case and tells you whether it can start now or what still needs to be prepared.",
       "button": "Talk to an expert"
     }
   },

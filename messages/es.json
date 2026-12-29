@@ -1964,137 +1964,138 @@
   },
   "aiFirstMove": {
     "meta": {
-      "title": "AI First Move: lleve su primer caso de IA a producción | Cabana Data",
-      "description": "En 10 semanas, su primer caso de IA en producción y el caso de inversión para llevar el resto a junta, construido con su equipo.",
-      "ogTitle": "AI First Move: su primer caso de IA, funcionando",
-      "ogDescription": "Un caso de IA en producción, construido con su equipo, y la evidencia para financiar los siguientes.",
+      "title": "AI First Move: primer caso de IA en producción | Cabana Data",
+      "description": "Servicio de ingeniería que lleva un caso de uso de IA a producción en 10 semanas, con especialistas en arquitectura, datos e IA.",
+      "ogTitle": "AI First Move: el primer caso de IA en producción, construido a la medida",
+      "ogDescription": "Una solución de IA a la medida, integrada a la operación y preparada para crecer.",
       "serviceType": "Primer caso de IA en producción",
       "breadcrumbHome": "Inicio"
     },
     "hero": {
-      "eyebrow": "Primer caso de IA en producción",
-      "title": "AI First Move: lleve su primer caso de IA a producción",
-      "subtitle": "En 10 semanas tiene el primer caso funcionando y el caso de inversión para llevar el resto a junta, construido con su equipo y con números de su propia operación.",
+      "eyebrow": "IA a la medida, construida por especialistas",
+      "title": "AI First Move: el primer caso de IA en producción, construido a la medida",
+      "subtitle": "AI First Move es un servicio de ingeniería que lleva un caso de uso de IA desde la definición hasta la operación diaria. Dura 10 semanas y termina con la solución funcionando y con la evidencia para decidir la siguiente inversión.",
       "facts": [
-        "10 semanas, en dos ciclos",
-        "Construido con su equipo, con datos que ya existen",
-        "Termina en producción, operado por su equipo"
+        "Arquitectura de soluciones, ingeniería de datos y desarrollo de IA",
+        "Un caso de uso, de principio a fin",
+        "10 semanas"
       ],
       "ctaPrimary": "Hablar con un experto",
-      "ctaSecondary": "Ver qué incluye",
+      "ctaSecondary": "Conocer la solución",
       "imageAlt": "Ilustración de un camino del caso de uso en producción, operado por su equipo, al caso de inversión presentado ante la junta."
     },
     "moment": {
-      "title": "Cuando el caso está elegido y falta <k>la aprobación</k>",
-      "body": [
-        "Quien decide ya eligió el caso. Falta la aprobación de un proyecto más grande, y para darla la junta necesita evidencia.",
-        "AI First Move le da esa evidencia: un caso real en su operación y los números para financiar los siguientes. Por ejemplo, automatizar el análisis de una decisión que hoy se toma a mano."
-      ],
-      "bridge": "Ruta de Datos e IA le dice dónde invertir primero. AI First Move pone en marcha el caso que ya eligió."
+      "eyebrow": "El problema",
+      "title": "Llevar un caso de IA a la operación exige <k>más que un modelo</k>",
+      "body": "Cuando el caso ya está elegido, empieza el trabajo de ingeniería. Hay que reunir datos de varios sistemas y documentos, obtener resultados que una persona pueda revisar y preparar la solución para que la usen más personas con el tiempo. Cada parte requiere una especialidad distinta, y todas deben trabajar sobre el mismo caso."
     },
-    "promise": {
-      "title": "Lo que tiene <k>al terminar</k>",
+    "solution": {
+      "eyebrow": "La solución",
+      "title": "Una solución de IA <k>integrada a la operación</k>, con control y capacidad de ampliarse",
+      "intro": "La solución reúne información que está dispersa en sistemas y documentos, la analiza y entrega una respuesta o una recomendación con su sustento. Quien decide la recibe lista, la revisa y define qué hacer.",
       "items": [
-        "Un caso de IA funcionando en producción, que su equipo opera.",
-        "Un caso de inversión que puede defender ante junta directiva o casa matriz, con números de su propia operación."
+        {
+          "title": "A la medida",
+          "body": "El diseño parte de los datos, las reglas y la forma de trabajo de cada empresa."
+        },
+        {
+          "title": "Con control",
+          "body": "El uso es interno, y una persona aprueba antes de enviar algo, modificar un registro o mover dinero."
+        },
+        {
+          "title": "Preparada para crecer",
+          "body": "La entrega incluye la arquitectura y los pasos para ampliarla."
+        }
+      ]
+    },
+    "example": {
+      "body": [
+        "Por ejemplo, una empresa de ingeniería y construcción guarda miles de contratos, especificaciones e informes de obra en PDF, muchos de ellos escaneados. Una búsqueda por palabras no encuentra lo que está en una imagen ni lo que se escribió con otros términos.",
+        "La solución extrae el texto de esos archivos, lo organiza por tema y lo prepara para que un modelo de lenguaje lo consulte por su significado. Una ingeniera pregunta: «¿Cómo se resolvieron las filtraciones en obras anteriores?». Recibe una respuesta con los fragmentos relacionados y el documento y la página de donde salió cada uno."
       ],
-      "illustrationAlt": "Ilustración de un camino del caso de uso en producción, operado por su equipo, al caso de inversión presentado ante la junta."
+      "label": "Ejemplo ilustrativo. No corresponde a un cliente."
     },
     "deliverables": {
-      "title": "Qué <k>recibe</k>",
+      "eyebrow": "Lo que recibe",
+      "title": "Una <k>solución funcionando</k> y la base para la siguiente inversión",
       "items": [
         {
-          "title": "Un caso de uso en producción",
-          "body": "Construido con la participación de su equipo. Al terminar, su gente queda capaz de operarlo."
+          "title": "Caso de uso en producción",
+          "body": "La solución queda en uso, y el equipo de la empresa, capaz de operarla."
         },
         {
-          "title": "La definición del caso",
-          "body": "El alcance del caso, documentado y aprobado con usted antes de construir."
+          "title": "Caso de inversión para la siguiente etapa",
+          "body": "Es el documento que explica qué conviene construir después del primer caso, con una visión más amplia y de mayor plazo. Incluye la arquitectura, el esfuerzo, el orden de los pasos y el retorno estimado. Se elabora con los resultados del primer caso, y así la junta puede evaluar una inversión mayor con evidencia de la propia empresa."
         },
         {
-          "title": "El caso de inversión",
-          "body": "Arquitectura destino, esfuerzo, secuencia y retorno estimado, calculados sobre la evidencia real del caso construido."
-        },
-        {
-          "title": "Preparación para presentarlo",
-          "body": "Una sesión para preparar a quien presentará el caso de inversión dentro de la empresa."
+          "title": "Presentación ante la dirección o la junta",
+          "body": "En una sesión de trabajo se define, con la persona que presentará el caso de inversión, qué mostrar, cómo explicar los resultados y cómo sustentar la inversión propuesta."
         }
       ]
     },
     "process": {
-      "title": "Cómo funciona: dos ciclos, <k>10 semanas</k>",
-      "cycles": [
+      "eyebrow": "Cómo funciona",
+      "title": "<k>10 semanas</k>, de la definición al caso de inversión",
+      "steps": [
         {
-          "label": "Ciclo 1 · Semanas 1 a 7",
-          "title": "Construcción",
-          "body": "En la primera semana confirmamos que el caso es viable con sus datos. Después lo construimos con la participación de su equipo técnico y lo ponemos en producción."
+          "title": "Definición",
+          "body": "Se revisa con datos reales si el caso es viable y se acuerda el alcance."
         },
         {
-          "label": "Ciclo 2 · Semanas 8 a 10",
+          "title": "Construcción",
+          "body": "Se desarrolla la solución junto con una persona técnica de la empresa y se pone en producción."
+        },
+        {
           "title": "Caso de inversión",
-          "body": "Convertimos la evidencia del caso construido en el argumento para financiar los siguientes, y preparamos a quien lo presentará."
+          "body": "Se analizan los resultados y se define la siguiente inversión, lista para presentarla."
+        }
+      ]
+    },
+    "team": {
+      "title": "El equipo",
+      "intro": "Cuatro especialidades trabajan sobre el mismo caso:",
+      "items": [
+        {
+          "title": "Arquitecto de soluciones",
+          "body": "Define el caso, diseña la solución y elabora el caso de inversión."
+        },
+        {
+          "title": "Ingeniero de datos",
+          "body": "Conecta y prepara la información, y lleva la solución a producción."
+        },
+        {
+          "title": "Desarrollador de IA",
+          "body": "Construye el análisis, las respuestas y la herramienta donde se consultan."
+        },
+        {
+          "title": "Líder de entrega",
+          "body": "Coordina el plazo, las revisiones y la comunicación."
         }
       ],
-      "differentiator": "Lo que construimos se queda funcionando: termina en producción, con su equipo operándolo."
-    },
-    "principle": {
-      "title": "Una persona de su equipo <k>aprueba</k>",
-      "body": "En el primer caso, la IA lee, recomienda o redacta, y una persona de su equipo aprueba antes de cualquier acción con efecto. Así llega a producción en 10 semanas sin abrir un riesgo que después tenga que explicar en junta.",
-      "items": [
-        "Una persona aprueba antes de enviar, modificar registros o mover dinero.",
-        "La usan personas de su empresa, no clientes ni terceros."
-      ]
-    },
-    "clientTime": {
-      "title": "Cuánto <k>tiempo</k> pide a su equipo",
-      "body": "Una persona técnica, unas horas por semana. La construcción la hace nuestro equipo, y su persona técnica participa para quedar capaz de operar el caso."
-    },
-    "pricing": {
-      "title": "Plazo y alcance <k>claros</k>",
-      "duration": "10 semanas, en dos ciclos",
-      "scope": "Un caso de uso de tamaño pequeño o mediano, con datos que ya existen y son accesibles"
-    },
-    "notFor": {
-      "title": "Cuándo AI First Move <k>no es</k> el punto de partida",
-      "items": [
-        "Si todavía no hay una idea elegida por quien decide, o hay varias sin ordenar, el punto de partida es Ruta de Datos e IA.",
-        "Si ya tiene decisión, presupuesto y mandato, conviene un proyecto directo.",
-        "Si sus datos no son accesibles hoy, primero conviene un proyecto de Modernización de datos.",
-        "Si necesita un caso grande o varios a la vez, lo cotizamos a medida."
-      ]
+      "continuity": "Quien atiende la primera llamada sigue en el proyecto hasta el final.",
+      "proofTitle": "Otra solución de IA que construimos",
+      "proof": "Un asistente para una consultoría de marketing. Encontrar una respuesta en cientos de estudios pasó de 90 minutos a 30 segundos, y lo usan 130 personas cada día."
     },
     "faq": {
       "title": "Preguntas <k>frecuentes</k>",
       "items": [
         {
-          "question": "¿Por qué invertir en un solo caso de uso?",
-          "answer": "Porque el caso funcionando y el caso de inversión son la evidencia que su junta necesita para evaluar los siguientes."
+          "question": "¿En qué se diferencia de una automatización sencilla?",
+          "answer": "Una automatización sencilla conecta herramientas y sigue reglas fijas. AI First Move resuelve un caso que necesita datos preparados de varios sistemas o documentos, lógica de IA a la medida y una herramienta para usarlo todos los días."
         },
         {
-          "question": "¿Cuánta gente de mi equipo tiene que participar?",
-          "answer": "Una persona técnica, unas horas por semana. La construcción la hace nuestro equipo."
+          "question": "¿Hace falta Ruta de Datos e IA primero?",
+          "answer": "No. AI First Move es para empresas que ya eligieron el caso. Cuando hay varias ideas y falta elegir, Ruta de Datos e IA muestra cuáles soportan hoy los datos y dónde invertir primero."
         },
         {
-          "question": "¿Pueden incluir un segundo caso?",
-          "answer": "AI First Move es un caso. Un segundo caso es un programa aparte, con su propio alcance."
-        },
-        {
-          "question": "¿Tengo que hacer Ruta de Datos e IA primero?",
-          "answer": "No. Si quien decide ya eligió la idea, puede empezar directamente con AI First Move. Si hay varias ideas sin ordenar, Ruta de Datos e IA es el mejor punto de partida."
-        },
-        {
-          "question": "¿Necesitan construir infraestructura de datos?",
-          "answer": "No. El caso usa datos que ya existen y son accesibles. Si sus datos no están listos, primero conviene un proyecto de Modernización de datos."
-        },
-        {
-          "question": "¿Por qué una persona aprueba lo que propone la IA?",
-          "answer": "Porque es la forma de llegar a producción en 10 semanas sin abrir riesgos con clientes, registros o dinero."
+          "question": "¿Y si ya hay un proyecto más grande aprobado?",
+          "answer": "Se cotiza directamente, a la medida."
         }
       ]
     },
     "cta": {
       "title": "Llevemos a producción el caso que ya eligió",
-      "body": "Un experto revisa su caso y le dice si puede empezar ya o qué falta preparar.",
+      "body": "En la llamada, un experto revisa el caso y le dice si puede empezar ya o qué falta preparar.",
       "button": "Hablar con un experto"
     }
   },
