@@ -1732,7 +1732,7 @@
     "moment": {
       "title": "Every area proposes <k>a different priority</k>",
       "body": [
-        "Sales wants to predict demand. Operations wants to know what each delivery costs. Management asks which products bring in the most margin. All three are good ideas, and there is one budget.",
+        "Sales wants to predict demand. Operations wants to know what each delivery costs. Management asks which products bring in the most margin. All three are good ideas, and there is only one budget.",
         "To put them in order, you need to know whether the data behind each one exists, is complete and can be used. That is what we review, together with your technology team."
       ]
     },
@@ -1817,7 +1817,7 @@
           "body": "Priorities, architecture guidance and the final session with leadership."
         }
       ],
-      "method": "The 3 weeks start once access is granted, interviews are scheduled and the workshop is done, if you include it."
+      "method": "The 3 weeks start once access is granted, interviews are scheduled and, if you include it, the workshop is done."
     },
     "clientTime": {
       "title": "The <k>time</k> it asks of your team",
@@ -1830,11 +1830,11 @@
       "outro": "Our team does the rest of the work."
     },
     "evidence": {
-      "title": "Every result is <k>checked in your systems</k>",
+      "title": "Every result is <k>checked against your systems</k>",
       "items": [
         {
           "title": "With evidence.",
-          "body": "What someone tells us in an interview is checked in the system. What couldn't be checked is reported that way, with what was missing."
+          "body": "What someone tells us in an interview is checked in the system. What couldn't be checked is reported as such, along with what was missing."
         },
         {
           "title": "With a second review.",
@@ -1845,7 +1845,7 @@
           "body": "A solutions architect, a data engineer and a delivery lead take part. Whoever takes your first call stays with you to the end."
         }
       ],
-      "proof": "We have been working since 2018 and have more than 50 data pipelines running in production."
+      "proof": "We have been in business since 2018 and have more than 50 data pipelines running in production."
     },
     "notFor": {
       "title": "When <k>another starting point</k> is a better fit",
@@ -1875,8 +1875,8 @@
           "answer": "You can start with either one. If you aren't interested in AI, the workshop is optional."
         },
         {
-          "question": "What does it add compared with doing it with my own team?",
-          "answer": "Dedicated time, data specialists and an outside view that checks the ideas against your systems. We work alongside your technology area."
+          "question": "What does this service add compared with doing it with my own team?",
+          "answer": "Dedicated time, data specialists and an outside view that checks the ideas against your systems. We work alongside your technology department."
         },
         {
           "question": "What if my data doesn't support anything today?",
