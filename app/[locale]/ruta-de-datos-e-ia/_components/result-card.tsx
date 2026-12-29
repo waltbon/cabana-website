@@ -1,4 +1,5 @@
 import { getImageProps } from "next/image";
+import { CornerDownRight } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 
 /**
@@ -30,7 +31,10 @@ export async function ResultCard() {
 
   return (
     <div className="flex flex-col gap-6">
-      <p className="text-lg font-medium text-foreground">{t("cardIntro")}</p>
+      <p className="flex items-center gap-3 text-xl font-semibold text-foreground md:text-2xl">
+        <CornerDownRight className="size-6 shrink-0 text-primary" aria-hidden />
+        {t("cardIntro")}
+      </p>
       <picture>
         <source
           media="(min-width: 1024px)"

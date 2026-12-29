@@ -42,7 +42,7 @@ export function StickyBar({
     <div
       inert={!visible}
       className={cn(
-        "fixed inset-x-0 bottom-0 z-40 flex gap-3 border-t bg-background px-4 py-3 shadow-lg transition-[translate,visibility] duration-200 motion-reduce:transition-none sm:hidden [html[data-cookie-banner]_&]:hidden",
+        "fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t bg-background px-4 py-3 shadow-lg transition-[translate,visibility] duration-200 motion-reduce:transition-none sm:hidden [html[data-cookie-banner]_&]:hidden",
         visible ? "visible translate-y-0" : "invisible translate-y-full",
       )}
     >

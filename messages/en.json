@@ -1721,9 +1721,18 @@
       "title": "Ruta de Datos e IA: know what your data supports today and where to invest first",
       "subtitle": "We review the state of your data in your own systems and compare it with what your company wants to achieve, including with AI. At the end, leadership knows what can be used now, what needs fixing and in what order.",
       "facts": [
-        "6 dimensions of your data, reviewed with evidence",
-        "Up to 3 business questions and 3 AI opportunities",
-        "1 week of preparation and 3 of work"
+        {
+          "figure": "6",
+          "text": "dimensions of your data, reviewed with evidence"
+        },
+        {
+          "figure": "Up to 3",
+          "text": "business questions and 3 AI opportunities"
+        },
+        {
+          "figure": "1 week",
+          "text": "of preparation and 3 of work"
+        }
       ],
       "ctaPrimary": "Talk to an expert",
       "ctaSecondary": "See an example",
@@ -1780,7 +1789,10 @@
         "body": "how much historical data there is, how much detail is recorded for each event, whether the outcome you want to predict was recorded, and whether there is personal data to protect."
       },
       "together": "Data and AI are reviewed together, using the same evidence.",
-      "architecture": "With that diagnosis, we give you a suggested architecture: a high-level blueprint of what it takes to get there. It shows what to keep, what to adjust, what to add and in what order. Together with the investment roadmap, it is your way forward."
+      "architecture": {
+        "lead": "With that diagnosis, we give you a suggested architecture: a high-level blueprint of what it takes to get there.",
+        "body": "It shows what to keep, what to adjust, what to add and in what order. Together with the investment roadmap, it is your way forward."
+      }
     },
     "deliverables": {
       "eyebrow": "What you get",

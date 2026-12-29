@@ -8,6 +8,7 @@ import { ExampleSection } from "./_components/example-section";
 import { GuideSection } from "./_components/guide-section";
 import { DeliverablesSection } from "./_components/deliverables-section";
 import { ProcessSection } from "./_components/process-section";
+import { ClientTimeSection } from "./_components/client-time-section";
 import { EvidenceSection } from "./_components/evidence-section";
 import { NotForSection } from "./_components/not-for-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
@@ -147,6 +148,7 @@ export default async function RutaDatosIaPage({
       <ExampleSection />
       <GuideSection />
       <ProcessSection />
+      <ClientTimeSection />
       <EvidenceSection />
       <NotForSection />
       <FaqSection />

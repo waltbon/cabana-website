@@ -1721,9 +1721,18 @@
       "title": "Ruta de Datos e IA: sepa qué soportan hoy sus datos y dónde invertir primero",
       "subtitle": "Revisamos el estado de sus datos en sus propios sistemas y lo comparamos con lo que su empresa quiere lograr, también con IA. Al terminar, la dirección sabe qué se puede usar ya, qué hay que corregir y en qué orden.",
       "facts": [
-        "6 dimensiones de sus datos, revisadas con evidencia",
-        "Hasta 3 preguntas de negocio y 3 oportunidades de IA",
-        "1 semana de preparación y 3 de trabajo"
+        {
+          "figure": "6",
+          "text": "dimensiones de sus datos, revisadas con evidencia"
+        },
+        {
+          "figure": "Hasta 3",
+          "text": "preguntas de negocio y 3 oportunidades de IA"
+        },
+        {
+          "figure": "1 semana",
+          "text": "de preparación y 3 de trabajo"
+        }
       ],
       "ctaPrimary": "Hablar con un experto",
       "ctaSecondary": "Ver un ejemplo",
@@ -1780,7 +1789,10 @@
         "body": "cuánta historia hay, con qué detalle se registra cada evento, si quedó registrado el resultado que se quiere predecir y si hay datos personales que cuidar."
       },
       "together": "Datos e IA se revisan juntos, sobre la misma evidencia.",
-      "architecture": "Con ese diagnóstico le entregamos una arquitectura sugerida: el plano general de lo que hace falta para llegar. Muestra qué conservar, qué ajustar, qué completar y en qué orden. Junto con la ruta de inversión, es su hoja de ruta."
+      "architecture": {
+        "lead": "Con ese diagnóstico le entregamos una arquitectura sugerida: el plano general de lo que hace falta para llegar.",
+        "body": "Muestra qué conservar, qué ajustar, qué completar y en qué orden. Junto con la ruta de inversión, es su hoja de ruta."
+      }
     },
     "deliverables": {
       "eyebrow": "Lo que recibe",
