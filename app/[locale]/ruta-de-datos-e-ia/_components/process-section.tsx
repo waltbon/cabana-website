@@ -2,7 +2,7 @@ import { CalendarCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { trazoTags } from "@/components/ui/trazo";
 import { cn } from "@/lib/utils";
-import { SectionHeading } from "./section-heading";
+import { SectionHeading } from "@/components/section-heading";
 
 type Step = { label: string; title: string; body: string };
 

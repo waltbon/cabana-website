@@ -3669,5 +3669,349 @@
       "rechazar": "Reject",
       "enlace": "Privacy policy"
     }
+  },
+  "casoLondon": {
+    "meta": {
+      "title": "London Media: its own data platform | Cabana Data",
+      "description": "How London Media brought 76 source tables from 8 platforms into a single data model and built its own campaign platform with Cabana Data.",
+      "breadcrumbHome": "Home",
+      "breadcrumbCases": "Case studies",
+      "breadcrumbCurrent": "London Media",
+      "breadcrumbLabel": "Breadcrumb"
+    },
+    "pending": "Pending",
+    "hero": {
+      "eyebrow": "Case study",
+      "title": "London Media: from spreadsheets to its own data, campaign and AI platform",
+      "subtitle": "Together with London's team, we brought the data into a single model and built a platform for their campaigns, with a custom virtual assistant.",
+      "cta": "Talk to an expert",
+      "facts": [
+        {
+          "figure": "76",
+          "text": "source tables in a single data model"
+        },
+        {
+          "figure": "8",
+          "text": "advertising platforms connected"
+        },
+        {
+          "figure": "10",
+          "text": "daily quality tests"
+        }
+      ]
+    },
+    "profile": {
+      "logoAlt": "London Media logo",
+      "items": [
+        {
+          "label": "Client",
+          "value": "London Media, part of MadGroup"
+        },
+        {
+          "label": "Industry",
+          "value": "Media and advertising"
+        },
+        {
+          "label": "Country",
+          "value": "Costa Rica"
+        },
+        {
+          "label": "Working together",
+          "value": "2 years and ongoing"
+        }
+      ],
+      "readers": [
+        {
+          "title": "For leadership",
+          "body": "The situation, the decision, what we built and what changed"
+        },
+        {
+          "title": "For the technology team",
+          "body": "The architecture on Google Cloud, at the end of the page"
+        }
+      ]
+    },
+    "situation": {
+      "eyebrow": "The situation",
+      "title": "Scattered data and reports with <k>a lot of manual work</k>",
+      "intro": "London Media plans and measures campaigns for brands that expect clear results from their investment. The information needed to answer them lived in digital platforms and in spreadsheets with a lot of logic of their own.",
+      "items": [
+        {
+          "title": "No data infrastructure",
+          "body": "Reports were prepared without a foundation to support them."
+        },
+        {
+          "title": "Delays and inconsistencies",
+          "body": "Fixing them took a lot of manual work and a team watching the process closely."
+        },
+        {
+          "title": "Rigid platforms",
+          "body": "Leadership had already tried others. They adapted poorly to the way the agency works."
+        }
+      ]
+    },
+    "decision": {
+      "eyebrow": "The decision",
+      "title": "Build their own solution, <k>tailored</k> to the agency",
+      "body": "Leadership saw they could build a solution made for their business and for the value they offer their clients.",
+      "lead": "Our team joined London's to find the root of the problem first. Together we reviewed:",
+      "items": [
+        "How the agency worked.",
+        "Where its data came from.",
+        "What it needed to answer for its clients."
+      ],
+      "outro": "With that, we designed and built the solution step by step, together with London's team."
+    },
+    "built": {
+      "eyebrow": "The solution",
+      "title": "What we <k>built together</k>",
+      "data": {
+        "title": "The data, in one place",
+        "body": [
+          "We started with the spreadsheets: what each one did, which rules it had and which special cases it handled. London's data team checked every process.",
+          "With those rules we built a data model in Google BigQuery and automated the loads from the digital platforms. The business logic was centralized in Dataform."
+        ]
+      },
+      "platform": {
+        "title": "A platform for planning campaigns",
+        "body": "Personalytics, the web platform we developed with London, brings accounts, strategy, media, creative and community into a single flow.",
+        "items": [
+          "Audiences by brand.",
+          "Digital and traditional media plans.",
+          "Materials for each campaign.",
+          "Tracking of progress and investment."
+        ],
+        "note": "We designed it with the teams that were going to use it. What each team records reaches BigQuery and is analyzed together with campaign results.",
+        "pendingText": "Platform screenshot, with London's authorization",
+        "stages": [
+          "Audiences",
+          "Plan",
+          "Materials",
+          "Tracking"
+        ]
+      },
+      "assistant": {
+        "title": "A custom virtual assistant",
+        "body": "London's team asks questions to an AI assistant inside the same platform. For example, they can:",
+        "items": [
+          "Check how a campaign is going.",
+          "Ask what a brand study says about a topic.",
+          "Upload a PDF, a Word file or a presentation, and use it again later."
+        ],
+        "note": "Each person signs in with an approved user and the permissions that apply to them."
+      }
+    },
+    "metrics": {
+      "eyebrow": "Analytics case definition",
+      "title": "From a new idea to <k>a metric ready to build</k>",
+      "intro": "London wanted metrics that had not been defined yet. In several workshops we applied part of our system, with the business and the technical team in the same conversation. The full system has four steps.",
+      "steps": [
+        {
+          "title": "Workshop",
+          "body": "Which question the business wants to answer, which decision depends on it and who makes it.",
+          "output": "List of business questions"
+        },
+        {
+          "title": "Definition",
+          "body": "Which data is needed, which rules apply and what result is expected.",
+          "output": "One brief per case, approved by the business"
+        },
+        {
+          "title": "Priority",
+          "body": "Which case contributes the most and which is viable with the available data.",
+          "output": "Work order"
+        },
+        {
+          "title": "Architecture",
+          "body": "How it is built and what needs to be solved first.",
+          "output": "Technical route"
+        }
+      ],
+      "benchmark": {
+        "status": "In production",
+        "title": "Digital benchmark",
+        "body": [
+          "London wanted to know whether a result is good. In the workshops we defined which campaigns are comparable, which indicators are used and which period each one is measured against.",
+          "It compares each brand with its own history. That way the agency can show whether a month was:"
+        ],
+        "levels": [
+          "Above",
+          "Equal",
+          "Below"
+        ],
+        "caption": "Illustrative example. Band: the brand's history.",
+        "periodsLabel": "Comparison periods",
+        "periods": [
+          "1 month",
+          "3 months",
+          "6 months",
+          "12 months"
+        ]
+      },
+      "traditional": {
+        "status": "In development",
+        "title": "Traditional media",
+        "body": [
+          "London wants to evaluate television, radio and outdoor with the same logic.",
+          "In those media each purchase has its own period, which can span several months. That is why we designed a specific calculation with the business."
+        ],
+        "months": [
+          "Month 1",
+          "Month 2",
+          "Month 3"
+        ]
+      }
+    },
+    "change": {
+      "eyebrow": "Before and today",
+      "title": "What <k>changed</k> for London",
+      "before": "Before",
+      "after": "Today",
+      "rows": [
+        {
+          "before": "Data scattered across platforms and spreadsheets",
+          "after": "76 source tables from 8 platforms, in a single data model in Google BigQuery"
+        },
+        {
+          "before": "Business rules in formulas, with no documentation",
+          "after": "Rules centralized in Dataform, with history and daily tests"
+        },
+        {
+          "before": "Metrics the business wanted that were not defined",
+          "after": "Digital benchmark in production, comparing each brand with its own history"
+        },
+        {
+          "before": "Reports with delays and inconsistencies, and a lot of manual work",
+          "after": "Infrastructure on Google Cloud that loads and transforms the information automatically"
+        },
+        {
+          "before": "Each team handled its part of the campaign separately",
+          "after": "A single flow, in stages, for every team"
+        }
+      ],
+      "result": {
+        "placeholder": "00 h",
+        "title": "Measured result",
+        "body": "Hours per week to prepare the reports, before and today. London needs to confirm the figure."
+      }
+    },
+    "quote": {
+      "text": "Quote from London: what they decided, what changed and what they would tell another company about to start.",
+      "author": "Name and role to be defined",
+      "nextTitle": "The work continues",
+      "nextBody": "The work began as projects. In 2026 it became a continuous support and evolution service, with priorities agreed with London."
+    },
+    "architecture": {
+      "eyebrow": "For the technology team",
+      "title": "<k>The architecture</k> on Google Cloud",
+      "intro": "How the data arrives, where the business rules live and who can see each result.",
+      "sourcesTitle": "Sources",
+      "sources": [
+        {
+          "title": "8 advertising platforms",
+          "body": "Among them, Meta, Google Ads, Display & Video 360, TikTok, Pinterest, LinkedIn and Teads. They connect through Supermetrics."
+        },
+        {
+          "title": "Personalytics",
+          "body": "Transactional database, inside a London virtual private network."
+        },
+        {
+          "title": "London's uploads",
+          "body": "Information added by London's team."
+        }
+      ],
+      "layersTitle": "Google BigQuery: four layers",
+      "layers": [
+        {
+          "title": "Input",
+          "body": "Receives the data as it arrives: 76 source tables and London's uploads."
+        },
+        {
+          "title": "Preparation",
+          "body": "Unifies names and structure, without changing the data."
+        },
+        {
+          "title": "Cleaning and rules",
+          "body": "Normalizes, removes duplicates, integrates history and applies business rules."
+        },
+        {
+          "title": "Result",
+          "body": "Delivers tables ready for dashboards and analysis."
+        }
+      ],
+      "layersNote": "Dataform organizes the transformations and holds the business rules.",
+      "outputsTitle": "Use",
+      "outputs": [
+        {
+          "title": "Dashboards",
+          "body": "They read only the result layer."
+        },
+        {
+          "title": "Virtual assistant",
+          "body": "Queries the campaign data prepared in BigQuery."
+        }
+      ],
+      "topics": [
+        {
+          "title": "From the spreadsheet model to the data model",
+          "lead": "Before writing code we did three things with London's data team:",
+          "points": [
+            "Inventory of metrics, calculated fields and formulas.",
+            "Review of each rule with the people who knew the business.",
+            "Design of a new model for BigQuery, with fact and dimension tables."
+          ]
+        },
+        {
+          "title": "Dataform: the business logic in one place",
+          "lead": "The rules are code in a London repository, with branches and pull requests.",
+          "points": [
+            "35 documented changes between March 2025 and June 2026, with date, author and impact.",
+            "10 daily tests: eight stop the process if they fail and two raise an alert.",
+            "Each platform is defined by configuration. Adding one does not mean rebuilding the model."
+          ]
+        },
+        {
+          "title": "From the web platform to analysis",
+          "lead": "An automated process connects Personalytics with BigQuery.",
+          "points": [
+            "It detects the records that changed and takes them to BigQuery.",
+            "It runs in Dataform only the transformations that depend on them.",
+            "Daily operations and analysis use separate systems and the same information."
+          ]
+        },
+        {
+          "title": "The virtual assistant",
+          "lead": "It is built with LangChain.",
+          "points": [
+            "It queries the campaign data prepared in BigQuery.",
+            "For brand studies it uses RAG: it finds the parts related to the question and answers from them.",
+            "The files each person uploads are stored in Cloud Storage."
+          ]
+        },
+        {
+          "title": "Operation and access",
+          "lead": "The process runs automatically every business day.",
+          "points": [
+            "Development, testing and production are separate.",
+            "In BigQuery, each person and each system has only the permissions they need.",
+            "The standard for every client is one table per brand, with access by table."
+          ]
+        }
+      ],
+      "technologiesTitle": "Technologies",
+      "technologies": [
+        "BigQuery",
+        "Dataform",
+        "Cloud Run",
+        "Cloud Storage",
+        "Supermetrics",
+        "LangChain"
+      ]
+    },
+    "cta": {
+      "title": "Tell us what you need to achieve",
+      "body": "We agree on the result and show you how to get there. An expert from our team takes the call, and you leave with a recommendation for your case. It helps if the person who decides the investment joins.",
+      "button": "Talk to an expert"
+    }
   }
 }

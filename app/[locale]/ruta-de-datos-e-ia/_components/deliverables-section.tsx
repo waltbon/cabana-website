@@ -2,7 +2,7 @@ import Image from "next/image";
 import { CalendarPlus, FolderCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { trazoTags } from "@/components/ui/trazo";
-import { SectionHeading } from "./section-heading";
+import { SectionHeading } from "@/components/section-heading";
 
 type Deliverable = { title: string; body: string };
 

@@ -4,7 +4,7 @@ import { trazoTags } from "@/components/ui/trazo";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { ResultCard } from "./result-card";
-import { SectionHeading } from "./section-heading";
+import { SectionHeading } from "@/components/section-heading";
 
 type ExampleItem = { question: string; result: string; reason: string };
 

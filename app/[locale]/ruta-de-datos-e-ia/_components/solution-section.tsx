@@ -2,7 +2,7 @@ import { ChartColumn, Database, KeyRound, Link2, Scale, Server, Sparkles, Users 
 import { getTranslations } from "next-intl/server";
 import { trazoTags } from "@/components/ui/trazo";
 import { ArchitectureSketch } from "./architecture-sketch";
-import { SectionHeading } from "./section-heading";
+import { SectionHeading } from "@/components/section-heading";
 
 type Dimension = { title: string; body: string };
 

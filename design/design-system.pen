@@ -64850,7 +64850,7 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Inicio  /  Casos de éxito  /  Nombre del caso"
+                              "content": "Inicio  /  Casos de éxito  /  London Media"
                             },
                             {
                               "id": "OP37O",
@@ -64873,7 +64873,7 @@
                               "fontSize": 56,
                               "fontWeight": "700",
                               "lineHeight": 1.08,
-                              "content": "De hojas de cálculo a una plataforma propia de datos, campañas e IA",
+                              "content": "London Media: de hojas de cálculo a una plataforma propia de datos, campañas e IA",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -64886,7 +64886,7 @@
                               "fontSize": 18,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Con el equipo del cliente reunimos los datos en un solo modelo y construimos una plataforma para sus campañas, con un asistente virtual a la medida.",
+                              "content": "Con el equipo de London reunimos los datos en un solo modelo y construimos una plataforma para sus campañas, con un asistente virtual a la medida.",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -65581,7 +65581,7 @@
                               "fontSize": 48,
                               "fontWeight": "700",
                               "lineHeight": 1.1,
-                              "content": "00",
+                              "content": "76",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -65628,7 +65628,7 @@
                               "fontSize": 48,
                               "fontWeight": "700",
                               "lineHeight": 1.1,
-                              "content": "00",
+                              "content": "8",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -65675,7 +65675,7 @@
                               "fontSize": 48,
                               "fontWeight": "700",
                               "lineHeight": 1.1,
-                              "content": "00",
+                              "content": "10",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -65728,11 +65728,10 @@
                         {
                           "type": "frame",
                           "id": "N83QzC",
-                          "name": "Pendiente · Logo",
+                          "name": "Logo de London Media",
                           "width": 232,
                           "height": "fill_container",
-                          "stroke": "$primary",
-                          "strokeWidth": 2,
+                          "stroke": "#00000000",
                           "strokeAlignment": "inner",
                           "strokeDash": [
                             6,
@@ -65745,26 +65744,17 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "id": "aFPsi",
-                              "type": "ref",
-                              "ref": "s9yBq6",
-                              "name": "Etiqueta PENDIENTE",
-                              "descendants": {
-                                "aOQyk": {
-                                  "content": "PENDIENTE"
-                                }
+                              "type": "rectangle",
+                              "id": "K2IM5h",
+                              "name": "Logo",
+                              "width": 200,
+                              "height": 44,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "../public/clients/london-media.png",
+                                "mode": "contain"
                               }
-                            },
-                            {
-                              "type": "text",
-                              "id": "Id5Qp",
-                              "name": "Texto pendiente",
-                              "fill": "$foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "600",
-                              "lineHeight": 1.5,
-                              "content": "Logo del cliente"
                             }
                           ]
                         },
@@ -65820,7 +65810,7 @@
                               "fontSize": 16,
                               "fontWeight": "600",
                               "lineHeight": 1.4,
-                              "content": "Una empresa de medios y publicidad",
+                              "content": "London Media, parte de MadGroup",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -65934,7 +65924,7 @@
                               "fontSize": 16,
                               "fontWeight": "600",
                               "lineHeight": 1.4,
-                              "content": "País del cliente",
+                              "content": "Costa Rica",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -65991,7 +65981,7 @@
                               "fontSize": 16,
                               "fontWeight": "600",
                               "lineHeight": 1.4,
-                              "content": "Duración y estado actual",
+                              "content": "2 años y sigue activo",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -66178,7 +66168,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "La arquitectura, al final de la página",
+                                  "content": "La arquitectura en Google Cloud, al final de la página",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -66334,7 +66324,7 @@
                           "fontSize": 18,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "La empresa planifica y mide campañas para marcas que esperan resultados claros de su inversión. La información para responderles estaba en plataformas digitales y en hojas de cálculo con mucha lógica propia.",
+                          "content": "London Media planifica y mide campañas para marcas que esperan resultados claros de su inversión. La información para responderles estaba en plataformas digitales y en hojas de cálculo con mucha lógica propia.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -66812,7 +66802,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Las que existían se adaptaban poco a la forma de trabajar de la empresa.",
+                                  "content": "La dirección ya había probado otras. Se adaptaban poco a la forma de trabajar de la agencia.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -67241,7 +67231,7 @@
                                           "fontWeight": "700",
                                           "letterSpacing": -0.9,
                                           "lineHeight": 1.15,
-                                          "content": "de la empresa"
+                                          "content": "de la agencia"
                                         }
                                       ]
                                     }
@@ -67306,7 +67296,7 @@
                                   "fontSize": 18,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Nuestro equipo se sumó al del cliente para buscar primero la raíz del problema. Juntos revisamos:",
+                                  "content": "Nuestro equipo se sumó al de London para buscar primero la raíz del problema. Juntos revisamos:",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
@@ -67357,7 +67347,7 @@
                                           "fontSize": 20,
                                           "fontWeight": "600",
                                           "lineHeight": 1.35,
-                                          "content": "Cómo trabajaba la empresa.",
+                                          "content": "Cómo trabajaba la agencia.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -67533,7 +67523,7 @@
                                   "fontSize": 18,
                                   "fontWeight": "600",
                                   "lineHeight": 1.5,
-                                  "content": "Con eso diseñamos y construimos la solución, paso a paso y con el equipo del cliente.",
+                                  "content": "Con eso diseñamos y construimos la solución, paso a paso y con el equipo de London.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -67721,7 +67711,7 @@
                               "fontSize": 18,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Empezamos por las hojas de cálculo: qué hacía cada una, qué reglas tenía y qué casos especiales resolvía. El equipo de datos del cliente validó cada proceso.",
+                              "content": "Empezamos por las hojas de cálculo: qué hacía cada una, qué reglas tenía y qué casos especiales resolvía. El equipo de datos de London validó cada proceso.",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -67734,7 +67724,7 @@
                               "fontSize": 18,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Con esas reglas construimos un modelo de datos y automatizamos la carga desde las plataformas digitales. La lógica de negocio quedó centralizada en un solo lugar.",
+                              "content": "Con esas reglas construimos un modelo de datos en Google BigQuery y automatizamos la carga desde las plataformas digitales. La lógica de negocio quedó centralizada en Dataform.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -67811,7 +67801,7 @@
                                   "fontSize": 18,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "La plataforma web que desarrollamos con el cliente reúne en un mismo flujo a todos los equipos que participan en una campaña.",
+                                  "content": "Personalytics, la plataforma web que desarrollamos con London, reúne en un mismo flujo a cuentas, estrategia, medios, creatividad y comunidad.",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
@@ -67966,7 +67956,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "La diseñamos con los equipos que la iban a usar. Lo que cada equipo registra se analiza junto con los resultados de las campañas.",
+                                  "content": "La diseñamos con los equipos que la iban a usar. Lo que cada equipo registra llega a BigQuery y se analiza junto con los resultados de las campañas.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -68061,7 +68051,7 @@
                                       "fontSize": 14,
                                       "fontWeight": "600",
                                       "lineHeight": 1.5,
-                                      "content": "Captura de la plataforma, con autorización del cliente"
+                                      "content": "Captura de la plataforma, con autorización de London"
                                     }
                                   ]
                                 }
@@ -68620,7 +68610,7 @@
                               "fontSize": 18,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "El equipo del cliente le pregunta a un asistente de IA dentro de la misma plataforma. Por ejemplo, puede:",
+                              "content": "El equipo de London le pregunta a un asistente de IA dentro de la misma plataforma. Por ejemplo, puede:",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -68995,7 +68985,7 @@
                           "fontSize": 18,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "El cliente quería métricas que todavía no estaban definidas. En varios talleres aplicamos parte de nuestro sistema, con el negocio y el equipo técnico en la misma conversación. El sistema completo tiene cuatro pasos.",
+                          "content": "London quería métricas que todavía no estaban definidas. En varios talleres aplicamos parte de nuestro sistema, con el negocio y el equipo técnico en la misma conversación. El sistema completo tiene cuatro pasos.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -69512,7 +69502,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "El cliente quería saber si un resultado es bueno. En los talleres definimos qué campañas son comparables, qué indicadores se usan y contra qué periodo se mide cada una.",
+                                  "content": "London quería saber si un resultado es bueno. En los talleres definimos qué campañas son comparables, qué indicadores se usan y contra qué periodo se mide cada una.",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
@@ -69525,7 +69515,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Compara cada marca con su propio historial. Así la empresa puede mostrar si un mes estuvo:",
+                                  "content": "Compara cada marca con su propio historial. Así la agencia puede mostrar si un mes estuvo:",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -69972,7 +69962,7 @@
                               "fontSize": 16,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "El cliente quiere evaluar los medios tradicionales con la misma lógica.",
+                              "content": "London quiere evaluar televisión, radio y exteriores con la misma lógica.",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -70169,11 +70159,11 @@
                                         {
                                           "type": "icon",
                                           "id": "OrsCM",
-                                          "name": "Icono newspaper",
+                                          "name": "Icono signpost",
                                           "width": 16,
                                           "height": 16,
                                           "library": "lucide",
-                                          "icon": "newspaper",
+                                          "icon": "signpost",
                                           "fill": "$cabana-green"
                                         }
                                       ]
@@ -70308,7 +70298,7 @@
                                       "fontWeight": "700",
                                       "letterSpacing": -0.9,
                                       "lineHeight": 1.15,
-                                      "content": " para la empresa"
+                                      "content": " para London"
                                     }
                                   ]
                                 }
@@ -70488,7 +70478,7 @@
                                   "fontSize": 20,
                                   "fontWeight": "600",
                                   "lineHeight": 1.35,
-                                  "content": "00 tablas de origen de 00 plataformas, en un solo modelo de datos",
+                                  "content": "76 tablas de origen de 8 plataformas, en un solo modelo de datos en Google BigQuery",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -70596,7 +70586,7 @@
                                   "fontSize": 20,
                                   "fontWeight": "600",
                                   "lineHeight": 1.35,
-                                  "content": "Reglas centralizadas, con historial y pruebas diarias",
+                                  "content": "Reglas centralizadas en Dataform, con historial y pruebas diarias",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -70812,7 +70802,7 @@
                                   "fontSize": 20,
                                   "fontWeight": "600",
                                   "lineHeight": 1.35,
-                                  "content": "Una infraestructura en la nube que carga y transforma la información de forma automática",
+                                  "content": "Una infraestructura en Google Cloud que carga y transforma la información de forma automática",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -71067,7 +71057,7 @@
                               "fontSize": 16,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Horas por semana para preparar los reportes, antes y hoy. El cliente debe confirmar el dato.",
+                              "content": "Horas por semana para preparar los reportes, antes y hoy. London debe confirmar el dato.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -71155,7 +71145,7 @@
                               "fontSize": 30,
                               "fontWeight": "600",
                               "lineHeight": 1.35,
-                              "content": "Cita del cliente: qué decidieron, qué cambió y qué le dirían a otra empresa que está por empezar.",
+                              "content": "Cita de London: qué decidieron, qué cambió y qué le dirían a otra empresa que está por empezar.",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -71257,7 +71247,7 @@
                                   "fontSize": 18,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Cómo sigue el trabajo con el cliente, en una o dos frases y con su autorización.",
+                                  "content": "El trabajo empezó por proyectos. En 2026 pasó a un servicio continuo de soporte y evolución, con prioridades acordadas con London.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -71368,7 +71358,7 @@
                                       "fontWeight": "700",
                                       "letterSpacing": -0.9,
                                       "lineHeight": 1.15,
-                                      "content": " de la solución"
+                                      "content": " en Google Cloud"
                                     }
                                   ]
                                 }
@@ -71466,7 +71456,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "600",
                                       "lineHeight": 1.3,
-                                      "content": "00 plataformas publicitarias",
+                                      "content": "8 plataformas publicitarias",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -71481,7 +71471,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Nombres de las plataformas y cómo se conectan.",
+                                  "content": "Entre ellas, Meta, Google Ads, Display & Video 360, TikTok, Pinterest, LinkedIn y Teads. Se conectan con Supermetrics.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -71527,7 +71517,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "600",
                                       "lineHeight": 1.3,
-                                      "content": "Plataforma web",
+                                      "content": "Personalytics",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -71542,7 +71532,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Base de datos de la plataforma.",
+                                  "content": "Base de datos transaccional, dentro de una red privada virtual de London.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -71588,7 +71578,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "600",
                                       "lineHeight": 1.3,
-                                      "content": "Cargas del cliente",
+                                      "content": "Cargas de London",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -71603,7 +71593,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Información que agrega el equipo del cliente.",
+                                  "content": "Información que agrega el equipo de London.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -71648,7 +71638,7 @@
                               "fontSize": 20,
                               "fontWeight": "600",
                               "lineHeight": 1.4,
-                              "content": "Almacén de datos: cuatro capas",
+                              "content": "Google BigQuery: cuatro capas",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -71705,7 +71695,7 @@
                                       "fontSize": 14,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.5,
-                                      "content": "Recibe los datos como llegan: 00 tablas de origen y las cargas del cliente.",
+                                      "content": "Recibe los datos como llegan: 76 tablas de origen y las cargas de London.",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -71928,7 +71918,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Una sola herramienta organiza las transformaciones y reúne las reglas de negocio.",
+                                  "content": "Dataform organiza las transformaciones y reúne las reglas de negocio.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -72087,7 +72077,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Consulta los datos de campañas ya preparados.",
+                                  "content": "Consulta los datos de campañas preparados en BigQuery.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -72157,7 +72147,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "500",
                                       "lineHeight": 1.5,
-                                      "content": "Antes de escribir código hicimos tres cosas con el equipo de datos del cliente:",
+                                      "content": "Antes de escribir código hicimos tres cosas con el equipo de datos de London:",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
@@ -72290,7 +72280,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Diseño de un modelo nuevo, con tablas de hechos y dimensiones.",
+                                          "content": "Diseño de un modelo nuevo para BigQuery, con tablas de hechos y dimensiones.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -72334,7 +72324,7 @@
                                   "fontSize": 24,
                                   "fontWeight": "600",
                                   "lineHeight": 1.33,
-                                  "content": "La lógica de negocio en un solo lugar",
+                                  "content": "Dataform: la lógica de negocio en un solo lugar",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
@@ -72355,7 +72345,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "500",
                                       "lineHeight": 1.5,
-                                      "content": "Las reglas son código en un repositorio del cliente, con historial y revisión de cada cambio.",
+                                      "content": "Las reglas son código en un repositorio de London, con ramas y solicitudes de revisión.",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
@@ -72398,7 +72388,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "00 cambios documentados, con fecha, autor e impacto.",
+                                          "content": "35 cambios documentados entre marzo de 2025 y junio de 2026, con fecha, autor e impacto.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -72443,7 +72433,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "00 pruebas diarias: unas detienen el proceso si fallan y otras generan una alerta.",
+                                          "content": "10 pruebas diarias: ocho detienen el proceso si fallan y dos generan una alerta.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -72553,7 +72543,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "500",
                                       "lineHeight": 1.5,
-                                      "content": "Un proceso automático conecta la plataforma web con el almacén de datos.",
+                                      "content": "Un proceso automático conecta Personalytics con BigQuery.",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
@@ -72596,7 +72586,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Detecta los registros que cambiaron y los lleva al almacén de datos.",
+                                          "content": "Detecta los registros que cambiaron y los lleva a BigQuery.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -72641,7 +72631,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Ejecuta solo las transformaciones que dependen de ellos.",
+                                          "content": "Ejecuta en Dataform solo las transformaciones que dependen de ellos.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -72751,7 +72741,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "500",
                                       "lineHeight": 1.5,
-                                      "content": "Herramienta con la que está construido.",
+                                      "content": "Está construido con LangChain.",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
@@ -72794,7 +72784,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Consulta los datos de campañas ya preparados.",
+                                          "content": "Consulta los datos de campañas preparados en BigQuery.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -72884,7 +72874,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Dónde se guardan los archivos que carga cada persona.",
+                                          "content": "Los archivos que carga cada persona se guardan en Cloud Storage.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -72949,7 +72939,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "500",
                                       "lineHeight": 1.5,
-                                      "content": "Cada cuánto corre el proceso automático.",
+                                      "content": "El proceso corre de forma automática cada día hábil.",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
@@ -72992,7 +72982,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Cómo se separan desarrollo, pruebas y producción.",
+                                          "content": "Desarrollo, pruebas y producción están separados.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -73037,7 +73027,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Quién puede ver cada resultado y cómo se decide.",
+                                          "content": "En BigQuery, cada persona y cada sistema tiene solo los permisos que necesita.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -73082,7 +73072,7 @@
                                           "fontSize": 16,
                                           "fontWeight": "normal",
                                           "lineHeight": 1.5,
-                                          "content": "Cómo se separa la información de cada marca.",
+                                          "content": "El estándar para todos los clientes es una tabla por marca, con acceso por tabla.",
                                           "textGrowth": "fixed-width"
                                         }
                                       ]
@@ -73134,7 +73124,7 @@
                                   "name": "Etiqueta Tecnología 1",
                                   "descendants": {
                                     "KNPt8": {
-                                      "content": "Tecnología 1"
+                                      "content": "BigQuery"
                                     }
                                   }
                                 },
@@ -73145,7 +73135,7 @@
                                   "name": "Etiqueta Tecnología 2",
                                   "descendants": {
                                     "KNPt8": {
-                                      "content": "Tecnología 2"
+                                      "content": "Dataform"
                                     }
                                   }
                                 },
@@ -73156,7 +73146,7 @@
                                   "name": "Etiqueta Tecnología 3",
                                   "descendants": {
                                     "KNPt8": {
-                                      "content": "Tecnología 3"
+                                      "content": "Cloud Run"
                                     }
                                   }
                                 },
@@ -73167,7 +73157,7 @@
                                   "name": "Etiqueta Tecnología 4",
                                   "descendants": {
                                     "KNPt8": {
-                                      "content": "Tecnología 4"
+                                      "content": "Cloud Storage"
                                     }
                                   }
                                 },
@@ -73178,7 +73168,7 @@
                                   "name": "Etiqueta Tecnología 5",
                                   "descendants": {
                                     "KNPt8": {
-                                      "content": "Tecnología 5"
+                                      "content": "Supermetrics"
                                     }
                                   }
                                 },
@@ -73189,7 +73179,7 @@
                                   "name": "Etiqueta Tecnología 6",
                                   "descendants": {
                                     "KNPt8": {
-                                      "content": "Tecnología 6"
+                                      "content": "LangChain"
                                     }
                                   }
                                 }
@@ -73288,7 +73278,7 @@
                           "fontSize": 14,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Inicio  /  Casos de éxito  /  Nombre del caso"
+                          "content": "Inicio  /  Casos de éxito  /  London Media"
                         },
                         {
                           "id": "VmUyN",
@@ -73311,7 +73301,7 @@
                           "fontSize": 36,
                           "fontWeight": "700",
                           "lineHeight": 1.12,
-                          "content": "De hojas de cálculo a una plataforma propia de datos, campañas e IA",
+                          "content": "London Media: de hojas de cálculo a una plataforma propia de datos, campañas e IA",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -73324,7 +73314,7 @@
                           "fontSize": 17,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Con el equipo del cliente reunimos los datos en un solo modelo y construimos una plataforma para sus campañas, con un asistente virtual a la medida.",
+                          "content": "Con el equipo de London reunimos los datos en un solo modelo y construimos una plataforma para sus campañas, con un asistente virtual a la medida.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -73989,12 +73979,14 @@
                               "type": "text",
                               "id": "J4b6Tt",
                               "name": "Valor",
+                              "width": 52,
                               "fill": "$cabana-green",
                               "fontFamily": "$font-sans",
                               "fontSize": 40,
                               "fontWeight": "700",
                               "lineHeight": 1.1,
-                              "content": "00"
+                              "content": "76",
+                              "textGrowth": "fixed-width"
                             },
                             {
                               "type": "text",
@@ -74032,12 +74024,14 @@
                               "type": "text",
                               "id": "scThw",
                               "name": "Valor",
+                              "width": 52,
                               "fill": "$cabana-green",
                               "fontFamily": "$font-sans",
                               "fontSize": 40,
                               "fontWeight": "700",
                               "lineHeight": 1.1,
-                              "content": "00"
+                              "content": "8",
+                              "textGrowth": "fixed-width"
                             },
                             {
                               "type": "text",
@@ -74075,12 +74069,14 @@
                               "type": "text",
                               "id": "Dei5c",
                               "name": "Valor",
+                              "width": 52,
                               "fill": "$cabana-green",
                               "fontFamily": "$font-sans",
                               "fontSize": 40,
                               "fontWeight": "700",
                               "lineHeight": 1.1,
-                              "content": "00"
+                              "content": "10",
+                              "textGrowth": "fixed-width"
                             },
                             {
                               "type": "text",
@@ -74131,11 +74127,10 @@
                         {
                           "type": "frame",
                           "id": "cjvZh",
-                          "name": "Pendiente · Logo",
+                          "name": "Logo de London Media",
                           "width": "fill_container",
                           "height": 104,
-                          "stroke": "$primary",
-                          "strokeWidth": 2,
+                          "stroke": "#00000000",
                           "strokeAlignment": "inner",
                           "strokeDash": [
                             6,
@@ -74148,26 +74143,17 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "id": "UNiJd",
-                              "type": "ref",
-                              "ref": "s9yBq6",
-                              "name": "Etiqueta PENDIENTE",
-                              "descendants": {
-                                "aOQyk": {
-                                  "content": "PENDIENTE"
-                                }
+                              "type": "rectangle",
+                              "id": "RcUFC",
+                              "name": "Logo",
+                              "width": 200,
+                              "height": 44,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "../public/clients/london-media.png",
+                                "mode": "contain"
                               }
-                            },
-                            {
-                              "type": "text",
-                              "id": "uf0hv",
-                              "name": "Texto pendiente",
-                              "fill": "$foreground",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "600",
-                              "lineHeight": 1.5,
-                              "content": "Logo del cliente"
                             }
                           ]
                         },
@@ -74231,7 +74217,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "600",
                                   "lineHeight": 1.4,
-                                  "content": "Una empresa de medios y publicidad",
+                                  "content": "London Media, parte de MadGroup",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -74365,7 +74351,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "600",
                                   "lineHeight": 1.4,
-                                  "content": "País del cliente",
+                                  "content": "Costa Rica",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -74432,7 +74418,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "600",
                                   "lineHeight": 1.4,
-                                  "content": "Duración y estado actual",
+                                  "content": "2 años y sigue activo",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -74604,7 +74590,7 @@
                               "fontSize": 16,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "La arquitectura, al final de la página",
+                              "content": "La arquitectura en Google Cloud, al final de la página",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -74813,7 +74799,7 @@
                           "fontSize": 17,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "La empresa planifica y mide campañas para marcas que esperan resultados claros de su inversión. La información para responderles estaba en plataformas digitales y en hojas de cálculo con mucha lógica propia.",
+                          "content": "London Media planifica y mide campañas para marcas que esperan resultados claros de su inversión. La información para responderles estaba en plataformas digitales y en hojas de cálculo con mucha lógica propia.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -75289,7 +75275,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Las que existían se adaptaban poco a la forma de trabajar de la empresa.",
+                                  "content": "La dirección ya había probado otras. Se adaptaban poco a la forma de trabajar de la agencia.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -75528,7 +75514,7 @@
                                       "fontWeight": "700",
                                       "letterSpacing": -0.6,
                                       "lineHeight": 1.15,
-                                      "content": "de la empresa"
+                                      "content": "de la agencia"
                                     }
                                   ]
                                 }
@@ -75602,7 +75588,7 @@
                               "fontSize": 17,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Nuestro equipo se sumó al del cliente para buscar primero la raíz del problema. Juntos revisamos:",
+                              "content": "Nuestro equipo se sumó al de London para buscar primero la raíz del problema. Juntos revisamos:",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -75653,7 +75639,7 @@
                                       "fontSize": 18,
                                       "fontWeight": "600",
                                       "lineHeight": 1.35,
-                                      "content": "Cómo trabajaba la empresa.",
+                                      "content": "Cómo trabajaba la agencia.",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -75825,7 +75811,7 @@
                               "fontSize": 17,
                               "fontWeight": "600",
                               "lineHeight": 1.5,
-                              "content": "Con eso diseñamos y construimos la solución, paso a paso y con el equipo del cliente.",
+                              "content": "Con eso diseñamos y construimos la solución, paso a paso y con el equipo de London.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -76014,7 +76000,7 @@
                               "fontSize": 17,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Empezamos por las hojas de cálculo: qué hacía cada una, qué reglas tenía y qué casos especiales resolvía. El equipo de datos del cliente validó cada proceso.",
+                              "content": "Empezamos por las hojas de cálculo: qué hacía cada una, qué reglas tenía y qué casos especiales resolvía. El equipo de datos de London validó cada proceso.",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -76027,7 +76013,7 @@
                               "fontSize": 17,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "Con esas reglas construimos un modelo de datos y automatizamos la carga desde las plataformas digitales. La lógica de negocio quedó centralizada en un solo lugar.",
+                              "content": "Con esas reglas construimos un modelo de datos en Google BigQuery y automatizamos la carga desde las plataformas digitales. La lógica de negocio quedó centralizada en Dataform.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -76105,7 +76091,7 @@
                                   "fontSize": 17,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "La plataforma web que desarrollamos con el cliente reúne en un mismo flujo a todos los equipos que participan en una campaña.",
+                                  "content": "Personalytics, la plataforma web que desarrollamos con London, reúne en un mismo flujo a cuentas, estrategia, medios, creatividad y comunidad.",
                                   "textGrowth": "fixed-width"
                                 },
                                 {
@@ -76246,7 +76232,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "La diseñamos con los equipos que la iban a usar. Lo que cada equipo registra se analiza junto con los resultados de las campañas.",
+                                  "content": "La diseñamos con los equipos que la iban a usar. Lo que cada equipo registra llega a BigQuery y se analiza junto con los resultados de las campañas.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -76302,7 +76288,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "600",
                                   "lineHeight": 1.35,
-                                  "content": "Captura de la plataforma, con autorización del cliente",
+                                  "content": "Captura de la plataforma, con autorización de London",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -76685,7 +76671,7 @@
                               "fontSize": 17,
                               "fontWeight": "normal",
                               "lineHeight": 1.5,
-                              "content": "El equipo del cliente le pregunta a un asistente de IA dentro de la misma plataforma. Por ejemplo, puede:",
+                              "content": "El equipo de London le pregunta a un asistente de IA dentro de la misma plataforma. Por ejemplo, puede:",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -77060,7 +77046,7 @@
                           "fontSize": 17,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "El cliente quería métricas que todavía no estaban definidas. En varios talleres aplicamos parte de nuestro sistema, con el negocio y el equipo técnico en la misma conversación. El sistema completo tiene cuatro pasos.",
+                          "content": "London quería métricas que todavía no estaban definidas. En varios talleres aplicamos parte de nuestro sistema, con el negocio y el equipo técnico en la misma conversación. El sistema completo tiene cuatro pasos.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -77499,7 +77485,7 @@
                           "fontSize": 16,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "El cliente quería saber si un resultado es bueno. En los talleres definimos qué campañas son comparables, qué indicadores se usan y contra qué periodo se mide cada una.",
+                          "content": "London quería saber si un resultado es bueno. En los talleres definimos qué campañas son comparables, qué indicadores se usan y contra qué periodo se mide cada una.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -77512,7 +77498,7 @@
                           "fontSize": 16,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Compara cada marca con su propio historial. Así la empresa puede mostrar si un mes estuvo:",
+                          "content": "Compara cada marca con su propio historial. Así la agencia puede mostrar si un mes estuvo:",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -77915,7 +77901,7 @@
                           "fontSize": 16,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "El cliente quiere evaluar los medios tradicionales con la misma lógica.",
+                          "content": "London quiere evaluar televisión, radio y exteriores con la misma lógica.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -78116,11 +78102,11 @@
                                     {
                                       "type": "icon",
                                       "id": "FPo8E",
-                                      "name": "Icono newspaper",
+                                      "name": "Icono signpost",
                                       "width": 16,
                                       "height": 16,
                                       "library": "lucide",
-                                      "icon": "newspaper",
+                                      "icon": "signpost",
                                       "fill": "$cabana-green"
                                     }
                                   ]
@@ -78260,7 +78246,7 @@
                                       "fontWeight": "700",
                                       "letterSpacing": -0.6,
                                       "lineHeight": 1.15,
-                                      "content": "para la empresa"
+                                      "content": "para London"
                                     }
                                   ]
                                 }
@@ -78379,7 +78365,7 @@
                                   "fontSize": 18,
                                   "fontWeight": "600",
                                   "lineHeight": 1.35,
-                                  "content": "00 tablas de origen de 00 plataformas, en un solo modelo de datos",
+                                  "content": "76 tablas de origen de 8 plataformas, en un solo modelo de datos en Google BigQuery",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -78487,7 +78473,7 @@
                                   "fontSize": 18,
                                   "fontWeight": "600",
                                   "lineHeight": 1.35,
-                                  "content": "Reglas centralizadas, con historial y pruebas diarias",
+                                  "content": "Reglas centralizadas en Dataform, con historial y pruebas diarias",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -78703,7 +78689,7 @@
                                   "fontSize": 18,
                                   "fontWeight": "600",
                                   "lineHeight": 1.35,
-                                  "content": "Una infraestructura en la nube que carga y transforma la información de forma automática",
+                                  "content": "Una infraestructura en Google Cloud que carga y transforma la información de forma automática",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -78916,7 +78902,7 @@
                           "fontSize": 16,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Horas por semana para preparar los reportes, antes y hoy. El cliente debe confirmar el dato.",
+                          "content": "Horas por semana para preparar los reportes, antes y hoy. London debe confirmar el dato.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -78995,7 +78981,7 @@
                           "fontSize": 22,
                           "fontWeight": "600",
                           "lineHeight": 1.35,
-                          "content": "Cita del cliente: qué decidieron, qué cambió y qué le dirían a otra empresa que está por empezar.",
+                          "content": "Cita de London: qué decidieron, qué cambió y qué le dirían a otra empresa que está por empezar.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -79087,7 +79073,7 @@
                           "fontSize": 17,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Cómo sigue el trabajo con el cliente, en una o dos frases y con su autorización.",
+                          "content": "El trabajo empezó por proyectos. En 2026 pasó a un servicio continuo de soporte y evolución, con prioridades acordadas con London.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -79201,7 +79187,7 @@
                                       "fontWeight": "700",
                                       "letterSpacing": -0.6,
                                       "lineHeight": 1.15,
-                                      "content": "de la solución"
+                                      "content": "en Google Cloud"
                                     }
                                   ]
                                 }
@@ -79292,7 +79278,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "600",
                                       "lineHeight": 1.3,
-                                      "content": "00 plataformas publicitarias",
+                                      "content": "8 plataformas publicitarias",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -79307,7 +79293,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Nombres de las plataformas y cómo se conectan.",
+                                  "content": "Entre ellas, Meta, Google Ads, Display & Video 360, TikTok, Pinterest, LinkedIn y Teads. Se conectan con Supermetrics.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -79353,7 +79339,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "600",
                                       "lineHeight": 1.3,
-                                      "content": "Plataforma web",
+                                      "content": "Personalytics",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -79368,7 +79354,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Base de datos de la plataforma.",
+                                  "content": "Base de datos transaccional, dentro de una red privada virtual de London.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -79414,7 +79400,7 @@
                                       "fontSize": 16,
                                       "fontWeight": "600",
                                       "lineHeight": 1.3,
-                                      "content": "Cargas del cliente",
+                                      "content": "Cargas de London",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -79429,7 +79415,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Información que agrega el equipo del cliente.",
+                                  "content": "Información que agrega el equipo de London.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -79467,7 +79453,7 @@
                               "fontSize": 20,
                               "fontWeight": "600",
                               "lineHeight": 1.4,
-                              "content": "Almacén de datos: cuatro capas",
+                              "content": "Google BigQuery: cuatro capas",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -79524,7 +79510,7 @@
                                       "fontSize": 14,
                                       "fontWeight": "normal",
                                       "lineHeight": 1.5,
-                                      "content": "Recibe los datos como llegan: 00 tablas de origen y las cargas del cliente.",
+                                      "content": "Recibe los datos como llegan: 76 tablas de origen y las cargas de London.",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -79747,7 +79733,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Una sola herramienta organiza las transformaciones y reúne las reglas de negocio.",
+                                  "content": "Dataform organiza las transformaciones y reúne las reglas de negocio.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -79899,7 +79885,7 @@
                                   "fontSize": 14,
                                   "fontWeight": "normal",
                                   "lineHeight": 1.5,
-                                  "content": "Consulta los datos de campañas ya preparados.",
+                                  "content": "Consulta los datos de campañas preparados en BigQuery.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -79982,7 +79968,7 @@
                               "fontSize": 18,
                               "fontWeight": "600",
                               "lineHeight": 1.4,
-                              "content": "La lógica de negocio en un solo lugar",
+                              "content": "Dataform: la lógica de negocio en un solo lugar",
                               "textGrowth": "fixed-width"
                             },
                             {
@@ -80153,7 +80139,7 @@
                               "name": "Etiqueta Tecnología 1",
                               "descendants": {
                                 "KNPt8": {
-                                  "content": "Tecnología 1"
+                                  "content": "BigQuery"
                                 }
                               }
                             },
@@ -80164,7 +80150,7 @@
                               "name": "Etiqueta Tecnología 2",
                               "descendants": {
                                 "KNPt8": {
-                                  "content": "Tecnología 2"
+                                  "content": "Dataform"
                                 }
                               }
                             },
@@ -80175,7 +80161,7 @@
                               "name": "Etiqueta Tecnología 3",
                               "descendants": {
                                 "KNPt8": {
-                                  "content": "Tecnología 3"
+                                  "content": "Cloud Run"
                                 }
                               }
                             }
@@ -80194,7 +80180,7 @@
                               "name": "Etiqueta Tecnología 4",
                               "descendants": {
                                 "KNPt8": {
-                                  "content": "Tecnología 4"
+                                  "content": "Cloud Storage"
                                 }
                               }
                             },
@@ -80205,7 +80191,7 @@
                               "name": "Etiqueta Tecnología 5",
                               "descendants": {
                                 "KNPt8": {
-                                  "content": "Tecnología 5"
+                                  "content": "Supermetrics"
                                 }
                               }
                             },
@@ -80216,7 +80202,7 @@
                               "name": "Etiqueta Tecnología 6",
                               "descendants": {
                                 "KNPt8": {
-                                  "content": "Tecnología 6"
+                                  "content": "LangChain"
                                 }
                               }
                             }

@@ -3678,5 +3678,349 @@
       "rechazar": "Rechazar",
       "enlace": "Política de privacidad"
     }
+  },
+  "casoLondon": {
+    "meta": {
+      "title": "London Media: plataforma de datos y campañas | Cabana Data",
+      "description": "Cómo London Media reunió 76 tablas de origen de 8 plataformas en un solo modelo de datos y construyó su propia plataforma de campañas con Cabana Data.",
+      "breadcrumbHome": "Inicio",
+      "breadcrumbCases": "Casos de éxito",
+      "breadcrumbCurrent": "London Media",
+      "breadcrumbLabel": "Ruta de navegación"
+    },
+    "pending": "Pendiente",
+    "hero": {
+      "eyebrow": "Caso de éxito",
+      "title": "London Media: de hojas de cálculo a una plataforma propia de datos, campañas e IA",
+      "subtitle": "Con el equipo de London reunimos los datos en un solo modelo y construimos una plataforma para sus campañas, con un asistente virtual a la medida.",
+      "cta": "Hablar con un experto",
+      "facts": [
+        {
+          "figure": "76",
+          "text": "tablas de origen en un solo modelo de datos"
+        },
+        {
+          "figure": "8",
+          "text": "plataformas publicitarias conectadas"
+        },
+        {
+          "figure": "10",
+          "text": "pruebas de calidad diarias"
+        }
+      ]
+    },
+    "profile": {
+      "logoAlt": "Logo de London Media",
+      "items": [
+        {
+          "label": "Cliente",
+          "value": "London Media, parte de MadGroup"
+        },
+        {
+          "label": "Industria",
+          "value": "Medios y publicidad"
+        },
+        {
+          "label": "País",
+          "value": "Costa Rica"
+        },
+        {
+          "label": "Trabajo conjunto",
+          "value": "2 años y sigue activo"
+        }
+      ],
+      "readers": [
+        {
+          "title": "Para la dirección",
+          "body": "La situación, la decisión, lo que construimos y lo que cambió"
+        },
+        {
+          "title": "Para el área de tecnología",
+          "body": "La arquitectura en Google Cloud, al final de la página"
+        }
+      ]
+    },
+    "situation": {
+      "eyebrow": "La situación",
+      "title": "Datos repartidos y reportes con <k>mucho trabajo manual</k>",
+      "intro": "London Media planifica y mide campañas para marcas que esperan resultados claros de su inversión. La información para responderles estaba en plataformas digitales y en hojas de cálculo con mucha lógica propia.",
+      "items": [
+        {
+          "title": "Sin infraestructura de datos",
+          "body": "Los reportes se preparaban sin una base que los sostuviera."
+        },
+        {
+          "title": "Retrasos e inconsistencias",
+          "body": "Corregirlos exigía mucho trabajo manual y un equipo muy pendiente del proceso."
+        },
+        {
+          "title": "Plataformas rígidas",
+          "body": "La dirección ya había probado otras. Se adaptaban poco a la forma de trabajar de la agencia."
+        }
+      ]
+    },
+    "decision": {
+      "eyebrow": "La decisión",
+      "title": "Construir una solución propia, <k>a la medida</k> de la agencia",
+      "body": "La dirección vio que podía construir una solución hecha para su negocio y para la propuesta de valor que ofrece a sus clientes.",
+      "lead": "Nuestro equipo se sumó al de London para buscar primero la raíz del problema. Juntos revisamos:",
+      "items": [
+        "Cómo trabajaba la agencia.",
+        "De dónde salían sus datos.",
+        "Qué necesitaba responder a sus clientes."
+      ],
+      "outro": "Con eso diseñamos y construimos la solución, paso a paso y con el equipo de London."
+    },
+    "built": {
+      "eyebrow": "La solución",
+      "title": "Lo que <k>construimos juntos</k>",
+      "data": {
+        "title": "Los datos, en un solo lugar",
+        "body": [
+          "Empezamos por las hojas de cálculo: qué hacía cada una, qué reglas tenía y qué casos especiales resolvía. El equipo de datos de London validó cada proceso.",
+          "Con esas reglas construimos un modelo de datos en Google BigQuery y automatizamos la carga desde las plataformas digitales. La lógica de negocio quedó centralizada en Dataform."
+        ]
+      },
+      "platform": {
+        "title": "Una plataforma para planificar campañas",
+        "body": "Personalytics, la plataforma web que desarrollamos con London, reúne en un mismo flujo a cuentas, estrategia, medios, creatividad y comunidad.",
+        "items": [
+          "Audiencias por marca.",
+          "Planes de medios digitales y tradicionales.",
+          "Materiales de cada campaña.",
+          "Seguimiento del avance y de la inversión."
+        ],
+        "note": "La diseñamos con los equipos que la iban a usar. Lo que cada equipo registra llega a BigQuery y se analiza junto con los resultados de las campañas.",
+        "pendingText": "Captura de la plataforma, con autorización de London",
+        "stages": [
+          "Audiencias",
+          "Plan",
+          "Materiales",
+          "Seguimiento"
+        ]
+      },
+      "assistant": {
+        "title": "Un asistente virtual a la medida",
+        "body": "El equipo de London le pregunta a un asistente de IA dentro de la misma plataforma. Por ejemplo, puede:",
+        "items": [
+          "Consultar cómo va una campaña.",
+          "Preguntar qué dice un estudio de marca sobre un tema.",
+          "Cargar un PDF, un Word o una presentación, y volver a usarlo después."
+        ],
+        "note": "Cada persona entra con su usuario aprobado y los permisos que le corresponden."
+      }
+    },
+    "metrics": {
+      "eyebrow": "Definición de casos de analítica",
+      "title": "De una idea nueva a <k>una métrica lista para construir</k>",
+      "intro": "London quería métricas que todavía no estaban definidas. En varios talleres aplicamos parte de nuestro sistema, con el negocio y el equipo técnico en la misma conversación. El sistema completo tiene cuatro pasos.",
+      "steps": [
+        {
+          "title": "Taller",
+          "body": "Qué pregunta quiere responder el negocio, qué decisión depende de ella y quién la toma.",
+          "output": "Lista de preguntas de negocio"
+        },
+        {
+          "title": "Definición",
+          "body": "Qué datos hacen falta, qué reglas aplican y qué resultado se espera.",
+          "output": "Una ficha por caso, aprobada por el negocio"
+        },
+        {
+          "title": "Prioridad",
+          "body": "Qué caso aporta más y cuál es viable con los datos disponibles.",
+          "output": "Orden de trabajo"
+        },
+        {
+          "title": "Arquitectura",
+          "body": "Cómo se construye y qué falta resolver antes.",
+          "output": "Ruta técnica"
+        }
+      ],
+      "benchmark": {
+        "status": "En producción",
+        "title": "Benchmark digital",
+        "body": [
+          "London quería saber si un resultado es bueno. En los talleres definimos qué campañas son comparables, qué indicadores se usan y contra qué periodo se mide cada una.",
+          "Compara cada marca con su propio historial. Así la agencia puede mostrar si un mes estuvo:"
+        ],
+        "levels": [
+          "Por encima",
+          "Igual",
+          "Por debajo"
+        ],
+        "caption": "Ejemplo ilustrativo. Franja: historial de la marca.",
+        "periodsLabel": "Periodos de comparación",
+        "periods": [
+          "1 mes",
+          "3 meses",
+          "6 meses",
+          "12 meses"
+        ]
+      },
+      "traditional": {
+        "status": "En desarrollo",
+        "title": "Medios tradicionales",
+        "body": [
+          "London quiere evaluar televisión, radio y exteriores con la misma lógica.",
+          "En esos medios cada compra tiene su propio periodo, que puede cruzar varios meses. Por eso diseñamos con el negocio un cálculo propio."
+        ],
+        "months": [
+          "Mes 1",
+          "Mes 2",
+          "Mes 3"
+        ]
+      }
+    },
+    "change": {
+      "eyebrow": "Antes y hoy",
+      "title": "Lo que <k>cambió</k> para London",
+      "before": "Antes",
+      "after": "Hoy",
+      "rows": [
+        {
+          "before": "Datos repartidos en plataformas y hojas de cálculo",
+          "after": "76 tablas de origen de 8 plataformas, en un solo modelo de datos en Google BigQuery"
+        },
+        {
+          "before": "Reglas de negocio en fórmulas y sin documentar",
+          "after": "Reglas centralizadas en Dataform, con historial y pruebas diarias"
+        },
+        {
+          "before": "Métricas que el negocio quería y no estaban definidas",
+          "after": "Benchmark digital en producción, que compara cada marca con su propio historial"
+        },
+        {
+          "before": "Reportes con retrasos e inconsistencias, y mucho trabajo manual",
+          "after": "Una infraestructura en Google Cloud que carga y transforma la información de forma automática"
+        },
+        {
+          "before": "Cada equipo llevaba su parte de la campaña por separado",
+          "after": "Un mismo flujo, por etapas, para todos los equipos"
+        }
+      ],
+      "result": {
+        "placeholder": "00 h",
+        "title": "Resultado medido",
+        "body": "Horas por semana para preparar los reportes, antes y hoy. London debe confirmar el dato."
+      }
+    },
+    "quote": {
+      "text": "Cita de London: qué decidieron, qué cambió y qué le dirían a otra empresa que está por empezar.",
+      "author": "Nombre y cargo por definir",
+      "nextTitle": "El trabajo continúa",
+      "nextBody": "El trabajo empezó por proyectos. En 2026 pasó a un servicio continuo de soporte y evolución, con prioridades acordadas con London."
+    },
+    "architecture": {
+      "eyebrow": "Para el área de tecnología",
+      "title": "<k>La arquitectura</k> en Google Cloud",
+      "intro": "Cómo llegan los datos, dónde viven las reglas de negocio y quién puede ver cada resultado.",
+      "sourcesTitle": "Origen",
+      "sources": [
+        {
+          "title": "8 plataformas publicitarias",
+          "body": "Entre ellas, Meta, Google Ads, Display & Video 360, TikTok, Pinterest, LinkedIn y Teads. Se conectan con Supermetrics."
+        },
+        {
+          "title": "Personalytics",
+          "body": "Base de datos transaccional, dentro de una red privada virtual de London."
+        },
+        {
+          "title": "Cargas de London",
+          "body": "Información que agrega el equipo de London."
+        }
+      ],
+      "layersTitle": "Google BigQuery: cuatro capas",
+      "layers": [
+        {
+          "title": "Entrada",
+          "body": "Recibe los datos como llegan: 76 tablas de origen y las cargas de London."
+        },
+        {
+          "title": "Preparación",
+          "body": "Unifica nombres y estructura, sin cambiar los datos."
+        },
+        {
+          "title": "Limpieza y reglas",
+          "body": "Normaliza, elimina duplicados, integra la historia y aplica reglas de negocio."
+        },
+        {
+          "title": "Resultado",
+          "body": "Entrega tablas listas para los tableros y el análisis."
+        }
+      ],
+      "layersNote": "Dataform organiza las transformaciones y reúne las reglas de negocio.",
+      "outputsTitle": "Consumo",
+      "outputs": [
+        {
+          "title": "Tableros",
+          "body": "Leen únicamente la capa de resultado."
+        },
+        {
+          "title": "Asistente virtual",
+          "body": "Consulta los datos de campañas preparados en BigQuery."
+        }
+      ],
+      "topics": [
+        {
+          "title": "Del modelo en hojas de cálculo al modelo de datos",
+          "lead": "Antes de escribir código hicimos tres cosas con el equipo de datos de London:",
+          "points": [
+            "Inventario de métricas, campos calculados y fórmulas.",
+            "Validación de cada regla con quien conocía el negocio.",
+            "Diseño de un modelo nuevo para BigQuery, con tablas de hechos y dimensiones."
+          ]
+        },
+        {
+          "title": "Dataform: la lógica de negocio en un solo lugar",
+          "lead": "Las reglas son código en un repositorio de London, con ramas y solicitudes de revisión.",
+          "points": [
+            "35 cambios documentados entre marzo de 2025 y junio de 2026, con fecha, autor e impacto.",
+            "10 pruebas diarias: ocho detienen el proceso si fallan y dos generan una alerta.",
+            "Cada plataforma se define por configuración. Sumar una no obliga a rehacer el modelo."
+          ]
+        },
+        {
+          "title": "De la plataforma web al análisis",
+          "lead": "Un proceso automático conecta Personalytics con BigQuery.",
+          "points": [
+            "Detecta los registros que cambiaron y los lleva a BigQuery.",
+            "Ejecuta en Dataform solo las transformaciones que dependen de ellos.",
+            "La operación diaria y el análisis usan sistemas separados y la misma información."
+          ]
+        },
+        {
+          "title": "El asistente virtual",
+          "lead": "Está construido con LangChain.",
+          "points": [
+            "Consulta los datos de campañas preparados en BigQuery.",
+            "Para los estudios de marca usa RAG: busca las partes relacionadas con la pregunta y responde a partir de ellas.",
+            "Los archivos que carga cada persona se guardan en Cloud Storage."
+          ]
+        },
+        {
+          "title": "Operación y acceso",
+          "lead": "El proceso corre de forma automática cada día hábil.",
+          "points": [
+            "Desarrollo, pruebas y producción están separados.",
+            "En BigQuery, cada persona y cada sistema tiene solo los permisos que necesita.",
+            "El estándar para todos los clientes es una tabla por marca, con acceso por tabla."
+          ]
+        }
+      ],
+      "technologiesTitle": "Tecnologías",
+      "technologies": [
+        "BigQuery",
+        "Dataform",
+        "Cloud Run",
+        "Cloud Storage",
+        "Supermetrics",
+        "LangChain"
+      ]
+    },
+    "cta": {
+      "title": "Cuéntenos qué necesita lograr",
+      "body": "Acordamos el resultado y le mostramos cómo llegar. Le atiende un experto de nuestro equipo, y sale de la llamada con una recomendación para su caso. Conviene que participe quien decide la inversión.",
+      "button": "Hablar con un experto"
+    }
   }
 }
