@@ -2,6 +2,7 @@ import { trazoTags } from "@/components/ui/trazo";
 import { Badge } from "@/components/ui/badge";
 import { CircleCheck, CircleHelp, CirclePause, Info, Wrench } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+import { ResultCard } from "./result-card";
 
 type ExampleItem = { question: string; result: string; reason: string };
 
@@ -74,6 +75,8 @@ export async function ExampleSection() {
             })}
           </tbody>
         </table>
+
+        <ResultCard />
 
         <div className="flex flex-col gap-5">
           <p className="max-w-3xl text-xl font-semibold text-foreground">{t("outcome")}</p>

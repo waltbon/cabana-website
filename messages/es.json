@@ -1768,7 +1768,8 @@
         }
       ],
       "outcome": "La distribuidora puede empezar por el análisis de margen y ya sabe qué corregir primero: los códigos de producto.",
-      "note": "\"La soportan hoy\" significa que no hay un bloqueo en los datos. No significa que la solución ya esté construida ni que su viabilidad esté comprobada."
+      "note": "\"La soportan hoy\" significa que no hay un bloqueo en los datos. No significa que la solución ya esté construida ni que su viabilidad esté comprobada.",
+      "cardAlt": "Ejemplo ilustrativo. No corresponde a un cliente. Tarjeta de resultado: Predecir la demanda por producto. Resultado: Requiere correcciones. Qué decisión depende de ella: Cuánto comprar de cada producto. La toma la gerencia de operaciones. Por qué: Sin un código común no se pueden cruzar las ventas con el inventario. En qué nos basamos: Revisión del ERP, del sistema de bodega y del reporte semanal de ventas. Qué le sirve de lo que ya tiene: La historia de ventas, completa y por día. Qué sigue: Unificar los códigos de producto. Esfuerzo relativo medio."
     },
     "guide": {
       "title": "La guía completa del servicio, <k>en PDF</k>",
