@@ -12,7 +12,7 @@ export async function GuideSection() {
   const t = await getTranslations("rutaDatosIa.guide");
 
   return (
-    <section className="bg-background pt-16 md:pt-24">
+    <section className="bg-background py-16 md:py-24">
       <div className="container">
         <div className="flex flex-col gap-8 rounded-xl border bg-card p-6 md:p-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16">
           <div className="flex max-w-2xl flex-col gap-4">

@@ -1,6 +1,7 @@
 import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { SectionHeading } from "./section-heading";
 
 type Deliverable = { title: string; body: string };
 
@@ -47,7 +48,9 @@ export async function DeliverablesSection() {
   return (
     <section id="incluye" className="bg-background py-16 md:py-24 scroll-mt-14">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+        <SectionHeading eyebrow={t("eyebrow")}>
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+        </SectionHeading>
         <div className="flex flex-col gap-6">
           <DeliverableCard item={featured} number={1} featured />
           <div className="grid gap-6 md:grid-cols-3">

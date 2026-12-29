@@ -2,6 +2,7 @@ import { trazoTags } from "@/components/ui/trazo";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { getTranslations } from "next-intl/server";
+import { SectionHeading } from "./section-heading";
 
 type Step = { label: string; title: string; body: string };
 
@@ -26,7 +27,9 @@ export async function ProcessSection() {
   return (
     <section className="bg-section-dark py-16 md:py-24">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-white max-w-3xl">{t.rich("title", trazoTags)}</h2>
+        <SectionHeading eyebrow={t("eyebrow")}>
+          <h2 className="text-white max-w-3xl">{t.rich("title", trazoTags)}</h2>
+        </SectionHeading>
         <ol className="grid gap-10 md:grid-cols-4 md:gap-8">
           {steps.map((step, i) => (
             <li key={step.label} className="flex flex-col gap-4">

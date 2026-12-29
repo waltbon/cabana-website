@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { CircleCheck, CircleHelp, CirclePause, Info, Wrench } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { ResultCard } from "./result-card";
+import { SectionHeading } from "./section-heading";
 
 type ExampleItem = { question: string; result: string; reason: string };
 
@@ -18,7 +19,9 @@ export async function ExampleSection() {
     <section id="ejemplo" className="bg-section-light py-16 md:py-24 scroll-mt-14">
       <div className="container flex flex-col gap-10">
         <div className="flex max-w-3xl flex-col gap-5">
-          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+          <SectionHeading eyebrow={t("eyebrow")}>
+            <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+          </SectionHeading>
           <Badge variant="outline" className="self-start bg-card text-sm">
             {t("label")}
           </Badge>

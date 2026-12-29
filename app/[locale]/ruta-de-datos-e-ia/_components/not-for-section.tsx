@@ -3,6 +3,7 @@ import { trazoTags } from "@/components/ui/trazo";
 import { ArrowRightLeft } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { SectionHeading } from "./section-heading";
 
 /** Same order as `notFor.items`; the copy marks the linked words as <link>. */
 const items = [
@@ -17,7 +18,9 @@ export async function NotForSection() {
   return (
     <section className="bg-section-light py-16 md:py-24">
       <div className="container flex flex-col gap-12">
-        <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+        <SectionHeading eyebrow={t("eyebrow")}>
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+        </SectionHeading>
         <ul className="grid gap-4 md:grid-cols-3">
           {items.map(({ key, href }) => (
             <li

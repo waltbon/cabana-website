@@ -1719,27 +1719,98 @@
     "hero": {
       "eyebrow": "Investment roadmap for data and AI",
       "title": "Ruta de Datos e IA: know what your data supports today and where to invest first",
-      "subtitle": "We compare each area's priorities with evidence from your own systems. At the end, leadership knows what can be done today, what you already have that is useful, and what to fix first.",
+      "subtitle": "We review the state of your data in your own systems and compare it with what your company wants to achieve, including with AI. At the end, leadership knows what can be used now, what needs fixing and in what order.",
       "facts": [
-        "1 week of preparation and 3 of work",
+        "6 dimensions of your data, reviewed with evidence",
         "Up to 3 business questions and 3 AI opportunities",
-        "One business unit"
+        "1 week of preparation and 3 of work"
       ],
       "ctaPrimary": "Talk to an expert",
       "ctaSecondary": "See an example",
       "imageAlt": "Illustration of a road from a data review to a plan with investment priorities."
     },
     "moment": {
-      "title": "Every area proposes <k>a different priority</k>",
-      "body": [
-        "Sales wants to predict demand. Operations wants to know what each delivery costs. Management asks which products bring in the most margin. All three are good ideas, and there is only one budget.",
-        "To put them in order, you need to know whether the data behind each one exists, is complete and can be used. That is what we review, together with your technology team."
-      ]
+      "eyebrow": "The problem",
+      "title": "It's still unclear <k>whether your data supports</k> what your company wants to do",
+      "intro": "It shows in two ways:",
+      "items": [
+        {
+          "title": "In the data.",
+          "body": "Reports don't match, information is spread across systems and the technology team spends its day keeping everything running."
+        },
+        {
+          "title": "In the plans.",
+          "body": "Each department has a different priority: sales wants to predict demand, operations wants to know what each delivery costs, and management asks which products bring in the most margin."
+        }
+      ],
+      "outro": "Both cases call for the same thing: checking whether the data exists, is complete and can be used."
+    },
+    "solution": {
+      "eyebrow": "The solution",
+      "title": "A diagnosis of <k>your data</k> and a suggested architecture to get where you want to go",
+      "intro": "We review six dimensions with a method based on DAMA-DMBOK, an international data management reference:",
+      "items": [
+        {
+          "title": "Data sources:",
+          "body": "where each piece of data comes from and which sources contradict each other."
+        },
+        {
+          "title": "Infrastructure:",
+          "body": "how data is moved and stored, and what is done by hand."
+        },
+        {
+          "title": "Quality and consistency:",
+          "body": "how each metric is defined and why reports differ."
+        },
+        {
+          "title": "Governance and access:",
+          "body": "who decides, who has access and under what rules."
+        },
+        {
+          "title": "Use and visibility:",
+          "body": "which reports are used and for which decisions."
+        },
+        {
+          "title": "Team and documentation:",
+          "body": "who maintains each part and what is documented."
+        }
+      ],
+      "ai": {
+        "title": "For AI, we also review",
+        "body": "how much historical data there is, how much detail is recorded for each event, whether the outcome you want to predict was recorded, and whether there is personal data to protect."
+      },
+      "together": "Data and AI are reviewed together, using the same evidence.",
+      "architecture": "With that diagnosis, we give you a suggested architecture: a high-level blueprint of what it takes to get there. It shows what to keep, what to adjust, what to add and in what order. Together with the investment roadmap, it is your way forward."
+    },
+    "deliverables": {
+      "eyebrow": "What you get",
+      "title": "<k>What you receive</k> with Ruta de Datos e IA",
+      "items": [
+        {
+          "title": "Executive report",
+          "body": "The state of your data, the main blockers and what you already have that is useful, with technical appendices."
+        },
+        {
+          "title": "A result for each question and AI opportunity",
+          "body": "We tell you if your data supports it today, if it needs fixes, if it isn't worth doing now or if evidence is missing, always with the reason why."
+        },
+        {
+          "title": "Investment roadmap",
+          "body": "What to fix first, the relative effort involved, and what each fix enables."
+        },
+        {
+          "title": "Architecture guidance",
+          "body": "2 pages: what exists today, what to keep, adjust, replace or add, and in what order."
+        }
+      ],
+      "note": "What you get is yours, and you can use it to move forward with us, with your own team or with another provider.",
+      "also": "It also includes a workshop to put the AI opportunities in order, a final session with leadership and a follow-up call."
     },
     "example": {
-      "title": "An example: <k>what can be done today</k>",
+      "eyebrow": "An example",
+      "title": "What <k>the results</k> look like for a distributor",
       "label": "Illustrative example. Not an actual client.",
-      "intro": "A distributor has warehouses, trucks and several branches. Its leadership brings two business questions, and two AI opportunities come out of the workshop. These are the results:",
+      "intro": "A distributor with warehouses, trucks and several branches brings two business questions, and two AI opportunities come out of the workshop. We review the data each one needs, and these are the results:",
       "columns": [
         "Question or opportunity",
         "Result",
@@ -1770,31 +1841,9 @@
       "outcome": "The distributor can start with the margin analysis and already knows what to fix first: the product codes.",
       "note": "\"Supports it today\" means there is no blocker in the data. It doesn't mean the solution is already built or that its feasibility has been proven."
     },
-    "deliverables": {
-      "title": "<k>What you get</k> with Ruta de Datos e IA",
-      "items": [
-        {
-          "title": "A result for each question and opportunity",
-          "body": "We tell you if your data supports it today, if it needs fixes, if it isn't worth doing now or if evidence is missing. Always with the reason why."
-        },
-        {
-          "title": "Executive report",
-          "body": "The state of your data, the main blockers and what you already have that is useful, with technical appendices."
-        },
-        {
-          "title": "Investment roadmap",
-          "body": "What to fix first, the relative effort involved, and what each fix enables."
-        },
-        {
-          "title": "Architecture guidance",
-          "body": "2 pages: what exists today, what to keep, adjust, replace or add, and in what order."
-        }
-      ],
-      "note": "What you get is yours, and you can use it to move forward with us, with your own team or with another provider.",
-      "also": "It also includes a workshop to put the AI opportunities in order, a final session with leadership and a follow-up call."
-    },
     "process": {
-      "title": "<k>How it works:</k> 1 week of preparation and 3 of work",
+      "eyebrow": "How it works",
+      "title": "<k>1 week</k> of preparation and 3 of work",
       "steps": [
         {
           "label": "Preparation",
@@ -1817,37 +1866,39 @@
           "body": "Priorities, architecture guidance and the final session with leadership."
         }
       ],
-      "method": "The 3 weeks start once access is granted, interviews are scheduled and, if you include it, the workshop is done."
+      "method": "The 3 weeks start once access is granted, interviews are scheduled and, if you include it, the workshop is done. The service covers one business unit."
     },
     "clientTime": {
       "title": "The <k>time</k> it asks of your team",
       "items": [
         "Decision-maker: a 60-minute kickoff, a 140-minute workshop and a 2-hour final session.",
-        "Area leads: the 140-minute workshop.",
+        "Department leads: the 140-minute workshop.",
         "Key people: up to 4 interviews, 45 to 60 minutes each.",
         "Technology: joining the kickoff and giving read access to the systems, or showing them in screen-sharing sessions."
       ],
       "outro": "Our team does the rest of the work."
     },
     "evidence": {
-      "title": "Every result is <k>checked against your systems</k>",
+      "eyebrow": "How we check it",
+      "title": "What we tell you is <k>checked against your systems</k>",
       "items": [
         {
           "title": "With evidence.",
-          "body": "What someone tells us in an interview is checked in the system. What couldn't be checked is reported as such, along with what was missing."
+          "body": "What someone tells us in an interview is checked in the system, and what couldn't be checked is reported as such, along with what was missing."
         },
         {
           "title": "With a second review.",
-          "body": "A solutions architect reviews the evidence before you receive a result. The method is based on DAMA-DMBOK, an international data management reference."
+          "body": "A solutions architect reviews the evidence before you receive a result."
         },
         {
           "title": "With one team.",
-          "body": "A solutions architect, a data engineer and a delivery lead take part. Whoever takes your first call stays with you to the end."
+          "body": "A solutions architect, a data engineer and a delivery lead take part, and whoever takes your first call stays with you to the end."
         }
       ],
       "proof": "We have been in business since 2018 and have more than 50 data pipelines running in production."
     },
     "notFor": {
+      "eyebrow": "Other options",
       "title": "When <k>another starting point</k> is a better fit",
       "items": [
         "If the decision-maker has already chosen the AI idea, you can start with <link>AI First Move</link>.",
@@ -1860,7 +1911,7 @@
       "items": [
         {
           "question": "Will I have the answers or working AI at the end?",
-          "answer": "Not yet. You'll know what you can build with what you already have and what is missing for the rest. Building it and proving its feasibility is the next step."
+          "answer": "Not yet. You'll know what you can build with what you already have and what is missing for the rest. Building it and proving its feasibility are contracted separately."
         },
         {
           "question": "Do you calculate how much I will get back?",

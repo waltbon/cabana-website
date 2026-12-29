@@ -1,5 +1,6 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { getTranslations } from "next-intl/server";
+import { SectionHeading } from "./section-heading";
 
 type EvidenceItem = { title: string; body: string };
 
@@ -11,7 +12,9 @@ export async function EvidenceSection() {
     <section className="bg-background py-16 md:py-24">
       <div className="container grid gap-8 lg:grid-cols-[30rem_1fr] lg:gap-20">
         <div className="flex flex-col gap-6">
-          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+          <SectionHeading eyebrow={t("eyebrow")}>
+            <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+          </SectionHeading>
           <p className="text-lg font-medium text-foreground">{t("proof")}</p>
         </div>
         <ul className="divide-y">

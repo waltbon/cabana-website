@@ -1,8 +1,8 @@
-import { Building2, CalendarClock, ListChecks } from "lucide-react";
+import { CalendarClock, Database, ListChecks } from "lucide-react";
 import { ServiceHero } from "@/components/service-hero";
 import { getTranslations } from "next-intl/server";
 
-const factIcons = [CalendarClock, ListChecks, Building2];
+const factIcons = [Database, ListChecks, CalendarClock];
 
 export async function HeroSection() {
   const t = await getTranslations("rutaDatosIa.hero");

@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
 import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
+import { SolutionSection } from "./_components/solution-section";
 import { ExampleSection } from "./_components/example-section";
 import { GuideSection } from "./_components/guide-section";
 import { DeliverablesSection } from "./_components/deliverables-section";
@@ -141,9 +142,10 @@ export default async function RutaDatosIaPage({
         <HeroSection />
       </div>
       <MomentSection />
+      <SolutionSection />
+      <DeliverablesSection />
       <ExampleSection />
       <GuideSection />
-      <DeliverablesSection />
       <ProcessSection />
       <EvidenceSection />
       <NotForSection />
