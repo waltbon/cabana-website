@@ -1799,7 +1799,7 @@
           "body": "What to fix first, the relative effort involved, and what each fix enables."
         },
         {
-          "title": "Architecture guidance",
+          "title": "Suggested architecture",
           "body": "2 pages: what exists today, what to keep, adjust, replace or add, and in what order."
         }
       ],
@@ -1863,7 +1863,7 @@
         {
           "label": "Week 3",
           "title": "Priorities and final session",
-          "body": "Priorities, architecture guidance and the final session with leadership."
+          "body": "Priorities, suggested architecture and the final session with leadership."
         }
       ],
       "method": "The 3 weeks start once access is granted, interviews are scheduled and, if you include it, the workshop is done. The service covers one business unit."
@@ -1918,8 +1918,8 @@
           "answer": "No. We tell you where to invest first and the relative effort involved."
         },
         {
-          "question": "Do you design the architecture or choose tools?",
-          "answer": "No. You get 2 pages of guidance. Detailed design, technology selection and data fixes are handled separately."
+          "question": "Do you choose the tools or do the detailed design?",
+          "answer": "No. The suggested architecture is 2 pages long and shows what is needed and in what order. Detailed design, technology selection and data fixes are handled separately."
         },
         {
           "question": "What if I'm only interested in AI, or only in data?",

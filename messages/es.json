@@ -1799,7 +1799,7 @@
           "body": "Qué corregir primero, con qué esfuerzo relativo y qué habilita cada corrección."
         },
         {
-          "title": "Orientación de arquitectura",
+          "title": "Arquitectura sugerida",
           "body": "2 páginas: lo que existe hoy, qué conservar, ajustar, reemplazar o completar, y en qué orden."
         }
       ],
@@ -1871,7 +1871,7 @@
         {
           "label": "Semana 3",
           "title": "Prioridades y sesión final",
-          "body": "Prioridades, orientación de arquitectura y sesión final con la dirección."
+          "body": "Prioridades, arquitectura sugerida y sesión final con la dirección."
         }
       ],
       "method": "Las 3 semanas empiezan cuando los accesos están entregados, las entrevistas agendadas y el taller realizado, si lo incluye. El servicio cubre una unidad de negocio."
@@ -1926,8 +1926,8 @@
           "answer": "No. Le decimos dónde invertir primero y con qué esfuerzo relativo."
         },
         {
-          "question": "¿Diseñan la arquitectura o eligen herramientas?",
-          "answer": "No. Recibe una orientación de 2 páginas. El diseño detallado, la selección de tecnología y la corrección de datos se trabajan aparte."
+          "question": "¿Eligen las herramientas o hacen el diseño detallado?",
+          "answer": "No. La arquitectura sugerida tiene 2 páginas y muestra qué hace falta y en qué orden. El diseño detallado, la selección de tecnología y la corrección de datos se trabajan aparte."
         },
         {
           "question": "¿Y si solo me interesa la IA, o solo los datos?",
