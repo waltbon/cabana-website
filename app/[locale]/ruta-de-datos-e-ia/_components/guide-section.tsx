@@ -1,32 +1,49 @@
-import { trazoTags } from "@/components/ui/trazo";
-import { Button } from "@/components/ui/button";
+import Image from "next/image";
 import { Download } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
+import { trazoTags } from "@/components/ui/trazo";
+import { Button } from "@/components/ui/button";
 import { getGuideHref } from "./guide";
 import { GuideDownloadLink } from "./guide-download-link";
+
+const pageClass = "h-auto w-4/5 rounded-md border-2 border-foreground";
 
 export async function GuideSection() {
   const href = getGuideHref(await getLocale());
   if (!href) return null;
 
   const t = await getTranslations("rutaDatosIa.guide");
+  const page = {
+    alt: "",
+    width: 1200,
+    height: 927,
+    sizes: "(min-width: 1024px) 384px, 80vw",
+  };
 
   return (
-    <section className="bg-background pt-16 md:pt-24">
-      <div className="container">
-        <div className="flex flex-col gap-8 rounded-xl border bg-card p-6 md:p-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16">
-          <div className="flex max-w-2xl flex-col gap-4">
-            <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
-            <p className="text-lg text-muted-foreground">{t("body")}</p>
-          </div>
-          <div className="flex shrink-0 flex-col gap-3">
-            <Button asChild variant="outline" size="lg" className="w-full gap-2 sm:w-auto">
+    <section className="bg-cabana-light py-14 md:py-20">
+      <div className="container grid items-center gap-10 lg:grid-cols-[30rem_1fr] lg:gap-18">
+        {/* The cover overlaps a page of the example */}
+        <div className="mx-auto w-full max-w-120">
+          <Image {...page} alt="" src="/ruta-ai/guia-ejemplo.webp" className={`${pageClass} ml-auto`} />
+          <Image
+            {...page}
+            alt=""
+            src="/ruta-ai/guia-portada.webp"
+            className={`${pageClass} relative -mt-[41%]`}
+          />
+        </div>
+        <div className="flex flex-col gap-5">
+          <h2 className="max-w-md text-foreground">{t.rich("title", trazoTags)}</h2>
+          <p className="text-[17px] text-foreground md:text-lg">{t("body")}</p>
+          <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center sm:gap-5">
+            <Button asChild size="lg" className="h-12 gap-2 text-base">
               <GuideDownloadLink href={href} section="guia">
-                <Download className="size-4" aria-hidden />
+                <Download className="size-4.5" aria-hidden />
                 {t("button")}
               </GuideDownloadLink>
             </Button>
-            <p className="text-sm text-muted-foreground">{t("note")}</p>
+            <p className="text-sm text-foreground md:text-base">{t("note")}</p>
           </div>
         </div>
       </div>

@@ -10,7 +10,7 @@ export async function FinalCTASection() {
   const guideHref = getGuideHref(await getLocale());
 
   return (
-    <section id="contact" className="bg-background px-4 py-12 md:py-24">
+    <section id="contact" className="bg-background px-4 pb-12 md:pt-12 md:pb-24">
       <div className="container">
         <div className="flex flex-col items-center gap-6 rounded-xl bg-section-dark px-6 py-14 text-center md:py-24">
           <h2 className="text-gradient-cabana-light text-3xl md:text-5xl max-w-3xl">
