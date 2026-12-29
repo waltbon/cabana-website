@@ -56241,7 +56241,7 @@
                   "name": "Guía en PDF",
                   "width": "fill_container",
                   "fill": "$cabana-light",
-                  "gap": 96,
+                  "gap": 72,
                   "padding": [
                     80,
                     120
@@ -56252,104 +56252,47 @@
                       "type": "frame",
                       "id": "PT9dc",
                       "name": "Vista de la guía",
-                      "width": 440,
-                      "height": 440,
+                      "width": 540,
+                      "height": 444,
                       "layout": "none",
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "xXOb0",
-                          "x": 92,
-                          "y": 32,
-                          "name": "Hoja 3",
-                          "width": 300,
-                          "height": 388,
+                          "id": "P2i76",
+                          "x": 110,
+                          "y": 0,
+                          "name": "Página del ejemplo",
+                          "width": 430,
+                          "height": 332,
                           "stroke": "$foreground",
                           "strokeWidth": 2,
                           "strokeAlignment": "inner",
-                          "fill": "$card",
-                          "cornerRadius": "$radius-sm"
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/ruta-de-datos-e-ia/guia-ejemplo.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
                         },
                         {
                           "type": "rectangle",
-                          "id": "i72KXI",
-                          "x": 66,
-                          "y": 20,
-                          "name": "Hoja 2",
-                          "width": 300,
-                          "height": 388,
+                          "id": "WGfAk",
+                          "x": 0,
+                          "y": 112,
+                          "name": "Portada de la guía",
+                          "width": 430,
+                          "height": 332,
                           "stroke": "$foreground",
                           "strokeWidth": 2,
                           "strokeAlignment": "inner",
-                          "fill": "$card",
-                          "cornerRadius": "$radius-sm"
-                        },
-                        {
-                          "type": "frame",
-                          "id": "k1ohc3",
-                          "x": 40,
-                          "y": 8,
-                          "name": "Portada de la guía",
-                          "width": 300,
-                          "height": 388,
-                          "fill": "$cabana-dark",
-                          "cornerRadius": "$radius-sm",
-                          "layout": "vertical",
-                          "gap": 10,
-                          "padding": 24,
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "olwXz",
-                              "name": "Marca",
-                              "fill": "#FFFFFF",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "700",
-                              "lineHeight": 1.5,
-                              "content": "Cabana Data"
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "N35rP",
-                              "name": "Ilustración",
-                              "width": 252,
-                              "height": 190,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "images/illustrations/ruta-ia-hero-dark.webp",
-                                "mode": "contain"
-                              }
-                            },
-                            {
-                              "type": "text",
-                              "id": "fcuxk",
-                              "name": "Título de la guía",
-                              "width": "fill_container",
-                              "fill": "#FFFFFF",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 26,
-                              "fontWeight": "700",
-                              "lineHeight": 1.15,
-                              "content": "Ruta de Datos e IA",
-                              "textGrowth": "fixed-width"
-                            },
-                            {
-                              "type": "text",
-                              "id": "d6nYdg",
-                              "name": "Bajada de la guía",
-                              "width": "fill_container",
-                              "fill": "#CBD5E1",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "lineHeight": 1.4,
-                              "content": "Sepa qué soportan hoy sus datos y dónde invertir primero",
-                              "textGrowth": "fixed-width"
-                            }
-                          ]
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/ruta-de-datos-e-ia/guia-portada.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
                         }
                       ]
                     },
@@ -62081,103 +62024,46 @@
                       "id": "QV2zG",
                       "name": "Vista de la guía",
                       "width": 342,
-                      "height": 352,
+                      "height": 296,
                       "layout": "none",
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "m7Z9pX",
-                          "x": 77.6,
-                          "y": 25.6,
-                          "name": "Hoja 3",
-                          "width": 240,
-                          "height": 310.40000000000003,
+                          "id": "XDqH0",
+                          "x": 52,
+                          "y": 0,
+                          "name": "Página del ejemplo",
+                          "width": 290,
+                          "height": 224,
                           "stroke": "$foreground",
                           "strokeWidth": 2,
                           "strokeAlignment": "inner",
-                          "fill": "$card",
-                          "cornerRadius": "$radius-sm"
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/ruta-de-datos-e-ia/guia-ejemplo.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
                         },
                         {
                           "type": "rectangle",
-                          "id": "eZVtF",
-                          "x": 56.8,
-                          "y": 16,
-                          "name": "Hoja 2",
-                          "width": 240,
-                          "height": 310.40000000000003,
+                          "id": "tohCk",
+                          "x": 0,
+                          "y": 72,
+                          "name": "Portada de la guía",
+                          "width": 290,
+                          "height": 224,
                           "stroke": "$foreground",
                           "strokeWidth": 2,
                           "strokeAlignment": "inner",
-                          "fill": "$card",
-                          "cornerRadius": "$radius-sm"
-                        },
-                        {
-                          "type": "frame",
-                          "id": "DRt6j",
-                          "x": 36,
-                          "y": 6.4,
-                          "name": "Portada de la guía",
-                          "width": 240,
-                          "height": 310.40000000000003,
-                          "fill": "$cabana-dark",
-                          "cornerRadius": "$radius-sm",
-                          "layout": "vertical",
-                          "gap": 8,
-                          "padding": 19.200000000000003,
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "Igq5q",
-                              "name": "Marca",
-                              "fill": "#FFFFFF",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 12,
-                              "fontWeight": "700",
-                              "lineHeight": 1.5,
-                              "content": "Cabana Data"
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "uE0Fu",
-                              "name": "Ilustración",
-                              "width": 201.60000000000002,
-                              "height": 152,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "images/illustrations/ruta-ia-hero-dark.webp",
-                                "mode": "contain"
-                              }
-                            },
-                            {
-                              "type": "text",
-                              "id": "iqRnW",
-                              "name": "Título de la guía",
-                              "width": "fill_container",
-                              "fill": "#FFFFFF",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 20,
-                              "fontWeight": "700",
-                              "lineHeight": 1.15,
-                              "content": "Ruta de Datos e IA",
-                              "textGrowth": "fixed-width"
-                            },
-                            {
-                              "type": "text",
-                              "id": "yF35b",
-                              "name": "Bajada de la guía",
-                              "width": "fill_container",
-                              "fill": "#CBD5E1",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 12,
-                              "fontWeight": "normal",
-                              "lineHeight": 1.4,
-                              "content": "Sepa qué soportan hoy sus datos y dónde invertir primero",
-                              "textGrowth": "fixed-width"
-                            }
-                          ]
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/ruta-de-datos-e-ia/guia-portada.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
                         }
                       ]
                     },
