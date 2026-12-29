@@ -65,6 +65,8 @@ Banner (`components/consent/cookie-banner.tsx`, copy en `contacto.cookies.*`). G
 
 `contacto_inicio`, `contacto_paso1_enviado` (parámetros `interes` y `origen`), `contacto_paso2_guardado`. Nunca llevan nombre, correo ni empresa. `contacto_reserva` queda pendiente: requiere el webhook de agenda y el Measurement Protocol de GA4.
 
+Fuera del formulario: `guia_descarga`, al descargar una guía en PDF, con `guia` (qué guía, p. ej. `ruta-datos-ia`) y `seccion` (`guia` o `cierre`). Una descarga no crea un lead.
+
 ## Pendientes
 
 Límite de envíos por IP: el de `lib/contact/rate-limit.ts` es de memoria y en Vercel casi no actúa. Si aparece spam, agregar una regla de rate limit en Vercel Firewall sobre `/api/contact`.

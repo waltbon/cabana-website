@@ -1,8 +1,8 @@
-import { CalendarClock, Database, ListChecks } from "lucide-react";
+import { Building2, CalendarClock, ListChecks } from "lucide-react";
 import { ServiceHero } from "@/components/service-hero";
 import { getTranslations } from "next-intl/server";
 
-const factIcons = [CalendarClock, ListChecks, Database];
+const factIcons = [CalendarClock, ListChecks, Building2];
 
 export async function HeroSection() {
   const t = await getTranslations("rutaDatosIa.hero");
@@ -17,7 +17,7 @@ export async function HeroSection() {
       ctaPrimary={t("ctaPrimary")}
       ctaPrimaryHref="/contact?interes=ruta-datos-ia"
       ctaSecondary={t("ctaSecondary")}
-      ctaSecondaryHref="#incluye"
+      ctaSecondaryHref="#ejemplo"
       image={{ src: "/services/hero/ruta-ia-roadmap.webp", alt: t("imageAlt"), fit: "contain" }}
     />
   );

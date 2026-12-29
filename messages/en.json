@@ -1719,46 +1719,67 @@
     "hero": {
       "eyebrow": "Investment roadmap for data and AI",
       "title": "Ruta de Datos e IA: know what your data supports today and where to invest first",
-      "subtitle": "Leadership learns which business questions and AI opportunities your data supports today. It also learns what you can keep using, and where to invest first to enable the rest.",
+      "subtitle": "We compare each area's priorities with evidence from your own systems. At the end, leadership knows what can be done today, what you already have that is useful, and what to fix first.",
       "facts": [
         "1 week of preparation and 3 of work",
         "Up to 3 business questions and 3 AI opportunities",
-        "Evidence from your own systems"
+        "One business unit"
       ],
       "ctaPrimary": "Talk to an expert",
-      "ctaSecondary": "See what's included",
+      "ctaSecondary": "See an example",
       "imageAlt": "Illustration of a road from a data review to a plan with investment priorities."
     },
     "moment": {
       "title": "Every area proposes <k>a different priority</k>",
       "body": [
-        "Leadership asks an important business question and there is no reliable data to answer it. Or it wants to make use of AI and every area proposes something different.",
-        "We put those ideas in order and review your data and your AI opportunities together. The answer comes from your systems and your people."
+        "Sales wants to predict demand. Operations wants to know what each delivery costs. Management asks which products bring in the most margin. All three are good ideas, and there is one budget.",
+        "To put them in order, you need to know whether the data behind each one exists, is complete and can be used. That is what we review, together with your technology team."
       ]
     },
-    "promise": {
-      "title": "What leadership knows <k>at the end</k>",
-      "items": [
-        "Which questions and AI opportunities your data supports today.",
-        "Which parts of what you've already built are useful.",
-        "Where to invest first to enable the rest."
+    "example": {
+      "title": "An example: <k>what can be done today</k>",
+      "label": "Illustrative example. Not an actual client.",
+      "intro": "A distributor has warehouses, trucks and several branches. Its leadership brings two business questions, and two AI opportunities come out of the workshop. These are the results:",
+      "columns": [
+        "Question or opportunity",
+        "Result",
+        "Why"
       ],
-      "illustrationAlt": "Illustration of a road with four stops: data review, detected blockers, ranked priorities and an investment plan."
+      "items": [
+        {
+          "question": "Which products bring in the most margin at each branch?",
+          "result": "Your data supports it today",
+          "reason": "Sales and cost data exist, were reviewed and have no blockers"
+        },
+        {
+          "question": "Predict demand by product",
+          "result": "Needs fixes",
+          "reason": "The same product has different codes in sales and in the warehouse"
+        },
+        {
+          "question": "Predict which customers will stop buying",
+          "result": "Not worth doing now",
+          "reason": "Sales records don't show who is buying"
+        },
+        {
+          "question": "How much does each delivery cost?",
+          "result": "Evidence is missing",
+          "reason": "The transport system couldn't be reviewed"
+        }
+      ],
+      "outcome": "The distributor can start with the margin analysis and already knows what to fix first: the product codes.",
+      "note": "\"Supports it today\" means there is no blocker in the data. It doesn't mean the solution is already built or that its feasibility has been proven."
     },
     "deliverables": {
       "title": "<k>What you get</k> with Ruta de Datos e IA",
       "items": [
         {
           "title": "A result for each question and opportunity",
-          "body": "Up to 3 of each. We tell you if your data supports it today, if it needs fixes, if it isn't worth doing now or if evidence is missing, and why."
-        },
-        {
-          "title": "AI opportunity workshop",
-          "body": "Your leaders put the ideas in order and the decision-maker chooses up to 3 to evaluate."
+          "body": "We tell you if your data supports it today, if it needs fixes, if it isn't worth doing now or if evidence is missing. Always with the reason why."
         },
         {
           "title": "Executive report",
-          "body": "The state of your data, the main blockers and what you already have that is useful."
+          "body": "The state of your data, the main blockers and what you already have that is useful, with technical appendices."
         },
         {
           "title": "Investment roadmap",
@@ -1766,18 +1787,11 @@
         },
         {
           "title": "Architecture guidance",
-          "body": "2 pages on what to keep, adjust, replace or add."
-        },
-        {
-          "title": "Final session",
-          "body": "2 hours with leadership to review the results."
-        },
-        {
-          "title": "Follow-up call",
-          "body": "One call to pick the decision back up."
+          "body": "2 pages: what exists today, what to keep, adjust, replace or add, and in what order."
         }
       ],
-      "note": "\"Supports it today\" means there is no blocker in the data. It doesn't mean the solution is already built or that its feasibility has been proven."
+      "note": "What you get is yours, and you can use it to move forward with us, with your own team or with another provider.",
+      "also": "It also includes a workshop to put the AI opportunities in order, a final session with leadership and a follow-up call."
     },
     "process": {
       "title": "<k>How it works:</k> 1 week of preparation and 3 of work",
@@ -1803,30 +1817,41 @@
           "body": "Priorities, architecture guidance and the final session with leadership."
         }
       ],
-      "method": "The 3 weeks start once access is granted, interviews are scheduled and the workshop is done. We use a method based on DAMA-DMBOK, an international data management reference."
+      "method": "The 3 weeks start once access is granted, interviews are scheduled and the workshop is done, if you include it."
     },
     "clientTime": {
-      "title": "How much <k>time</k> it asks of your team",
-      "intro": "Our team does most of the work. On your side, the time is concentrated in a few sessions:",
+      "title": "The <k>time</k> it asks of your team",
       "items": [
-        "Leadership: a 60-minute kickoff and the 2-hour final session.",
-        "Leadership and area leads: a 140-minute workshop.",
-        "Key people: up to 4 interviews.",
-        "Technology: read access to the systems or screen-sharing sessions."
-      ]
+        "Decision-maker: a 60-minute kickoff, a 140-minute workshop and a 2-hour final session.",
+        "Area leads: the 140-minute workshop.",
+        "Key people: up to 4 interviews, 45 to 60 minutes each.",
+        "Technology: joining the kickoff and giving read access to the systems, or showing them in screen-sharing sessions."
+      ],
+      "outro": "Our team does the rest of the work."
     },
-    "pricing": {
-      "title": "<k>Clear</k> timeline and scope",
-      "duration": "1 week of preparation and 3 of work",
-      "scope": "One business unit",
-      "limits": "Up to 3 business questions and 3 AI opportunities"
+    "evidence": {
+      "title": "Every result is <k>checked in your systems</k>",
+      "items": [
+        {
+          "title": "With evidence.",
+          "body": "What someone tells us in an interview is checked in the system. What couldn't be checked is reported that way, with what was missing."
+        },
+        {
+          "title": "With a second review.",
+          "body": "A solutions architect reviews the evidence before you receive a result. The method is based on DAMA-DMBOK, an international data management reference."
+        },
+        {
+          "title": "With one team.",
+          "body": "A solutions architect, a data engineer and a delivery lead take part. Whoever takes your first call stays with you to the end."
+        }
+      ],
+      "proof": "We have been working since 2018 and have more than 50 data pipelines running in production."
     },
     "notFor": {
-      "title": "When it <k>isn't</k> the starting point",
+      "title": "When <k>another starting point</k> is a better fit",
       "items": [
-        "If the decision-maker has already chosen the AI idea, you can start with AI First Move.",
-        "If you already have a project, a budget and someone backing it, we quote it directly.",
-        "If you already know what to fix, a Data modernization project is a better fit.",
+        "If the decision-maker has already chosen the AI idea, you can start with <link>AI First Move</link>.",
+        "If you already have a project and a budget, or already know what to fix, <link>we quote it directly</link>.",
         "If it involves an industrial plant environment, this service doesn't cover it."
       ]
     },
@@ -1835,7 +1860,7 @@
       "items": [
         {
           "question": "Will I have the answers or working AI at the end?",
-          "answer": "Not yet. You'll know what you can build with what you already have and what is missing for the rest."
+          "answer": "Not yet. You'll know what you can build with what you already have and what is missing for the rest. Building it and proving its feasibility is the next step."
         },
         {
           "question": "Do you calculate how much I will get back?",
@@ -1843,27 +1868,19 @@
         },
         {
           "question": "Do you design the architecture or choose tools?",
-          "answer": "No. You get 2 pages of guidance. Detailed design and technology selection are handled separately."
+          "answer": "No. You get 2 pages of guidance. Detailed design, technology selection and data fixes are handled separately."
         },
         {
           "question": "What if I'm only interested in AI, or only in data?",
           "answer": "You can start with either one. If you aren't interested in AI, the workshop is optional."
         },
         {
-          "question": "Our team can make the list of ideas. What do you add?",
-          "answer": "Yes, it can. What we add is an outside view and a check against your systems."
+          "question": "What does it add compared with doing it with my own team?",
+          "answer": "Dedicated time, data specialists and an outside view that checks the ideas against your systems. We work alongside your technology area."
         },
         {
           "question": "What if my data doesn't support anything today?",
           "answer": "We'll tell you so, along with what to fix and in what order."
-        },
-        {
-          "question": "Do you need access to our systems?",
-          "answer": "We ask for read access. If that isn't possible, we review them in screen-sharing sessions."
-        },
-        {
-          "question": "Is it required before AI First Move?",
-          "answer": "No. If you've already chosen your AI idea, you can start there directly."
         }
       ]
     },

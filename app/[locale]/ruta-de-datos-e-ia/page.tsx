@@ -3,11 +3,11 @@ import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
 import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
-import { PromiseSection } from "./_components/promise-section";
+import { ExampleSection } from "./_components/example-section";
+import { GuideSection } from "./_components/guide-section";
 import { DeliverablesSection } from "./_components/deliverables-section";
 import { ProcessSection } from "./_components/process-section";
-import { ClientTimeSection } from "./_components/client-time-section";
-import { PricingSection } from "./_components/pricing-section";
+import { EvidenceSection } from "./_components/evidence-section";
 import { NotForSection } from "./_components/not-for-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
 import { FinalCTASection } from "./_components/final-cta-section";
@@ -88,7 +88,7 @@ export default async function RutaDatosIaPage({
       isPartOf: { "@id": `${siteConfig.site_domain}/#website` },
       about: { "@id": serviceId },
       datePublished: "2026-03-30",
-      dateModified: "2026-12-25",
+      dateModified: "2026-12-28",
       author: { "@type": "Person", name: "Walter Bonilla", worksFor: { "@id": ORGANIZATION_ID } },
     },
     {
@@ -138,11 +138,11 @@ export default async function RutaDatosIaPage({
       ))}
       <HeroSection />
       <MomentSection />
-      <PromiseSection />
+      <ExampleSection />
+      <GuideSection />
       <DeliverablesSection />
       <ProcessSection />
-      <ClientTimeSection />
-      <PricingSection />
+      <EvidenceSection />
       <NotForSection />
       <FaqSection />
       <FinalCTASection />
