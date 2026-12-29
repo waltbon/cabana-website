@@ -11,6 +11,7 @@ import { EvidenceSection } from "./_components/evidence-section";
 import { NotForSection } from "./_components/not-for-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
 import { FinalCTASection } from "./_components/final-cta-section";
+import { StickyCTA } from "./_components/sticky-cta";
 
 const PATH = "/ruta-de-datos-e-ia";
 const ORGANIZATION_ID = `${siteConfig.site_domain}/#organization`;
@@ -136,7 +137,9 @@ export default async function RutaDatosIaPage({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
-      <HeroSection />
+      <div id="portada">
+        <HeroSection />
+      </div>
       <MomentSection />
       <ExampleSection />
       <GuideSection />
@@ -146,6 +149,7 @@ export default async function RutaDatosIaPage({
       <NotForSection />
       <FaqSection />
       <FinalCTASection />
+      <StickyCTA />
     </>
   );
 }

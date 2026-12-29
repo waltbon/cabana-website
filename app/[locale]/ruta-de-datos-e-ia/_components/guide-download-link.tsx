@@ -7,7 +7,7 @@ import { track } from "@/lib/analytics";
 export function GuideDownloadLink({
   section,
   ...props
-}: ComponentProps<"a"> & { section: "guia" | "cierre" }) {
+}: ComponentProps<"a"> & { section: "guia" | "cierre" | "barra" }) {
   return (
     <a
       {...props}
