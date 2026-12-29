@@ -56237,6 +56237,317 @@
                 },
                 {
                   "type": "frame",
+                  "id": "z7bWc",
+                  "name": "Guía en PDF",
+                  "width": "fill_container",
+                  "fill": "$cabana-light",
+                  "gap": 96,
+                  "padding": [
+                    80,
+                    120
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PT9dc",
+                      "name": "Vista de la guía",
+                      "width": 440,
+                      "height": 440,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "xXOb0",
+                          "x": 92,
+                          "y": 32,
+                          "name": "Hoja 3",
+                          "width": 300,
+                          "height": 388,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-sm"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "i72KXI",
+                          "x": 66,
+                          "y": 20,
+                          "name": "Hoja 2",
+                          "width": 300,
+                          "height": 388,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-sm"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k1ohc3",
+                          "x": 40,
+                          "y": 8,
+                          "name": "Portada de la guía",
+                          "width": 300,
+                          "height": 388,
+                          "fill": "$cabana-dark",
+                          "cornerRadius": "$radius-sm",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 24,
+                          "clip": true,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "olwXz",
+                              "name": "Marca",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "lineHeight": 1.5,
+                              "content": "Cabana Data"
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "N35rP",
+                              "name": "Ilustración",
+                              "width": 252,
+                              "height": 190,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/illustrations/ruta-ia-hero-dark.webp",
+                                "mode": "contain"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "fcuxk",
+                              "name": "Título de la guía",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 26,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "Ruta de Datos e IA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "d6nYdg",
+                              "name": "Bajada de la guía",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "Sepa qué soportan hoy sus datos y dónde invertir primero",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VCVPM",
+                      "name": "Mensaje",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nfIRk",
+                          "name": "Título de sección",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "A2zPz",
+                              "name": "Línea 1",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "efC8f",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "OGBzt",
+                                      "name": "Título 1",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 44,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.9,
+                                      "lineHeight": 1.15,
+                                      "content": "La guía completa"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "psjiJ",
+                              "name": "Línea 2",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "q5g43z",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "GyYSd",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 44,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.9,
+                                      "lineHeight": 1.15,
+                                      "content": "del servicio, "
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "f2aK1p",
+                                  "name": "Palabra clave",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "k4Ye4F",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 44,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.9,
+                                      "lineHeight": 1.15,
+                                      "content": "en PDF"
+                                    },
+                                    {
+                                      "type": "path",
+                                      "id": "X29osm",
+                                      "x": 0,
+                                      "y": 46,
+                                      "name": "Trazo",
+                                      "layoutPosition": "absolute",
+                                      "width": 135,
+                                      "height": 10,
+                                      "stroke": "$cabana-green",
+                                      "strokeWidth": 4,
+                                      "strokeLinecap": "round",
+                                      "fill": "#00000000",
+                                      "geometry": "M3 9.5c25-4 49-5.5 75-3s52 5 78 2c16-1.9 30-3.1 41-2.5",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        200,
+                                        14
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "gZjKT",
+                          "name": "Detalle",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Para leer con calma y compartir con su equipo. Incluye este ejemplo completo, con su ruta de inversión, y lo que revisamos en sus sistemas.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "e4T9GM",
+                          "name": "Descarga",
+                          "width": "fill_container",
+                          "gap": 20,
+                          "padding": [
+                            8,
+                            0,
+                            0,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "E9doC",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón de descarga",
+                              "height": 48,
+                              "descendants": {
+                                "biwyZ": {
+                                  "type": "frame",
+                                  "id": "PMpVh",
+                                  "name": "Contenido",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "Q5RA4",
+                                      "name": "Icono download",
+                                      "width": 18,
+                                      "height": 18,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "$primary-foreground"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "K3fBVe",
+                                      "name": "Label",
+                                      "fill": "$primary-foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "500",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "BF4Nq",
+                              "name": "Nota",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "9 páginas. Descarga directa, sin registro."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
                   "id": "cIXr2",
                   "name": "Cómo funciona",
                   "width": "fill_container",
@@ -58369,8 +58680,56 @@
                         "IvrLz": {
                           "content": "Un experto escucha su caso y le da una recomendación, sin costo."
                         },
-                        "YhB4k/biwyZ": {
-                          "content": "Hablar con un experto"
+                        "YhB4k": {
+                          "type": "frame",
+                          "id": "KFZse",
+                          "name": "Acciones",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "iShno",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón principal",
+                              "descendants": {
+                                "biwyZ": {
+                                  "content": "Hablar con un experto"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "LPe3d",
+                              "name": "Enlace a la guía",
+                              "height": 44,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "Buw54",
+                                  "name": "Icono download",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "download",
+                                  "fill": "$cabana-green"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "HTPdv",
+                                  "name": "Enlace texto",
+                                  "fill": "$cabana-green",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Descargar la guía en PDF"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       }
                     }
@@ -61706,6 +62065,320 @@
                 },
                 {
                   "type": "frame",
+                  "id": "GIzqU",
+                  "name": "Guía en PDF",
+                  "width": "fill_container",
+                  "fill": "$cabana-light",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "padding": [
+                    56,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QV2zG",
+                      "name": "Vista de la guía",
+                      "width": 342,
+                      "height": 352,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "m7Z9pX",
+                          "x": 77.6,
+                          "y": 25.6,
+                          "name": "Hoja 3",
+                          "width": 240,
+                          "height": 310.40000000000003,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-sm"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "eZVtF",
+                          "x": 56.8,
+                          "y": 16,
+                          "name": "Hoja 2",
+                          "width": 240,
+                          "height": 310.40000000000003,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-sm"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DRt6j",
+                          "x": 36,
+                          "y": 6.4,
+                          "name": "Portada de la guía",
+                          "width": 240,
+                          "height": 310.40000000000003,
+                          "fill": "$cabana-dark",
+                          "cornerRadius": "$radius-sm",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 19.200000000000003,
+                          "clip": true,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Igq5q",
+                              "name": "Marca",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "lineHeight": 1.5,
+                              "content": "Cabana Data"
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "uE0Fu",
+                              "name": "Ilustración",
+                              "width": 201.60000000000002,
+                              "height": 152,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/illustrations/ruta-ia-hero-dark.webp",
+                                "mode": "contain"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "iqRnW",
+                              "name": "Título de la guía",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "Ruta de Datos e IA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yF35b",
+                              "name": "Bajada de la guía",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "Sepa qué soportan hoy sus datos y dónde invertir primero",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Z3Q4Hu",
+                      "name": "Mensaje",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "O0Py2",
+                          "name": "Título de sección",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "wN4Ln",
+                              "name": "Línea 1",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "G1VK3",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "u3bVbt",
+                                      "name": "Título 1",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "La guía completa"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qONKt",
+                              "name": "Línea 2",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "DR70Q",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "oyxlk",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "del servicio, "
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "kpXCR",
+                                  "name": "Palabra clave",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "AecmD",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "en PDF"
+                                    },
+                                    {
+                                      "type": "path",
+                                      "id": "S1ML6u",
+                                      "x": 0,
+                                      "y": 32,
+                                      "name": "Trazo",
+                                      "layoutPosition": "absolute",
+                                      "width": 98,
+                                      "height": 10,
+                                      "stroke": "$cabana-green",
+                                      "strokeWidth": 4,
+                                      "strokeLinecap": "round",
+                                      "fill": "#00000000",
+                                      "geometry": "M3 9.5c25-4 49-5.5 75-3s52 5 78 2c16-1.9 30-3.1 41-2.5",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        200,
+                                        14
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Maa8A",
+                          "name": "Detalle",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 17,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Para leer con calma y compartir con su equipo. Incluye este ejemplo completo, con su ruta de inversión, y lo que revisamos en sus sistemas.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iLrZ0",
+                          "name": "Descarga",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": [
+                            8,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "id": "ja3Fo",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón de descarga",
+                              "height": 48,
+                              "width": "fill_container",
+                              "descendants": {
+                                "biwyZ": {
+                                  "type": "frame",
+                                  "id": "V8Ipx",
+                                  "name": "Contenido",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "EHpjn",
+                                      "name": "Icono download",
+                                      "width": 18,
+                                      "height": 18,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "$primary-foreground"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "FUpGZ",
+                                      "name": "Label",
+                                      "fill": "$primary-foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "500",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "MVbfR",
+                              "name": "Nota",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "9 páginas. Descarga directa, sin registro.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
                   "id": "r0CVHa",
                   "name": "Cómo funciona",
                   "width": "fill_container",
@@ -63911,8 +64584,56 @@
                           "content": "Un experto escucha su caso y le da una recomendación, sin costo.",
                           "width": "fill_container"
                         },
-                        "YhB4k/biwyZ": {
-                          "content": "Hablar con un experto"
+                        "YhB4k": {
+                          "type": "frame",
+                          "id": "KWS2S",
+                          "name": "Acciones",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "Y6GuMN",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón principal",
+                              "descendants": {
+                                "biwyZ": {
+                                  "content": "Hablar con un experto"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "VvWcY",
+                              "name": "Enlace a la guía",
+                              "height": 44,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "ug28X",
+                                  "name": "Icono download",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "download",
+                                  "fill": "$cabana-green"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Lhop5",
+                                  "name": "Enlace texto",
+                                  "fill": "$cabana-green",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Descargar la guía en PDF"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       }
                     }
@@ -64112,22 +64833,65 @@
               },
               "strokeAlignment": "inner",
               "fill": "$background",
+              "gap": 8,
               "padding": [
                 12,
                 16
               ],
               "children": [
                 {
-                  "id": "RdrK9",
-                  "type": "ref",
-                  "ref": "BIJEs",
-                  "name": "Botón fijo",
+                  "type": "frame",
+                  "id": "AsfoO",
+                  "name": "Descargar la guía",
                   "width": "fill_container",
                   "height": 48,
+                  "stroke": "$foreground",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$background",
+                  "cornerRadius": "$radius-md",
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "eUNXF",
+                      "name": "Icono download",
+                      "width": 16,
+                      "height": 16,
+                      "library": "lucide",
+                      "icon": "download",
+                      "fill": "$foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BPdHz",
+                      "name": "Label",
+                      "fill": "$foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Descargar la guía"
+                    }
+                  ]
+                },
+                {
+                  "id": "SKXI2",
+                  "type": "ref",
+                  "ref": "BIJEs",
+                  "name": "Hablar con un experto",
+                  "width": "fill_container",
+                  "height": 48,
+                  "padding": [
+                    0,
+                    12
+                  ],
                   "descendants": {
                     "biwyZ": {
                       "content": "Hablar con un experto",
-                      "fontSize": 16
+                      "fontWeight": "600"
                     }
                   }
                 }
