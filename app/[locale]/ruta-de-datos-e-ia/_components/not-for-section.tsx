@@ -3,7 +3,7 @@ import { trazoTags } from "@/components/ui/trazo";
 import { Factory, FileCheck, Sparkles } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { SectionHeading } from "./section-heading";
+import { SectionHeading } from "@/components/section-heading";
 
 /** Same order as `notFor.items`; the copy marks the linked words as <link>. */
 const items = [

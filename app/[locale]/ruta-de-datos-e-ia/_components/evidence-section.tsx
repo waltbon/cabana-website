@@ -1,7 +1,7 @@
 import { FileSearch, ShieldCheck, Users, Workflow } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { trazoTags } from "@/components/ui/trazo";
-import { SectionHeading } from "./section-heading";
+import { SectionHeading } from "@/components/section-heading";
 
 type EvidenceItem = { title: string; body: string };
 

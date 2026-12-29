@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { trazoTags } from "@/components/ui/trazo";
-import { SectionHeading } from "./section-heading";
+import { SectionHeading } from "@/components/section-heading";
 
 type MomentItem = { title: string; body: string };
 
