@@ -39,10 +39,11 @@ Cada fila es una ruta pública del sitio. Un baseline se dibuja **al tocar** la 
 
 ## Cambios
 
-Página `Cambios` del `.pen`. Al 2026-12-28 no hay propuestas activas: los contenedores que quedan ya están en producción. Los de Inicio (`puertas`, `equipo` y `marcas`) se borraron al pasar a `PG/index`, y los del blog (`posts-slug`, `blog-cta` y `blog-listado`) al pasar a `PG/posts` y `PG/posts/[slug]`. Un `CH` se borra cuando su baseline está al día.
+Página `Cambios` del `.pen`. Al 2026-12-29 hay una propuesta activa, `CH-casos-de-exito`; los otros contenedores ya están en producción. Los de Inicio (`puertas`, `equipo` y `marcas`) se borraron al pasar a `PG/index`, y los del blog (`posts-slug`, `blog-cta` y `blog-listado`) al pasar a `PG/posts` y `PG/posts/[slug]`. Un `CH` se borra cuando su baseline está al día.
 
 | Contenedor | Qué propone | Estado |
 |---|---|---|
+| `CH-casos-de-exito: pantallas` | Página de un caso de éxito (escritorio y móvil), como modelo para casos futuros: hero con ficha del cliente, cifras y accesos por lector, situación, decisión, lo que construimos, definición de métricas, antes y hoy, cita, y la arquitectura al final para el área de tecnología (abierta en escritorio, cerrada en móvil). Es un modelo sin datos de ningún cliente: las cifras son `00`, las tecnologías van numeradas, y logo, captura, resultado medido y cita van marcados como `PENDIENTE`. Sin componentes nuevos en el DS: ficha, cifras, antes y hoy, acordeón y recorrido de datos están dibujados a mano. | Prueba de concepto, sin código ni ruta. Cada caso real necesita la aprobación del cliente y de Walter antes de entrar al repositorio, que es público. |
 | `CH-lqh-areas: pantallas` | `/lo-que-hacemos`, tarjetas de área: ilustración a la izquierda, momento → cambio al centro y panel oscuro con la cifra a la derecha. Hover dibujado en la 02. | En producción (#88). Falta actualizar `PG/lo-que-hacemos`; después, borrar el `CH`. |
 | `CH-contacto: pantallas` | Formulario de contacto en dos pasos (6M-02.5): paso 1 en `/contact` (escritorio, móvil y cinco estados), paso 2 en `/contact/gracias` (escritorio, móvil y cuatro estados) los dos correos a 600 px y el banner de cookies (`contacto/cookies/banner/*`, texto propuesto). Componentes nuevos en `Components → Contact Form Kit`. `PG/contact` no se dibuja: la página se reemplaza completa. | En producción (#94, #95, #96). Falta crear `PG/contact` y `PG/contact/gracias` con lo que quedó en código; después, borrar el `CH`. |
 
@@ -73,4 +74,4 @@ Afecta a todo el sitio. Se resuelve con un cambio propio, no al dibujar baseline
 
 ---
 
-Último repaso de la sección Cambios: 2026-12-28 (blog). Último repaso de las rutas: web v2 (2026-11-20).
+Último repaso de la sección Cambios: 2026-12-29 (casos de éxito). Último repaso de las rutas: web v2 (2026-11-20).
