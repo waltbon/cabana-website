@@ -1,9 +1,13 @@
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
-import { getTranslations } from "next-intl/server";
+import { Download } from "lucide-react";
+import { getLocale, getTranslations } from "next-intl/server";
+import { getGuideHref } from "./guide";
+import { GuideDownloadLink } from "./guide-download-link";
 
 export async function FinalCTASection() {
   const t = await getTranslations("rutaDatosIa.cta");
+  const guideHref = getGuideHref(await getLocale());
 
   return (
     <section id="contact" className="bg-background px-4 py-12 md:py-24">
@@ -18,6 +22,16 @@ export async function FinalCTASection() {
               {t("button")}
             </Link>
           </Button>
+          {guideHref && (
+            <GuideDownloadLink
+              href={guideHref}
+              section="cierre"
+              className="inline-flex min-h-11 items-center gap-2 rounded-sm px-2 font-semibold text-cabana-green hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <Download className="size-4" aria-hidden />
+              {t("guideLink")}
+            </GuideDownloadLink>
+          )}
         </div>
       </div>
     </section>

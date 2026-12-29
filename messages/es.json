@@ -1719,46 +1719,74 @@
     "hero": {
       "eyebrow": "Ruta de inversión en datos e IA",
       "title": "Ruta de Datos e IA: sepa qué soportan hoy sus datos y dónde invertir primero",
-      "subtitle": "La dirección sabe cuáles de sus preguntas de negocio y oportunidades de IA soportan hoy sus datos, qué de lo que ya tiene le sirve y dónde invertir primero para habilitar las demás.",
+      "subtitle": "Comparamos las prioridades de cada área con la evidencia de sus propios sistemas. Al terminar, la dirección sabe qué se puede hacer hoy, qué le sirve de lo que ya tiene y qué corregir primero.",
       "facts": [
         "1 semana de preparación y 3 de trabajo",
         "Hasta 3 preguntas de negocio y 3 oportunidades de IA",
-        "Evidencia de sus propios sistemas"
+        "Una unidad de negocio"
       ],
       "ctaPrimary": "Hablar con un experto",
-      "ctaSecondary": "Ver qué incluye",
+      "ctaSecondary": "Ver un ejemplo",
       "imageAlt": "Ilustración de un camino que va de la revisión de los datos a un plan con las prioridades de inversión."
     },
     "moment": {
       "title": "Cada área propone <k>una prioridad distinta</k>",
       "body": [
-        "La dirección hace una pregunta importante del negocio y no hay datos confiables para responderla. O quiere aprovechar la IA y cada área propone algo distinto.",
-        "Ordenamos esas ideas y revisamos juntos sus datos y sus oportunidades de IA. La respuesta sale de sus sistemas y su gente."
+        "Ventas quiere predecir la demanda. Operaciones quiere saber cuánto cuesta cada entrega. La gerencia pregunta qué productos dejan más margen. Las tres ideas son buenas y el presupuesto es uno.",
+        "Para ordenarlas hace falta saber si los datos que necesita cada una existen, están completos y se pueden usar. Eso es lo que revisamos, junto con su equipo de tecnología."
       ]
     },
-    "promise": {
-      "title": "Lo que la dirección sabe <k>al terminar</k>",
-      "items": [
-        "Qué preguntas y oportunidades de IA soportan hoy sus datos.",
-        "Qué de lo que ya construyó le sirve.",
-        "Dónde invertir primero para habilitar las demás."
+    "example": {
+      "title": "Un ejemplo: <k>qué se puede hacer hoy</k>",
+      "label": "Ejemplo ilustrativo. No corresponde a un cliente.",
+      "intro": "Una distribuidora tiene bodegas, camiones y varias sucursales. Su dirección trae dos preguntas de negocio, y del taller salen dos oportunidades de IA. Estos son los resultados:",
+      "columns": [
+        "Pregunta u oportunidad",
+        "Resultado",
+        "Por qué"
       ],
-      "illustrationAlt": "Ilustración de un camino con cuatro paradas: revisión de los datos, bloqueos detectados, prioridades ordenadas y plan de inversión."
+      "items": [
+        {
+          "question": "¿Qué productos dejan más margen por sucursal?",
+          "result": "Sus datos la soportan hoy",
+          "reason": "Ventas y costos existen, se revisaron y no tienen bloqueos"
+        },
+        {
+          "question": "Predecir la demanda por producto",
+          "result": "Requiere correcciones",
+          "reason": "El mismo producto tiene códigos distintos en ventas y en bodega"
+        },
+        {
+          "question": "Predecir qué clientes dejarán de comprar",
+          "result": "No conviene ahora",
+          "reason": "La venta no registra quién compra"
+        },
+        {
+          "question": "¿Cuánto cuesta cada entrega?",
+          "result": "Falta evidencia",
+          "reason": "No se pudo revisar el sistema de transporte"
+        }
+      ],
+      "outcome": "La distribuidora puede empezar por el análisis de margen y ya sabe qué corregir primero: los códigos de producto.",
+      "note": "\"La soportan hoy\" significa que no hay un bloqueo en los datos. No significa que la solución ya esté construida ni que su viabilidad esté comprobada.",
+      "cardAlt": "Ejemplo ilustrativo. No corresponde a un cliente. Tarjeta de resultado: Predecir la demanda por producto. Resultado: Requiere correcciones. Qué decisión depende de ella: Cuánto comprar de cada producto. La toma la gerencia de operaciones. Por qué: Sin un código común no se pueden cruzar las ventas con el inventario. En qué nos basamos: Revisión del ERP, del sistema de bodega y del reporte semanal de ventas. Qué le sirve de lo que ya tiene: La historia de ventas, completa y por día. Qué sigue: Unificar los códigos de producto. Esfuerzo relativo medio."
+    },
+    "guide": {
+      "title": "La guía completa del servicio, <k>en PDF</k>",
+      "body": "Para leer con calma y compartir con su equipo. Incluye este ejemplo completo, con su ruta de inversión, y lo que revisamos en sus sistemas.",
+      "button": "Descargar la guía",
+      "note": "9 páginas. Descarga directa, sin registro."
     },
     "deliverables": {
       "title": "<k>Qué recibe</k> con Ruta de Datos e IA",
       "items": [
         {
           "title": "Un resultado por pregunta y por oportunidad",
-          "body": "Hasta 3 de cada una. Le decimos si sus datos la soportan hoy, si requiere correcciones, si no conviene ahora o si falta evidencia, y por qué."
-        },
-        {
-          "title": "Taller de oportunidades de IA",
-          "body": "Sus líderes ordenan las ideas y quien decide elige hasta 3 para evaluar."
+          "body": "Le decimos si sus datos la soportan hoy, si requiere correcciones, si no conviene ahora o si falta evidencia. Siempre con el porqué."
         },
         {
           "title": "Reporte ejecutivo",
-          "body": "El estado de sus datos, los principales bloqueos y qué le sirve de lo que ya tiene."
+          "body": "El estado de sus datos, los principales bloqueos y qué le sirve de lo que ya tiene, con anexos técnicos."
         },
         {
           "title": "Ruta de inversión",
@@ -1766,18 +1794,11 @@
         },
         {
           "title": "Orientación de arquitectura",
-          "body": "2 páginas sobre qué conservar, ajustar, reemplazar o completar."
-        },
-        {
-          "title": "Sesión final",
-          "body": "2 horas con la dirección para revisar los resultados."
-        },
-        {
-          "title": "Llamada de seguimiento",
-          "body": "Una llamada para retomar la decisión."
+          "body": "2 páginas: lo que existe hoy, qué conservar, ajustar, reemplazar o completar, y en qué orden."
         }
       ],
-      "note": "\"La soportan hoy\" significa que no hay un bloqueo en los datos. No significa que la solución ya esté construida ni que su viabilidad esté comprobada."
+      "note": "Lo que recibe es suyo y le sirve para avanzar con nosotros, con su equipo o con otro proveedor.",
+      "also": "También incluye un taller para ordenar las oportunidades de IA, una sesión final con la dirección y una llamada de seguimiento."
     },
     "process": {
       "title": "<k>Cómo funciona:</k> 1 semana de preparación y 3 de trabajo",
@@ -1803,30 +1824,41 @@
           "body": "Prioridades, orientación de arquitectura y sesión final con la dirección."
         }
       ],
-      "method": "Las 3 semanas empiezan con los accesos entregados, las entrevistas agendadas y el taller realizado. Usamos un método basado en DAMA-DMBOK, una referencia internacional de gestión de datos."
+      "method": "Las 3 semanas empiezan cuando los accesos están entregados, las entrevistas agendadas y el taller realizado, si lo incluye."
     },
     "clientTime": {
-      "title": "Cuánto <k>tiempo</k> pide a su equipo",
-      "intro": "La mayor parte del trabajo la hace nuestro equipo. De su lado, el tiempo se concentra en pocos espacios:",
+      "title": "El <k>tiempo</k> que pide a su equipo",
       "items": [
-        "Dirección: un arranque de 60 minutos y la sesión final de 2 horas.",
-        "Dirección y líderes de área: un taller de 140 minutos.",
-        "Personas clave: hasta 4 entrevistas.",
-        "Tecnología: acceso de lectura a los sistemas o sesiones de pantalla compartida."
-      ]
+        "Quien decide: arranque de 60 minutos, taller de 140 minutos y sesión final de 2 horas.",
+        "Líderes de área: el taller de 140 minutos.",
+        "Personas clave: hasta 4 entrevistas, de 45 a 60 minutos cada una.",
+        "Tecnología: participar en el arranque y dar acceso de lectura a los sistemas, o mostrarlos en pantalla compartida."
+      ],
+      "outro": "El resto del trabajo lo hace nuestro equipo."
     },
-    "pricing": {
-      "title": "Plazo y alcance <k>claros</k>",
-      "duration": "1 semana de preparación y 3 de trabajo",
-      "scope": "Una unidad de negocio",
-      "limits": "Hasta 3 preguntas de negocio y 3 oportunidades de IA"
+    "evidence": {
+      "title": "Cada resultado <k>se comprueba en sus sistemas</k>",
+      "items": [
+        {
+          "title": "Con evidencia.",
+          "body": "Lo que alguien cuenta en una entrevista se confirma en el sistema. Lo que no se pudo comprobar se reporta así, con lo que faltó."
+        },
+        {
+          "title": "Con una segunda revisión.",
+          "body": "Un arquitecto de soluciones valida la evidencia antes de entregarle un resultado. El método se basa en DAMA-DMBOK, una referencia internacional de gestión de datos."
+        },
+        {
+          "title": "Con un solo equipo.",
+          "body": "Participan un arquitecto de soluciones, un ingeniero de datos y un líder de entrega. Quien le atiende en la primera llamada sigue con usted hasta el final."
+        }
+      ],
+      "proof": "Trabajamos desde 2018 y tenemos más de 50 flujos de datos funcionando en producción."
     },
     "notFor": {
-      "title": "Cuándo <k>no es</k> el punto de partida",
+      "title": "Cuándo conviene <k>otro punto de partida</k>",
       "items": [
-        "Si quien decide ya eligió su caso de IA, puede empezar con AI First Move.",
-        "Si ya tiene proyecto, presupuesto y quien lo respalde, lo cotizamos directamente.",
-        "Si ya sabe qué corregir, conviene un proyecto de Modernización de datos.",
+        "Si quien decide ya eligió su caso de IA, puede empezar con <link>AI First Move</link>.",
+        "Si ya tiene proyecto y presupuesto, o ya sabe qué corregir, <link>lo cotizamos directamente</link>.",
         "Si se trata de un entorno industrial de planta, este servicio no lo cubre."
       ]
     },
@@ -1835,7 +1867,7 @@
       "items": [
         {
           "question": "¿Al final tendré las respuestas o la IA funcionando?",
-          "answer": "Todavía no. Sabrá qué puede construir con lo que ya tiene y qué falta para lo demás."
+          "answer": "Todavía no. Sabrá qué puede construir con lo que ya tiene y qué falta para lo demás. Construirlo y comprobar su viabilidad es el paso siguiente."
         },
         {
           "question": "¿Calculan cuánto voy a recuperar?",
@@ -1843,34 +1875,27 @@
         },
         {
           "question": "¿Diseñan la arquitectura o eligen herramientas?",
-          "answer": "No. Recibe una orientación de 2 páginas. El diseño detallado y la selección de tecnología se trabajan aparte."
+          "answer": "No. Recibe una orientación de 2 páginas. El diseño detallado, la selección de tecnología y la corrección de datos se trabajan aparte."
         },
         {
           "question": "¿Y si solo me interesa la IA, o solo los datos?",
           "answer": "Puede entrar por cualquiera de los dos. Si no le interesa la IA, el taller es opcional."
         },
         {
-          "question": "Nuestro equipo puede hacer la lista de ideas. ¿Qué aportan ustedes?",
-          "answer": "La lista, sí. Lo que aportamos es contrastarla con sus sistemas y una mirada externa."
+          "question": "¿Qué aporta frente a hacerlo con mi equipo?",
+          "answer": "Tiempo dedicado, especialistas en datos y una mirada externa que contrasta las ideas con sus sistemas. Trabajamos junto a su área de tecnología."
         },
         {
           "question": "¿Y si mis datos no soportan nada hoy?",
           "answer": "Se lo decimos, con lo que hay que corregir y en qué orden."
-        },
-        {
-          "question": "¿Necesitan acceso a nuestros sistemas?",
-          "answer": "Pedimos acceso de lectura. Si no es posible, los revisamos en pantalla compartida."
-        },
-        {
-          "question": "¿Es obligatorio antes de AI First Move?",
-          "answer": "No. Si ya eligió su caso de IA, puede empezar directamente ahí."
         }
       ]
     },
     "cta": {
       "title": "Cuéntenos qué necesita lograr",
       "body": "Un experto escucha su caso y le da una recomendación, sin costo.",
-      "button": "Hablar con un experto"
+      "button": "Hablar con un experto",
+      "guideLink": "Descargar la guía en PDF"
     }
   },
   "aiFirstMove": {

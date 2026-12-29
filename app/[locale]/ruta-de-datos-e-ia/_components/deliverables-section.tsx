@@ -1,5 +1,4 @@
 import { trazoTags } from "@/components/ui/trazo";
-import { Info } from "lucide-react";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
@@ -51,16 +50,16 @@ export async function DeliverablesSection() {
         <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
         <div className="flex flex-col gap-6">
           <DeliverableCard item={featured} number={1} featured />
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-3">
             {rest.map((item, i) => (
               <DeliverableCard key={item.title} item={item} number={i + 2} />
             ))}
           </div>
         </div>
-        <p className="flex items-start gap-2.5 text-sm text-muted-foreground">
-          <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
-          {t("note")}
-        </p>
+        <div className="flex max-w-3xl flex-col gap-4 text-lg">
+          <p className="text-muted-foreground">{t("also")}</p>
+          <p className="font-medium text-foreground">{t("note")}</p>
+        </div>
       </div>
     </section>
   );
