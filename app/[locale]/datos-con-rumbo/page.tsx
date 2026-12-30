@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { CTASection } from "@/components/capacidades/cta-section";
 import { localePath } from "@/components/capacidades/config";
+import { GuideSection } from "@/components/service-guide/guide-section";
 import { breadcrumbList, faqPage } from "@/components/seo/page-schemas";
 import { DATOS_CON_RUMBO_PATH as PATH, DATOS_CON_RUMBO_VISIBLE } from "@/lib/datos-con-rumbo";
 import { siteConfig } from "@/site.config";
@@ -98,10 +99,11 @@ export default async function DatosConRumboPage({ params }: Props) {
       <EvidenceSection />
       <NotForSection />
       <FaqSection />
+      <GuideSection guide="datos-con-rumbo" />
       <CTASection
         namespace="datosConRumbo.cta"
         href="/contact?interes=datos-con-rumbo"
-        className="pt-0 md:pt-12"
+        guide="datos-con-rumbo"
       />
     </>
   );

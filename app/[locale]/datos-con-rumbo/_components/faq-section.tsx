@@ -9,7 +9,7 @@ export async function FaqSection() {
   const items = t.raw("items") as FaqItem[];
 
   return (
-    <section className="bg-background py-16 md:pt-24 md:pb-12">
+    <section className="bg-background py-16 md:py-24">
       <div className="container flex flex-col gap-8 md:gap-12">
         <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
         <ul className="grid md:grid-cols-2 md:gap-x-16 md:gap-y-10">

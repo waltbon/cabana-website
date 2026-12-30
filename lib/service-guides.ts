@@ -1,4 +1,13 @@
-type Guide = { href: string | null; messages: string; cover: string; example: string };
+import { DATOS_CON_RUMBO_VISIBLE } from "./datos-con-rumbo";
+
+type Guide = {
+  href: string | null;
+  messages: string;
+  cover: string;
+  example: string;
+  /** The PDF pages are vertical (images of 1200x1699) */
+  portrait?: boolean;
+};
 
 /**
  * Service guides in PDF (Spanish only, so /en never offers them). The keys are
@@ -6,8 +15,8 @@ type Guide = { href: string | null; messages: string; cover: string; example: st
  * media.cabanadata.com, not in this repo.
  *
  * `href: null` hides the download section and every link to that guide. To
- * replace a guide, also export its cover and the example page (1200x927) to the
- * paths below, and check the page count in `<messages>.note`.
+ * replace a guide, also export its cover and the example page (1200x927, or
+ * 1200x1699 with `portrait`) to the paths below, and check the page count in `<messages>.note`.
  */
 const guides = {
   "ruta-datos-ia": {
@@ -21,6 +30,15 @@ const guides = {
     messages: "aiFirstMove.guide",
     cover: "/ai-first-move/guia-portada.webp",
     example: "/ai-first-move/guia-ejemplo.webp",
+  },
+  "datos-con-rumbo": {
+    href: DATOS_CON_RUMBO_VISIBLE
+      ? "https://media.cabanadata.com/guias/datos-con-rumbo.pdf"
+      : null,
+    messages: "datosConRumbo.guide",
+    cover: "/datos-con-rumbo/guia-portada.webp",
+    example: "/datos-con-rumbo/guia-ejemplo.webp",
+    portrait: true,
   },
 } satisfies Record<string, Guide>;
 

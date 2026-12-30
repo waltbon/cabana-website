@@ -3,6 +3,7 @@ import { ShieldCheck, Timer, Users } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { GuideHeroButton } from "@/components/service-guide/guide-hero-button";
 import { Link } from "@/i18n/navigation";
 
 /** Same order as `hero.facts`. */
@@ -53,9 +54,12 @@ export async function HeroSection() {
           </div>
           <div className="flex flex-col gap-6">
             <p className="text-[17px] text-slate-300 md:text-lg">{t("subtitle")}</p>
-            <Button asChild size="lg" className="w-full sm:w-auto sm:self-start">
-              <Link href="/contact?interes=datos-con-rumbo">{t("ctaPrimary")}</Link>
-            </Button>
+            <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
+              <Button asChild size="lg">
+                <Link href="/contact?interes=datos-con-rumbo">{t("ctaPrimary")}</Link>
+              </Button>
+              <GuideHeroButton guide="datos-con-rumbo" />
+            </div>
           </div>
         </div>
         <ul className="grid md:grid-cols-3 md:gap-8">

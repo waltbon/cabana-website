@@ -17,7 +17,7 @@ const columns: { key: string; guides?: GuideId[]; links: Record<string, string> 
   { key: "services", links: services },
   {
     key: "resources",
-    guides: ["ruta-datos-ia", "ai-first-move"],
+    guides: ["ruta-datos-ia", "ai-first-move", "datos-con-rumbo"],
     links: { blog: "/posts" },
   },
   {
