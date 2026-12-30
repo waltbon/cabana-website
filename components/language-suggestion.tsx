@@ -6,15 +6,13 @@ import { Languages, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/config";
+import { SPANISH_ONLY } from "@/i18n/spanish-only";
 
 // Q22 (C): instead of redirecting by Accept-Language, suggest the English
 // version to visitors whose browser prefers English and who have not chosen a
 // language yet. Accepting or dismissing stores the choice in NEXT_LOCALE,
 // which next-intl reads on the next request (proxy.ts, i18n/routing.ts).
 const LOCALE_COOKIE = "NEXT_LOCALE";
-
-// Spanish-only routes: /en/posts/<slug> 301s back to /posts/<slug>.
-const SPANISH_ONLY = /^\/posts\/[^/]+\/?$/;
 
 type Labels = {
   message: string;

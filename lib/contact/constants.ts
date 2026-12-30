@@ -1,4 +1,5 @@
-export const INTERES = ["ruta-datos-ia", "ai-first-move", "area", "otro"] as const;
+/** Same order as contacto.paso1.interes.options; the last one has only a Spanish label. */
+export const INTERES = ["ruta-datos-ia", "ai-first-move", "area", "otro", "datos-con-rumbo"] as const;
 export type Interes = (typeof INTERES)[number];
 
 /** Retired values still found in old links and in forms opened before the change. */

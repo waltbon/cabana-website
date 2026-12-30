@@ -122,6 +122,9 @@ const SERVICIO_COMERCIAL: Record<string, string> = {
   "ai-first-move": "AI First Move",
   area: "Sin definir",
   otro: "Sin definir",
+  // The ClickUp field has no option for the workshop yet; the tag and the
+  // description carry the interest.
+  "datos-con-rumbo": "Sin definir",
 };
 
 /** "Origen del Lead" (shared field): paid search, then blog, then plain form. */

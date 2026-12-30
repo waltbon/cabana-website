@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { POSTS } from "@/data/blog";
 import { siteConfig } from "@/site.config";
+import { DATOS_CON_RUMBO_VISIBLE } from "@/lib/datos-con-rumbo";
 
 const domain = siteConfig.site_domain;
 
@@ -21,6 +22,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${domain}/careers`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${domain}/ruta-de-datos-e-ia`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${domain}/ai-first-move`, changeFrequency: "monthly", priority: 0.8 },
+    // Spanish only (SEO-024)
+    ...(DATOS_CON_RUMBO_VISIBLE
+      ? [{ url: `${domain}/datos-con-rumbo`, changeFrequency: "monthly" as const, priority: 0.8 }]
+      : []),
     { url: `${domain}/privacidad`, changeFrequency: "yearly", priority: 0.3 },
     // case-studies not yet approved by customer — omit until launched
     { url: `${domain}/posts`, changeFrequency: "weekly", priority: 0.8 },

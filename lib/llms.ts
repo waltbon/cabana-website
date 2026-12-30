@@ -9,6 +9,7 @@ import es from "@/messages/es.json";
 import en from "@/messages/en.json";
 import { AREAS, type AreaSlug } from "@/app/[locale]/lo-que-hacemos/[area]/_components/areas";
 import { localizedHref } from "@/lib/localized-paths";
+import { DATOS_CON_RUMBO_PATH, DATOS_CON_RUMBO_VISIBLE } from "@/lib/datos-con-rumbo";
 import { siteConfig } from "@/site.config";
 
 type Locale = "es" | "en";
@@ -48,6 +49,10 @@ function pages(locale: Locale) {
     entry("/", locale, m.inicio.meta),
     entry("/ruta-de-datos-e-ia", locale, m.rutaDatosIa.meta),
     entry("/ai-first-move", locale, m.aiFirstMove.meta),
+    // Spanish only (SEO-024)
+    ...(locale === "es" && DATOS_CON_RUMBO_VISIBLE
+      ? [entry(DATOS_CON_RUMBO_PATH, locale, es.datosConRumbo.meta)]
+      : []),
     entry("/lo-que-hacemos", locale, m.loQueHacemos.meta),
     ...AREAS.map(({ slug }) =>
       entry(`/lo-que-hacemos/${slug}`, locale, m.areasImpacto[slug].meta),

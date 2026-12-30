@@ -49,6 +49,8 @@ Numeración (Walter Bonilla, 2026-12-24):
 |---|---|---|---|---|---|---|
 | SEO-020 | 2026-12-30 | Walter Bonilla aparece como «Director general» («Managing Director» en inglés) en todo el sitio, incluido el autor del blog. Cambia el cargo que fijaba D-005; el resto de D-005 sigue vigente | no consta | Walter Bonilla | Sesión de Claude Code del 2026-12-30 | decidida |
 | SEO-021 | 2026-12-30 | En Inicio, el equipo se muestra solo con nombres, sin cargos | Evitar confusiones y cambios futuros | Walter Bonilla | Sesión de Claude Code del 2026-12-30 | decidida |
+| SEO-023 | 2026-12-30 | El término principal de la página del taller «Datos con rumbo» es «taller de estrategia de datos para empresas». Es una hipótesis, sin volumen medido. El título aprobado, «Datos con rumbo: taller privado de datos \| Cabana Data», no cambia aunque no lleve la frase exacta | Recomendación aceptada | Walter Bonilla | Sesión de Claude Code del 2026-12-30 (MKT-096 de marketing) | decidida |
+| SEO-024 | 2026-12-30 | La página del taller «Datos con rumbo» usa `/datos-con-rumbo` y sale primero en español | Recomendación aceptada: sigue el patrón de los otros servicios. El motivo del idioma no consta | Walter Bonilla | Sesión de Claude Code del 2026-12-30 (MKT-094 y MKT-097 de marketing) | decidida |
 
 ## Conflictos heredados de la investigación (`03-resumen.md` §2)
 

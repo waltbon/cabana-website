@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
+import { DATOS_CON_RUMBO_VISIBLE } from "@/lib/datos-con-rumbo";
 import { JsonLd } from "@/components/capacidades/json-ld";
 import { localePath } from "@/components/capacidades/config";
 import { CTASection } from "@/components/capacidades/cta-section";
@@ -10,6 +11,7 @@ import { DoorsSection } from "./_components/doors-section";
 import { TeamSection } from "./_components/team-section";
 import { MethodSection } from "./_components/method-section";
 import { AiSection } from "./_components/ai-section";
+import { EnablersSection } from "./_components/enablers-section";
 import { CasesSection } from "./_components/cases-section";
 import { TechSection } from "./_components/tech-section";
 import { FitSection } from "./_components/fit-section";
@@ -92,6 +94,8 @@ export default async function Home({
       <ClientsSection />
       <DoorsSection />
       <AiSection />
+      {/* Spanish only for now (SEO-024) */}
+      {DATOS_CON_RUMBO_VISIBLE && locale === "es" && <EnablersSection />}
       <MethodSection />
       <TeamSection />
       <CasesSection />
