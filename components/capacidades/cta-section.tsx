@@ -1,22 +1,29 @@
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
-import { getTranslations } from "next-intl/server";
+import { Download } from "lucide-react";
+import { getLocale, getTranslations } from "next-intl/server";
 import { cn } from "@/lib/utils";
 import { ServiceLink } from "@/components/service-link";
+import { GuideDownloadLink } from "@/components/service-guide/guide-download-link";
+import { getGuide, type GuideId } from "@/lib/service-guides";
 
 /** Dark closing CTA block; `namespace` points at a { title, body, button } message group. */
 export async function CTASection({
   namespace = "capacidades.cta",
   href,
+  guide,
   className,
 }: {
   namespace?: string;
   /** Internal service page; without it the button opens the calendar */
   href?: string;
+  /** Adds the download link of this guide; needs `guideLink` in the message group */
+  guide?: GuideId;
   /** Overrides the section background (default `bg-background`) */
   className?: string;
 }) {
   const t = await getTranslations(namespace);
+  const guideData = guide && getGuide(guide, await getLocale());
 
   return (
     <section
@@ -38,6 +45,17 @@ export async function CTASection({
               </Link>
             )}
           </Button>
+          {guide && guideData && (
+            <GuideDownloadLink
+              guide={guide}
+              href={guideData.href}
+              section="cierre"
+              className="inline-flex min-h-11 items-center gap-2 rounded-sm px-2 font-semibold text-cabana-green hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <Download className="size-4" aria-hidden />
+              {t("guideLink")}
+            </GuideDownloadLink>
+          )}
         </div>
       </div>
     </section>

@@ -6,7 +6,23 @@ import { Button } from "@/components/ui/button";
 import { getGuide, type GuideId } from "@/lib/service-guides";
 import { GuideDownloadLink } from "./guide-download-link";
 
-const pageClass = "h-auto w-4/5 rounded-md border-2 border-foreground";
+const pageClass = "h-auto rounded-md border-2 border-foreground";
+
+/** `overlap` pulls the cover up over the example page. */
+const layouts = {
+  landscape: {
+    height: 927,
+    sizes: "(min-width: 1024px) 384px, 80vw",
+    width: "w-4/5",
+    overlap: "-mt-[41%]",
+  },
+  portrait: {
+    height: 1699,
+    sizes: "(min-width: 640px) 300px, 62vw",
+    width: "w-5/8",
+    overlap: "-mt-[80%]",
+  },
+};
 
 /** Free download of a service guide. Renders nothing when the locale has no guide. */
 export async function GuideSection({ guide }: { guide: GuideId }) {
@@ -14,11 +30,12 @@ export async function GuideSection({ guide }: { guide: GuideId }) {
   if (!data) return null;
 
   const t = await getTranslations(data.messages);
+  const layout = layouts[data.portrait ? "portrait" : "landscape"];
   const page = {
     alt: "",
     width: 1200,
-    height: 927,
-    sizes: "(min-width: 1024px) 384px, 80vw",
+    height: layout.height,
+    sizes: layout.sizes,
   };
 
   return (
@@ -26,12 +43,17 @@ export async function GuideSection({ guide }: { guide: GuideId }) {
       <div className="container grid items-center gap-10 lg:grid-cols-[30rem_1fr] lg:gap-18">
         {/* The cover overlaps a page of the example */}
         <div className="mx-auto w-full max-w-120">
-          <Image {...page} alt="" src={data.example} className={`${pageClass} ml-auto`} />
+          <Image
+            {...page}
+            alt=""
+            src={data.example}
+            className={`${pageClass} ${layout.width} ml-auto`}
+          />
           <Image
             {...page}
             alt=""
             src={data.cover}
-            className={`${pageClass} relative -mt-[41%]`}
+            className={`${pageClass} ${layout.width} relative ${layout.overlap}`}
           />
         </div>
         <div className="flex flex-col gap-5">

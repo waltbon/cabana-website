@@ -116,7 +116,8 @@
     },
     "guides": {
       "ruta-datos-ia": "Guía de Ruta de Datos e IA (PDF)",
-      "ai-first-move": "Guía de AI First Move (PDF)"
+      "ai-first-move": "Guía de AI First Move (PDF)",
+      "datos-con-rumbo": "Guía de Datos con rumbo (PDF)"
     },
     "links": {
       "rutaDatosIa": "Ruta de Datos e IA",
@@ -4207,10 +4208,17 @@
         }
       ]
     },
+    "guide": {
+      "title": "La guía completa del taller, <k>en PDF</k>",
+      "body": "Para leer con calma y compartir con su equipo. Incluye el recorrido del taller, un ejemplo desarrollado y lo que hace falta para prepararse.",
+      "button": "Descargar la guía",
+      "note": "8 páginas. Descarga directa, sin registro."
+    },
     "cta": {
       "title": "Cuéntenos qué necesita lograr",
       "body": "Un experto escucha su caso y le dice si este taller es el punto de partida adecuado. La llamada no tiene costo.",
-      "button": "Hablar con un experto"
+      "button": "Hablar con un experto",
+      "guideLink": "Descargar la guía en PDF"
     }
   }
 }

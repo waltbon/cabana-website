@@ -2023,6 +2023,35 @@
                             },
                             {
                               "type": "frame",
+                              "id": "pP7cs",
+                              "name": "Guía de Datos con rumbo (PDF)",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "Q9e3ZQ",
+                                  "name": "Icono download",
+                                  "width": 14,
+                                  "height": 14,
+                                  "library": "lucide",
+                                  "icon": "download",
+                                  "fill": "$cabana-green"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "vKJqN",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Guía de Datos con rumbo (PDF)"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
                               "id": "AcLxs",
                               "name": "Blog",
                               "gap": 8,
@@ -14670,6 +14699,35 @@
                         },
                         {
                           "type": "frame",
+                          "id": "a2K1Jd",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "uqxon",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "QIbLs",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "e5nGZ",
                           "name": "Blog",
                           "gap": 8,
@@ -20284,6 +20342,35 @@
                         },
                         {
                           "type": "frame",
+                          "id": "Dr4sS",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "z3GTgv",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "E38mX",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "r7q9E",
                           "name": "Blog",
                           "gap": 8,
@@ -24667,6 +24754,35 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MnAvH",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "kaEoR",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OAHTg",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
                             }
                           ]
                         },
@@ -31292,6 +31408,35 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qgIBC",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "pYC2h",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "E4Ui6",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
                             }
                           ]
                         },
@@ -43318,6 +43463,35 @@
                         },
                         {
                           "type": "frame",
+                          "id": "nyUq7",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "BvJT6",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Xftct",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "a3jYDs",
                           "name": "Blog",
                           "gap": 8,
@@ -49281,6 +49455,35 @@
                         },
                         {
                           "type": "frame",
+                          "id": "jYQDr",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "b3o2x",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cUnaG",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "vfKTS",
                           "name": "Blog",
                           "gap": 8,
@@ -52776,6 +52979,35 @@
                         },
                         {
                           "type": "frame",
+                          "id": "sP3As",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "hZF9z",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "aD3aG",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "V8hAA",
                           "name": "Blog",
                           "gap": 8,
@@ -53665,6 +53897,35 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Yk6m9",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "dG2th",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "v8oZIz",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
                             }
                           ]
                         },
@@ -55552,6 +55813,35 @@
                         },
                         {
                           "type": "frame",
+                          "id": "qKIQ7",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "MJpWj",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "P7ULUw",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "nMclR",
                           "name": "Blog",
                           "gap": 8,
@@ -56894,6 +57184,35 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wxzoz",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "T3fwU9",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rdMIw",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
                             }
                           ]
                         },
@@ -58641,6 +58960,35 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iQN7x",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "N64u8",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HSnkV",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
                             }
                           ]
                         },
@@ -81044,15 +81392,64 @@
                               "textGrowth": "fixed-width"
                             },
                             {
-                              "id": "X0QVH",
-                              "type": "ref",
-                              "ref": "BIJEs",
-                              "name": "Botón principal",
-                              "descendants": {
-                                "biwyZ": {
-                                  "content": "Hablar con un experto"
+                              "type": "frame",
+                              "id": "h8Xf2b",
+                              "name": "Acciones",
+                              "width": "fill_container",
+                              "gap": 16,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "X0QVH",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón principal",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Hablar con un experto"
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "cFlmN",
+                                  "name": "Descargar la guía",
+                                  "height": 44,
+                                  "stroke": "#FFFFFF",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "cornerRadius": "$radius-md",
+                                  "gap": 8,
+                                  "padding": [
+                                    0,
+                                    24
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "c1tEs0",
+                                      "name": "Icono download",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "#FFFFFF"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "mWnpp",
+                                      "name": "Label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
                                 }
-                              }
+                              ]
                             }
                           ]
                         }
@@ -84083,14 +84480,266 @@
                 },
                 {
                   "type": "frame",
+                  "id": "FTCWr",
+                  "name": "Guía en PDF",
+                  "width": "fill_container",
+                  "fill": "$cabana-light",
+                  "gap": 72,
+                  "padding": [
+                    80,
+                    120
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BGLPl",
+                      "name": "Vista de la guía",
+                      "width": 480,
+                      "height": 465,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "h0AKmF",
+                          "x": 180,
+                          "y": 0,
+                          "name": "Página del ejemplo",
+                          "width": 300,
+                          "height": 425,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/habilitadores/guia-ejemplo.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "lekXF",
+                          "x": 0,
+                          "y": 40,
+                          "name": "Portada de la guía",
+                          "width": 300,
+                          "height": 425,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/habilitadores/guia-portada.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z2Hmf7",
+                      "name": "Mensaje",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "v4tma",
+                          "name": "Título de sección",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "SMO6C",
+                              "name": "Línea 1",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "XBvEE",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "l0opZ",
+                                      "name": "Título 1",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 44,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.9,
+                                      "lineHeight": 1.15,
+                                      "content": "La guía completa"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "DPtuZ",
+                              "name": "Línea 2",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "HVkeJ",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "rZOz5",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 44,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.9,
+                                      "lineHeight": 1.15,
+                                      "content": "del taller, "
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "HrwzQ",
+                                  "name": "Palabra clave",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "EUy7N",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 44,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.9,
+                                      "lineHeight": 1.15,
+                                      "content": "en PDF"
+                                    },
+                                    {
+                                      "type": "path",
+                                      "id": "tjmCP",
+                                      "x": 0,
+                                      "y": 46,
+                                      "name": "Trazo",
+                                      "layoutPosition": "absolute",
+                                      "width": 135,
+                                      "height": 10,
+                                      "stroke": "$cabana-green",
+                                      "strokeWidth": 4,
+                                      "strokeLinecap": "round",
+                                      "fill": "#00000000",
+                                      "geometry": "M3 9.5c25-4 49-5.5 75-3s52 5 78 2c16-1.9 30-3.1 41-2.5",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        200,
+                                        14
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "kwpgA",
+                          "name": "Detalle",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Para leer con calma y compartir con su equipo. Incluye el recorrido del taller, un ejemplo desarrollado y lo que hace falta para prepararse.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iP9CC",
+                          "name": "Descarga",
+                          "width": "fill_container",
+                          "gap": 20,
+                          "padding": [
+                            8,
+                            0,
+                            0,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "AI6QY",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón de descarga",
+                              "height": 48,
+                              "descendants": {
+                                "biwyZ": {
+                                  "type": "frame",
+                                  "id": "Zfjx0",
+                                  "name": "Contenido",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "D93mx",
+                                      "name": "Icono download",
+                                      "width": 18,
+                                      "height": 18,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "$primary-foreground"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "X2RTRF",
+                                      "name": "Label",
+                                      "fill": "$primary-foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "500",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "nG78B",
+                              "name": "Nota",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "8 páginas. Descarga directa, sin registro."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
                   "id": "XMMOB",
                   "name": "Cierre",
                   "width": "fill_container",
                   "fill": "$background",
                   "layout": "vertical",
                   "padding": [
-                    0,
-                    120,
                     96,
                     120
                   ],
@@ -84109,15 +84758,55 @@
                           "content": "Un experto escucha su caso y le dice si este taller es el punto de partida adecuado. La llamada no tiene costo."
                         },
                         "YhB4k": {
+                          "type": "frame",
                           "id": "I9d1pH",
-                          "type": "ref",
-                          "ref": "BIJEs",
-                          "name": "Botón principal",
-                          "descendants": {
-                            "biwyZ": {
-                              "content": "Hablar con un experto"
+                          "name": "Acciones",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "W6I405",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón principal",
+                              "descendants": {
+                                "biwyZ": {
+                                  "content": "Hablar con un experto"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EGOyy",
+                              "name": "Enlace a la guía",
+                              "height": 44,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "mYaJF",
+                                  "name": "Icono download",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "download",
+                                  "fill": "$cabana-green"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xJ60F",
+                                  "name": "Enlace texto",
+                                  "fill": "$cabana-green",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Descargar la guía en PDF"
+                                }
+                              ]
                             }
-                          }
+                          ]
                         }
                       }
                     }
@@ -84241,16 +84930,67 @@
                               "textGrowth": "fixed-width"
                             },
                             {
-                              "id": "LSwKg",
-                              "type": "ref",
-                              "ref": "BIJEs",
-                              "name": "Botón principal",
+                              "type": "frame",
+                              "id": "m08fXr",
+                              "name": "Acciones",
                               "width": "fill_container",
-                              "descendants": {
-                                "biwyZ": {
-                                  "content": "Hablar con un experto"
+                              "layout": "vertical",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "LSwKg",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón principal",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Hablar con un experto"
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "kpoMD",
+                                  "name": "Descargar la guía",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "stroke": "#FFFFFF",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "cornerRadius": "$radius-md",
+                                  "gap": 8,
+                                  "padding": [
+                                    0,
+                                    24
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "Yj4dS",
+                                      "name": "Icono download",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "#FFFFFF"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "L0GAN",
+                                      "name": "Label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
                                 }
-                              }
+                              ]
                             }
                           ]
                         }
@@ -87404,14 +88144,269 @@
                 },
                 {
                   "type": "frame",
+                  "id": "SC8FP",
+                  "name": "Guía en PDF",
+                  "width": "fill_container",
+                  "fill": "$cabana-light",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "padding": [
+                    56,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JrBYl",
+                      "name": "Vista de la guía",
+                      "width": 342,
+                      "height": 328,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "F6WhQb",
+                          "x": 130,
+                          "y": 0,
+                          "name": "Página del ejemplo",
+                          "width": 212,
+                          "height": 300,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/habilitadores/guia-ejemplo.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "KFnG7",
+                          "x": 0,
+                          "y": 28,
+                          "name": "Portada de la guía",
+                          "width": 212,
+                          "height": 300,
+                          "stroke": "$foreground",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/habilitadores/guia-portada.webp",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-md"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gytpa",
+                      "name": "Mensaje",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "n0loH0",
+                          "name": "Título de sección",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "hrtgl",
+                              "name": "Línea 1",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "w3MQ4M",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "cQ3CA",
+                                      "name": "Título 1",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "La guía completa"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "UfLVH",
+                              "name": "Línea 2",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "l2Drh",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "CvILj",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "del taller, "
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "pLhQT",
+                                  "name": "Palabra clave",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "s8QHM",
+                                      "name": "Título 2",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "en PDF"
+                                    },
+                                    {
+                                      "type": "path",
+                                      "id": "ujqz0",
+                                      "x": 0,
+                                      "y": 32,
+                                      "name": "Trazo",
+                                      "layoutPosition": "absolute",
+                                      "width": 98,
+                                      "height": 10,
+                                      "stroke": "$cabana-green",
+                                      "strokeWidth": 4,
+                                      "strokeLinecap": "round",
+                                      "fill": "#00000000",
+                                      "geometry": "M3 9.5c25-4 49-5.5 75-3s52 5 78 2c16-1.9 30-3.1 41-2.5",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        200,
+                                        14
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "SkfAc",
+                          "name": "Detalle",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 17,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Para leer con calma y compartir con su equipo. Incluye el recorrido del taller, un ejemplo desarrollado y lo que hace falta para prepararse.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tIWeQ",
+                          "name": "Descarga",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": [
+                            8,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "id": "cYlUu",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón de descarga",
+                              "width": "fill_container",
+                              "height": 48,
+                              "descendants": {
+                                "biwyZ": {
+                                  "type": "frame",
+                                  "id": "KbBOz",
+                                  "name": "Contenido",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "t3qss",
+                                      "name": "Icono download",
+                                      "width": 18,
+                                      "height": 18,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "$primary-foreground"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "R4qfR",
+                                      "name": "Label",
+                                      "fill": "$primary-foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "500",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "qRuyT",
+                              "name": "Nota",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "8 páginas. Descarga directa, sin registro.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
                   "id": "VXadd",
                   "name": "Cierre",
                   "width": "fill_container",
                   "fill": "$background",
                   "layout": "vertical",
                   "padding": [
-                    0,
-                    16,
                     48,
                     16
                   ],
@@ -87437,15 +88432,55 @@
                           "width": "fill_container"
                         },
                         "YhB4k": {
+                          "type": "frame",
                           "id": "iwLEu",
-                          "type": "ref",
-                          "ref": "BIJEs",
-                          "name": "Botón principal",
-                          "descendants": {
-                            "biwyZ": {
-                              "content": "Hablar con un experto"
+                          "name": "Acciones",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "b0Y5jT",
+                              "type": "ref",
+                              "ref": "BIJEs",
+                              "name": "Botón principal",
+                              "descendants": {
+                                "biwyZ": {
+                                  "content": "Hablar con un experto"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "yRAdA",
+                              "name": "Enlace a la guía",
+                              "height": 44,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "fWFja",
+                                  "name": "Icono download",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "download",
+                                  "fill": "$cabana-green"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "bdKXw",
+                                  "name": "Enlace texto",
+                                  "fill": "$cabana-green",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Descargar la guía en PDF"
+                                }
+                              ]
                             }
-                          }
+                          ]
                         }
                       }
                     }
@@ -87729,6 +88764,35 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v3jKO",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "C93YbQ",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ej9di",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
                             }
                           ]
                         },
@@ -96520,6 +97584,35 @@
                               "fontSize": 14,
                               "fontWeight": "normal",
                               "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RsziS",
+                          "name": "Guía de Datos con rumbo (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "EVPg2",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Lloot",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Datos con rumbo (PDF)"
                             }
                           ]
                         },
