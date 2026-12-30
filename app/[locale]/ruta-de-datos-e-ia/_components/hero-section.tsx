@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
+import { GuideHeroButton } from "@/components/service-guide/guide-hero-button";
 
 type Fact = { figure: string; text: string };
 
@@ -23,13 +24,14 @@ export async function HeroSection() {
               {t("title")}
             </h1>
             <p className="text-[17px] text-slate-300 md:text-lg">{t("subtitle")}</p>
-            <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center sm:gap-4">
+            <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <Button asChild size="lg">
                 <Link href="/contact?interes=ruta-datos-ia">{t("ctaPrimary")}</Link>
               </Button>
+              <GuideHeroButton guide="ruta-datos-ia" />
               <a
                 href="#ejemplo"
-                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-sm px-2 font-semibold text-cabana-green hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+                className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-sm px-2 font-semibold text-cabana-green hover:underline focus-visible:ring-2 focus-visible:ring-ring"
               >
                 {t("ctaSecondary")}
                 <ArrowDown className="size-4" aria-hidden />

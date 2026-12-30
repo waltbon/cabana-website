@@ -47,6 +47,8 @@ Numeración (Walter Bonilla, 2026-12-24):
 
 | ID | Fecha | Decisión | Motivo | Decidió | Fuente | Estado |
 |---|---|---|---|---|---|---|
+| SEO-020 | 2026-12-30 | Walter Bonilla aparece como «Director general» («Managing Director» en inglés) en todo el sitio, incluido el autor del blog. Cambia el cargo que fijaba D-005; el resto de D-005 sigue vigente | no consta | Walter Bonilla | Sesión de Claude Code del 2026-12-30 | decidida |
+| SEO-021 | 2026-12-30 | En Inicio, el equipo se muestra solo con nombres, sin cargos | Evitar confusiones y cambios futuros | Walter Bonilla | Sesión de Claude Code del 2026-12-30 | decidida |
 
 ## Conflictos heredados de la investigación (`03-resumen.md` §2)
 

@@ -139,11 +139,11 @@ Frame `Components` del `.pen`:
 | `Post Card` | — (imagen o palabra clave, categoría, título, extracto, fecha) | `components/posts/post-card.tsx` |
 | `Icon Wrapper` | `sm`, `md`, `lg`, `gradient` | utilidades `.icon-wrapper-*` en `globals.css` |
 | `Feature Item` | `Numbered` (línea con acento `cabana-green` + número en `primary`; el número se puede ocultar), `Icon` (icono lucide en recuadro con borde de 1 px junto al título) | `components/feature-item.tsx` |
-| `Nav` | `Con franja de contacto` (correo y teléfono sobre el menú) | `app/[locale]/_components/nav.tsx`, `components/nav/*`, `menu.config.ts` |
+| `Nav` | `Con franja de contacto` (correo y teléfono sobre el menú). «Servicios» abre un desplegable; por debajo de 1280 px se usa el menú móvil | `app/[locale]/_components/nav.tsx`, `components/nav/*`, `menu.config.ts` |
 | `Tooltip` | — | `components/ui/tooltip.tsx` |
 | `Section Header` | — (pretítulo, título, subtítulo) | `_components` de cada página |
 | `CTA Block` | — | `_components/cta-section.tsx` por página |
-| `Footer` | — | `components/footer.tsx` |
+| `Footer` | — (marca y contacto, y columnas Servicios, Recursos y Empresa) | `components/footer.tsx` |
 
 ### 4.2 Reglas
 

@@ -8,7 +8,7 @@ export const TECNOLOGIA = ["al-tanto", "no-involucrada", "sin-area"] as const;
 export const ESTADO = ["nuevo", "respondido", "reservado"] as const;
 
 /** Version of contacto.paso1.consentimiento.texto stored with each contact. */
-export const CONSENT_VERSION = "2026-11-28-v1";
+export const CONSENT_VERSION = "2026-12-30-v2";
 
 export const COOKIE_CONTACT = "cabana_contacto";
 export const COOKIE_ATTRIBUTION = "cabana_origen";

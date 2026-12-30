@@ -33,14 +33,17 @@ export const paso1Schema = z.object({
   correo: z.string().trim().toLowerCase().email().max(200),
   empresa: z.string().trim().min(2).max(160),
   interes: z.preprocess(resolveInteres, z.enum(INTERES)),
+  // Both moved to step 2; still accepted from forms opened before the change.
   mensaje: z.string().trim().max(1500).optional(),
   marketing: z.boolean().default(false),
 });
 export type Paso1 = z.infer<typeof paso1Schema>;
 
 export const paso2Schema = z.object({
+  mensaje: z.string().trim().max(1500).optional(),
   cargo: z.string().trim().max(120).optional(),
   tecnologia: z.enum(TECNOLOGIA).optional(),
+  marketing: z.boolean().default(false),
 });
 export type Paso2 = z.infer<typeof paso2Schema>;
 

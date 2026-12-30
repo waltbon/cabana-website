@@ -204,16 +204,21 @@ export async function createLead(
 
 export async function updatePaso2(taskId: string, data: Paso2) {
   await setFields(taskId, {
+    Mensaje: data.mensaje,
     Cargo: data.cargo,
     "Tecnología": data.tecnologia,
+    // Only an explicit yes is written: an empty box never undoes a previous one.
+    "Acepta contenido": data.marketing || undefined,
     "Estado del formulario": "respondido",
   });
   await addComment(
     taskId,
     [
       "Respuestas del paso 2:",
+      `- Mensaje: ${data.mensaje ?? "-"}`,
       `- Cargo: ${data.cargo ?? "-"}`,
       `- Tecnología: ${data.tecnologia ?? "-"}`,
+      `- Acepta contenido: ${data.marketing ? "sí" : "no"}`,
     ].join("\n"),
   );
 }

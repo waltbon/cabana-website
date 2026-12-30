@@ -65,7 +65,7 @@ export async function HeroSection() {
                 variant="outline"
                 className="border-white/35 bg-transparent px-8 text-white hover:bg-white/10 hover:text-white"
               >
-                <a href="#casos">{t("ctaSecondary")}</a>
+                <Link href="/lo-que-hacemos">{t("ctaSecondary")}</Link>
               </Button>
             </div>
 

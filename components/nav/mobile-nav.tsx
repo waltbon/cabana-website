@@ -36,7 +36,7 @@ export function MobileNav() {
       <SheetTrigger asChild>
         <Button
           variant="ghost"
-          className="px-0 border w-10 text-base hover:bg-transparent focus-visible:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0 lg:hidden"
+          className="px-0 border w-10 text-base hover:bg-transparent focus-visible:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0 xl:hidden"
         >
           <Menu />
           <span className="sr-only">{t("openMenu")}</span>
@@ -69,58 +69,18 @@ export function MobileNav() {
               }
               return (
                 <div key={key} className="flex flex-col gap-1">
-                  <MobileLink href={item.href} onOpenChange={setOpen}>
-                    {t(key)}
-                  </MobileLink>
-                  <div className="flex flex-col gap-1 pl-4 border-l border-border ml-1">
-                    {Object.entries(item.children).map(
-                      ([childKey, child]) => {
-                        const label = childKey
-                          .replace(/([A-Z])/g, " $1")
-                          .replace(/^./, (s) => s.toUpperCase());
-
-                        if (typeof child === "string") {
-                          return (
-                            <MobileLink
-                              key={childKey}
-                              href={child}
-                              onOpenChange={setOpen}
-                              className="text-base text-muted-foreground"
-                            >
-                              {label}
-                            </MobileLink>
-                          );
-                        }
-
-                        return (
-                          <div key={childKey} className="flex flex-col gap-1">
-                            <MobileLink
-                              href={child.href}
-                              onOpenChange={setOpen}
-                              className="text-base"
-                            >
-                              {label}
-                            </MobileLink>
-                            <div className="flex flex-col gap-1 pl-4 border-l border-border ml-1">
-                              {Object.entries(child.children).map(
-                                ([grandchildKey, grandchildHref]) => (
-                                  <MobileLink
-                                    key={grandchildKey}
-                                    href={grandchildHref}
-                                    onOpenChange={setOpen}
-                                    className="text-sm text-muted-foreground"
-                                  >
-                                    {grandchildKey
-                                      .replace(/([A-Z])/g, " $1")
-                                      .replace(/^./, (s) => s.toUpperCase())}
-                                  </MobileLink>
-                                ),
-                              )}
-                            </div>
-                          </div>
-                        );
-                      },
-                    )}
+                  <p className="text-sm font-semibold text-muted-foreground">{t(key)}</p>
+                  <div className="flex flex-col border-l-2 border-border pl-4">
+                    {Object.entries(item.children).map(([childKey, href]) => (
+                      <MobileLink
+                        key={childKey}
+                        href={localizedHref(href, locale)}
+                        onOpenChange={setOpen}
+                        className="flex min-h-11 items-center"
+                      >
+                        {t(childKey)}
+                      </MobileLink>
+                    ))}
                   </div>
                 </div>
               );

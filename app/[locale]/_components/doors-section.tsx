@@ -1,16 +1,13 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { IlustracionAnimada } from "@/components/ilustraciones/ilustracion-animada";
 import type { IlustracionSlug } from "@/components/ilustraciones/registry";
-import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { AREAS } from "../lo-que-hacemos/[area]/_components/areas";
 
 type Door = {
   title: string;
-  body: string;
   areas: string[];
-  cta: string;
 };
 
 // Same order as `inicio.doors.items[].areas`; slugs of /lo-que-hacemos/<slug>
@@ -19,72 +16,58 @@ const doorAreas = [
   ["modernizacion-de-datos", "ciencia-de-datos-y-machine-learning"],
   ["productos-digitales", "automatizacion-con-agentes-de-ia", "conocimiento-empresarial"],
 ];
-const doorHrefs = ["/lo-que-hacemos/modernizacion-de-datos", "/lo-que-hacemos"];
 
-/** Two entry points side by side: data, or a concrete need (design: PG/index). */
+/** What we modernize: two groups of areas, titles and doodles only (design: CH-inicio-servicios). */
 export async function DoorsSection() {
-  const [t, tAreas] = await Promise.all([
-    getTranslations("inicio.doors"),
-    getTranslations("loQueHacemos.areas"),
-  ]);
+  const t = await getTranslations("inicio.doors");
   const doors = t.raw("items") as Door[];
-  // One-line "change" per area, in AREAS order (copy of Lo que hacemos)
-  const areaItems = tAreas.raw("items") as { change: string }[];
-  const changeOf = (slug: string) => areaItems[AREAS.findIndex((a) => a.slug === slug)]?.change;
 
   return (
     <section className="bg-background py-16 md:py-24">
-      <div className="container flex flex-col gap-10 md:gap-12">
-        <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
-        {/* Subgrid keeps intro, areas and link aligned across both doors */}
-        <div className="grid gap-6 xl:grid-cols-2 xl:grid-rows-[auto_1fr_auto]">
+      <div className="container flex flex-col gap-8 md:gap-12">
+        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between md:gap-12">
+          <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
+          <Link
+            href="/lo-que-hacemos"
+            className="inline-flex min-h-11 shrink-0 items-center gap-2 self-start rounded-sm font-semibold text-primary hover:underline focus-visible:ring-2 focus-visible:ring-ring md:self-auto"
+          >
+            {t("link")}
+            <ArrowRight className="size-4" aria-hidden />
+          </Link>
+        </div>
+        {/* Subgrid keeps titles and areas aligned across both doors */}
+        <div className="grid gap-6 xl:grid-cols-2 xl:grid-rows-[auto_1fr]">
           {doors.map((door, d) => (
             <article
               key={door.title}
-              className="grid gap-6 rounded-xl border bg-section-light p-4 sm:p-6 md:p-8 xl:row-span-3 xl:p-6 xl:grid-rows-subgrid"
+              className="grid gap-6 rounded-xl border bg-section-light p-4 sm:p-6 md:p-8 xl:row-span-2 xl:p-6 xl:grid-rows-subgrid"
             >
-              <div className="flex flex-col gap-2 md:gap-3">
-                <h3 className="text-foreground">{door.title}</h3>
-                <p className="text-muted-foreground">{door.body}</p>
-              </div>
+              <h3 className="text-balance text-[1.75rem] font-bold leading-[1.12] tracking-tight text-foreground md:text-4xl md:leading-[1.12]">
+                {door.title}
+              </h3>
               <ul className="grid auto-rows-fr gap-3">
                 {door.areas.map((area, i) => (
                   <li key={area} className="flex">
-                    <AreaRow
-                      name={area}
-                      slug={doorAreas[d][i]}
-                      change={changeOf(doorAreas[d][i])}
-                    />
+                    <AreaRow name={area} slug={doorAreas[d][i]} />
                   </li>
                 ))}
               </ul>
-              <Link
-                href={doorHrefs[d]}
-                className="inline-flex items-center gap-2 self-start justify-self-start rounded-sm font-semibold text-primary hover:underline focus-visible:ring-2 focus-visible:ring-ring"
-              >
-                {door.cta}
-                <ArrowRight className="size-4" aria-hidden />
-              </Link>
             </article>
           ))}
         </div>
-        <p className="flex items-start gap-3 rounded-lg bg-cabana-light px-4 py-4 font-semibold text-foreground md:items-center md:px-6">
-          <Sparkles className="mt-0.5 size-4.5 shrink-0 text-primary md:mt-0" aria-hidden />
-          {t("note")}
-        </p>
       </div>
     </section>
   );
 }
 
-/** Area row: doodle on the left, name and one-line change, arrow. The whole row is the link. */
-function AreaRow({ name, slug, change }: { name: string; slug: string; change?: string }) {
+/** Area row: doodle on the left, name, arrow. The whole row is the link. */
+function AreaRow({ name, slug }: { name: string; slug: string }) {
   return (
     <Link
       href={`/lo-que-hacemos/${slug}`}
       className="group flex w-full overflow-hidden rounded-xl border bg-background shadow-xs transition-all hover:border-primary hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
     >
-      <span className="relative min-h-36 w-28 shrink-0 bg-section-slate transition-colors group-hover:bg-cabana-light sm:w-44">
+      <span className="relative min-h-28 w-28 shrink-0 bg-section-slate transition-colors group-hover:bg-cabana-light sm:min-h-32 sm:w-44">
         <span className="absolute inset-2 sm:inset-3">
           <IlustracionAnimada
             slug={slug as IlustracionSlug}
@@ -94,11 +77,10 @@ function AreaRow({ name, slug, change }: { name: string; slug: string; change?: 
           />
         </span>
       </span>
-      <span className="flex min-w-0 flex-1 flex-col justify-center gap-1 px-3.5 py-3 sm:gap-2 sm:px-5 sm:py-4">
-        <span className="text-balance font-bold leading-snug text-foreground transition-colors group-hover:text-primary sm:text-lg sm:leading-snug">
+      <span className="flex min-w-0 flex-1 items-center px-3.5 py-3 sm:px-5 sm:py-4">
+        <span className="text-balance text-xl font-bold leading-tight tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-[1.625rem] sm:leading-[1.15]">
           {name}
         </span>
-        {change && <span className="text-sm text-muted-foreground">{change}</span>}
       </span>
       <span className="hidden items-center pr-5 sm:flex">
         <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-cabana-light text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">

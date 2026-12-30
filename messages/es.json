@@ -3,6 +3,10 @@
     "home": "Inicio",
     "about": "Cómo trabajamos",
     "services": "Servicios",
+    "rutaDatosIa": "Ruta de Datos e IA",
+    "rutaDatosIaDescription": "Sepa qué soportan hoy sus datos y dónde invertir primero",
+    "aiFirstMove": "AI First Move",
+    "aiFirstMoveDescription": "El primer caso de IA en producción, construido a la medida",
     "servicesOverview": "Todos los Servicios",
     "dataConsulting": "Data Consulting",
     "digitalProduct": "Digital Product",
@@ -105,8 +109,18 @@
   },
   "footer": {
     "tagline": "Cabana Data moderniza los datos y la tecnología de las empresas a la medida de su negocio, con un equipo de datos y desarrollo en Costa Rica.",
+    "columns": {
+      "services": "Servicios",
+      "resources": "Recursos",
+      "company": "Empresa"
+    },
+    "guides": {
+      "ruta-datos-ia": "Guía de Ruta de Datos e IA (PDF)",
+      "ai-first-move": "Guía de AI First Move (PDF)"
+    },
     "links": {
       "rutaDatosIa": "Ruta de Datos e IA",
+      "aiFirstMove": "AI First Move",
       "services": "Servicios",
       "caseStudies": "Casos de Éxito",
       "about": "Cómo trabajamos",
@@ -1302,7 +1316,7 @@
         "date": "Febrero 2025",
         "author": {
           "name": "Walter Bonilla",
-          "role": "Líder Técnico",
+          "role": "Director general",
           "linkedin": "https://www.linkedin.com/in/waltbon/"
         }
       },
@@ -1534,7 +1548,7 @@
     "empty": "No se encontraron artículos",
     "authorLinkedin": "{name} en LinkedIn (se abre en una pestaña nueva)",
     "authorRoles": {
-      "walter-bonilla": "Fundador y Líder Técnico, Cabana Data"
+      "walter-bonilla": "Director general, Cabana Data"
     },
     "backToBlog": "Volver al blog",
     "keepReading": "Siga leyendo",
@@ -2517,7 +2531,7 @@
       "subtitle": "Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación.",
       "imageAlt": "Ilustración de un faro sobre una roca de bloques con símbolos de datos, engranaje y aplicación. De su linterna sale un haz de luz verde.",
       "cta": "Hablar con un experto",
-      "ctaSecondary": "Ver casos",
+      "ctaSecondary": "Ver lo que hacemos",
       "statsLabel": "Cabana Data en cifras",
       "stats": [
         {
@@ -2535,25 +2549,21 @@
       "items": [
         {
           "title": "Sus datos, ordenados y gobernados",
-          "body": "Con reglas claras sobre quién usa qué datos y cómo, y procesos que no dependen de una sola persona.",
           "areas": [
             "Modernización de datos",
             "Ciencia de datos y machine learning"
-          ],
-          "cta": "Ver modernización de datos"
+          ]
         },
         {
           "title": "Aplicaciones, automatización e IA a la medida",
-          "body": "Construidas con la lógica de su negocio y conectadas a sus sistemas.",
           "areas": [
             "Productos digitales con IA integrada",
             "Automatización con agentes de IA",
             "Conocimiento empresarial disponible"
-          ],
-          "cta": "Ver lo que hacemos"
+          ]
         }
       ],
-      "note": "Cualquiera de estos proyectos puede incluir IA, donde aporte valor a su operación."
+      "link": "Ver lo que hacemos"
     },
     "team": {
       "title": "Un solo equipo, de la primera llamada a <k>la entrega</k>",
@@ -2588,8 +2598,7 @@
     },
     "ai": {
       "title": "Servicios de datos e IA con <k>alcance y plazo definidos</k>",
-      "intro": "No necesita terminar de modernizar sus datos para usar IA.",
-      "directEntry": "Ruta de Datos e IA no es requisito para contratar AI First Move."
+      "intro": "Si ya eligió un caso de IA, puede empezar por AI First Move. No necesita terminar de modernizar sus datos para usar IA."
     },
     "services": {
       "items": [
@@ -2757,7 +2766,7 @@
       "members": [
         {
           "name": "Walter",
-          "role": "Fundador y líder técnico"
+          "role": "Director general"
         },
         {
           "name": "Evelyn",
@@ -2777,9 +2786,9 @@
         }
       ],
       "quote": "\"Un buen resultado no debería depender de quién le toque en el proyecto.\"",
-      "quoteAuthor": "Walter Bonilla, fundador y líder técnico",
+      "quoteAuthor": "Walter Bonilla, director general",
       "imageAlt": "Equipo de Cabana Data en su oficina de San José, Costa Rica",
-      "founderImageAlt": "Walter Bonilla, fundador de Cabana Data"
+      "founderImageAlt": "Walter Bonilla, director general de Cabana Data"
     },
     "clientRole": {
       "title": "Lo que necesitamos de <k>su empresa</k>",
@@ -3557,54 +3566,50 @@
       "title": "Contacto | Hable con un experto de Cabana Data",
       "description": "Modernizamos los datos y la tecnología de su empresa con un equipo en Costa Rica. Cuéntenos qué quiere resolver y reserve 30 minutos con nosotros.",
       "ogTitle": "Converse 30 minutos con Cabana Data sobre lo que quiere resolver",
-      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos la llamada."
+      "ogDescription": "Cuéntenos qué necesita lograr y elija el horario de su llamada con un experto."
     },
     "hero": {
       "eyebrow": "Contacto",
       "title": "Hable con un experto y reciba una recomendación para su caso",
-      "body": "Cuéntenos qué necesita lograr y elija un horario. En 30 minutos, un experto de nuestro equipo revisa su caso y le muestra cómo llegar."
+      "body": "Cuéntenos qué necesita lograr. En 30 minutos, un experto revisa su caso con usted."
     },
     "confianza": {
       "title": "Qué recibe en la llamada",
       "items": [
-        "Una lectura de su caso, hecha por quien diseña y construye las soluciones.",
-        "Qué se puede resolver pronto y qué hay que preparar, según lo que nos cuente.",
-        "Una recomendación para su caso y el siguiente paso, si conviene avanzar.",
-        "Una respuesta franca: si no somos el equipo adecuado, se lo decimos."
-      ],
-      "plazo": "Elija su horario al enviar el formulario. Si prefiere que le escribamos, le respondemos en un día hábil."
+        "Qué puede resolver pronto",
+        "El siguiente paso recomendado",
+        "Una respuesta franca sobre su caso"
+      ]
+    },
+    "invitacion": {
+      "frase": "Nos gustaría conocer lo que su equipo quiere lograr y ver cómo podemos apoyarlo.",
+      "nombre": "Walter Bonilla",
+      "cargo": "director general",
+      "fotoAlt": "Walter Bonilla, director general de Cabana Data"
     },
     "paso1": {
-      "progreso": "Paso 1 de 2",
       "nombre": {
         "label": "Nombre completo"
       },
       "correo": {
-        "label": "Correo de trabajo",
-        "ayuda": "Solo lo usamos para responderle. No lo compartimos ni lo agregamos a listas."
+        "label": "Correo de trabajo"
       },
       "empresa": {
         "label": "Empresa"
       },
       "interes": {
         "label": "¿Qué quiere resolver?",
+        "placeholder": "Elija una opción",
         "options": [
-          "Queremos avanzar con datos e IA y definir el mejor camino",
-          "La dirección ya eligió una idea y queremos llevarla a producción",
-          "Tenemos un tema concreto de datos, conocimiento, automatización o software",
-          "Otra cosa: prefiero explicarlo en la conversación"
+          "Definir dónde invertir primero en datos e IA",
+          "Llevar a producción una idea ya elegida",
+          "Resolver un tema de datos, automatización o software",
+          "Otro tema"
         ]
       },
-      "mensaje": {
-        "label": "Cuéntenos en una o dos frases qué tiene en mente (opcional)",
-        "placeholder": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
-      },
       "consentimiento": {
-        "texto": "Al continuar, acepta que Cabana Data use estos datos para responder esta solicitud. Puede pedir acceso, corrección o eliminación de sus datos en cualquier momento.",
+        "texto": "Al continuar, acepta que Cabana Data use estos datos para responderle. Puede pedir acceso, corrección o eliminación cuando quiera.",
         "enlace": "Política de privacidad"
-      },
-      "marketing": {
-        "label": "Quiero recibir contenido ocasional de Cabana Data (opcional)"
       },
       "boton": {
         "normal": "Elegir horario con un experto",
@@ -3620,7 +3625,6 @@
       "alternativa": "Si el problema continúa, escríbanos a {correoContacto}."
     },
     "paso2": {
-      "progreso": "Paso 2 de 2",
       "title": "Recibimos su solicitud, {nombre}",
       "body": "Ya tiene una confirmación en su correo. Elija el horario de su llamada. Si nos responde unas preguntas breves, el experto llega con su caso revisado.",
       "calendario": {
@@ -3645,6 +3649,13 @@
           "Aún no la hemos involucrado",
           "No tenemos un área de tecnología"
         ]
+      },
+      "mensaje": {
+        "label": "¿Qué tiene en mente?",
+        "placeholder": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
+      },
+      "marketing": {
+        "label": "Quiero recibir contenido ocasional de Cabana Data"
       }
     },
     "reservado": {
@@ -3660,7 +3671,7 @@
         "Recibimos su solicitud. Usted nos indicó: «{interes}».",
         "Qué sigue. Una persona de nuestro equipo le responde. Si prefiere adelantarse, elija ya un horario de 30 minutos: {enlaceAgenda}",
         "Cómo es la conversación. No necesita preparar nada. Nos cuenta qué necesita lograr y le decimos con franqueza si podemos ayudarle y qué camino le recomendamos. Si no somos el equipo adecuado, también se lo decimos.",
-        "Sobre sus datos. Los usamos solo para responder su solicitud. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
+        "Sobre sus datos. Los usamos para responder su solicitud. Solo le enviamos contenido si usted lo pide. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
         "Si algo es urgente, responda directamente a este mensaje."
       ],
       "plazo": "La respuesta llega en un día hábil.",

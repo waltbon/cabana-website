@@ -5,12 +5,12 @@ import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/i18n/navigation";
 
-type Member = { name: string; role: string };
+type Member = { name: string };
 
 /**
  * Team as the third block: wide real photo with the fact and the location on
  * it, members in a strip below (design: PG/index). Under lg, photo and
- * members share one card.
+ * members share one card. Names only: roles live in /como-trabajamos.
  */
 export async function TeamSection() {
   const [t, tTeam] = await Promise.all([
@@ -57,15 +57,11 @@ export async function TeamSection() {
               <CircleCheck className="size-4 shrink-0 text-primary" aria-hidden />
               {t("fact")}
             </p>
-            <ul className="lg:grid lg:grid-cols-5 lg:gap-6">
+            <ul className="flex flex-wrap gap-x-7 gap-y-3 border-t py-4 lg:grid lg:grid-cols-5 lg:gap-6 lg:border-t-0 lg:py-0">
               {members.map((member) => (
-                <li
-                  key={member.name}
-                  className="flex items-center justify-between gap-4 border-t py-3 lg:flex-col lg:items-start lg:justify-start lg:gap-1 lg:border-t-0 lg:py-0"
-                >
-                  <span className="hidden h-0.75 w-6 rounded-full bg-cabana-green lg:mb-2 lg:block" aria-hidden />
+                <li key={member.name} className="flex flex-col gap-2">
+                  <span className="h-0.75 w-6 rounded-full bg-cabana-green" aria-hidden />
                   <span className="font-bold text-foreground lg:text-xl lg:leading-tight">{member.name}</span>
-                  <span className="text-right text-sm text-muted-foreground lg:text-left">{member.role}</span>
                 </li>
               ))}
             </ul>

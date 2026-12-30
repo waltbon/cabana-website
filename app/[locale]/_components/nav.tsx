@@ -72,7 +72,7 @@ export const Nav = ({ className, children, id }: NavProps) => {
         </Link>
         {children}
         <div className="flex items-center gap-1">
-          <NavigationMenu className="mx-1 hidden lg:flex">
+          <NavigationMenu viewport={false} className="mx-1 hidden xl:flex">
             <NavigationMenuList>
               {Object.entries(mainMenu).map(([key, item]) => {
                 if (typeof item === "string") {
@@ -80,7 +80,7 @@ export const Nav = ({ className, children, id }: NavProps) => {
                     <NavigationMenuItem key={key}>
                       <NavigationMenuLink
                         asChild
-                        className={cn(navigationMenuTriggerStyle(), "px-3 xl:px-4")}
+                        className={navigationMenuTriggerStyle()}
                       >
                         <Link href={localizedHref(item, locale)}>{t(key)}</Link>
                       </NavigationMenuLink>
@@ -89,68 +89,25 @@ export const Nav = ({ className, children, id }: NavProps) => {
                 }
 
                 return (
-                  <NavigationMenuItem key={key}>
+                  <NavigationMenuItem key={key} className="relative">
                     <NavigationMenuTrigger>{t(key)}</NavigationMenuTrigger>
-                    <NavigationMenuContent>
-                      <ul className="flex flex-col gap-0.5 p-2 w-64">
-                        <li>
-                          <NavigationMenuLink asChild>
-                            <Link
-                              href={item.href}
-                              className="flex rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-                            >
-                              {t(`${key}Overview`)}
-                            </Link>
-                          </NavigationMenuLink>
-                        </li>
-                        <li className="my-1 h-px bg-border" />
-                        {Object.entries(item.children).map(
-                          ([childKey, child]) => {
-                            if (typeof child === "string") {
-                              return (
-                                <li key={childKey}>
-                                  <NavigationMenuLink asChild>
-                                    <Link
-                                      href={child}
-                                      className="block rounded-md px-3 py-2 text-sm hover:bg-accent hover:text-accent-foreground"
-                                    >
-                                      {t(childKey)}
-                                    </Link>
-                                  </NavigationMenuLink>
-                                </li>
-                              );
-                            }
-
-                            return (
-                              <li key={childKey} className="flex flex-col">
-                                <NavigationMenuLink asChild>
-                                  <Link
-                                    href={child.href}
-                                    className="block rounded-md px-3 py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground"
-                                  >
-                                    {t(childKey)}
-                                  </Link>
-                                </NavigationMenuLink>
-                                <ul className="flex flex-col gap-0.5 border-l border-border ml-3 pl-2">
-                                  {Object.entries(child.children).map(
-                                    ([grandchildKey, grandchildHref]) => (
-                                      <li key={grandchildKey}>
-                                        <NavigationMenuLink asChild>
-                                          <Link
-                                            href={grandchildHref}
-                                            className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-                                          >
-                                            {t(grandchildKey)}
-                                          </Link>
-                                        </NavigationMenuLink>
-                                      </li>
-                                    ),
-                                  )}
-                                </ul>
-                              </li>
-                            );
-                          },
-                        )}
+                    <NavigationMenuContent className="top-full mt-1.5 rounded-md border bg-popover text-popover-foreground shadow-lg">
+                      <ul className="flex w-100 flex-col gap-1 p-2">
+                        {Object.entries(item.children).map(([childKey, href]) => (
+                          <li key={childKey}>
+                            <NavigationMenuLink asChild>
+                              <Link
+                                href={localizedHref(href, locale)}
+                                className="flex flex-col gap-1 rounded-sm px-3.5 py-3 hover:bg-accent focus-visible:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                              >
+                                <span className="font-semibold">{t(childKey)}</span>
+                                <span className="text-sm text-muted-foreground">
+                                  {t(`${childKey}Description`)}
+                                </span>
+                              </Link>
+                            </NavigationMenuLink>
+                          </li>
+                        ))}
                       </ul>
                     </NavigationMenuContent>
                   </NavigationMenuItem>

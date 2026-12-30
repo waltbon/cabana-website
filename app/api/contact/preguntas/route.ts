@@ -19,7 +19,7 @@ export async function POST(req: NextRequest) {
   if (isRateLimited(`p2:${clientIp(req.headers)}`)) {
     return respond(req, { status: 429, body: { ok: false }, redirect: `${prefix}/contact/gracias` });
   }
-  const parsed = paso2Schema.safeParse(raw);
+  const parsed = paso2Schema.safeParse({ ...raw, marketing: raw.marketing === "on" || raw.marketing === "true" });
   if (!parsed.success) {
     return respond(req, { status: 400, body: { ok: false }, redirect: `${prefix}/contact/gracias` });
   }
