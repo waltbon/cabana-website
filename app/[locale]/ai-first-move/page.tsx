@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
+import { GuideSection } from "@/components/service-guide/guide-section";
 import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
 import { SolutionSection } from "./_components/solution-section";
@@ -120,6 +121,7 @@ export default async function AIFirstMovePage({
       <SolutionSection />
       <DeliverablesSection />
       <ProcessSection />
+      <GuideSection guide="ai-first-move" />
       <FaqSection />
       <FinalCTASection />
     </>

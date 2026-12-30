@@ -2,8 +2,8 @@ import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Download } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
-import { getGuideHref } from "./guide";
-import { GuideDownloadLink } from "./guide-download-link";
+import { getGuide } from "@/lib/service-guides";
+import { GuideDownloadLink } from "@/components/service-guide/guide-download-link";
 import { StickyBar } from "./sticky-bar";
 
 /** Main action always at hand on phones, next to the guide when there is one. */
@@ -13,17 +13,17 @@ export async function StickyCTA() {
     getTranslations("rutaDatosIa.guide"),
     getLocale(),
   ]);
-  const guideHref = getGuideHref(locale);
+  const guide = getGuide("ruta-datos-ia", locale);
 
   return (
     <StickyBar afterId="portada" untilId="contact">
-      {guideHref && (
+      {guide && (
         <Button
           asChild
           variant="outline"
           className="h-12 flex-1 gap-2 border-foreground px-2 font-semibold"
         >
-          <GuideDownloadLink href={guideHref} section="barra">
+          <GuideDownloadLink guide="ruta-datos-ia" href={guide.href} section="barra">
             <Download className="size-4 shrink-0 max-[359px]:hidden" aria-hidden />
             {tGuide("button")}
           </GuideDownloadLink>

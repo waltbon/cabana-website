@@ -5,7 +5,7 @@ import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
 import { SolutionSection } from "./_components/solution-section";
 import { ExampleSection } from "./_components/example-section";
-import { GuideSection } from "./_components/guide-section";
+import { GuideSection } from "@/components/service-guide/guide-section";
 import { DeliverablesSection } from "./_components/deliverables-section";
 import { ProcessSection } from "./_components/process-section";
 import { ClientTimeSection } from "./_components/client-time-section";
@@ -146,7 +146,7 @@ export default async function RutaDatosIaPage({
       <SolutionSection />
       <DeliverablesSection />
       <ExampleSection />
-      <GuideSection />
+      <GuideSection guide="ruta-datos-ia" />
       <ProcessSection />
       <ClientTimeSection />
       <EvidenceSection />
