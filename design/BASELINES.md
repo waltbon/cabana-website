@@ -39,7 +39,7 @@ Cada fila es una ruta pública del sitio. Un baseline se dibuja **al tocar** la 
 
 ## Cambios
 
-Página `Cambios` del `.pen`. Al 2026-12-29 hay dos propuestas activas, `CH-casos-de-exito` y `CH-ai-first-move`, y el 2026-12-30 se suman `CH-servicios-y-guias` y `CH-inicio-servicios` (Inicio con títulos más cortos y los dos servicios antes del método y del equipo; aprobado por Walter el 2026-12-30 e implementado; falta pasarlo a `PG/index`). Deuda: los `PG/...` móviles usan el `Nav` de escritorio, que a 390 px sale encimado; los otros contenedores ya están en producción. Los de Inicio (`puertas`, `equipo` y `marcas`) se borraron al pasar a `PG/index`, y los del blog (`posts-slug`, `blog-cta` y `blog-listado`) al pasar a `PG/posts` y `PG/posts/[slug]`. Un `CH` se borra cuando su baseline está al día.
+Página `Cambios` del `.pen`. Al 2026-12-29 hay dos propuestas activas, `CH-casos-de-exito` y `CH-ai-first-move`, y el 2026-12-30 se suman `CH-servicios-y-guias` y `CH-inicio-servicios` (Inicio con títulos más cortos y los dos servicios antes del método y del equipo; aprobado por Walter el 2026-12-30 e implementado; falta pasarlo a `PG/index`). También se suma `CH-contacto-breve`, con dos opciones para acortar el formulario de contacto, pendiente de aprobación. Deuda: los `PG/...` móviles usan el `Nav` de escritorio, que a 390 px sale encimado; los otros contenedores ya están en producción. Los de Inicio (`puertas`, `equipo` y `marcas`) se borraron al pasar a `PG/index`, y los del blog (`posts-slug`, `blog-cta` y `blog-listado`) al pasar a `PG/posts` y `PG/posts/[slug]`. Un `CH` se borra cuando su baseline está al día.
 
 | Contenedor | Qué propone | Estado |
 |---|---|---|
