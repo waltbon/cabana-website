@@ -2673,6 +2673,24 @@
       "title": "Cuéntenos qué necesita lograr",
       "body": "Acordamos el resultado y le mostramos cómo llegar. Le atiende un experto de nuestro equipo, y sale de la llamada con una recomendación para su caso. Conviene que participe quien decide la inversión.",
       "button": "Hablar con un experto"
+    },
+    "enablers": {
+      "eyebrow": "Habilitadores",
+      "title": "Talleres privados para que <k>su empresa decida</k>",
+      "intro": "Su equipo trabaja un caso de su empresa con nuestros especialistas y sale con una decisión que puede explicar a la dirección.",
+      "items": [
+        {
+          "name": "Datos con rumbo",
+          "tagline": "Modernizar, reestructurar o empezar: defina su próximo paso",
+          "summary": "Su equipo muestra cómo trabaja hoy con sus datos, compara los caminos posibles y define el primer paso.",
+          "facts": [
+            "4 horas, presencial o virtual",
+            "Una sola empresa, con acuerdo de confidencialidad"
+          ],
+          "cta": "Ver Datos con rumbo"
+        }
+      ],
+      "note": "Es una entrada opcional. Si ya sabe qué necesita, puede ir directo al servicio o al proyecto."
     }
   },
   "comoTrabajamos": {
@@ -3604,7 +3622,8 @@
           "Definir dónde invertir primero en datos e IA",
           "Llevar a producción una idea ya elegida",
           "Resolver un tema de datos, automatización o software",
-          "Otro tema"
+          "Otro tema",
+          "Acordar con mi equipo el próximo paso con nuestros datos"
         ]
       },
       "mensaje": {
@@ -4039,6 +4058,158 @@
     "cta": {
       "title": "Cuéntenos qué necesita lograr",
       "body": "Acordamos el resultado y le mostramos cómo llegar. Le atiende un experto de nuestro equipo, y sale de la llamada con una recomendación para su caso. Conviene que participe quien decide la inversión.",
+      "button": "Hablar con un experto"
+    }
+  },
+  "datosConRumbo": {
+    "meta": {
+      "title": "Datos con rumbo: taller privado de datos | Cabana Data",
+      "description": "Modernizar, reestructurar o empezar: defina su próximo paso. Taller privado de 4 horas sobre un caso de su empresa, presencial o virtual.",
+      "ogTitle": "Datos con rumbo. Modernizar, reestructurar o empezar: defina su próximo paso",
+      "ogDescription": "Un taller privado de 4 horas donde su equipo trabaja un caso real de la empresa y sale con una decisión para la dirección.",
+      "serviceType": "Taller privado de datos para empresas",
+      "breadcrumbHome": "Inicio"
+    },
+    "hero": {
+      "eyebrow": "Habilitadores · Talleres privados para que su empresa decida",
+      "title": "Datos con rumbo",
+      "tagline": "Modernizar, reestructurar o empezar: defina su próximo paso",
+      "subtitle": "En 4 horas, su equipo pone sobre la mesa cómo trabaja hoy con sus datos. Nosotros aclaramos qué se puede aprovechar, qué falta y qué caminos hay. La decisión la toman ustedes, en la misma sesión.",
+      "facts": [
+        "4 horas, presencial o virtual",
+        "De 4 a 8 personas de una sola empresa",
+        "Acuerdo de confidencialidad antes de abrir su caso"
+      ],
+      "ctaPrimary": "Hablar con un experto"
+    },
+    "board": {
+      "label": "Ejemplo ilustrativo. No corresponde a un cliente.",
+      "alt": "Lámina del taller Datos con rumbo con un ejemplo: tarjetas del equipo, el camino del dato y la decisión escrita."
+    },
+    "moment": {
+      "eyebrow": "El momento",
+      "title": "Tres situaciones, una misma <k>decisión pendiente</k>",
+      "intro": "Su empresa quiere hacer más con sus datos y necesita acordar cuál es el siguiente paso:",
+      "items": [
+        {
+          "title": "Modernizar",
+          "body": "Lo que tienen funciona, pero es lento o ya limita lo que quieren hacer. Hay que acordar qué renovar primero."
+        },
+        {
+          "title": "Reestructurar",
+          "body": "Hay muchos reportes, las cifras no coinciden y parte del proceso depende de una persona. Hay que ordenar lo construido y aprovecharlo."
+        },
+        {
+          "title": "Empezar",
+          "body": "La información vive en Excel y en sistemas separados. Hay que elegir un primer paso que ya sea útil."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Cómo funciona",
+      "title": "Su equipo <k>expone y construye</k>; nosotros preguntamos y aclaramos",
+      "intro": "Trabajamos sobre una pregunta importante de su negocio y sobre lo que usan hoy para responderla: un tablero, un Excel, un sistema o la experiencia de alguien.",
+      "steps": [
+        {
+          "title": "Exponer",
+          "body": "Cada persona presenta su pregunta y qué decide con ella. Quien lidera la decisión elige la más importante."
+        },
+        {
+          "title": "Recorrer",
+          "body": "El grupo sigue el dato desde la respuesta hasta su origen y marca lo manual, lo repetido y lo que depende de una sola persona."
+        },
+        {
+          "title": "Aclarar",
+          "body": "Explicamos sobre su propio mapa qué resuelven la limpieza de datos, las definiciones comunes, la gobernanza y la arquitectura."
+        },
+        {
+          "title": "Comparar",
+          "body": "El equipo contrasta tres caminos, con ventajas, riesgos y condiciones: seguir igual, avanzar por partes o construir una base común."
+        },
+        {
+          "title": "Decidir y explicar",
+          "body": "El grupo define el próximo paso, con responsable y fecha, y practica cómo presentarlo a la dirección."
+        }
+      ]
+    },
+    "deliverables": {
+      "eyebrow": "Lo que recibe",
+      "title": "Una <k>decisión por escrito</k> y lo necesario para explicarla",
+      "items": [
+        {
+          "title": "El mapa de su caso",
+          "body": "El camino del dato que su equipo construyó en la sala, en limpio."
+        },
+        {
+          "title": "Dos páginas para la dirección",
+          "body": "Dónde están hoy, los caminos que compararon, la decisión con su razón y lo que falta comprobar. En 3 días hábiles."
+        },
+        {
+          "title": "Una llamada de cierre",
+          "body": "30 minutos para revisar la decisión y hablar del siguiente paso, aunque sea esperar."
+        }
+      ],
+      "note": "Lo que recibe es suyo y le sirve para avanzar con nosotros, con su equipo o con otro proveedor."
+    },
+    "clientTime": {
+      "title": "Quiénes conviene que estén <k>en la sala</k>",
+      "items": [
+        "Quien decide o lleva la propuesta a la dirección, durante las 4 horas.",
+        "La persona que mejor conoce cómo se manejan hoy los datos.",
+        "Quienes usan esos datos para tomar decisiones en su área."
+      ],
+      "prep": "Antes del taller: una llamada de 30 minutos con quien lidera la decisión y unos 10 minutos de cada participante para elegir su pregunta."
+    },
+    "evidence": {
+      "eyebrow": "Quién lo hace",
+      "title": "Lo conducen <k>especialistas</k> que construyen soluciones de datos",
+      "body": "Un arquitecto de soluciones conduce la sesión y un ingeniero de datos dibuja el mapa con su equipo.",
+      "proof": "Trabajamos desde 2018 y tenemos más de 50 flujos de datos funcionando en producción.",
+      "imageLabel": "Ilustración basada en un taller real.",
+      "imageAlt": "Un facilitador explica junto a una pantalla ante un grupo sentado a la mesa."
+    },
+    "notFor": {
+      "eyebrow": "Otras opciones",
+      "title": "Cuándo conviene <k>otro punto de partida</k>",
+      "items": [
+        "Si necesita comprobar en sus sistemas qué soportan hoy sus datos y dónde invertir primero, le sirve Ruta de Datos e IA. Este taller no es requisito.",
+        "Si ya tiene proyecto y presupuesto, lo cotizamos directamente.",
+        "Si busca capacitar a su equipo en una herramienta, este taller no lo cubre.",
+        "Si se trata de un entorno industrial de planta, este taller no lo cubre."
+      ]
+    },
+    "faq": {
+      "title": "Preguntas <k>frecuentes</k>",
+      "items": [
+        {
+          "question": "¿Revisan nuestros sistemas?",
+          "answer": "No. Trabajamos con lo que su equipo conoce y muestra en la sala. Lo que haya que comprobar en los sistemas queda anotado en la entrega."
+        },
+        {
+          "question": "¿Tenemos que reemplazar lo que ya construimos?",
+          "answer": "El taller parte de lo que ya existe e identifica qué aprovecharía su equipo. Confirmar qué conservar o cambiar exige revisar los sistemas."
+        },
+        {
+          "question": "¿Sirve si trabajamos solo con Excel?",
+          "answer": "Sí. Basta con una pregunta importante del negocio y la forma en que la responden hoy."
+        },
+        {
+          "question": "¿Es una capacitación?",
+          "answer": "No. Explicamos solo los conceptos que su caso necesita, y su equipo participa la mayor parte del tiempo."
+        },
+        {
+          "question": "¿Cómo cuidan lo que contamos?",
+          "answer": "Firmamos un acuerdo de confidencialidad antes de recibir información de su caso, y en la sala participa solo su empresa."
+        },
+        {
+          "question": "¿Tenemos que contratar algo después?",
+          "answer": "No. El taller termina con una decisión suya, que puede ser avanzar, esperar o descartar."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Cuéntenos qué necesita lograr",
+      "body": "Un experto escucha su caso y le dice si este taller es el punto de partida adecuado. La llamada no tiene costo.",
       "button": "Hablar con un experto"
     }
   }

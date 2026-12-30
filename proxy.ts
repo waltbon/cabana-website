@@ -6,17 +6,17 @@ import {
 } from "./lib/contact/attribution";
 import { COOKIE_ATTRIBUTION } from "./lib/contact/constants";
 import { routing } from "./i18n/routing";
+import { SPANISH_ONLY } from "./i18n/spanish-only";
 
 const intlMiddleware = createMiddleware(routing);
 
-// Spanish-only pages: /en/posts/<slug> 301s back to /posts/<slug>
+// Spanish-only pages (i18n/spanish-only.ts): their /en URL redirects back
 // (next.config.ts), so browser-language detection must not send English
 // visitors there or they loop between the two URLs.
 const spanishOnlyMiddleware = createMiddleware({
   ...routing,
   localeDetection: false,
 });
-const SPANISH_ONLY = /^\/posts\/[^/]+\/?$/;
 
 // Q22 (C): the language is never chosen from Accept-Language, only from the
 // NEXT_LOCALE cookie, so every URL answers the same to crawlers and people.

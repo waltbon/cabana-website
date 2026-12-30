@@ -4,6 +4,7 @@ import { CONTACT_EMAIL, INTERES } from "@/lib/contact/constants";
 import { fmt } from "@/lib/contact/mail";
 import { parseInteres, parseOrigen } from "@/lib/contact/schema";
 import { signFormTime } from "@/lib/contact/token";
+import { DATOS_CON_RUMBO_VISIBLE } from "@/lib/datos-con-rumbo";
 import { siteConfig } from "@/site.config";
 import { ContactForm, type ContactFormCopy } from "./_components/contact-form";
 import { DirectorInvite } from "./_components/director-invite";
@@ -56,10 +57,11 @@ export default async function ContactPage({
   const initialErrors = FIELDS.filter((f) => errorParam.includes(f));
   const initialGeneral = errorParam.includes("general");
 
-  const options = (t.raw("paso1.interes.options") as string[]).map((label, i) => ({
-    value: INTERES[i],
-    label,
-  }));
+  const options = (t.raw("paso1.interes.options") as string[])
+    .map((label, i) => ({ value: INTERES[i], label }))
+    .filter(({ value }) => value !== "datos-con-rumbo" || DATOS_CON_RUMBO_VISIBLE)
+    // "Otro tema" always closes the list
+    .sort((a, b) => Number(a.value === "otro") - Number(b.value === "otro"));
 
   const copy: ContactFormCopy = {
     nombre: t("paso1.nombre.label"),

@@ -129,6 +129,11 @@ function checkAiDose(tree, file, locale) {
   }
 }
 
+// Keys without an English version by a recorded decision (rules.spanishOnly).
+function isSpanishOnly(key) {
+  return (rules.spanishOnly?.keys ?? []).some((k) => key === k || key.startsWith(`${k}.`));
+}
+
 function checkContent() {
   const locales = ["es", "en"];
   const messages = Object.fromEntries(
@@ -144,6 +149,7 @@ function checkContent() {
     for (const ns of namespaces) {
       const tree = messages[locale][ns];
       if (!tree) {
+        if (locale === "en" && isSpanishOnly(ns)) continue;
         report("content", "warning", `Namespace "${ns}" no existe`, { file, locale });
         continue;
       }
@@ -175,7 +181,7 @@ function checkContent() {
       if (locale === "es") {
         const enKeys = new Set([...leaves(messages.en[ns] ?? {}, ns)].map(([k]) => k));
         for (const [key] of leaves(tree, ns)) {
-          if (!enKeys.has(key)) {
+          if (!enKeys.has(key) && !isSpanishOnly(key)) {
             report("content", "warning", "Clave sin traducción en en.json", {
               rule: "i18n-parity",
               file: "messages/en.json",

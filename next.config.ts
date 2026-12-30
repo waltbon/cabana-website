@@ -92,6 +92,9 @@ const nextConfig: NextConfig = {
       // Posts exist only in Spanish; /en/posts/<slug> was a duplicate with a
       // canonical to es (docs/seo/redirects.csv). The /en archive stays.
       { source: "/en/posts/:slug", destination: "/posts/:slug", statusCode: 301 },
+      // The Datos con rumbo workshop page is Spanish first (SEO-024); temporary
+      // because the English version may come later.
+      { source: "/en/datos-con-rumbo", destination: "/datos-con-rumbo", statusCode: 307 },
       // /about retired in favor of Cómo trabajamos (D-009). Each locale has
       // its own slug, so the cross-locale variants redirect too.
       { source: "/about", destination: "/como-trabajamos", statusCode: 301 },
