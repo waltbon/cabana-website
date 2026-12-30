@@ -89949,7 +89949,7 @@
                       "width": "fill_container",
                       "fill": "$cabana-light",
                       "cornerRadius": 12,
-                      "gap": 56,
+                      "gap": 40,
                       "padding": 40,
                       "alignItems": "center",
                       "children": [
@@ -90100,18 +90100,20 @@
                         },
                         {
                           "type": "frame",
-                          "id": "JbdJB",
-                          "name": "Imagen y rótulo",
-                          "width": 600,
-                          "layout": "vertical",
-                          "gap": 10,
+                          "id": "XWCIc",
+                          "name": "Collage",
+                          "width": 660,
+                          "height": 483,
+                          "layout": "none",
                           "children": [
                             {
                               "type": "rectangle",
-                              "id": "pfP5l",
+                              "id": "dnLsh",
+                              "x": 0,
+                              "y": 165,
                               "name": "El camino del dato",
-                              "width": 600,
-                              "height": 331,
+                              "width": 520,
+                              "height": 287,
                               "fill": {
                                 "type": "image",
                                 "enabled": true,
@@ -90121,15 +90123,64 @@
                               "cornerRadius": 8
                             },
                             {
+                              "type": "frame",
+                              "id": "nayjL",
+                              "x": 380,
+                              "y": 0,
+                              "name": "Ilustración del taller",
+                              "width": 280,
+                              "height": 280,
+                              "stroke": "$cabana-light",
+                              "strokeWidth": 6,
+                              "strokeAlignment": "outer",
+                              "cornerRadius": 12,
+                              "layout": "none",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "vyXcq",
+                                  "x": -31.11111111111111,
+                                  "y": -192.88888888888889,
+                                  "name": "Facilitador y grupo",
+                                  "width": 466.6666666666667,
+                                  "height": 622.2222222222223,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "images/habilitadores/facilitador-taller.webp",
+                                    "mode": "cover"
+                                  }
+                                }
+                              ]
+                            },
+                            {
                               "type": "text",
-                              "id": "w14tb",
-                              "name": "Rótulo del ejemplo",
-                              "width": "fill_container",
+                              "id": "x09Q9u",
+                              "x": 536,
+                              "y": 294,
+                              "name": "Rótulo de la ilustración",
+                              "width": 124,
                               "fill": "$foreground",
                               "fontFamily": "$font-sans",
                               "fontSize": 14,
                               "fontWeight": "normal",
-                              "lineHeight": 1.5,
+                              "lineHeight": 1.4,
+                              "content": "Ilustración basada en un taller real.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "u9mck8",
+                              "x": 0,
+                              "y": 462,
+                              "name": "Rótulo del ejemplo",
+                              "width": 520,
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
                               "content": "Ejemplo ilustrativo. No corresponde a un cliente.",
                               "textGrowth": "fixed-width"
                             }
@@ -94104,15 +94155,17 @@
                         },
                         {
                           "type": "frame",
-                          "id": "LBBJH",
-                          "name": "Imagen y rótulo",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 10,
+                          "id": "D7DJeJ",
+                          "name": "Collage",
+                          "width": 302,
+                          "height": 321,
+                          "layout": "none",
                           "children": [
                             {
                               "type": "rectangle",
-                              "id": "elKnq",
+                              "id": "nEtxv",
+                              "x": 0,
+                              "y": 124,
                               "name": "El camino del dato",
                               "width": 302,
                               "height": 167,
@@ -94125,15 +94178,64 @@
                               "cornerRadius": 8
                             },
                             {
+                              "type": "frame",
+                              "id": "mooX6",
+                              "x": 124,
+                              "y": 0,
+                              "name": "Ilustración del taller",
+                              "width": 178,
+                              "height": 178,
+                              "stroke": "$cabana-light",
+                              "strokeWidth": 4,
+                              "strokeAlignment": "outer",
+                              "cornerRadius": 12,
+                              "layout": "none",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "DX2fR",
+                                  "x": -19.77777777777778,
+                                  "y": -122.62222222222222,
+                                  "name": "Facilitador y grupo",
+                                  "width": 296.6666666666667,
+                                  "height": 395.55555555555554,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "images/habilitadores/facilitador-taller.webp",
+                                    "mode": "cover"
+                                  }
+                                }
+                              ]
+                            },
+                            {
                               "type": "text",
-                              "id": "U2G0lE",
-                              "name": "Rótulo del ejemplo",
-                              "width": "fill_container",
+                              "id": "Q0eJjD",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Rótulo de la ilustración",
+                              "width": 104,
                               "fill": "$foreground",
                               "fontFamily": "$font-sans",
                               "fontSize": 14,
                               "fontWeight": "normal",
-                              "lineHeight": 1.5,
+                              "lineHeight": 1.4,
+                              "content": "Ilustración basada en un taller real.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p6kq46",
+                              "x": 0,
+                              "y": 301,
+                              "name": "Rótulo del ejemplo",
+                              "width": 302,
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
                               "content": "Ejemplo ilustrativo. No corresponde a un cliente.",
                               "textGrowth": "fixed-width"
                             }
