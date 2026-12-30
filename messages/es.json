@@ -2076,6 +2076,12 @@
       "proofTitle": "Otra solución de IA que construimos",
       "proof": "Un asistente para una consultoría de marketing. Encontrar una respuesta en cientos de estudios pasó de 90 minutos a 30 segundos, y lo usan 130 personas cada día."
     },
+    "guide": {
+      "title": "La guía completa del servicio, <k>en PDF</k>",
+      "body": "Para leer con calma y compartir con su equipo. Incluye el ejemplo completo, con su caso de inversión, el detalle de las 10 semanas y lo que se necesita de su empresa.",
+      "button": "Descargar la guía",
+      "note": "9 páginas. Descarga directa, sin registro."
+    },
     "faq": {
       "title": "Preguntas <k>frecuentes</k>",
       "items": [
@@ -2096,7 +2102,8 @@
     "cta": {
       "title": "Llevemos a producción el caso que ya eligió",
       "body": "En la llamada, un experto revisa el caso y le dice si puede empezar ya o qué falta preparar.",
-      "button": "Hablar con un experto"
+      "button": "Hablar con un experto",
+      "guideLink": "Descargar la guía en PDF"
     }
   },
   "capacidades": {

@@ -2,12 +2,12 @@ import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Download } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
-import { getGuideHref } from "./guide";
-import { GuideDownloadLink } from "./guide-download-link";
+import { getGuide } from "@/lib/service-guides";
+import { GuideDownloadLink } from "@/components/service-guide/guide-download-link";
 
 export async function FinalCTASection() {
   const t = await getTranslations("rutaDatosIa.cta");
-  const guideHref = getGuideHref(await getLocale());
+  const guide = getGuide("ruta-datos-ia", await getLocale());
 
   return (
     <section id="contact" className="bg-background px-4 pb-12 md:pt-12 md:pb-24">
@@ -22,9 +22,10 @@ export async function FinalCTASection() {
               {t("button")}
             </Link>
           </Button>
-          {guideHref && (
+          {guide && (
             <GuideDownloadLink
-              href={guideHref}
+              guide="ruta-datos-ia"
+              href={guide.href}
               section="cierre"
               className="inline-flex min-h-11 items-center gap-2 rounded-sm px-2 font-semibold text-cabana-green hover:underline focus-visible:ring-2 focus-visible:ring-ring"
             >
