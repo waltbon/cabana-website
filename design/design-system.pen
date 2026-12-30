@@ -7427,7 +7427,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "h7kfS8",
+                  "id": "TxCLl",
                   "name": "Dos puertas",
                   "width": "fill_container",
                   "fill": "$background",
@@ -7441,7 +7441,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "myRhx",
+                      "id": "TVTig",
                       "name": "Encabezado",
                       "width": "fill_container",
                       "justifyContent": "space_between",
@@ -7449,12 +7449,12 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "TvSCf",
+                          "id": "FDi3F",
                           "name": "H2 fila",
                           "children": [
                             {
                               "type": "text",
-                              "id": "fRhFZ",
+                              "id": "NvsM9",
                               "name": "H2",
                               "fill": "$foreground",
                               "fontFamily": "$font-sans",
@@ -7466,14 +7466,14 @@
                             },
                             {
                               "type": "frame",
-                              "id": "AoqKy",
+                              "id": "tARPL",
                               "name": "Clave con trazo",
                               "layout": "vertical",
                               "gap": 2,
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "Ube5f",
+                                  "id": "EnWdM",
                                   "name": "H2 clave",
                                   "fill": "$foreground",
                                   "fontFamily": "$font-sans",
@@ -7485,7 +7485,7 @@
                                 },
                                 {
                                   "type": "path",
-                                  "id": "BDsno",
+                                  "id": "vbCcs",
                                   "name": "Trazo doodle",
                                   "width": "fill_container",
                                   "height": 12,
@@ -7507,7 +7507,7 @@
                         },
                         {
                           "type": "frame",
-                          "id": "Q4S0Y",
+                          "id": "hPi2T",
                           "name": "Ver lo que hacemos",
                           "height": 44,
                           "gap": 8,
@@ -7515,7 +7515,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "O4NKPn",
+                              "id": "snteM",
                               "name": "Label",
                               "fill": "$primary",
                               "fontFamily": "$font-sans",
@@ -7525,7 +7525,7 @@
                             },
                             {
                               "type": "icon",
-                              "id": "ONxKV",
+                              "id": "d3hFdo",
                               "name": "Arrow",
                               "width": 16,
                               "height": 16,
@@ -7539,14 +7539,14 @@
                     },
                     {
                       "type": "frame",
-                      "id": "febN7",
+                      "id": "dapeR",
                       "name": "Dos puertas",
                       "width": "fill_container",
                       "gap": 24,
                       "children": [
                         {
                           "type": "frame",
-                          "id": "k7Pwcf",
+                          "id": "Pho2P",
                           "name": "Puerta",
                           "width": "fill_container",
                           "stroke": "$border",
@@ -7559,24 +7559,23 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "ajKqG",
+                              "id": "o3uoPR",
                               "name": "Encabezado puerta",
                               "width": "fill_container",
-                              "height": 84,
                               "layout": "vertical",
                               "gap": 12,
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "gYu2e",
+                                  "id": "U5ce7S",
                                   "name": "H3",
                                   "width": "fill_container",
                                   "fill": "$foreground",
                                   "fontFamily": "$font-sans",
-                                  "fontSize": 36,
+                                  "fontSize": 24,
                                   "fontWeight": "700",
-                                  "letterSpacing": -0.5,
-                                  "lineHeight": 1.12,
+                                  "letterSpacing": -0.3,
+                                  "lineHeight": 1.25,
                                   "content": "Sus datos, ordenados y gobernados",
                                   "textGrowth": "fixed-width"
                                 }
@@ -7584,16 +7583,16 @@
                             },
                             {
                               "type": "frame",
-                              "id": "I1YEB",
+                              "id": "A8EUR",
                               "name": "Áreas",
                               "width": "fill_container",
-                              "height": 420,
+                              "height": 396,
                               "layout": "vertical",
                               "gap": 12,
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "a4w8z",
+                                  "id": "MWhYz",
                                   "name": "Área fila",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -7615,7 +7614,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "zSpfy",
+                                      "id": "kKZFP",
                                       "name": "Ilustración",
                                       "width": 176,
                                       "height": "fill_container",
@@ -7624,7 +7623,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "l4rLzf",
+                                          "id": "f6bay",
                                           "name": "Doodle",
                                           "width": "fill_container",
                                           "height": "fill_container",
@@ -7639,7 +7638,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "qQKFj",
+                                      "id": "llX68",
                                       "name": "Texto área",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -7653,15 +7652,14 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "id": "T6Dud",
+                                          "id": "sflJi",
                                           "name": "Área nombre",
                                           "width": "fill_container",
                                           "fill": "$foreground",
                                           "fontFamily": "$font-sans",
-                                          "fontSize": 26,
-                                          "fontWeight": "700",
-                                          "letterSpacing": -0.3,
-                                          "lineHeight": 1.15,
+                                          "fontSize": 20,
+                                          "fontWeight": "500",
+                                          "lineHeight": 1.3,
                                           "content": "Modernización de datos",
                                           "textGrowth": "fixed-width"
                                         }
@@ -7669,7 +7667,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "urEGa",
+                                      "id": "HJ48D",
                                       "name": "Flecha zona",
                                       "height": "fill_container",
                                       "padding": [
@@ -7682,7 +7680,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "knNmC",
+                                          "id": "XMz6h",
                                           "name": "Flecha wrap",
                                           "width": 32,
                                           "height": 32,
@@ -7693,7 +7691,7 @@
                                           "children": [
                                             {
                                               "type": "icon",
-                                              "id": "NPVkD",
+                                              "id": "kKT8k",
                                               "name": "Flecha",
                                               "width": 16,
                                               "height": 16,
@@ -7709,7 +7707,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "N14rKn",
+                                  "id": "SgB58",
                                   "name": "Área fila",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -7731,7 +7729,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "jI4DZ",
+                                      "id": "rNE85",
                                       "name": "Ilustración",
                                       "width": 176,
                                       "height": "fill_container",
@@ -7740,7 +7738,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "M6t0oK",
+                                          "id": "QFTZq",
                                           "name": "Doodle",
                                           "width": "fill_container",
                                           "height": "fill_container",
@@ -7755,7 +7753,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "ZUYaH",
+                                      "id": "c22H6l",
                                       "name": "Texto área",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -7769,15 +7767,14 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "id": "G4UOB",
+                                          "id": "A8DGF",
                                           "name": "Área nombre",
                                           "width": "fill_container",
                                           "fill": "$foreground",
                                           "fontFamily": "$font-sans",
-                                          "fontSize": 26,
-                                          "fontWeight": "700",
-                                          "letterSpacing": -0.3,
-                                          "lineHeight": 1.15,
+                                          "fontSize": 20,
+                                          "fontWeight": "500",
+                                          "lineHeight": 1.3,
                                           "content": "Ciencia de datos y machine learning",
                                           "textGrowth": "fixed-width"
                                         }
@@ -7785,7 +7782,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "oJiob",
+                                      "id": "Cc4Re",
                                       "name": "Flecha zona",
                                       "height": "fill_container",
                                       "padding": [
@@ -7798,7 +7795,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "i46Tw",
+                                          "id": "cwd17",
                                           "name": "Flecha wrap",
                                           "width": 32,
                                           "height": 32,
@@ -7809,7 +7806,7 @@
                                           "children": [
                                             {
                                               "type": "icon",
-                                              "id": "E0rjy4",
+                                              "id": "yFe58",
                                               "name": "Flecha",
                                               "width": 16,
                                               "height": 16,
@@ -7829,7 +7826,7 @@
                         },
                         {
                           "type": "frame",
-                          "id": "d3i4W",
+                          "id": "CO7AJ",
                           "name": "Puerta",
                           "width": "fill_container",
                           "stroke": "$border",
@@ -7842,41 +7839,40 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "ccyG0",
+                              "id": "bqjfd",
                               "name": "Encabezado puerta",
                               "width": "fill_container",
-                              "height": 84,
                               "layout": "vertical",
                               "gap": 12,
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "cFprt",
+                                  "id": "l17omV",
                                   "name": "H3",
                                   "width": "fill_container",
                                   "fill": "$foreground",
                                   "fontFamily": "$font-sans",
-                                  "fontSize": 36,
+                                  "fontSize": 24,
                                   "fontWeight": "700",
-                                  "letterSpacing": -0.5,
-                                  "lineHeight": 1.12,
-                                  "content": "Aplicaciones, automatización\ne IA a la medida",
+                                  "letterSpacing": -0.3,
+                                  "lineHeight": 1.25,
+                                  "content": "Aplicaciones, automatización e IA a la medida",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
                             },
                             {
                               "type": "frame",
-                              "id": "OCCfw",
+                              "id": "SR63Z",
                               "name": "Áreas",
                               "width": "fill_container",
-                              "height": 420,
+                              "height": 396,
                               "layout": "vertical",
                               "gap": 12,
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "sxwuD",
+                                  "id": "LQZyh",
                                   "name": "Área fila",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -7898,7 +7894,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "q9MN4",
+                                      "id": "eSyTQ",
                                       "name": "Ilustración",
                                       "width": 176,
                                       "height": "fill_container",
@@ -7907,7 +7903,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "Ih5Kf",
+                                          "id": "YRD0X",
                                           "name": "Doodle",
                                           "width": "fill_container",
                                           "height": "fill_container",
@@ -7922,7 +7918,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "Wo7C9",
+                                      "id": "E0Czr",
                                       "name": "Texto área",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -7936,15 +7932,14 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "id": "IABzm",
+                                          "id": "HW0Qu",
                                           "name": "Área nombre",
                                           "width": "fill_container",
                                           "fill": "$foreground",
                                           "fontFamily": "$font-sans",
-                                          "fontSize": 26,
-                                          "fontWeight": "700",
-                                          "letterSpacing": -0.3,
-                                          "lineHeight": 1.15,
+                                          "fontSize": 20,
+                                          "fontWeight": "500",
+                                          "lineHeight": 1.3,
                                           "content": "Productos digitales con IA integrada",
                                           "textGrowth": "fixed-width"
                                         }
@@ -7952,7 +7947,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "OjYe8",
+                                      "id": "c94yR",
                                       "name": "Flecha zona",
                                       "height": "fill_container",
                                       "padding": [
@@ -7965,7 +7960,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "GJXOA",
+                                          "id": "IDDOZ",
                                           "name": "Flecha wrap",
                                           "width": 32,
                                           "height": 32,
@@ -7976,7 +7971,7 @@
                                           "children": [
                                             {
                                               "type": "icon",
-                                              "id": "Fztae",
+                                              "id": "itnYA",
                                               "name": "Flecha",
                                               "width": 16,
                                               "height": 16,
@@ -7992,7 +7987,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "J98bu",
+                                  "id": "gKm8F",
                                   "name": "Área fila (hover)",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -8014,7 +8009,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "a9DD7",
+                                      "id": "IrLGO",
                                       "name": "Ilustración",
                                       "width": 176,
                                       "height": "fill_container",
@@ -8023,7 +8018,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "HaMTu",
+                                          "id": "WBx5R",
                                           "name": "Doodle",
                                           "width": "fill_container",
                                           "height": "fill_container",
@@ -8038,7 +8033,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "V26vd8",
+                                      "id": "nAtXs",
                                       "name": "Texto área",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -8052,15 +8047,14 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "id": "XbcSy",
+                                          "id": "CGf6d",
                                           "name": "Área nombre",
                                           "width": "fill_container",
                                           "fill": "$primary",
                                           "fontFamily": "$font-sans",
-                                          "fontSize": 26,
-                                          "fontWeight": "700",
-                                          "letterSpacing": -0.3,
-                                          "lineHeight": 1.15,
+                                          "fontSize": 20,
+                                          "fontWeight": "500",
+                                          "lineHeight": 1.3,
                                           "content": "Automatización con agentes de IA",
                                           "textGrowth": "fixed-width"
                                         }
@@ -8068,7 +8062,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "O5Dlw",
+                                      "id": "rblVH",
                                       "name": "Flecha zona",
                                       "height": "fill_container",
                                       "padding": [
@@ -8081,7 +8075,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "vdapi",
+                                          "id": "mPtg0",
                                           "name": "Flecha wrap",
                                           "width": 32,
                                           "height": 32,
@@ -8092,7 +8086,7 @@
                                           "children": [
                                             {
                                               "type": "icon",
-                                              "id": "w10Zd5",
+                                              "id": "w33pI",
                                               "name": "Flecha",
                                               "width": 16,
                                               "height": 16,
@@ -8108,7 +8102,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "ZshEa",
+                                  "id": "A5c5q",
                                   "name": "Área fila",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -8130,7 +8124,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "osxZt",
+                                      "id": "XkHG3",
                                       "name": "Ilustración",
                                       "width": 176,
                                       "height": "fill_container",
@@ -8139,7 +8133,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "hkVfG",
+                                          "id": "y6vGP",
                                           "name": "Doodle",
                                           "width": "fill_container",
                                           "height": "fill_container",
@@ -8154,7 +8148,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "UV2E5",
+                                      "id": "mhIxd",
                                       "name": "Texto área",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -8168,15 +8162,14 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "id": "Qf7fC",
+                                          "id": "A9mw6",
                                           "name": "Área nombre",
                                           "width": "fill_container",
                                           "fill": "$foreground",
                                           "fontFamily": "$font-sans",
-                                          "fontSize": 26,
-                                          "fontWeight": "700",
-                                          "letterSpacing": -0.3,
-                                          "lineHeight": 1.15,
+                                          "fontSize": 20,
+                                          "fontWeight": "500",
+                                          "lineHeight": 1.3,
                                           "content": "Conocimiento empresarial disponible",
                                           "textGrowth": "fixed-width"
                                         }
@@ -8184,7 +8177,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "ICrP5",
+                                      "id": "H72gog",
                                       "name": "Flecha zona",
                                       "height": "fill_container",
                                       "padding": [
@@ -8197,7 +8190,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "HSXat",
+                                          "id": "G72edo",
                                           "name": "Flecha wrap",
                                           "width": 32,
                                           "height": 32,
@@ -8208,7 +8201,7 @@
                                           "children": [
                                             {
                                               "type": "icon",
-                                              "id": "Drzek",
+                                              "id": "tV2Ys",
                                               "name": "Flecha",
                                               "width": 16,
                                               "height": 16,
@@ -11237,7 +11230,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "vIcWF",
+                  "id": "NT8Fj",
                   "name": "Dos puertas",
                   "width": "fill_container",
                   "fill": "$background",
@@ -11251,13 +11244,13 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "Qo3SK",
+                      "id": "cr0wh",
                       "name": "H2 fila",
                       "layout": "vertical",
                       "children": [
                         {
                           "type": "text",
-                          "id": "vTVFZ",
+                          "id": "K170c",
                           "name": "H2",
                           "fill": "$foreground",
                           "fontFamily": "$font-sans",
@@ -11269,14 +11262,14 @@
                         },
                         {
                           "type": "frame",
-                          "id": "v7X5C",
+                          "id": "K7PMwg",
                           "name": "Clave con trazo",
                           "layout": "vertical",
                           "gap": 2,
                           "children": [
                             {
                               "type": "text",
-                              "id": "LXfyT",
+                              "id": "yCfWe",
                               "name": "H2 clave",
                               "fill": "$foreground",
                               "fontFamily": "$font-sans",
@@ -11288,7 +11281,7 @@
                             },
                             {
                               "type": "path",
-                              "id": "f07eTM",
+                              "id": "Mi2zA",
                               "name": "Trazo doodle",
                               "width": "fill_container",
                               "height": 12,
@@ -11310,7 +11303,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "OIt6t",
+                      "id": "zp7EH",
                       "name": "Puerta",
                       "width": "fill_container",
                       "stroke": "$border",
@@ -11323,7 +11316,7 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "r7TFtd",
+                          "id": "c9Bws",
                           "name": "Encabezado puerta",
                           "width": "fill_container",
                           "layout": "vertical",
@@ -11331,15 +11324,15 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "w74ZB",
+                              "id": "Y2uWH",
                               "name": "H3",
                               "width": "fill_container",
                               "fill": "$foreground",
                               "fontFamily": "$font-sans",
-                              "fontSize": 28,
+                              "fontSize": 22,
                               "fontWeight": "700",
-                              "letterSpacing": -0.5,
-                              "lineHeight": 1.12,
+                              "letterSpacing": -0.2,
+                              "lineHeight": 1.25,
                               "content": "Sus datos, ordenados y gobernados",
                               "textGrowth": "fixed-width"
                             }
@@ -11347,7 +11340,7 @@
                         },
                         {
                           "type": "frame",
-                          "id": "D4Nap",
+                          "id": "CIPkG",
                           "name": "Áreas",
                           "width": "fill_container",
                           "layout": "vertical",
@@ -11355,10 +11348,10 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "ulCn6",
+                              "id": "lrfHm",
                               "name": "Área fila",
                               "width": "fill_container",
-                              "height": 112,
+                              "height": 96,
                               "effect": {
                                 "type": "shadow",
                                 "shadowType": "outer",
@@ -11377,7 +11370,7 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "EZ5Ru",
+                                  "id": "Zj0hs",
                                   "name": "Ilustración",
                                   "width": 112,
                                   "height": "fill_container",
@@ -11386,7 +11379,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "B2lN1Q",
+                                      "id": "XIrqK",
                                       "name": "Doodle",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -11401,7 +11394,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "F6XsA",
+                                  "id": "L7ouNe",
                                   "name": "Texto área",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -11415,15 +11408,14 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "id": "NfADO",
+                                      "id": "A6Aka",
                                       "name": "Área nombre",
                                       "width": "fill_container",
                                       "fill": "$foreground",
                                       "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "letterSpacing": -0.3,
-                                      "lineHeight": 1.15,
+                                      "fontSize": 17,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.35,
                                       "content": "Modernización de datos",
                                       "textGrowth": "fixed-width"
                                     }
@@ -11433,10 +11425,10 @@
                             },
                             {
                               "type": "frame",
-                              "id": "CthYn",
+                              "id": "IKp7m",
                               "name": "Área fila",
                               "width": "fill_container",
-                              "height": 112,
+                              "height": 96,
                               "effect": {
                                 "type": "shadow",
                                 "shadowType": "outer",
@@ -11455,7 +11447,7 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "pqHko",
+                                  "id": "I5wUk",
                                   "name": "Ilustración",
                                   "width": 112,
                                   "height": "fill_container",
@@ -11464,7 +11456,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "Uh88Q",
+                                      "id": "xb8HE",
                                       "name": "Doodle",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -11479,7 +11471,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "H3bE5h",
+                                  "id": "RutDV",
                                   "name": "Texto área",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -11493,15 +11485,14 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "id": "DxVLQ",
+                                      "id": "CEe5T",
                                       "name": "Área nombre",
                                       "width": "fill_container",
                                       "fill": "$foreground",
                                       "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "letterSpacing": -0.3,
-                                      "lineHeight": 1.15,
+                                      "fontSize": 17,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.35,
                                       "content": "Ciencia de datos y machine learning",
                                       "textGrowth": "fixed-width"
                                     }
@@ -11515,7 +11506,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "q2vd5",
+                      "id": "cKsxm",
                       "name": "Puerta",
                       "width": "fill_container",
                       "stroke": "$border",
@@ -11528,7 +11519,7 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "eVGhe",
+                          "id": "xveTc",
                           "name": "Encabezado puerta",
                           "width": "fill_container",
                           "layout": "vertical",
@@ -11536,15 +11527,15 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "DseGZ",
+                              "id": "xyqH9",
                               "name": "H3",
                               "width": "fill_container",
                               "fill": "$foreground",
                               "fontFamily": "$font-sans",
-                              "fontSize": 28,
+                              "fontSize": 22,
                               "fontWeight": "700",
-                              "letterSpacing": -0.5,
-                              "lineHeight": 1.12,
+                              "letterSpacing": -0.2,
+                              "lineHeight": 1.25,
                               "content": "Aplicaciones, automatización e IA a la medida",
                               "textGrowth": "fixed-width"
                             }
@@ -11552,7 +11543,7 @@
                         },
                         {
                           "type": "frame",
-                          "id": "wc9BP",
+                          "id": "BQqjj",
                           "name": "Áreas",
                           "width": "fill_container",
                           "layout": "vertical",
@@ -11560,10 +11551,10 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "qvV8j",
+                              "id": "Z83OrQ",
                               "name": "Área fila",
                               "width": "fill_container",
-                              "height": 112,
+                              "height": 96,
                               "effect": {
                                 "type": "shadow",
                                 "shadowType": "outer",
@@ -11582,7 +11573,7 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "E9We8r",
+                                  "id": "U4OLN",
                                   "name": "Ilustración",
                                   "width": 112,
                                   "height": "fill_container",
@@ -11591,7 +11582,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "JYfb0",
+                                      "id": "WcoBs",
                                       "name": "Doodle",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -11606,7 +11597,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "s6AnQv",
+                                  "id": "DRroR",
                                   "name": "Texto área",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -11620,15 +11611,14 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "id": "SNzUx",
+                                      "id": "x21Pc4",
                                       "name": "Área nombre",
                                       "width": "fill_container",
                                       "fill": "$foreground",
                                       "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "letterSpacing": -0.3,
-                                      "lineHeight": 1.15,
+                                      "fontSize": 17,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.35,
                                       "content": "Productos digitales con IA integrada",
                                       "textGrowth": "fixed-width"
                                     }
@@ -11638,10 +11628,10 @@
                             },
                             {
                               "type": "frame",
-                              "id": "ogXyN",
+                              "id": "zCl7V",
                               "name": "Área fila",
                               "width": "fill_container",
-                              "height": 112,
+                              "height": 96,
                               "effect": {
                                 "type": "shadow",
                                 "shadowType": "outer",
@@ -11660,7 +11650,7 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "y3sfo5",
+                                  "id": "EcBvB",
                                   "name": "Ilustración",
                                   "width": 112,
                                   "height": "fill_container",
@@ -11669,7 +11659,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "jL7Ql",
+                                      "id": "D2xg8",
                                       "name": "Doodle",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -11684,7 +11674,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "a9ZQI4",
+                                  "id": "ISM6P",
                                   "name": "Texto área",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -11698,15 +11688,14 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "id": "iXZsw",
+                                      "id": "N92aBH",
                                       "name": "Área nombre",
                                       "width": "fill_container",
                                       "fill": "$foreground",
                                       "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "letterSpacing": -0.3,
-                                      "lineHeight": 1.15,
+                                      "fontSize": 17,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.35,
                                       "content": "Automatización con agentes de IA",
                                       "textGrowth": "fixed-width"
                                     }
@@ -11716,10 +11705,10 @@
                             },
                             {
                               "type": "frame",
-                              "id": "Tiw3v",
+                              "id": "aaTlA",
                               "name": "Área fila",
                               "width": "fill_container",
-                              "height": 112,
+                              "height": 96,
                               "effect": {
                                 "type": "shadow",
                                 "shadowType": "outer",
@@ -11738,7 +11727,7 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "sL97d",
+                                  "id": "n47t9D",
                                   "name": "Ilustración",
                                   "width": 112,
                                   "height": "fill_container",
@@ -11747,7 +11736,7 @@
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "wMtWc",
+                                      "id": "nv0ec",
                                       "name": "Doodle",
                                       "width": "fill_container",
                                       "height": "fill_container",
@@ -11762,7 +11751,7 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "dHji8",
+                                  "id": "r1Xiio",
                                   "name": "Texto área",
                                   "width": "fill_container",
                                   "height": "fill_container",
@@ -11776,15 +11765,14 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "id": "MeiIt",
+                                      "id": "d8e2BO",
                                       "name": "Área nombre",
                                       "width": "fill_container",
                                       "fill": "$foreground",
                                       "fontFamily": "$font-sans",
-                                      "fontSize": 20,
-                                      "fontWeight": "700",
-                                      "letterSpacing": -0.3,
-                                      "lineHeight": 1.15,
+                                      "fontSize": 17,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.35,
                                       "content": "Conocimiento empresarial disponible",
                                       "textGrowth": "fixed-width"
                                     }
@@ -11798,7 +11786,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "qALaO",
+                      "id": "REzo4",
                       "name": "Ver lo que hacemos",
                       "height": 44,
                       "gap": 8,
@@ -11806,7 +11794,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "K6X1HI",
+                          "id": "PfihQ",
                           "name": "Label",
                           "fill": "$primary",
                           "fontFamily": "$font-sans",
@@ -11816,7 +11804,7 @@
                         },
                         {
                           "type": "icon",
-                          "id": "krtfN",
+                          "id": "P5lvA",
                           "name": "Arrow",
                           "width": 16,
                           "height": 16,
