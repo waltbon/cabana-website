@@ -7,8 +7,6 @@ import { cn } from "@/lib/utils";
 
 export interface PreguntasCopy {
   title: string;
-  mensaje: string;
-  mensajePlaceholder: string;
   cargo: string;
   cargoPlaceholder: string;
   tecnologia: { label: string; options: { value: string; label: string }[] };
@@ -69,15 +67,6 @@ export function PreguntasForm({ copy, locale, guardado }: { copy: PreguntasCopy;
     >
       <input type="hidden" name="locale" value={locale} />
       <h2 className="!text-xl !font-semibold !leading-snug">{copy.title}</h2>
-
-      <div className="flex flex-col gap-1.5">
-        <label htmlFor="g-mensaje" className="text-sm font-medium text-foreground">{copy.mensaje}</label>
-        <textarea
-          id="g-mensaje" name="mensaje" rows={3} maxLength={1500}
-          placeholder={copy.mensajePlaceholder}
-          className="w-full rounded-md border border-field-border bg-background px-3.5 py-3 text-base placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        />
-      </div>
 
       <div className="flex flex-col gap-1.5">
         <label htmlFor="g-cargo" className="text-sm font-medium text-foreground">{copy.cargo}</label>

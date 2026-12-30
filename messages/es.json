@@ -3607,6 +3607,10 @@
           "Otro tema"
         ]
       },
+      "mensaje": {
+        "label": "Comentarios (opcional)",
+        "placeholder": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
+      },
       "consentimiento": {
         "texto": "Al continuar, acepta que Cabana Data use estos datos para responderle. Puede pedir acceso, corrección o eliminación cuando quiera.",
         "enlace": "Política de privacidad"
@@ -3649,10 +3653,6 @@
           "Aún no la hemos involucrado",
           "No tenemos un área de tecnología"
         ]
-      },
-      "mensaje": {
-        "label": "¿Qué tiene en mente?",
-        "placeholder": "Por ejemplo: queremos que un asistente responda las consultas internas sobre nuestros procedimientos."
       },
       "marketing": {
         "label": "Quiero recibir contenido ocasional de Cabana Data"

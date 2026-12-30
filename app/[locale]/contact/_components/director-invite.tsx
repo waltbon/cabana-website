@@ -7,7 +7,7 @@ interface DirectorInviteProps {
   photoAlt: string;
 }
 
-/** Portrait and a short invitation in the director's own words (design: CH-contacto-breve). */
+/** Portrait and a short invitation in the director's own words (design: PG/contact). */
 export function DirectorInvite({ quote, name, role, photoAlt }: DirectorInviteProps) {
   return (
     <figure className="flex items-center gap-4 border-t border-white/15 pt-5 lg:gap-5 lg:pt-7">

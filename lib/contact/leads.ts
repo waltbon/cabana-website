@@ -215,7 +215,7 @@ export async function updatePaso2(taskId: string, data: Paso2) {
     taskId,
     [
       "Respuestas del paso 2:",
-      `- Mensaje: ${data.mensaje ?? "-"}`,
+      ...(data.mensaje ? [`- Mensaje: ${data.mensaje}`] : []),
       `- Cargo: ${data.cargo ?? "-"}`,
       `- Tecnología: ${data.tecnologia ?? "-"}`,
       `- Acepta contenido: ${data.marketing ? "sí" : "no"}`,

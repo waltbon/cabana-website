@@ -1,11 +1,11 @@
 # Contacto en dos pasos (6M-02.5)
 
-Copy: `docs/copy-web-v2/6M-02.5-contact.md` · Diseño: `CH-contacto-breve: pantallas` (Propuesta 3) para el paso 1 y las preguntas; `CH-contacto: pantallas` para el resto, en `design/design-system.pen`.
+Copy: `docs/copy-web-v2/6M-02.5-contact.md` · Diseño: `PG/contact` y `PG/contact/gracias`; los correos y el banner de cookies, en `CH-contacto: pantallas`, en `design/design-system.pen`.
 
 ## Flujo
 
 1. `/contact` (servidor, sin scripts de terceros). `POST /api/contact` crea la tarea en ClickUp, encola el Correo 1 y el aviso interno (Mailgun) y redirige a `/contact/gracias` con la cookie firmada `cabana_contacto` (7 días).
-2. `/contact/gracias` exige esa cookie (si falta, redirige a `/contact`). Muestra el calendario (Google Calendar, solo aquí, con carga diferida y espacio reservado) y las preguntas opcionales (`POST /api/contact/preguntas`): mensaje, cargo, tecnología y casilla de contenido. El paso 1 solo pide nombre, empresa, correo e interés, así que el mensaje llega a ClickUp (campo y comentario), no al aviso interno por correo.
+2. `/contact/gracias` exige esa cookie (si falta, redirige a `/contact`). Muestra el calendario (Google Calendar, solo aquí, con carga diferida y espacio reservado) y las preguntas opcionales (`POST /api/contact/preguntas`): cargo, tecnología y casilla de contenido. El paso 1 pide nombre, empresa, correo e interés, y comentarios opcionales (`mensaje`), que llegan a ClickUp y al aviso interno por correo.
 3. `POST /api/agenda` (webhook, cabecera `x-webhook-secret`) marca el contacto `reservado` y envía el Correo 2.
 
 URLs: `?interes=ruta-datos-ia|ai-first-move|area|otro` y `?origen=<a-z0-9->{1,60}` se validan; cualquier otro valor se ignora (`ruta-ia`, de enlaces antiguos, se lee como `ruta-datos-ia`). Con parámetros, el canonical sigue siendo `/contact`.

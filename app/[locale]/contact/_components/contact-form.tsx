@@ -14,6 +14,8 @@ export interface ContactFormCopy {
   interes: string;
   interesPlaceholder: string;
   options: { value: string; label: string }[];
+  mensaje: string;
+  mensajePlaceholder: string;
   boton: string;
   botonCargando: string;
   consentimiento: string;
@@ -177,6 +179,15 @@ export function ContactForm({
           <ChevronDown aria-hidden="true" className="pointer-events-none absolute right-3.5 top-1/2 size-[18px] -translate-y-1/2 text-foreground" />
         </div>
         {has("interes") && <FieldError id="c-interes-e">{copy.errors.interes}</FieldError>}
+      </div>
+
+      <div className="flex flex-col gap-1.5">
+        <label htmlFor="c-mensaje" className={labelClass}>{copy.mensaje}</label>
+        <textarea
+          id="c-mensaje" name="mensaje" rows={3} maxLength={1500}
+          placeholder={copy.mensajePlaceholder}
+          className={cn(FIELD_CLASS, "h-auto min-h-31 py-3 sm:min-h-24")}
+        />
       </div>
 
       {general && (

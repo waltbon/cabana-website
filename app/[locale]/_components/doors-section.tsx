@@ -17,7 +17,7 @@ const doorAreas = [
   ["productos-digitales", "automatizacion-con-agentes-de-ia", "conocimiento-empresarial"],
 ];
 
-/** What we modernize: two groups of areas, titles and doodles only (design: CH-inicio-servicios). */
+/** What we modernize: two groups of areas, titles and doodles only (design: PG/index). */
 export async function DoorsSection() {
   const t = await getTranslations("inicio.doors");
   const doors = t.raw("items") as Door[];
@@ -42,7 +42,7 @@ export async function DoorsSection() {
               key={door.title}
               className="grid gap-6 rounded-xl border bg-section-light p-4 sm:p-6 md:p-8 xl:row-span-2 xl:p-6 xl:grid-rows-subgrid"
             >
-              <h3 className="text-balance text-[1.75rem] font-bold leading-[1.12] tracking-tight text-foreground md:text-4xl md:leading-[1.12]">
+              <h3 className="text-balance text-[1.375rem] font-bold leading-tight tracking-tight text-foreground md:text-2xl md:leading-tight">
                 {door.title}
               </h3>
               <ul className="grid auto-rows-fr gap-3">
@@ -67,7 +67,7 @@ function AreaRow({ name, slug }: { name: string; slug: string }) {
       href={`/lo-que-hacemos/${slug}`}
       className="group flex w-full overflow-hidden rounded-xl border bg-background shadow-xs transition-all hover:border-primary hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
     >
-      <span className="relative min-h-28 w-28 shrink-0 bg-section-slate transition-colors group-hover:bg-cabana-light sm:min-h-32 sm:w-44">
+      <span className="relative min-h-24 w-28 shrink-0 bg-section-slate transition-colors group-hover:bg-cabana-light sm:min-h-31 sm:w-44">
         <span className="absolute inset-2 sm:inset-3">
           <IlustracionAnimada
             slug={slug as IlustracionSlug}
@@ -78,7 +78,7 @@ function AreaRow({ name, slug }: { name: string; slug: string }) {
         </span>
       </span>
       <span className="flex min-w-0 flex-1 items-center px-3.5 py-3 sm:px-5 sm:py-4">
-        <span className="text-balance text-xl font-bold leading-tight tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-[1.625rem] sm:leading-[1.15]">
+        <span className="text-balance text-[1.0625rem] font-medium leading-snug text-foreground transition-colors group-hover:text-primary sm:text-xl sm:leading-snug">
           {name}
         </span>
       </span>
