@@ -2511,7 +2511,7 @@
       "subtitle": "We learn how your business works and modernize your data and systems without stopping your operation.",
       "imageAlt": "Illustration of a lighthouse on a rock of blocks marked with data, gear and application symbols. A green beam of light shines from its lantern.",
       "cta": "Talk to an expert",
-      "ctaSecondary": "See case studies",
+      "ctaSecondary": "See what we do",
       "statsLabel": "Cabana Data in numbers",
       "stats": [
         {
@@ -2529,25 +2529,21 @@
       "items": [
         {
           "title": "Your data, organized and governed",
-          "body": "With clear rules on who uses which data and how, and processes that don't depend on a single person.",
           "areas": [
             "Data modernization",
             "Data science and machine learning"
-          ],
-          "cta": "See data modernization"
+          ]
         },
         {
           "title": "Custom applications, automation and AI",
-          "body": "Built on your business logic and connected to your systems.",
           "areas": [
             "Digital products with built-in AI",
             "Automation with AI agents",
             "Enterprise knowledge, available"
-          ],
-          "cta": "See what we do"
+          ]
         }
       ],
-      "note": "Any of these projects can include AI, wherever it adds value to your operation."
+      "link": "See what we do"
     },
     "team": {
       "title": "One team, from the first call to <k>delivery</k>",
@@ -2582,8 +2578,7 @@
     },
     "ai": {
       "title": "Data and AI services with <k>a defined scope and timeline</k>",
-      "intro": "You don't need to finish modernizing your data to use AI.",
-      "directEntry": "Ruta de Datos e IA is not a prerequisite for AI First Move."
+      "intro": "You don't need to finish modernizing your data to use AI. Ruta de Datos e IA is not a prerequisite for AI First Move."
     },
     "services": {
       "items": [

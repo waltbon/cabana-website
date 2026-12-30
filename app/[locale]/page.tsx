@@ -91,9 +91,9 @@ export default async function Home({
       <HeroSection />
       <ClientsSection />
       <DoorsSection />
-      <TeamSection />
-      <MethodSection />
       <AiSection />
+      <MethodSection />
+      <TeamSection />
       <CasesSection />
       <TechSection />
       <FitSection />

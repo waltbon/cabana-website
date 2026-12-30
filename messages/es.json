@@ -2531,7 +2531,7 @@
       "subtitle": "Entendemos cómo trabaja su negocio y modernizamos sus datos y sus sistemas sin detener su operación.",
       "imageAlt": "Ilustración de un faro sobre una roca de bloques con símbolos de datos, engranaje y aplicación. De su linterna sale un haz de luz verde.",
       "cta": "Hablar con un experto",
-      "ctaSecondary": "Ver casos",
+      "ctaSecondary": "Ver lo que hacemos",
       "statsLabel": "Cabana Data en cifras",
       "stats": [
         {
@@ -2549,25 +2549,21 @@
       "items": [
         {
           "title": "Sus datos, ordenados y gobernados",
-          "body": "Con reglas claras sobre quién usa qué datos y cómo, y procesos que no dependen de una sola persona.",
           "areas": [
             "Modernización de datos",
             "Ciencia de datos y machine learning"
-          ],
-          "cta": "Ver modernización de datos"
+          ]
         },
         {
           "title": "Aplicaciones, automatización e IA a la medida",
-          "body": "Construidas con la lógica de su negocio y conectadas a sus sistemas.",
           "areas": [
             "Productos digitales con IA integrada",
             "Automatización con agentes de IA",
             "Conocimiento empresarial disponible"
-          ],
-          "cta": "Ver lo que hacemos"
+          ]
         }
       ],
-      "note": "Cualquiera de estos proyectos puede incluir IA, donde aporte valor a su operación."
+      "link": "Ver lo que hacemos"
     },
     "team": {
       "title": "Un solo equipo, de la primera llamada a <k>la entrega</k>",
@@ -2602,8 +2598,7 @@
     },
     "ai": {
       "title": "Servicios de datos e IA con <k>alcance y plazo definidos</k>",
-      "intro": "No necesita terminar de modernizar sus datos para usar IA.",
-      "directEntry": "Ruta de Datos e IA no es requisito para contratar AI First Move."
+      "intro": "No necesita terminar de modernizar sus datos para usar IA. Ruta de Datos e IA no es requisito para contratar AI First Move."
     },
     "services": {
       "items": [
