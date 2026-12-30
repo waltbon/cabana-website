@@ -80434,7 +80434,7 @@
           "y": 0,
           "name": "CH-ai-first-move: pantallas",
           "width": 2070,
-          "height": 9273,
+          "height": 9299,
           "fill": "$cabana-slate",
           "layout": "none",
           "children": [
@@ -82668,7 +82668,7 @@
                           "fontSize": 18,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Para leer con calma y compartir con su equipo. Incluye el ejemplo completo, con su caso de inversión, el detalle de las 10 semanas y lo que se necesita de su empresa.",
+                          "content": "Para leer con calma y compartir con su equipo. Incluye un ejemplo desarrollado, con los pasos de su caso de inversión, el detalle de las 10 semanas y lo que se necesita de su empresa.",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -85501,7 +85501,7 @@
                           "fontSize": 17,
                           "fontWeight": "normal",
                           "lineHeight": 1.5,
-                          "content": "Para leer con calma y compartir con su equipo. Incluye el ejemplo completo, con su caso de inversión, el detalle de las 10 semanas y lo que se necesita de su empresa.",
+                          "content": "Para leer con calma y compartir con su equipo. Incluye un ejemplo desarrollado, con los pasos de su caso de inversión, el detalle de las 10 semanas y lo que se necesita de su empresa.",
                           "textGrowth": "fixed-width"
                         },
                         {
