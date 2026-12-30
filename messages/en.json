@@ -3546,7 +3546,7 @@
       "title": "Contact | Talk to a Cabana Data expert",
       "description": "We modernize your company's data and technology with a team in Costa Rica. Tell us what you want to solve and book 30 minutes with us.",
       "ogTitle": "Talk for 30 minutes with Cabana Data about what you want to solve",
-      "ogDescription": "Tell us your situation. Someone from our team will reply and, if there is an opportunity, we will book the call."
+      "ogDescription": "Tell us what you need to achieve and choose a time for your call with an expert."
     },
     "hero": {
       "eyebrow": "Contact",
@@ -3651,7 +3651,7 @@
         "We received your request. You told us: «{interes}».",
         "What happens next. Someone from our team will reply. If you prefer to get ahead, choose a 30-minute time slot now: {enlaceAgenda}",
         "What the conversation is like. You do not need to prepare anything. You tell us what you need to achieve and we tell you frankly whether we can help and which path we recommend. If we are not the right team, we will tell you that too.",
-        "About your data. We use it only to respond to your request. You can ask us to correct or delete it by replying to this email.",
+        "About your data. We use it to respond to your request. We only send you content if you ask for it. You can ask us to correct or delete it by replying to this email.",
         "If something is urgent, reply directly to this message."
       ],
       "plazo": "We reply within one business day.",

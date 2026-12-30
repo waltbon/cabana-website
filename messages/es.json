@@ -3566,7 +3566,7 @@
       "title": "Contacto | Hable con un experto de Cabana Data",
       "description": "Modernizamos los datos y la tecnología de su empresa con un equipo en Costa Rica. Cuéntenos qué quiere resolver y reserve 30 minutos con nosotros.",
       "ogTitle": "Converse 30 minutos con Cabana Data sobre lo que quiere resolver",
-      "ogDescription": "Cuéntenos su situación. Una persona de nuestro equipo le responde y, si hay una oportunidad, reservamos la llamada."
+      "ogDescription": "Cuéntenos qué necesita lograr y elija el horario de su llamada con un experto."
     },
     "hero": {
       "eyebrow": "Contacto",
@@ -3671,7 +3671,7 @@
         "Recibimos su solicitud. Usted nos indicó: «{interes}».",
         "Qué sigue. Una persona de nuestro equipo le responde. Si prefiere adelantarse, elija ya un horario de 30 minutos: {enlaceAgenda}",
         "Cómo es la conversación. No necesita preparar nada. Nos cuenta qué necesita lograr y le decimos con franqueza si podemos ayudarle y qué camino le recomendamos. Si no somos el equipo adecuado, también se lo decimos.",
-        "Sobre sus datos. Los usamos solo para responder su solicitud. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
+        "Sobre sus datos. Los usamos para responder su solicitud. Solo le enviamos contenido si usted lo pide. Puede pedir que los corrijamos o eliminemos respondiendo este correo.",
         "Si algo es urgente, responda directamente a este mensaje."
       ],
       "plazo": "La respuesta llega en un día hábil.",
