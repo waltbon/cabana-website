@@ -3587,6 +3587,10 @@
           "Something else"
         ]
       },
+      "mensaje": {
+        "label": "Comments (optional)",
+        "placeholder": "For example: we want an assistant to answer internal questions about our procedures."
+      },
       "consentimiento": {
         "texto": "By continuing, you agree that Cabana Data may use this data to reply to you. You can ask for access, correction or deletion at any time.",
         "enlace": "Privacy policy"
@@ -3629,10 +3633,6 @@
           "We have not involved them yet",
           "We do not have a technology team"
         ]
-      },
-      "mensaje": {
-        "label": "What do you have in mind?",
-        "placeholder": "For example: we want an assistant to answer internal questions about our procedures."
       },
       "marketing": {
         "label": "I would like to receive occasional content from Cabana Data"

@@ -16,7 +16,7 @@ type Area = {
 
 /**
  * One card per impact area: illustration, before → after, and the dark
- * metric panel (design: CH-lqh-areas). Order matches `AREAS`.
+ * metric panel (design: PG/lo-que-hacemos). Order matches `AREAS`.
  */
 export async function AreasSection() {
   const t = await getTranslations("loQueHacemos.areas");

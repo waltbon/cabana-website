@@ -17,7 +17,7 @@ const doorAreas = [
   ["productos-digitales", "automatizacion-con-agentes-de-ia", "conocimiento-empresarial"],
 ];
 
-/** What we modernize: two groups of areas, titles and doodles only (design: CH-inicio-servicios). */
+/** What we modernize: two groups of areas, titles and doodles only (design: PG/index). */
 export async function DoorsSection() {
   const t = await getTranslations("inicio.doors");
   const doors = t.raw("items") as Door[];

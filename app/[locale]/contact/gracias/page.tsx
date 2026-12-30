@@ -44,8 +44,6 @@ export default async function GraciasPage({
   const techLabels = t.raw("paso2.tecnologia.options") as string[];
   const copy: PreguntasCopy = {
     title: t("paso2.preguntas.title"),
-    mensaje: t("paso2.mensaje.label"),
-    mensajePlaceholder: t("paso2.mensaje.placeholder"),
     cargo: t("paso2.cargo.label"),
     cargoPlaceholder: t("paso2.cargo.placeholder"),
     tecnologia: {

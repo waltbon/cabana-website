@@ -68,6 +68,8 @@ export default async function ContactPage({
     interes: t("paso1.interes.label"),
     interesPlaceholder: t("paso1.interes.placeholder"),
     options,
+    mensaje: t("paso1.mensaje.label"),
+    mensajePlaceholder: t("paso1.mensaje.placeholder"),
     boton: t("paso1.boton.normal"),
     botonCargando: t("paso1.boton.cargando"),
     consentimiento: t("paso1.consentimiento.texto"),
