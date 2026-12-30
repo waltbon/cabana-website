@@ -6,6 +6,7 @@ import { parseInteres, parseOrigen } from "@/lib/contact/schema";
 import { signFormTime } from "@/lib/contact/token";
 import { siteConfig } from "@/site.config";
 import { ContactForm, type ContactFormCopy } from "./_components/contact-form";
+import { DirectorInvite } from "./_components/director-invite";
 import { TrustBlock } from "./_components/trust-block";
 
 type Params = Promise<{ locale: string }>;
@@ -55,24 +56,18 @@ export default async function ContactPage({
   const initialErrors = FIELDS.filter((f) => errorParam.includes(f));
   const initialGeneral = errorParam.includes("general");
 
-  const items = t.raw("confianza.items") as string[];
-  const trustItems = [...items, t("confianza.plazo")];
   const options = (t.raw("paso1.interes.options") as string[]).map((label, i) => ({
     value: INTERES[i],
     label,
   }));
 
   const copy: ContactFormCopy = {
-    progreso: t("paso1.progreso"),
     nombre: t("paso1.nombre.label"),
     correo: t("paso1.correo.label"),
-    correoAyuda: t("paso1.correo.ayuda"),
     empresa: t("paso1.empresa.label"),
     interes: t("paso1.interes.label"),
+    interesPlaceholder: t("paso1.interes.placeholder"),
     options,
-    mensaje: t("paso1.mensaje.label"),
-    mensajePlaceholder: t("paso1.mensaje.placeholder"),
-    marketing: t("paso1.marketing.label"),
     boton: t("paso1.boton.normal"),
     botonCargando: t("paso1.boton.cargando"),
     consentimiento: t("paso1.consentimiento.texto"),
@@ -119,29 +114,32 @@ export default async function ContactPage({
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
       ))}
       <section className="bg-cabana-dark">
-        <div className="mx-auto grid max-w-[1280px] gap-6 px-4 py-6 sm:px-8 lg:grid-cols-[440px_1fr] lg:gap-16 lg:px-20 lg:py-8">
-          <div className="flex flex-col gap-4 lg:gap-6">
+        {/* Phone order: title, form, what the call gives, invitation */}
+        <div className="mx-auto grid max-w-[1280px] gap-6 px-4 py-6 sm:px-8 lg:grid-cols-2 lg:grid-rows-[auto_auto_1fr] lg:gap-x-16 lg:gap-y-7 lg:px-20 lg:py-18">
+          <div className="flex flex-col gap-4 lg:gap-5">
             <span className="w-fit rounded-full bg-cabana-green px-2.5 py-0.5 text-xs font-semibold text-secondary-foreground">
               {t("hero.eyebrow")}
             </span>
-            <h1 className="!text-[32px] !font-bold !leading-[1.15] text-white lg:!text-4xl">{t("hero.title")}</h1>
-            <p className="text-base leading-relaxed text-slate-300 lg:text-lg">{t("hero.body")}</p>
-            <TrustBlock
-              tone="dark"
-              title={t("confianza.title")}
-              items={trustItems}
-              className="hidden lg:flex"
+            <h1 className="!text-[32px] !font-bold !leading-[1.12] text-balance text-white lg:!text-[40px]">{t("hero.title")}</h1>
+            <p className="max-w-110 text-base leading-relaxed text-slate-300 lg:text-lg">{t("hero.body")}</p>
+          </div>
+          <div className="lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-center">
+            <ContactForm
+              copy={copy}
+              locale={locale}
+              ts={signFormTime()}
+              interes={interes}
+              origen={origen}
+              initialErrors={[...initialErrors]}
+              initialGeneral={initialGeneral}
             />
           </div>
-          <ContactForm
-            copy={copy}
-            locale={locale}
-            ts={signFormTime()}
-            interes={interes}
-            origen={origen}
-            initialErrors={[...initialErrors]}
-            initialGeneral={initialGeneral}
-            trust={<TrustBlock tone="light" title={t("confianza.title")} items={trustItems} />}
+          <TrustBlock title={t("confianza.title")} items={t.raw("confianza.items") as string[]} />
+          <DirectorInvite
+            quote={t("invitacion.frase")}
+            name={t("invitacion.nombre")}
+            role={t("invitacion.cargo")}
+            photoAlt={t("invitacion.fotoAlt")}
           />
         </div>
       </section>

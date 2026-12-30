@@ -44,12 +44,15 @@ export default async function GraciasPage({
   const techLabels = t.raw("paso2.tecnologia.options") as string[];
   const copy: PreguntasCopy = {
     title: t("paso2.preguntas.title"),
+    mensaje: t("paso2.mensaje.label"),
+    mensajePlaceholder: t("paso2.mensaje.placeholder"),
     cargo: t("paso2.cargo.label"),
     cargoPlaceholder: t("paso2.cargo.placeholder"),
     tecnologia: {
       label: t("paso2.tecnologia.label"),
       options: TECNOLOGIA.map((value, i) => ({ value, label: techLabels[i] })),
     },
+    marketing: t("paso2.marketing.label"),
     boton: t("paso2.preguntas.boton"),
     guardado: t("paso2.preguntas.guardado"),
   };
@@ -58,13 +61,6 @@ export default async function GraciasPage({
     <section className="bg-section-light">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-6 px-4 py-6 sm:px-8 lg:gap-7 lg:px-20 lg:py-10">
         <header className="flex max-w-3xl flex-col gap-3">
-          <div className="flex w-full max-w-xs flex-col gap-2">
-            <p className="text-sm font-semibold text-primary">{t("paso2.progreso")}</p>
-            <div className="flex gap-1.5" aria-hidden="true">
-              <span className="h-1 flex-1 rounded-full bg-primary" />
-              <span className="h-1 flex-1 rounded-full bg-primary" />
-            </div>
-          </div>
           <h1 className="!text-[32px] !font-bold !leading-[1.15] lg:!text-4xl">
             {t("paso2.title", { nombre: token.n })}
           </h1>

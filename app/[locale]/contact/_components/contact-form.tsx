@@ -1,23 +1,19 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { CircleAlert, LoaderCircle } from "lucide-react";
+import { ChevronDown, CircleAlert, LoaderCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { track } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 import type { ReactNode } from "react";
 
 export interface ContactFormCopy {
-  progreso: string;
   nombre: string;
   correo: string;
-  correoAyuda: string;
   empresa: string;
   interes: string;
+  interesPlaceholder: string;
   options: { value: string; label: string }[];
-  mensaje: string;
-  mensajePlaceholder: string;
-  marketing: string;
   boton: string;
   botonCargando: string;
   consentimiento: string;
@@ -37,8 +33,6 @@ interface ContactFormProps {
   origen?: string;
   initialErrors: FieldName[];
   initialGeneral: boolean;
-  /** Light trust block shown above the button on small screens. */
-  trust: ReactNode;
 }
 
 const FIELD_CLASS =
@@ -61,7 +55,6 @@ export function ContactForm({
   origen,
   initialErrors,
   initialGeneral,
-  trust,
 }: ContactFormProps) {
   const [errors, setErrors] = useState<FieldName[]>(initialErrors);
   const [general, setGeneral] = useState(initialGeneral);
@@ -127,7 +120,7 @@ export function ContactForm({
       noValidate
       onSubmit={onSubmit}
       onFocusCapture={onFirstFocus}
-      className="flex flex-col gap-3 rounded-xl bg-background p-5 sm:p-7"
+      className="flex flex-col gap-5 rounded-xl bg-background p-5 sm:p-8"
     >
       <input type="hidden" name="locale" value={locale} />
       <input type="hidden" name="ts" value={ts} />
@@ -136,15 +129,7 @@ export function ContactForm({
         <input type="text" name="website" tabIndex={-1} autoComplete="off" />
       </div>
 
-      <div className="flex flex-col gap-2">
-        <p className="text-sm font-semibold text-primary">{copy.progreso}</p>
-        <div className="flex gap-1.5" aria-hidden="true">
-          <span className="h-1 flex-1 rounded-full bg-primary" />
-          <span className="h-1 flex-1 rounded-full bg-border" />
-        </div>
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
+      <div className="grid gap-5 sm:grid-cols-2 sm:gap-4">
         <div className="flex flex-col gap-1.5">
           <label htmlFor="c-nombre" className={labelClass}>{copy.nombre}</label>
           <input
@@ -170,50 +155,29 @@ export function ContactForm({
         <input
           id="c-correo" name="correo" data-field="correo" type="email" autoComplete="email"
           aria-invalid={has("correo")}
-          aria-describedby={has("correo") ? "c-correo-h c-correo-e" : "c-correo-h"}
+          aria-describedby={has("correo") ? "c-correo-e" : undefined}
           className={FIELD_CLASS}
         />
-        <p id="c-correo-h" className="text-sm text-muted-foreground">{copy.correoAyuda}</p>
         {has("correo") && <FieldError id="c-correo-e">{copy.errors.correo}</FieldError>}
       </div>
 
-      <fieldset className="flex flex-col gap-2" aria-describedby={has("interes") ? "c-interes-e" : undefined}>
-        <legend className={cn(labelClass, "mb-2")}>{copy.interes}</legend>
-        <div className="grid gap-3 sm:grid-cols-2">
-          {copy.options.map((o, i) => (
-            <label key={o.value} className="relative block cursor-pointer">
-              <input
-                type="radio" name="interes" value={o.value} defaultChecked={interes === o.value}
-                data-field={i === 0 ? "interes" : undefined}
-                className="peer sr-only"
-              />
-              <span className="flex min-h-14 items-center gap-3 rounded-md border border-field-border bg-background px-4 py-3 text-sm font-medium leading-snug peer-checked:border-2 peer-checked:border-primary peer-checked:bg-section-light peer-focus-visible:ring-2 peer-focus-visible:ring-ring">
-                <span aria-hidden="true" className="flex size-5 shrink-0 items-center justify-center rounded-full border-2 border-field-border">
-                  <span className="hidden size-2.5 rounded-full bg-primary [label:has(:checked)_&]:block" />
-                </span>
-                {o.label}
-              </span>
-            </label>
-          ))}
+      <div className="flex flex-col gap-1.5">
+        <label htmlFor="c-interes" className={labelClass}>{copy.interes}</label>
+        <div className="relative">
+          <select
+            id="c-interes" name="interes" data-field="interes" defaultValue={interes ?? ""}
+            aria-invalid={has("interes")} aria-describedby={has("interes") ? "c-interes-e" : undefined}
+            className={cn(FIELD_CLASS, "cursor-pointer appearance-none truncate pr-11")}
+          >
+            <option value="" disabled>{copy.interesPlaceholder}</option>
+            {copy.options.map((o) => (
+              <option key={o.value} value={o.value}>{o.label}</option>
+            ))}
+          </select>
+          <ChevronDown aria-hidden="true" className="pointer-events-none absolute right-3.5 top-1/2 size-[18px] -translate-y-1/2 text-foreground" />
         </div>
         {has("interes") && <FieldError id="c-interes-e">{copy.errors.interes}</FieldError>}
-      </fieldset>
-
-      <div className="flex flex-col gap-1.5">
-        <label htmlFor="c-mensaje" className={labelClass}>{copy.mensaje}</label>
-        <textarea
-          id="c-mensaje" name="mensaje" rows={2} maxLength={1500}
-          placeholder={copy.mensajePlaceholder}
-          className={cn(FIELD_CLASS, "h-auto min-h-16 py-3")}
-        />
       </div>
-
-      <label className="flex min-h-11 cursor-pointer items-center gap-3 text-sm">
-        <input type="checkbox" name="marketing" className="size-5 shrink-0 rounded-sm border-2 border-field-border accent-primary" />
-        {copy.marketing}
-      </label>
-
-      <div className="lg:hidden">{trust}</div>
 
       {general && (
         <p role="alert" className="flex items-start gap-3 rounded-md border border-error-text bg-error-bg p-4 text-sm font-medium leading-relaxed text-error-text">
@@ -230,10 +194,12 @@ export function ContactForm({
         {sending ? copy.botonCargando : copy.boton}
       </button>
 
-      <p className="text-sm leading-relaxed text-muted-foreground">{copy.consentimiento}</p>
-      <Link href="/privacidad" className="w-fit text-sm font-medium text-primary underline-offset-4 hover:underline">
-        {copy.consentimientoEnlace}
-      </Link>
+      <div className="flex flex-col gap-1.5">
+        <p className="text-sm leading-relaxed text-muted-foreground">{copy.consentimiento}</p>
+        <Link href="/privacidad" className="w-fit text-sm font-medium text-primary underline-offset-4 hover:underline">
+          {copy.consentimientoEnlace}
+        </Link>
+      </div>
     </form>
   );
 }

@@ -1312,7 +1312,7 @@
         "date": "February 2025",
         "author": {
           "name": "Walter Bonilla",
-          "role": "Technical Lead",
+          "role": "Managing Director",
           "linkedin": "https://www.linkedin.com/in/waltbon/"
         }
       },
@@ -1544,7 +1544,7 @@
     "empty": "No articles found",
     "authorLinkedin": "{name} on LinkedIn (opens in a new tab)",
     "authorRoles": {
-      "walter-bonilla": "Founder and Technical Lead, Cabana Data"
+      "walter-bonilla": "Managing Director, Cabana Data"
     },
     "backToBlog": "Back to blog",
     "keepReading": "Keep reading",
@@ -2746,7 +2746,7 @@
       "members": [
         {
           "name": "Walter",
-          "role": "Founder and technical lead"
+          "role": "Managing Director"
         },
         {
           "name": "Evelyn",
@@ -2766,9 +2766,9 @@
         }
       ],
       "quote": "\"A good result shouldn't depend on who happens to be on the project.\"",
-      "quoteAuthor": "Walter Bonilla, founder and technical lead",
+      "quoteAuthor": "Walter Bonilla, Managing Director",
       "imageAlt": "The Cabana Data team at its office in San José, Costa Rica",
-      "founderImageAlt": "Walter Bonilla, founder of Cabana Data"
+      "founderImageAlt": "Walter Bonilla, Managing Director of Cabana Data"
     },
     "clientRole": {
       "title": "What we need from <k>your company</k>",
@@ -3551,49 +3551,45 @@
     "hero": {
       "eyebrow": "Contact",
       "title": "Talk to an expert and get a recommendation for your case",
-      "body": "Tell us what you need to achieve and choose a time. In 30 minutes, an expert from our team reviews your case and shows you how to get there."
+      "body": "Tell us what you need to achieve. In 30 minutes, an expert reviews your case with you."
     },
     "confianza": {
       "title": "What you get on the call",
       "items": [
-        "A review of your case by the people who design and build the solutions.",
-        "What can be solved soon and what needs to be prepared, based on what you tell us.",
-        "A recommendation for your case and the next step, if it makes sense to move forward.",
-        "A frank answer: if we are not the right team, we will tell you."
-      ],
-      "plazo": "Choose your time once you submit the form. If you'd rather we write to you, we reply within one business day."
+        "What you can solve soon",
+        "The recommended next step",
+        "A frank answer about your case"
+      ]
+    },
+    "invitacion": {
+      "frase": "Your company's next level in technology is already within reach. Let's talk about how to get there.",
+      "nombre": "Walter Bonilla",
+      "cargo": "Managing Director",
+      "fotoAlt": "Walter Bonilla, Managing Director of Cabana Data"
     },
     "paso1": {
-      "progreso": "Step 1 of 2",
       "nombre": {
         "label": "Full name"
       },
       "correo": {
-        "label": "Work email",
-        "ayuda": "We only use it to reply to you. We do not share it or add it to lists."
+        "label": "Work email"
       },
       "empresa": {
         "label": "Company"
       },
       "interes": {
         "label": "What do you want to solve?",
+        "placeholder": "Choose an option",
         "options": [
-          "We want to move forward with data and AI and define the best path",
-          "Leadership has already chosen an idea and we want to take it to production",
-          "We have a specific topic in data, knowledge, automation or software",
-          "Something else: I prefer to explain it in the conversation"
+          "Define where to invest first in data and AI",
+          "Take an idea we have already chosen to production",
+          "Solve a specific data, automation or software need",
+          "Something else"
         ]
       },
-      "mensaje": {
-        "label": "Tell us in a sentence or two what you have in mind (optional)",
-        "placeholder": "For example: we want an assistant to answer internal questions about our procedures."
-      },
       "consentimiento": {
-        "texto": "By continuing, you agree that Cabana Data may use this data to respond to this request. You can ask for access, correction or deletion of your data at any time.",
+        "texto": "By continuing, you agree that Cabana Data may use this data to reply to you. You can ask for access, correction or deletion at any time.",
         "enlace": "Privacy policy"
-      },
-      "marketing": {
-        "label": "I would like to receive occasional content from Cabana Data (optional)"
       },
       "boton": {
         "normal": "Choose a time with an expert",
@@ -3609,7 +3605,6 @@
       "alternativa": "If the problem continues, write to us at {correoContacto}."
     },
     "paso2": {
-      "progreso": "Step 2 of 2",
       "title": "We received your request, {nombre}",
       "body": "You already have a confirmation in your email. Choose the time of your call. If you answer a few short questions, the expert will have reviewed your case beforehand.",
       "calendario": {
@@ -3634,6 +3629,13 @@
           "We have not involved them yet",
           "We do not have a technology team"
         ]
+      },
+      "mensaje": {
+        "label": "What do you have in mind?",
+        "placeholder": "For example: we want an assistant to answer internal questions about our procedures."
+      },
+      "marketing": {
+        "label": "I would like to receive occasional content from Cabana Data"
       }
     },
     "reservado": {
