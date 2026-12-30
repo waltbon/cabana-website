@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
 import { GuideSection } from "@/components/service-guide/guide-section";
+import { StickyCTA } from "@/components/service-guide/sticky-cta";
 import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
 import { SolutionSection } from "./_components/solution-section";
@@ -55,9 +56,10 @@ export default async function AIFirstMovePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const [tMeta, tFaq] = await Promise.all([
+  const [tMeta, tFaq, tCta] = await Promise.all([
     getTranslations({ locale, namespace: "aiFirstMove.meta" }),
     getTranslations({ locale, namespace: "aiFirstMove.faq" }),
+    getTranslations({ locale, namespace: "aiFirstMove.cta" }),
   ]);
   const faqItems = tFaq.raw("items") as FaqItem[];
   const homeUrl = `${siteConfig.site_domain}${localePath(locale)}`;
@@ -116,7 +118,9 @@ export default async function AIFirstMovePage({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
-      <HeroSection />
+      <div id="portada">
+        <HeroSection />
+      </div>
       <MomentSection />
       <SolutionSection />
       <DeliverablesSection />
@@ -124,6 +128,7 @@ export default async function AIFirstMovePage({
       <GuideSection guide="ai-first-move" />
       <FaqSection />
       <FinalCTASection />
+      <StickyCTA guide="ai-first-move" label={tCta("button")} />
     </>
   );
 }
