@@ -98035,7 +98035,7 @@
           "y": 0,
           "name": "CH-contacto-breve: pantallas",
           "width": 3600,
-          "height": 4300,
+          "height": 4560,
           "fill": "$cabana-slate",
           "layout": "none",
           "children": [
@@ -100867,6 +100867,1297 @@
                         {
                           "type": "text",
                           "id": "tEt9d",
+                          "name": "Privacidad",
+                          "fill": "#94a3b8",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "Política de Privacidad"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cBSm5",
+              "x": 80,
+              "y": 3400,
+              "name": "CH-contacto-breve/Propuesta 3 (foto)",
+              "width": 1440,
+              "fill": "$background",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "brL4N",
+                  "type": "ref",
+                  "ref": "T4uoY9",
+                  "name": "Nav",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "LASv9",
+                  "name": "Contacto",
+                  "width": "fill_container",
+                  "fill": "$cabana-dark",
+                  "gap": 64,
+                  "padding": [
+                    72,
+                    80
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LfXXB",
+                      "name": "Apertura",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 28,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fz9hP",
+                          "name": "Texto",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "children": [
+                            {
+                              "id": "y9vaQ",
+                              "type": "ref",
+                              "ref": "hn4I4",
+                              "name": "Eyebrow",
+                              "descendants": {
+                                "xmZiN": {
+                                  "content": "Contacto"
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "xyC1H",
+                              "name": "H1",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 40,
+                              "fontWeight": "700",
+                              "letterSpacing": -0.5,
+                              "lineHeight": 1.12,
+                              "content": "Hable con un experto y\nreciba una recomendación\npara su caso",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eUmLo",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Cuéntenos qué necesita lograr. En 30 minutos,\nun experto revisa su caso con usted.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RJ1S5",
+                          "name": "Llamada e ilustración",
+                          "width": "fill_container",
+                          "gap": 24,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "MkjWE",
+                              "name": "Qué recibe en la llamada",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 14,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "JGWag",
+                                  "name": "Título",
+                                  "width": "fill_container",
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Qué recibe en la llamada",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "PLEMG",
+                                  "name": "Punto",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "XVSmo",
+                                      "name": "Icono check",
+                                      "width": 22,
+                                      "height": 22,
+                                      "library": "lucide",
+                                      "icon": "circle-check",
+                                      "fill": "$cabana-green"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "p2Nr7u",
+                                      "name": "Texto punto",
+                                      "width": "fill_container",
+                                      "fill": "#e2e8f0",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 18,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.4,
+                                      "content": "Qué puede resolver pronto",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "F1wfcA",
+                                  "name": "Punto",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "U6ORpI",
+                                      "name": "Icono check",
+                                      "width": 22,
+                                      "height": 22,
+                                      "library": "lucide",
+                                      "icon": "circle-check",
+                                      "fill": "$cabana-green"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "lixjE",
+                                      "name": "Texto punto",
+                                      "width": "fill_container",
+                                      "fill": "#e2e8f0",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 18,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.4,
+                                      "content": "El siguiente paso recomendado",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "O2F2Aw",
+                                  "name": "Punto",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "h8FY7",
+                                      "name": "Icono check",
+                                      "width": 22,
+                                      "height": 22,
+                                      "library": "lucide",
+                                      "icon": "circle-check",
+                                      "fill": "$cabana-green"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "nDrWu",
+                                      "name": "Texto punto",
+                                      "width": "fill_container",
+                                      "fill": "#e2e8f0",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 18,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.4,
+                                      "content": "Una respuesta franca sobre su caso",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qOZ0I",
+                          "name": "Invitación del director",
+                          "width": "fill_container",
+                          "stroke": "#ffffff26",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "gap": 20,
+                          "padding": [
+                            28,
+                            0,
+                            0,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "JRpWX",
+                              "name": "Foto Walter Bonilla",
+                              "width": 96,
+                              "height": 96,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/walter-bonilla-avatar.png",
+                                "mode": "cover"
+                              },
+                              "cornerRadius": "$radius-full",
+                              "clip": true
+                            },
+                            {
+                              "type": "frame",
+                              "id": "yvStm",
+                              "name": "Texto invitación",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "siVDI",
+                                  "name": "Frase",
+                                  "width": "fill_container",
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 20,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.35,
+                                  "content": "“Su empresa ya tiene un siguiente nivel en tecnología. Conversemos sobre cómo llegar.”",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "s70QD",
+                                  "name": "Firma",
+                                  "width": "fill_container",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal",
+                                  "content": "Walter Bonilla, director general",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LdD0i",
+                      "name": "Formulario paso 1",
+                      "width": 600,
+                      "fill": "$background",
+                      "cornerRadius": "$radius-xl",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "p41O2",
+                          "name": "Fila",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "id": "pMPaD",
+                              "type": "ref",
+                              "ref": "jG4gE",
+                              "name": "Nombre completo",
+                              "width": "fill_container",
+                              "descendants": {
+                                "YFdgg": {
+                                  "content": "Nombre completo"
+                                },
+                                "ENZi1": {
+                                  "enabled": false
+                                },
+                                "ipiDU": {
+                                  "enabled": false
+                                },
+                                "mpMjO": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "FZQAq",
+                              "type": "ref",
+                              "ref": "jG4gE",
+                              "name": "Empresa",
+                              "width": "fill_container",
+                              "descendants": {
+                                "YFdgg": {
+                                  "content": "Empresa"
+                                },
+                                "ENZi1": {
+                                  "enabled": false
+                                },
+                                "ipiDU": {
+                                  "enabled": false
+                                },
+                                "mpMjO": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "Ikktq",
+                          "type": "ref",
+                          "ref": "jG4gE",
+                          "name": "Correo de trabajo",
+                          "width": "fill_container",
+                          "descendants": {
+                            "YFdgg": {
+                              "content": "Correo de trabajo"
+                            },
+                            "ENZi1": {
+                              "enabled": false
+                            },
+                            "ipiDU": {
+                              "enabled": false
+                            },
+                            "mpMjO": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AYjr0",
+                          "name": "¿Qué quiere resolver?",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "B6pHR",
+                              "name": "Label",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "¿Qué quiere resolver?"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PNop5",
+                              "name": "Select",
+                              "width": "fill_container",
+                              "height": 44,
+                              "stroke": "$field-border",
+                              "strokeWidth": 1,
+                              "fill": "$background",
+                              "cornerRadius": "$radius-md",
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nf2HX",
+                                  "name": "Value",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal",
+                                  "content": "Elija una opción"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "XQ4xf",
+                                  "name": "Icono chevron",
+                                  "width": 18,
+                                  "height": 18,
+                                  "library": "lucide",
+                                  "icon": "chevron-down",
+                                  "fill": "$foreground"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "SvlpE",
+                          "type": "ref",
+                          "ref": "V3YXJD",
+                          "name": "Botón",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FZVRU": {
+                              "content": "Elegir horario con un experto"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "r0u6E7",
+                          "name": "Aviso de datos",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SfKOc",
+                              "name": "Consentimiento",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Al continuar, acepta que Cabana Data use estos datos para responderle. Puede pedir acceso, corrección o eliminación cuando quiera.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xBn8c",
+                              "name": "Enlace",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "Política de privacidad"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "RQjXq",
+                  "type": "ref",
+                  "ref": "arSuf",
+                  "name": "Footer",
+                  "width": "fill_container"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i2SVVU",
+              "x": 2100,
+              "y": 2200,
+              "name": "CH-contacto-breve/Propuesta 3 (móvil)",
+              "width": 390,
+              "fill": "$background",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "fZc48",
+                  "type": "ref",
+                  "ref": "XAxjV",
+                  "name": "Nav",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "A7FsET",
+                  "name": "Contacto",
+                  "width": "fill_container",
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    24,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LU0cg",
+                      "name": "Apertura",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dB1l3",
+                          "name": "Texto",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "id": "T0Wbg3",
+                              "type": "ref",
+                              "ref": "hn4I4",
+                              "name": "Eyebrow",
+                              "descendants": {
+                                "xmZiN": {
+                                  "content": "Contacto"
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "fk460",
+                              "name": "H1",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 32,
+                              "fontWeight": "700",
+                              "letterSpacing": -0.5,
+                              "lineHeight": 1.12,
+                              "content": "Hable con un experto y reciba una recomendación para su caso",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rQSdp",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Cuéntenos qué necesita lograr. En 30 minutos, un experto revisa su caso con usted.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KtyfK",
+                      "name": "Formulario paso 1",
+                      "width": "fill_container",
+                      "fill": "$background",
+                      "cornerRadius": "$radius-xl",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "id": "i2pqrL",
+                          "type": "ref",
+                          "ref": "jG4gE",
+                          "name": "Nombre completo",
+                          "width": "fill_container",
+                          "descendants": {
+                            "YFdgg": {
+                              "content": "Nombre completo"
+                            },
+                            "ENZi1": {
+                              "enabled": false
+                            },
+                            "ipiDU": {
+                              "enabled": false
+                            },
+                            "mpMjO": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "zXtSS",
+                          "type": "ref",
+                          "ref": "jG4gE",
+                          "name": "Empresa",
+                          "width": "fill_container",
+                          "descendants": {
+                            "YFdgg": {
+                              "content": "Empresa"
+                            },
+                            "ENZi1": {
+                              "enabled": false
+                            },
+                            "ipiDU": {
+                              "enabled": false
+                            },
+                            "mpMjO": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "GaIkz",
+                          "type": "ref",
+                          "ref": "jG4gE",
+                          "name": "Correo de trabajo",
+                          "width": "fill_container",
+                          "descendants": {
+                            "YFdgg": {
+                              "content": "Correo de trabajo"
+                            },
+                            "ENZi1": {
+                              "enabled": false
+                            },
+                            "ipiDU": {
+                              "enabled": false
+                            },
+                            "mpMjO": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ELFjj",
+                          "name": "¿Qué quiere resolver?",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "El3uJ",
+                              "name": "Label",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "¿Qué quiere resolver?"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "GBswR",
+                              "name": "Select",
+                              "width": "fill_container",
+                              "height": 44,
+                              "stroke": "$field-border",
+                              "strokeWidth": 1,
+                              "fill": "$background",
+                              "cornerRadius": "$radius-md",
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Q8z4RY",
+                                  "name": "Value",
+                                  "fill": "$muted-foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal",
+                                  "content": "Elija una opción"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "xJCyO",
+                                  "name": "Icono chevron",
+                                  "width": 18,
+                                  "height": 18,
+                                  "library": "lucide",
+                                  "icon": "chevron-down",
+                                  "fill": "$foreground"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "O7GP4U",
+                          "type": "ref",
+                          "ref": "V3YXJD",
+                          "name": "Botón",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FZVRU": {
+                              "content": "Elegir horario con un experto"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XasNz",
+                          "name": "Aviso de datos",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Fr39t",
+                              "name": "Consentimiento",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Al continuar, acepta que Cabana Data use estos datos para responderle. Puede pedir acceso, corrección o eliminación cuando quiera.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "pKuq8",
+                              "name": "Enlace",
+                              "fill": "$primary",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "Política de privacidad"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LOEaR",
+                      "name": "Qué recibe en la llamada",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lT8ww",
+                          "name": "Título",
+                          "width": "fill_container",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "Qué recibe en la llamada",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wak2P",
+                          "name": "Punto",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "D0JcR4",
+                              "name": "Icono check",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "circle-check",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Us97B",
+                              "name": "Texto punto",
+                              "width": "fill_container",
+                              "fill": "#e2e8f0",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "Qué puede resolver pronto",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z9PqS",
+                          "name": "Punto",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "B8CYJt",
+                              "name": "Icono check",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "circle-check",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EPrsB",
+                              "name": "Texto punto",
+                              "width": "fill_container",
+                              "fill": "#e2e8f0",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "El siguiente paso recomendado",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U2RzHk",
+                          "name": "Punto",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "nI8zF",
+                              "name": "Icono check",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "circle-check",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "VU3JV",
+                              "name": "Texto punto",
+                              "width": "fill_container",
+                              "fill": "#e2e8f0",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4,
+                              "content": "Una respuesta franca sobre su caso",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PrSe2",
+                      "name": "Invitación del director",
+                      "width": "fill_container",
+                      "stroke": "#ffffff26",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "padding": [
+                        20,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zOATk",
+                          "name": "Foto Walter Bonilla",
+                          "width": 72,
+                          "height": 72,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/walter-bonilla-avatar.png",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": "$radius-full",
+                          "clip": true
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uliji",
+                          "name": "Texto invitación",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yLhjr",
+                              "name": "Frase",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "lineHeight": 1.35,
+                              "content": "“Su empresa ya tiene un siguiente nivel en tecnología. Conversemos sobre cómo llegar.”",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lkmlK",
+                              "name": "Firma",
+                              "width": "fill_container",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Walter Bonilla, director general",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PbUJA",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "gap": 28,
+                  "padding": [
+                    32,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Fsy9a",
+                      "name": "Marca y contacto",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Enn38",
+                          "name": "Logo",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 20,
+                          "fontWeight": "700",
+                          "content": "Cabana Data"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vSy6D",
+                          "name": "Correo",
+                          "fill": "#cbd5e1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "service@cabanadata.com"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Tkf2q",
+                          "name": "Teléfono",
+                          "fill": "#cbd5e1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "+506 8511-5245"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "Ss5rV",
+                          "name": "Icono linkedin",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "linkedin",
+                          "fill": "#FFFFFF"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J5Jjl",
+                      "name": "Servicios y Empresa",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zU14X",
+                          "name": "Servicios",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "iQyUQ",
+                              "name": "Título",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "content": "Servicios"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "N7yad9",
+                              "name": "Ruta de Datos e IA",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Cc7QL",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Ruta de Datos e IA"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ACGHo",
+                              "name": "AI First Move",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kg15r",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "AI First Move"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vOEWm",
+                          "name": "Empresa",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Trtdc",
+                              "name": "Título",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "content": "Empresa"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "N5p1BX",
+                              "name": "Lo que hacemos",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "IfN2x",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Lo que hacemos"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EzLFr",
+                              "name": "Cómo trabajamos",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "r3cio",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Cómo trabajamos"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "GKGtN",
+                              "name": "Contacto",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "AXNIf",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Contacto"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J8hWe",
+                      "name": "Recursos",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EZiFb",
+                          "name": "Título",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "content": "Recursos"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L8Qg7",
+                          "name": "Guía de Ruta de Datos e IA (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "XEWqo",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oDpbu",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Ruta de Datos e IA (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xvP1W",
+                          "name": "Guía de AI First Move (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "atVzq",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "pG6ZN",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F2WxSh",
+                          "name": "Blog",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "c5PB4T",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Blog"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "dRujH",
+                      "name": "Divider",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#ffffff1f"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j2b9PV",
+                      "name": "Franja legal",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FYZ1h",
+                          "name": "Derechos",
+                          "fill": "#94a3b8",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "© 2026 cabanadata.com · San José, Costa Rica 🇨🇷"
+                        },
+                        {
+                          "type": "text",
+                          "id": "C1xW0",
                           "name": "Privacidad",
                           "fill": "#94a3b8",
                           "fontFamily": "$font-sans",
