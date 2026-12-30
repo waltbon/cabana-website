@@ -1467,7 +1467,7 @@
                       "type": "frame",
                       "id": "HGX5L",
                       "name": "Links",
-                      "gap": 32,
+                      "gap": 28,
                       "alignItems": "center",
                       "children": [
                         {
@@ -1481,14 +1481,34 @@
                           "content": "Inicio"
                         },
                         {
-                          "type": "text",
-                          "id": "UtFss",
-                          "name": "About",
-                          "fill": "$foreground",
-                          "fontFamily": "$font-sans",
-                          "fontSize": 16,
-                          "fontWeight": "500",
-                          "content": "Cómo trabajamos"
+                          "type": "frame",
+                          "id": "MgC0v",
+                          "name": "Servicios",
+                          "height": 40,
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "c2YeR",
+                              "name": "Label",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "content": "Servicios"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "xbbDx",
+                              "name": "Icono chevron",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "chevron-down",
+                              "fill": "$foreground"
+                            }
+                          ]
                         },
                         {
                           "type": "text",
@@ -1499,6 +1519,16 @@
                           "fontSize": 16,
                           "fontWeight": "500",
                           "content": "Lo que hacemos"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UtFss",
+                          "name": "About",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "content": "Cómo trabajamos"
                         },
                         {
                           "type": "text",
@@ -1801,88 +1831,34 @@
                       "id": "u5dLA",
                       "name": "Fila principal",
                       "width": "fill_container",
+                      "gap": 48,
                       "padding": [
-                        28,
+                        48,
                         64
                       ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
                       "children": [
                         {
-                          "type": "text",
-                          "id": "AzAWQ",
-                          "name": "Logo",
-                          "fill": "#ffffff",
-                          "fontFamily": "$font-sans",
-                          "fontSize": 20,
-                          "fontWeight": "700",
-                          "content": "Cabana Data"
-                        },
-                        {
                           "type": "frame",
-                          "id": "T6jyD",
-                          "name": "Links",
-                          "gap": 32,
-                          "alignItems": "center",
+                          "id": "p3Str",
+                          "name": "Marca y contacto",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
                           "children": [
                             {
                               "type": "text",
-                              "id": "qOkjk",
-                              "name": "Ruta IA",
-                              "fill": "#cbd5e1",
+                              "id": "ZwHZJ",
+                              "name": "Logo",
+                              "fill": "#FFFFFF",
                               "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Ruta IA"
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "content": "Cabana Data"
                             },
                             {
                               "type": "text",
-                              "id": "OMFbV",
-                              "fill": "#cbd5e1",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Lo que hacemos"
-                            },
-                            {
-                              "type": "text",
-                              "id": "DzBq7",
-                              "fill": "#cbd5e1",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Cómo trabajamos"
-                            },
-                            {
-                              "type": "text",
-                              "id": "L1jnk",
-                              "fill": "#cbd5e1",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Blog"
-                            },
-                            {
-                              "type": "text",
-                              "id": "YG6Jz",
-                              "fill": "#cbd5e1",
-                              "fontFamily": "$font-sans",
-                              "fontSize": 14,
-                              "fontWeight": "normal",
-                              "content": "Contacto"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "ESXI5",
-                          "name": "Contacto",
-                          "gap": 24,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "vsjDN",
+                              "id": "D8Mqp",
+                              "name": "Correo",
                               "fill": "#cbd5e1",
                               "fontFamily": "$font-sans",
                               "fontSize": 14,
@@ -1890,18 +1866,9 @@
                               "content": "service@cabanadata.com"
                             },
                             {
-                              "type": "icon",
-                              "id": "DDWjM",
-                              "name": "copiar",
-                              "width": 14,
-                              "height": 14,
-                              "library": "lucide",
-                              "icon": "copy",
-                              "fill": "#ffffffb3"
-                            },
-                            {
                               "type": "text",
-                              "id": "WaLE2",
+                              "id": "TTFJi",
+                              "name": "Teléfono",
                               "fill": "#cbd5e1",
                               "fontFamily": "$font-sans",
                               "fontSize": 14,
@@ -1910,23 +1877,245 @@
                             },
                             {
                               "type": "icon",
-                              "id": "LNeEH",
-                              "name": "copiar",
-                              "width": 14,
-                              "height": 14,
-                              "library": "lucide",
-                              "icon": "copy",
-                              "fill": "#ffffffb3"
-                            },
-                            {
-                              "type": "icon",
-                              "id": "vkBxx",
-                              "name": "linkedin",
+                              "id": "jrsbs",
+                              "name": "Icono linkedin",
                               "width": 20,
                               "height": 20,
                               "library": "lucide",
                               "icon": "linkedin",
-                              "fill": "#ffffff"
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xXRRm",
+                          "name": "Servicios",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rWDEu",
+                              "name": "Título",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "content": "Servicios"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "r3p525",
+                              "name": "Ruta de Datos e IA",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kYWqQ",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Ruta de Datos e IA"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PTXyT",
+                              "name": "AI First Move",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ctgdG",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "AI First Move"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tCkaG",
+                          "name": "Recursos",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NKkMF",
+                              "name": "Título",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "content": "Recursos"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gDBvn",
+                              "name": "Guía de Ruta de Datos e IA (PDF)",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "WJc36",
+                                  "name": "Icono download",
+                                  "width": 14,
+                                  "height": 14,
+                                  "library": "lucide",
+                                  "icon": "download",
+                                  "fill": "$cabana-green"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "a7MZi",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Guía de Ruta de Datos e IA (PDF)"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "u6Yv4m",
+                              "name": "Guía de AI First Move (PDF)",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "ar4F3",
+                                  "name": "Icono download",
+                                  "width": 14,
+                                  "height": 14,
+                                  "library": "lucide",
+                                  "icon": "download",
+                                  "fill": "$cabana-green"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZLw1E",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Guía de AI First Move (PDF)"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "AcLxs",
+                              "name": "Blog",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "B5gkFH",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Blog"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cd2EZ",
+                          "name": "Empresa",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qd5Bb",
+                              "name": "Título",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "content": "Empresa"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IA8Xr",
+                              "name": "Lo que hacemos",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "n08fU",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Lo que hacemos"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IBDIR",
+                              "name": "Cómo trabajamos",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "sY9Ur",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Cómo trabajamos"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IFggF",
+                              "name": "Contacto",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "atV3P",
+                                  "name": "Enlace",
+                                  "fill": "#cbd5e1",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Contacto"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -5821,11 +6010,11 @@
                     "LOqM9": {
                       "content": "Inicio"
                     },
-                    "UtFss": {
-                      "content": "Cómo trabajamos"
-                    },
                     "M85Al6": {
                       "content": "Lo que hacemos"
+                    },
+                    "UtFss": {
+                      "content": "Cómo trabajamos"
                     }
                   }
                 },
@@ -14171,11 +14360,11 @@
                     "LOqM9": {
                       "content": "Inicio"
                     },
-                    "UtFss": {
-                      "content": "Cómo trabajamos"
-                    },
                     "M85Al6": {
                       "content": "Lo que hacemos"
+                    },
+                    "UtFss": {
+                      "content": "Cómo trabajamos"
                     }
                   }
                 },
@@ -19723,11 +19912,11 @@
                     "LOqM9": {
                       "content": "Inicio"
                     },
-                    "UtFss": {
-                      "content": "Cómo trabajamos"
-                    },
                     "M85Al6": {
                       "content": "Lo que hacemos"
+                    },
+                    "UtFss": {
+                      "content": "Cómo trabajamos"
                     }
                   }
                 },
@@ -24482,11 +24671,11 @@
                     "LOqM9": {
                       "content": "Inicio"
                     },
-                    "UtFss": {
-                      "content": "Cómo trabajamos"
-                    },
                     "M85Al6": {
                       "content": "Lo que hacemos"
+                    },
+                    "UtFss": {
+                      "content": "Cómo trabajamos"
                     }
                   }
                 },
@@ -27856,11 +28045,11 @@
                     "LOqM9": {
                       "content": "Inicio"
                     },
-                    "UtFss": {
-                      "content": "Cómo trabajamos"
-                    },
                     "M85Al6": {
                       "content": "Lo que hacemos"
+                    },
+                    "UtFss": {
+                      "content": "Cómo trabajamos"
                     }
                   }
                 },
@@ -58683,12 +58872,7 @@
                   "type": "ref",
                   "ref": "arSuf",
                   "name": "Footer",
-                  "width": "fill_container",
-                  "descendants": {
-                    "qOkjk": {
-                      "content": "Ruta de Datos e IA"
-                    }
-                  }
+                  "width": "fill_container"
                 }
               ]
             },
@@ -83068,12 +83252,7 @@
                   "type": "ref",
                   "ref": "arSuf",
                   "name": "Footer",
-                  "width": "fill_container",
-                  "descendants": {
-                    "qOkjk": {
-                      "content": "Ruta de Datos e IA"
-                    }
-                  }
+                  "width": "fill_container"
                 }
               ]
             },
@@ -86974,6 +87153,2544 @@
                           "fontWeight": "600"
                         }
                       }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gWLtP",
+          "x": 19140,
+          "y": 0,
+          "name": "CH-servicios-y-guias: pantallas",
+          "width": 3010,
+          "height": 2700,
+          "fill": "$cabana-slate",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "cbhs8",
+              "x": 80,
+              "y": 80,
+              "name": "CH-servicios-y-guias/AI First Move (menú Servicios abierto)",
+              "width": 1440,
+              "height": 860,
+              "fill": "$cabana-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "T4xTyQ",
+                  "x": 0,
+                  "y": 108,
+                  "name": "Portada",
+                  "width": 1440,
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zlE5i",
+                      "name": "Mensaje e ilustración",
+                      "width": "fill_container",
+                      "gap": 48,
+                      "padding": [
+                        72,
+                        120,
+                        56,
+                        120
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "j7uRM",
+                          "name": "Mensaje",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "id": "Y7VyC",
+                              "type": "ref",
+                              "ref": "hn4I4",
+                              "name": "Etiqueta",
+                              "descendants": {
+                                "xmZiN": {
+                                  "content": "IA A LA MEDIDA, CONSTRUIDA POR ESPECIALISTAS"
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "P4u3OT",
+                              "name": "H1",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 52,
+                              "fontWeight": "700",
+                              "lineHeight": 1.08,
+                              "content": "AI First Move: el primer caso de IA en producción, construido a la medida",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gccmM",
+                              "name": "Bajada",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "AI First Move es un servicio de ingeniería que lleva un caso de uso de IA desde la definición hasta la operación diaria. Dura 10 semanas y termina con la solución funcionando y con la evidencia para decidir la siguiente inversión.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "BzWDi",
+                              "name": "Acciones",
+                              "gap": 24,
+                              "padding": [
+                                8,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "c8ZHfk",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón principal",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Hablar con un experto"
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "sh8OS",
+                                  "name": "Descargar la guía",
+                                  "height": 44,
+                                  "stroke": "#FFFFFF",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "cornerRadius": "$radius-md",
+                                  "gap": 8,
+                                  "padding": [
+                                    0,
+                                    24
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "rvUB0",
+                                      "name": "Icono download",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "#FFFFFF"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "DJ8HG",
+                                      "name": "Label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "FYSad",
+                                  "name": "Enlace a la solución",
+                                  "height": 44,
+                                  "gap": 8,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "KGMsZ",
+                                      "name": "Enlace texto",
+                                      "fill": "$cabana-green",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Conocer la solución"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "O7yjc",
+                                      "name": "Icono arrow-down",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "arrow-down",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "FP9mk",
+                          "name": "Ilustración de la portada",
+                          "width": 480,
+                          "height": 480,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/illustrations/ai-first-move-hero-dark.webp",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XNz5Q",
+                      "name": "Datos del servicio",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "padding": [
+                        0,
+                        120,
+                        64,
+                        120
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DpNpq",
+                          "name": "Dato 1",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 16,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "s0o36",
+                              "name": "Icono users-round",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "users-round",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Vwgkn",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "Arquitectura de soluciones, ingeniería de datos y desarrollo de IA",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eyiCE",
+                          "name": "Dato 2",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 16,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "lsuG4",
+                              "name": "Icono target",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "target",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cY4RV",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "Un caso de uso, de principio a fin",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "g3EV8H",
+                          "name": "Dato 3",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 16,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "w2DFb",
+                              "name": "Icono calendar-range",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "calendar-range",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "QWSUs",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "10 semanas",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "AFKKk",
+                  "type": "ref",
+                  "ref": "AXR1d",
+                  "name": "Nav",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "descendants": {
+                    "TfC0s/o7hPI5/snZLg": {
+                      "content": "Hablar con un experto"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "lfas5",
+                  "x": 413,
+                  "y": 100,
+                  "name": "Menú Servicios",
+                  "width": 400,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0F172A33",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 24
+                  },
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$background",
+                  "cornerRadius": "$radius-md",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "infHQ",
+                      "name": "Ruta de Datos e IA",
+                      "width": "fill_container",
+                      "fill": "$cabana-slate",
+                      "cornerRadius": "$radius-sm",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "o2cBZZ",
+                          "name": "Servicio",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "Ruta de Datos e IA"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WoydB",
+                          "name": "Descripción",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "Sepa qué soportan hoy sus datos y dónde invertir primero",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yS3Pf",
+                      "name": "AI First Move",
+                      "width": "fill_container",
+                      "fill": "#00000000",
+                      "cornerRadius": "$radius-sm",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kkf5R",
+                          "name": "Servicio",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "AI First Move"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UHhUw",
+                          "name": "Descripción",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.45,
+                          "content": "El primer caso de IA en producción, construido a la medida",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hCrqj",
+              "x": 80,
+              "y": 1020,
+              "name": "CH-servicios-y-guias/Ruta de Datos e IA",
+              "width": 1440,
+              "height": 930,
+              "fill": "$cabana-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bMlRv",
+                  "x": 0,
+                  "y": 108,
+                  "name": "Portada",
+                  "width": 1440,
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AaUc5",
+                      "name": "Mensaje e ilustración",
+                      "width": "fill_container",
+                      "gap": 48,
+                      "padding": [
+                        72,
+                        120,
+                        56,
+                        120
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "c9HQJJ",
+                          "name": "Mensaje",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "id": "a0Vkb",
+                              "type": "ref",
+                              "ref": "hn4I4",
+                              "name": "Etiqueta",
+                              "descendants": {
+                                "xmZiN": {
+                                  "content": "RUTA DE INVERSIÓN EN DATOS E IA"
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ob3L2",
+                              "name": "H1",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 56,
+                              "fontWeight": "700",
+                              "lineHeight": 1.08,
+                              "content": "Ruta de Datos e IA:\nsepa qué soportan hoy\nsus datos y dónde\ninvertir primero",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "w8HTP",
+                              "name": "Bajada",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Revisamos el estado de sus datos en sus propios sistemas y lo comparamos con lo que su empresa quiere lograr, también con IA. Al terminar, la dirección sabe qué se puede usar ya, qué hay que corregir y en qué orden.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lz4KQ",
+                              "name": "Acciones",
+                              "gap": 24,
+                              "padding": [
+                                8,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "o72SWC",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón principal",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Hablar con un experto"
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ypNeJ",
+                                  "name": "Descargar la guía",
+                                  "height": 44,
+                                  "stroke": "#FFFFFF",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "cornerRadius": "$radius-md",
+                                  "gap": 8,
+                                  "padding": [
+                                    0,
+                                    24
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "KmfXA",
+                                      "name": "Icono download",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "#FFFFFF"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "wrdnq",
+                                      "name": "Label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "UwfbA",
+                                  "name": "Enlace al ejemplo",
+                                  "height": 44,
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "vtyRq",
+                                      "name": "Ver un ejemplo",
+                                      "fill": "$cabana-green",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.5,
+                                      "content": "Ver un ejemplo"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "mEFEe",
+                                      "name": "Icono arrow-down",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "arrow-down",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "AQ6S8",
+                          "name": "Ilustración de la ruta",
+                          "width": 500,
+                          "height": 500,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/illustrations/ruta-ia-hero-dark.webp",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gJom8",
+                      "name": "Datos del servicio",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "padding": [
+                        0,
+                        120,
+                        64,
+                        120
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nM6Xk",
+                          "name": "Dato 6",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "hfNDR",
+                              "name": "Cifra",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 36,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "6",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "wcGRQ",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "dimensiones de sus datos, revisadas con evidencia",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iTG9n",
+                          "name": "Dato Hasta 3",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YG3t9",
+                              "name": "Cifra",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 36,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "Hasta 3",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DMG3P",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "preguntas de negocio y 3 oportunidades de IA",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FFKgD",
+                          "name": "Dato 1 semana",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "z5vXj",
+                              "name": "Cifra",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 36,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "1 semana",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HyJdu",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "de preparación y 3 de trabajo",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "MSYwJ",
+                  "type": "ref",
+                  "ref": "AXR1d",
+                  "name": "Nav",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "descendants": {
+                    "TfC0s/o7hPI5/snZLg": {
+                      "content": "Hablar con un experto"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Ww8SH",
+              "x": 1600,
+              "y": 80,
+              "name": "CH-servicios-y-guias/AI First Move (móvil)",
+              "width": 390,
+              "fill": "$cabana-dark",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "nWJIa",
+                  "type": "ref",
+                  "ref": "XAxjV",
+                  "name": "Nav",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "f5vSx",
+                  "name": "Portada",
+                  "width": "fill_container",
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TRRgw",
+                      "name": "Mensaje e ilustración",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": [
+                        48,
+                        24,
+                        24,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "D2ECYD",
+                          "name": "Mensaje",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "children": [
+                            {
+                              "id": "L0EEAy",
+                              "type": "ref",
+                              "ref": "hn4I4",
+                              "name": "Etiqueta",
+                              "descendants": {
+                                "xmZiN": {
+                                  "content": "IA A LA MEDIDA, CONSTRUIDA POR ESPECIALISTAS"
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "FumMB",
+                              "name": "H1",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 36,
+                              "fontWeight": "700",
+                              "lineHeight": 1.08,
+                              "content": "AI First Move: el primer caso de IA en producción, construido a la medida",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BMXT1",
+                              "name": "Bajada",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 17,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "AI First Move es un servicio de ingeniería que lleva un caso de uso de IA desde la definición hasta la operación diaria. Dura 10 semanas y termina con la solución funcionando y con la evidencia para decidir la siguiente inversión.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "wLk4V",
+                              "name": "Acciones",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "padding": [
+                                8,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "id": "yoLVJ",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón principal",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Hablar con un experto"
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ZVGJ4",
+                                  "name": "Descargar la guía",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "stroke": "#FFFFFF",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "cornerRadius": "$radius-md",
+                                  "gap": 8,
+                                  "padding": [
+                                    0,
+                                    24
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "m6mOTR",
+                                      "name": "Icono download",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "#FFFFFF"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "wfO4h",
+                                      "name": "Label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "bs6gU",
+                                  "name": "Enlace a la solución",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "gap": 8,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "M9sJK",
+                                      "name": "Enlace texto",
+                                      "fill": "$cabana-green",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Conocer la solución"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "V3DzR",
+                                      "name": "Icono arrow-down",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "arrow-down",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "cHpNz",
+                          "name": "Ilustración de la portada",
+                          "width": 342,
+                          "height": 260,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/illustrations/ai-first-move-hero-dark.webp",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EilCy",
+                      "name": "Datos del servicio",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        24,
+                        40,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dWFjr",
+                          "name": "Dato 1",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 16,
+                          "padding": [
+                            18,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "r0BCrV",
+                              "name": "Icono users-round",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "users-round",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "V9lUCR",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "Arquitectura de soluciones, ingeniería de datos y desarrollo de IA",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oFl76",
+                          "name": "Dato 2",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 16,
+                          "padding": [
+                            18,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "OR2GH",
+                              "name": "Icono target",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "target",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "W0l8o",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "Un caso de uso, de principio a fin",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nKdRl",
+                          "name": "Dato 3",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 16,
+                          "padding": [
+                            18,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "SONpD",
+                              "name": "Icono calendar-range",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "calendar-range",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "V58gvz",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "10 semanas",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "D13CW5",
+              "x": 2070,
+              "y": 80,
+              "name": "CH-servicios-y-guias/Ruta de Datos e IA (móvil)",
+              "width": 390,
+              "fill": "$cabana-dark",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "VAaoO",
+                  "type": "ref",
+                  "ref": "XAxjV",
+                  "name": "Nav",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "VBB2C",
+                  "name": "Portada",
+                  "width": "fill_container",
+                  "fill": "$cabana-dark",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DHM4R",
+                      "name": "Mensaje e ilustración",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": [
+                        48,
+                        24,
+                        24,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CQQuo",
+                          "name": "Mensaje",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "children": [
+                            {
+                              "id": "h8ouA",
+                              "type": "ref",
+                              "ref": "hn4I4",
+                              "name": "Etiqueta",
+                              "descendants": {
+                                "xmZiN": {
+                                  "content": "RUTA DE INVERSIÓN EN DATOS E IA"
+                                }
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "x4HxJf",
+                              "name": "H1",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 36,
+                              "fontWeight": "700",
+                              "lineHeight": 1.08,
+                              "content": "Ruta de Datos e IA: sepa qué soportan hoy sus datos y dónde invertir primero",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "JXZCG",
+                              "name": "Bajada",
+                              "width": "fill_container",
+                              "fill": "#CBD5E1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 17,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Revisamos el estado de sus datos en sus propios sistemas y lo comparamos con lo que su empresa quiere lograr, también con IA. Al terminar, la dirección sabe qué se puede usar ya, qué hay que corregir y en qué orden.",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ZpPIx",
+                              "name": "Acciones",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "padding": [
+                                8,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "id": "gNWUp",
+                                  "type": "ref",
+                                  "ref": "BIJEs",
+                                  "name": "Botón principal",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "biwyZ": {
+                                      "content": "Hablar con un experto"
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "R5X9B",
+                                  "name": "Descargar la guía",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "stroke": "#FFFFFF",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "cornerRadius": "$radius-md",
+                                  "gap": 8,
+                                  "padding": [
+                                    0,
+                                    24
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "DR3Jh",
+                                      "name": "Icono download",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "download",
+                                      "fill": "#FFFFFF"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "U0wvq",
+                                      "name": "Label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Descargar la guía"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "D3Ofvb",
+                                  "name": "Enlace al ejemplo",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "gap": 8,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "jwVgI",
+                                      "name": "Ver un ejemplo",
+                                      "fill": "$cabana-green",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.5,
+                                      "content": "Ver un ejemplo"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "WY39K",
+                                      "name": "Icono arrow-down",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "arrow-down",
+                                      "fill": "$cabana-green"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "eWQT4",
+                          "name": "Ilustración de la ruta",
+                          "width": 342,
+                          "height": 300,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/illustrations/ruta-ia-hero-dark.webp",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W1uuFD",
+                      "name": "Datos del servicio",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        24,
+                        40,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xXoZf",
+                          "name": "Dato 6",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            18,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RIIhD",
+                              "name": "Cifra",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 28,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "6",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "aYz28",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "dimensiones de sus datos, revisadas con evidencia",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n0pCi",
+                          "name": "Dato Hasta 3",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            18,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "w7XFY",
+                              "name": "Cifra",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 28,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "Hasta 3",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "zP4Et",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "preguntas de negocio y 3 oportunidades de IA",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Optbl",
+                          "name": "Dato 1 semana",
+                          "width": "fill_container",
+                          "stroke": "#FFFFFF33",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            18,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dJS90",
+                              "name": "Cifra",
+                              "width": "fill_container",
+                              "fill": "$cabana-green",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 28,
+                              "fontWeight": "700",
+                              "lineHeight": 1.15,
+                              "content": "1 semana",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DN4In",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "de preparación y 3 de trabajo",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bWB4d",
+              "x": 80,
+              "y": 2030,
+              "name": "CH-servicios-y-guias/Footer",
+              "width": 1440,
+              "fill": "$cabana-dark",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "yS013",
+                  "name": "Fila principal",
+                  "width": "fill_container",
+                  "gap": 48,
+                  "padding": [
+                    48,
+                    64
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "C1Ma9",
+                      "name": "Marca y contacto",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L9xvH",
+                          "name": "Logo",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 20,
+                          "fontWeight": "700",
+                          "content": "Cabana Data"
+                        },
+                        {
+                          "type": "text",
+                          "id": "y2s0K",
+                          "name": "Correo",
+                          "fill": "#cbd5e1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "service@cabanadata.com"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ahcyn",
+                          "name": "Teléfono",
+                          "fill": "#cbd5e1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "+506 8511-5245"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "K5fzU4",
+                          "name": "Icono linkedin",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "linkedin",
+                          "fill": "#FFFFFF"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z9JHl",
+                      "name": "Servicios",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "h3QYrn",
+                          "name": "Título",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "content": "Servicios"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qVZ8l",
+                          "name": "Ruta de Datos e IA",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RJlyu",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Ruta de Datos e IA"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oQC2O",
+                          "name": "AI First Move",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ckkwu",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "AI First Move"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P6ODLW",
+                      "name": "Recursos",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ABaSy",
+                          "name": "Título",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "content": "Recursos"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ezPxK",
+                          "name": "Guía de Ruta de Datos e IA (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "yLqQX",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Sucw9",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de Ruta de Datos e IA (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jMC0f",
+                          "name": "Guía de AI First Move (PDF)",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "QKRCh",
+                              "name": "Icono download",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "download",
+                              "fill": "$cabana-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "iUA7X",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Guía de AI First Move (PDF)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "s1kCYB",
+                          "name": "Blog",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "oWV0u",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Blog"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kh44J",
+                      "name": "Empresa",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "r90IZ",
+                          "name": "Título",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "content": "Empresa"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aJ0Kv",
+                          "name": "Lo que hacemos",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jJaS2",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Lo que hacemos"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o5RdLC",
+                          "name": "Cómo trabajamos",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tezfU",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Cómo trabajamos"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oD5KF",
+                          "name": "Contacto",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xVo2z",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Contacto"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "MqRek",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#ffffff1f"
+                },
+                {
+                  "type": "frame",
+                  "id": "jEXdE",
+                  "name": "Franja legal",
+                  "width": "fill_container",
+                  "gap": 4,
+                  "padding": [
+                    16,
+                    64
+                  ],
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YxPgG",
+                      "name": "Derechos",
+                      "fill": "#94a3b8",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "© 2026 cabanadata.com · San José, Costa Rica 🇨🇷"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RNfaF",
+                      "name": "Privacidad",
+                      "fill": "#94a3b8",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Política de Privacidad"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mf3mN",
+              "x": 2540,
+              "y": 1000,
+              "name": "CH-servicios-y-guias/Footer (móvil)",
+              "width": 390,
+              "fill": "$cabana-dark",
+              "layout": "vertical",
+              "gap": 28,
+              "padding": [
+                32,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "M2MWS",
+                  "name": "Marca y contacto",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ie7EG",
+                      "name": "Logo",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700",
+                      "content": "Cabana Data"
+                    },
+                    {
+                      "type": "text",
+                      "id": "g1xPl",
+                      "name": "Correo",
+                      "fill": "#cbd5e1",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "content": "service@cabanadata.com"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TJPI8",
+                      "name": "Teléfono",
+                      "fill": "#cbd5e1",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "content": "+506 8511-5245"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "tF6t8",
+                      "name": "Icono linkedin",
+                      "width": 20,
+                      "height": 20,
+                      "library": "lucide",
+                      "icon": "linkedin",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h7FAG3",
+                  "name": "Servicios y Empresa",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BRAiz",
+                      "name": "Servicios",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nM4P6",
+                          "name": "Título",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "content": "Servicios"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q01db",
+                          "name": "Ruta de Datos e IA",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "I9bBZ7",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Ruta de Datos e IA"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZzHe8",
+                          "name": "AI First Move",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jOTEy",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "AI First Move"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g9GEz",
+                      "name": "Empresa",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "l2LDOb",
+                          "name": "Título",
+                          "fill": "#FFFFFF",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "content": "Empresa"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w8esA",
+                          "name": "Lo que hacemos",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rRMqN",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Lo que hacemos"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "R1nAt",
+                          "name": "Cómo trabajamos",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TArvH",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Cómo trabajamos"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KjjY1",
+                          "name": "Contacto",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FguWL",
+                              "name": "Enlace",
+                              "fill": "#cbd5e1",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Contacto"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "g7FbqZ",
+                  "name": "Recursos",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KTbf7",
+                      "name": "Título",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "700",
+                      "content": "Recursos"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Zyw5d",
+                      "name": "Guía de Ruta de Datos e IA (PDF)",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "m6wyDj",
+                          "name": "Icono download",
+                          "width": 14,
+                          "height": 14,
+                          "library": "lucide",
+                          "icon": "download",
+                          "fill": "$cabana-green"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yelVl",
+                          "name": "Enlace",
+                          "fill": "#cbd5e1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "Guía de Ruta de Datos e IA (PDF)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l0SsgA",
+                      "name": "Guía de AI First Move (PDF)",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "qvKZC",
+                          "name": "Icono download",
+                          "width": 14,
+                          "height": 14,
+                          "library": "lucide",
+                          "icon": "download",
+                          "fill": "$cabana-green"
+                        },
+                        {
+                          "type": "text",
+                          "id": "z0orEe",
+                          "name": "Enlace",
+                          "fill": "#cbd5e1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "Guía de AI First Move (PDF)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zcMiE",
+                      "name": "Blog",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Dvx43",
+                          "name": "Enlace",
+                          "fill": "#cbd5e1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "Blog"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "CUebh",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#ffffff1f"
+                },
+                {
+                  "type": "frame",
+                  "id": "EkqX1",
+                  "name": "Franja legal",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TXIaD",
+                      "name": "Derechos",
+                      "fill": "#94a3b8",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "© 2026 cabanadata.com · San José, Costa Rica 🇨🇷"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lO4Nv",
+                      "name": "Privacidad",
+                      "fill": "#94a3b8",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Política de Privacidad"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "txhe4",
+              "x": 2540,
+              "y": 80,
+              "name": "CH-servicios-y-guias/Menú móvil",
+              "width": 390,
+              "height": 844,
+              "fill": "#0F172ACC",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jAx7u",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Panel",
+                  "width": 300,
+                  "height": 844,
+                  "fill": "$background",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    28,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CHViB",
+                      "name": "Título",
+                      "fill": "$foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700",
+                      "content": "Menú"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "r140T",
+                      "name": "Separador",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$border"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SqYeI",
+                      "name": "Inicio",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jBOLy",
+                          "name": "Enlace",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Inicio"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QWAm8",
+                      "name": "Servicios",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "l6u5H",
+                          "name": "Enlace",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "Servicios"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uEIbt",
+                      "name": "Grupo Servicios",
+                      "width": "fill_container",
+                      "stroke": "$border",
+                      "strokeWidth": {
+                        "left": 2
+                      },
+                      "strokeAlignment": "inner",
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rJNc4",
+                          "name": "Ruta de Datos e IA",
+                          "width": "fill_container",
+                          "height": 44,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cRwI4",
+                              "name": "Enlace",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "content": "Ruta de Datos e IA"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Y3GD5M",
+                          "name": "AI First Move",
+                          "width": "fill_container",
+                          "height": 44,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Vb5bi",
+                              "name": "Enlace",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "content": "AI First Move"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tbzcO",
+                      "name": "Lo que hacemos",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lnK7i",
+                          "name": "Enlace",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Lo que hacemos"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qIZiD",
+                      "name": "Cómo trabajamos",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "j9UIeX",
+                          "name": "Enlace",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Cómo trabajamos"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cT8Ak",
+                      "name": "Blog",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "B4UF6f",
+                          "name": "Enlace",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Blog"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TTthT",
+                      "name": "Contacto",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "T9qJ6M",
+                          "name": "Enlace",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Contacto"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "x1mGji",
+                      "name": "Espacio",
+                      "width": "fill_container",
+                      "height": 16
+                    },
+                    {
+                      "type": "text",
+                      "id": "BtiO5",
+                      "name": "Título contacto",
+                      "fill": "$foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700",
+                      "content": "Escríbanos"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "y4fIw",
+                      "name": "Separador",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$border"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XlYcZ",
+                      "name": "service@cabanadata.com",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "F1Ora",
+                          "name": "Enlace",
+                          "fill": "$primary",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "content": "service@cabanadata.com"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KVXI7",
+                      "name": "+506 8511-5245",
+                      "width": "fill_container",
+                      "height": 44,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HuzVW",
+                          "name": "Enlace",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "content": "+506 8511-5245"
+                        }
+                      ]
                     }
                   ]
                 }

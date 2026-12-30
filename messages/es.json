@@ -3,6 +3,10 @@
     "home": "Inicio",
     "about": "Cómo trabajamos",
     "services": "Servicios",
+    "rutaDatosIa": "Ruta de Datos e IA",
+    "rutaDatosIaDescription": "Sepa qué soportan hoy sus datos y dónde invertir primero",
+    "aiFirstMove": "AI First Move",
+    "aiFirstMoveDescription": "El primer caso de IA en producción, construido a la medida",
     "servicesOverview": "Todos los Servicios",
     "dataConsulting": "Data Consulting",
     "digitalProduct": "Digital Product",
@@ -105,8 +109,18 @@
   },
   "footer": {
     "tagline": "Cabana Data moderniza los datos y la tecnología de las empresas a la medida de su negocio, con un equipo de datos y desarrollo en Costa Rica.",
+    "columns": {
+      "services": "Servicios",
+      "resources": "Recursos",
+      "company": "Empresa"
+    },
+    "guides": {
+      "ruta-datos-ia": "Guía de Ruta de Datos e IA (PDF)",
+      "ai-first-move": "Guía de AI First Move (PDF)"
+    },
     "links": {
       "rutaDatosIa": "Ruta de Datos e IA",
+      "aiFirstMove": "AI First Move",
       "services": "Servicios",
       "caseStudies": "Casos de Éxito",
       "about": "Cómo trabajamos",

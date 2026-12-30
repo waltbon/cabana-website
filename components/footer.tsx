@@ -1,21 +1,33 @@
 import { LinkedInIcon } from "@/components/icons/linkedin";
 import { Link } from "@/i18n/navigation";
 import { ContactLink } from "@/components/contact-link";
-import { ServiceLink } from "@/components/service-link";
+import { GuideDownloadLink } from "@/components/service-guide/guide-download-link";
 import { Section, Container } from "@/components/craft";
 import { siteConfig } from "@/site.config";
+import { services } from "@/menu.config";
 import Image from "next/image";
+import { Download } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { localizedHref } from "@/lib/localized-paths";
+import { getGuide, type GuideId } from "@/lib/service-guides";
+import { cn } from "@/lib/utils";
 
-// Footer navigation link keys
-const footerLinkKeys = [
-  { key: "rutaDatosIa", href: "/ruta-de-datos-e-ia" },
-  { key: "whatWeDo", href: "/lo-que-hacemos" },
-  // { key: "caseStudies", href: "/case-studies" },
-  { key: "about", href: "/como-trabajamos" },
-  { key: "blog", href: "/posts" },
-  { key: "contact", href: "/contact" },
+// Link columns. Keys are texts of `footer.links`; guides show only in Spanish.
+const columns: { key: string; guides?: GuideId[]; links: Record<string, string> }[] = [
+  { key: "services", links: services },
+  {
+    key: "resources",
+    guides: ["ruta-datos-ia", "ai-first-move"],
+    links: { blog: "/posts" },
+  },
+  {
+    key: "company",
+    links: {
+      whatWeDo: "/lo-que-hacemos",
+      about: "/como-trabajamos",
+      contact: "/contact",
+    },
+  },
 ];
 
 // Social media links
@@ -37,45 +49,34 @@ export const Footer = () => {
     <footer className="bg-cabana-dark">
       <Section className="py-0 md:py-0">
         <Container className="max-w-7xl px-6">
-          {/* Main row: logo · navigation · contact + social */}
-          <div className="flex flex-col gap-6 py-8 xl:flex-row xl:items-center xl:justify-between">
-            <Link href="/" className="block shrink-0">
-              <Image
-                src="/logo-horizontal-dark.svg"
-                alt={siteConfig.site_name}
-                width={120}
-                height={80}
-                className="h-8 w-auto"
-              />
-            </Link>
-
-            <nav className="grid grid-cols-2 gap-x-4 gap-y-3 md:flex md:gap-8">
-              {footerLinkKeys.map((link) => (
-                <ServiceLink key={link.href} href={localizedHref(link.href, locale)} className={mutedLink}>
-                  {t(`links.${link.key}`)}
-                </ServiceLink>
-              ))}
-            </nav>
-
-            <div className="flex items-center justify-between gap-6 xl:justify-end">
-              <div className="flex flex-col gap-1 md:flex-row md:gap-6">
-                <ContactLink
-            kind="email"
-                  value={siteConfig.site_email}
-                  label={t("email")}
-                  className={mutedLink}
-                >
-                  {siteConfig.site_email}
-                </ContactLink>
-                <ContactLink
-            kind="phone"
-                  value={siteConfig.site_phone}
-                  label={t("phone")}
-                  className={mutedLink}
-                >
-                  {siteConfig.site_phone}
-                </ContactLink>
-              </div>
+          {/* Brand and contact · link columns */}
+          <div className="grid grid-cols-2 gap-x-4 gap-y-8 py-8 md:py-12 lg:grid-cols-4 lg:gap-12">
+            <div className="col-span-2 flex flex-col items-start gap-3 lg:col-span-1">
+              <Link href="/" className="block">
+                <Image
+                  src="/logo-horizontal-dark.svg"
+                  alt={siteConfig.site_name}
+                  width={120}
+                  height={80}
+                  className="h-8 w-auto"
+                />
+              </Link>
+              <ContactLink
+                kind="email"
+                value={siteConfig.site_email}
+                label={t("email")}
+                className={mutedLink}
+              >
+                {siteConfig.site_email}
+              </ContactLink>
+              <ContactLink
+                kind="phone"
+                value={siteConfig.site_phone}
+                label={t("phone")}
+                className={mutedLink}
+              >
+                {siteConfig.site_phone}
+              </ContactLink>
               {socialLinks.map((social) => (
                 <a
                   key={social.key}
@@ -89,6 +90,52 @@ export const Footer = () => {
                 </a>
               ))}
             </div>
+
+            {columns.map(({ key, guides = [], links }) => (
+              <nav
+                key={key}
+                aria-labelledby={`footer-${key}`}
+                // On phones the guide names need the full width, below the other two
+                className={cn(
+                  "flex flex-col gap-3",
+                  key === "resources" && "order-last col-span-2 lg:order-none lg:col-span-1",
+                )}
+              >
+                <p id={`footer-${key}`} className="text-sm font-bold text-white">
+                  {t(`columns.${key}`)}
+                </p>
+                <ul className="flex flex-col gap-3 text-sm">
+                  {guides.map((id) => {
+                    const guide = getGuide(id, locale);
+                    return (
+                      guide && (
+                        <li key={id}>
+                          <GuideDownloadLink
+                            guide={id}
+                            href={guide.href}
+                            section="footer"
+                            className={cn(mutedLink, "inline-flex items-center gap-2")}
+                          >
+                            <Download
+                              className="size-3.5 shrink-0 text-cabana-green"
+                              aria-hidden
+                            />
+                            {t(`guides.${id}`)}
+                          </GuideDownloadLink>
+                        </li>
+                      )
+                    );
+                  })}
+                  {Object.entries(links).map(([linkKey, href]) => (
+                    <li key={linkKey}>
+                      <Link href={localizedHref(href, locale)} className={mutedLink}>
+                        {t(`links.${linkKey}`)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            ))}
           </div>
 
           {/* Legal strip */}

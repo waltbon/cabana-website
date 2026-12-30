@@ -13,7 +13,10 @@ export function GuideDownloadLink({
   guide,
   section,
   ...props
-}: ComponentProps<"a"> & { guide: GuideId; section: "guia" | "cierre" | "barra" }) {
+}: ComponentProps<"a"> & {
+  guide: GuideId;
+  section: "portada" | "guia" | "cierre" | "barra" | "footer";
+}) {
   return (
     <a
       {...props}
