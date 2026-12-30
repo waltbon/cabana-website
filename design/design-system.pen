@@ -80433,7 +80433,7 @@
           "x": 16120,
           "y": 0,
           "name": "CH-ai-first-move: pantallas",
-          "width": 2070,
+          "width": 2540,
           "height": 9299,
           "fill": "$cabana-slate",
           "layout": "none",
@@ -86078,6 +86078,902 @@
                           "content": "Política de Privacidad"
                         }
                       ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "w7IByM",
+              "x": 2070,
+              "y": 80,
+              "name": "CH-ai-first-move/Barra fija (móvil)",
+              "width": 390,
+              "stroke": "$border",
+              "strokeWidth": {
+                "top": 1
+              },
+              "strokeAlignment": "inner",
+              "fill": "$background",
+              "gap": 8,
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PRlnG",
+                  "name": "Descargar la guía",
+                  "width": "fill_container",
+                  "height": 48,
+                  "stroke": "$foreground",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$background",
+                  "cornerRadius": "$radius-md",
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "E4n8LH",
+                      "name": "Icono download",
+                      "width": 16,
+                      "height": 16,
+                      "library": "lucide",
+                      "icon": "download",
+                      "fill": "$foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xVAXk",
+                      "name": "Label",
+                      "fill": "$foreground",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Descargar la guía"
+                    }
+                  ]
+                },
+                {
+                  "id": "nv1SO",
+                  "type": "ref",
+                  "ref": "BIJEs",
+                  "name": "Hablar con un experto",
+                  "width": "fill_container",
+                  "height": 48,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "descendants": {
+                    "biwyZ": {
+                      "content": "Hablar con un experto",
+                      "fontWeight": "600"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RUXoL",
+              "x": 2070,
+              "y": 232,
+              "name": "CH-ai-first-move/Landing (barra fija visible, móvil)",
+              "width": 390,
+              "height": 844,
+              "fill": "$background",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B0Mvn",
+                  "x": 0,
+                  "y": 64,
+                  "name": "El problema",
+                  "width": 390,
+                  "fill": "$background",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    64,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "o6nTc",
+                      "name": "Dos columnas",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nm7Pc",
+                          "name": "Encabezado",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "id": "G4anxa",
+                              "type": "ref",
+                              "ref": "hn4I4",
+                              "name": "Etiqueta",
+                              "descendants": {
+                                "xmZiN": {
+                                  "content": "EL PROBLEMA"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "KWXrI",
+                              "name": "Título de sección",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "A21rW6",
+                                  "name": "Línea 1",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "ldZDT",
+                                      "name": "Tramo",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "kVglW",
+                                          "name": "Título",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 32,
+                                          "fontWeight": "700",
+                                          "letterSpacing": -0.6,
+                                          "lineHeight": 1.15,
+                                          "content": "Llevar un caso de IA"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "M1HKkA",
+                                  "name": "Línea 2",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "WbXi5",
+                                      "name": "Tramo",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "vfpK1",
+                                          "name": "Título",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 32,
+                                          "fontWeight": "700",
+                                          "letterSpacing": -0.6,
+                                          "lineHeight": 1.15,
+                                          "content": "a la operación exige"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "mYdrg",
+                                  "name": "Línea 3",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "es93k",
+                                      "name": "Palabra clave",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "wIr65",
+                                          "name": "Título",
+                                          "fill": "$foreground",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 32,
+                                          "fontWeight": "700",
+                                          "letterSpacing": -0.6,
+                                          "lineHeight": 1.15,
+                                          "content": "más que un modelo"
+                                        },
+                                        {
+                                          "type": "path",
+                                          "id": "VfFhX",
+                                          "x": 0,
+                                          "y": 32,
+                                          "name": "Trazo",
+                                          "layoutPosition": "absolute",
+                                          "width": 277,
+                                          "height": 10,
+                                          "stroke": "$cabana-green",
+                                          "strokeWidth": 4,
+                                          "strokeLinecap": "round",
+                                          "fill": "#00000000",
+                                          "geometry": "M3 9.5c25-4 49-5.5 75-3s52 5 78 2c16-1.9 30-3.1 41-2.5",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            200,
+                                            14
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ab5NM",
+                          "name": "Párrafo",
+                          "width": "fill_container",
+                          "fill": "$muted-foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Cuando el caso ya está elegido, empieza el trabajo de ingeniería. Hay que reunir datos de varios sistemas y documentos, obtener resultados que una persona pueda revisar y preparar la solución para que la usen más personas con el tiempo. Cada parte requiere una especialidad distinta, y todas deben trabajar sobre el mismo caso.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "taQ6Y",
+                  "x": 0,
+                  "y": 579,
+                  "name": "La solución",
+                  "width": 390,
+                  "fill": "$cabana-light",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    64,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sIZY4",
+                      "name": "Encabezado",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "Svm5z",
+                          "type": "ref",
+                          "ref": "hn4I4",
+                          "name": "Etiqueta",
+                          "descendants": {
+                            "xmZiN": {
+                              "content": "LA SOLUCIÓN"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uThiA",
+                          "name": "Título de sección",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Pj6Sr",
+                              "name": "Línea 1",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Q9qU3W",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "kXLbw",
+                                      "name": "Título",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "Una solución de IA"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "afyDR",
+                              "name": "Línea 2",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "g73d2",
+                                  "name": "Palabra clave",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "JBCsb",
+                                      "name": "Título",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "integrada a la"
+                                    },
+                                    {
+                                      "type": "path",
+                                      "id": "JrEA6",
+                                      "x": 0,
+                                      "y": 32,
+                                      "name": "Trazo",
+                                      "layoutPosition": "absolute",
+                                      "width": 194,
+                                      "height": 10,
+                                      "stroke": "$cabana-green",
+                                      "strokeWidth": 4,
+                                      "strokeLinecap": "round",
+                                      "fill": "#00000000",
+                                      "geometry": "M3 9.5c25-4 49-5.5 75-3s52 5 78 2c16-1.9 30-3.1 41-2.5",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        200,
+                                        14
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "wERw3",
+                              "name": "Línea 3",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "pwk4W",
+                                  "name": "Palabra clave",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "o0JZ1",
+                                      "name": "Título",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "operación"
+                                    },
+                                    {
+                                      "type": "path",
+                                      "id": "RpVT7",
+                                      "x": 0,
+                                      "y": 32,
+                                      "name": "Trazo",
+                                      "layoutPosition": "absolute",
+                                      "width": 140,
+                                      "height": 10,
+                                      "stroke": "$cabana-green",
+                                      "strokeWidth": 4,
+                                      "strokeLinecap": "round",
+                                      "fill": "#00000000",
+                                      "geometry": "M3 9.5c25-4 49-5.5 75-3s52 5 78 2c16-1.9 30-3.1 41-2.5",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        200,
+                                        14
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Jy3Bz",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "NKLQq",
+                                      "name": "Título",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": ", con"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FKVWi",
+                              "name": "Línea 4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "W5HaFC",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "H6HLI",
+                                      "name": "Título",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "control y capacidad"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "tI7ke",
+                              "name": "Línea 5",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "vzbVK",
+                                  "name": "Tramo",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "D1Ryg",
+                                      "name": "Título",
+                                      "fill": "$foreground",
+                                      "fontFamily": "$font-sans",
+                                      "fontSize": 32,
+                                      "fontWeight": "700",
+                                      "letterSpacing": -0.6,
+                                      "lineHeight": 1.15,
+                                      "content": "de ampliarse"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "FBGqi",
+                          "name": "Entrada",
+                          "width": "fill_container",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "La solución reúne información que está dispersa en sistemas y documentos, la analiza y entrega una respuesta o una recomendación con su sustento. Quien decide la recibe lista, la revisa y define qué hacer.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cLOjz",
+                      "name": "Tres puntos",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LzLNa",
+                          "name": "Punto 1",
+                          "width": "fill_container",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "DuYXZ",
+                              "name": "Icono pencil-ruler",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "pencil-ruler",
+                              "fill": "$primary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "L7fkMo",
+                              "name": "Subtítulo",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "A la medida",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EmkX2",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "El diseño parte de los datos, las reglas y la forma de trabajo de cada empresa.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MpfyZ",
+                          "name": "Punto 2",
+                          "width": "fill_container",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "u3fmYV",
+                              "name": "Icono shield-check",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "shield-check",
+                              "fill": "$primary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "vMLm1",
+                              "name": "Subtítulo",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Con control",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "A7TQY",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "El uso es interno, y una persona aprueba antes de enviar algo, modificar un registro o mover dinero.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YooZq",
+                          "name": "Punto 3",
+                          "width": "fill_container",
+                          "fill": "$card",
+                          "cornerRadius": "$radius-xl",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "uyT6u",
+                              "name": "Icono move-up-right",
+                              "width": 28,
+                              "height": 28,
+                              "library": "lucide",
+                              "icon": "move-up-right",
+                              "fill": "$primary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IaEVF",
+                              "name": "Subtítulo",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 20,
+                              "fontWeight": "600",
+                              "lineHeight": 1.33,
+                              "content": "Preparada para crecer",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lhHUE",
+                              "name": "Detalle",
+                              "width": "fill_container",
+                              "fill": "$muted-foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "La entrega incluye la arquitectura y los pasos para ampliarla.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BEhPs",
+                      "name": "Ejemplo",
+                      "width": "fill_container",
+                      "stroke": "$foreground",
+                      "strokeWidth": 2,
+                      "strokeAlignment": "inner",
+                      "strokeDash": [
+                        6,
+                        5
+                      ],
+                      "fill": "$section-light",
+                      "cornerRadius": "$radius-xl",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EwcBF",
+                          "name": "Rótulo del ejemplo",
+                          "width": "fill_container",
+                          "fill": "$cabana-lime",
+                          "cornerRadius": "$radius-md",
+                          "gap": 10,
+                          "padding": [
+                            10,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "niTMI",
+                              "name": "Icono info",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "info",
+                              "fill": "$foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Bt22z",
+                              "name": "Rótulo",
+                              "width": "fill_container",
+                              "fill": "$foreground",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "lineHeight": 1.5,
+                              "content": "Ejemplo ilustrativo. No corresponde a un cliente.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t3ewl",
+                          "name": "Del archivo a la respuesta",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Cr7ZU",
+                              "name": "La situación",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "Cehxm",
+                                  "name": "Icono files",
+                                  "width": 32,
+                                  "height": 32,
+                                  "library": "lucide",
+                                  "icon": "files",
+                                  "fill": "$primary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xVWnm",
+                                  "name": "Párrafo",
+                                  "width": "fill_container",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5,
+                                  "content": "Por ejemplo, una empresa de ingeniería y construcción guarda miles de contratos, especificaciones e informes de obra en PDF, muchos de ellos escaneados. Una búsqueda por palabras no encuentra lo que está en una imagen ni lo que se escribió con otros términos.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ithmT",
+                              "name": "La solución en el ejemplo",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 16,
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "mz1Vt",
+                                  "name": "Icono message-square-text",
+                                  "width": 32,
+                                  "height": 32,
+                                  "library": "lucide",
+                                  "icon": "message-square-text",
+                                  "fill": "$primary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "j65Vo",
+                                  "name": "Párrafo",
+                                  "width": "fill_container",
+                                  "fill": "$foreground",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5,
+                                  "content": "La solución extrae el texto de esos archivos, lo organiza por tema y lo prepara para que un modelo de lenguaje lo consulte por su significado. Una ingeniera pregunta: «¿Cómo se resolvieron las filtraciones en obras anteriores?». Recibe una respuesta con los fragmentos relacionados y el documento y la página de donde salió cada uno.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "RkxDg",
+                  "type": "ref",
+                  "ref": "XAxjV",
+                  "name": "Nav",
+                  "width": 390,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "type": "frame",
+                  "id": "XM3Hd",
+                  "x": 0,
+                  "y": 772,
+                  "name": "Barra fija",
+                  "width": 390,
+                  "stroke": "$border",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "fill": "$background",
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fhTsS",
+                      "name": "Descargar la guía",
+                      "width": "fill_container",
+                      "height": 48,
+                      "stroke": "$foreground",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$background",
+                      "cornerRadius": "$radius-md",
+                      "gap": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "xFVh6",
+                          "name": "Icono download",
+                          "width": 16,
+                          "height": 16,
+                          "library": "lucide",
+                          "icon": "download",
+                          "fill": "$foreground"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UQB3B",
+                          "name": "Label",
+                          "fill": "$foreground",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "lineHeight": 1.5,
+                          "content": "Descargar la guía"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "T4ya8U",
+                      "type": "ref",
+                      "ref": "BIJEs",
+                      "name": "Hablar con un experto",
+                      "width": "fill_container",
+                      "height": 48,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "descendants": {
+                        "biwyZ": {
+                          "content": "Hablar con un experto",
+                          "fontWeight": "600"
+                        }
+                      }
                     }
                   ]
                 }

@@ -76,6 +76,12 @@ const nextConfig: NextConfig = {
       // Ruta IA was retired on 2026-12-23 and replaced by Ruta de Datos e IA.
       { source: "/ruta-ia", destination: "/ruta-de-datos-e-ia", statusCode: 301 },
       { source: "/en/ruta-ia", destination: "/en/ruta-de-datos-e-ia", statusCode: 301 },
+      // The PDF guides moved out of public/ to media.cabanadata.com.
+      ...["ruta-de-datos-e-ia", "ai-first-move"].map((guide) => ({
+        source: `/guias/${guide}.pdf`,
+        destination: `https://media.cabanadata.com/guias/${guide}.pdf`,
+        statusCode: 301 as const,
+      })),
       // Spanish is unprefixed; make /es a permanent redirect instead of
       // next-intl's 307 so search engines consolidate on "/".
       { source: "/es", destination: "/", statusCode: 301 },

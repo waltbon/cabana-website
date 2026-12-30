@@ -6,6 +6,7 @@ import { MomentSection } from "./_components/moment-section";
 import { SolutionSection } from "./_components/solution-section";
 import { ExampleSection } from "./_components/example-section";
 import { GuideSection } from "@/components/service-guide/guide-section";
+import { StickyCTA } from "@/components/service-guide/sticky-cta";
 import { DeliverablesSection } from "./_components/deliverables-section";
 import { ProcessSection } from "./_components/process-section";
 import { ClientTimeSection } from "./_components/client-time-section";
@@ -13,7 +14,6 @@ import { EvidenceSection } from "./_components/evidence-section";
 import { NotForSection } from "./_components/not-for-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
 import { FinalCTASection } from "./_components/final-cta-section";
-import { StickyCTA } from "./_components/sticky-cta";
 
 const PATH = "/ruta-de-datos-e-ia";
 const ORGANIZATION_ID = `${siteConfig.site_domain}/#organization`;
@@ -69,9 +69,10 @@ export default async function RutaDatosIaPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const [tMeta, tFaq] = await Promise.all([
+  const [tMeta, tFaq, tCta] = await Promise.all([
     getTranslations({ locale, namespace: "rutaDatosIa.meta" }),
     getTranslations({ locale, namespace: "rutaDatosIa.faq" }),
+    getTranslations({ locale, namespace: "rutaDatosIa.cta" }),
   ]);
   const faqItems = tFaq.raw("items") as FaqItem[];
   const homeUrl = `${siteConfig.site_domain}${localePath(locale)}`;
@@ -153,7 +154,7 @@ export default async function RutaDatosIaPage({
       <NotForSection />
       <FaqSection />
       <FinalCTASection />
-      <StickyCTA />
+      <StickyCTA guide="ruta-datos-ia" label={tCta("button")} />
     </>
   );
 }
