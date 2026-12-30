@@ -83108,7 +83108,7 @@
                           "name": "Equipo",
                           "width": "fill_container",
                           "layout": "vertical",
-                          "gap": 24,
+                          "gap": 32,
                           "children": [
                             {
                               "type": "frame",
@@ -83273,37 +83273,87 @@
                               "lineHeight": 1.5,
                               "content": "Un arquitecto de soluciones conduce la sesión y un ingeniero de datos dibuja el mapa con su equipo.",
                               "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PxESG",
+                              "name": "Prueba",
+                              "width": "fill_container",
+                              "stroke": "$cabana-green",
+                              "strokeWidth": {
+                                "left": 2
+                              },
+                              "strokeAlignment": "inner",
+                              "padding": [
+                                8,
+                                0,
+                                8,
+                                40
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "C2Ag4S",
+                                  "name": "Prueba texto",
+                                  "width": "fill_container",
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 28,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.35,
+                                  "content": "Trabajamos desde 2018 y tenemos más de 50 flujos de datos funcionando en producción.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "type": "frame",
-                          "id": "PxESG",
-                          "name": "Prueba",
-                          "width": 480,
-                          "stroke": "$cabana-green",
-                          "strokeWidth": {
-                            "left": 2
-                          },
-                          "strokeAlignment": "inner",
-                          "padding": [
-                            8,
-                            0,
-                            8,
-                            40
-                          ],
+                          "id": "vvEiu",
+                          "name": "Imagen y rótulo",
+                          "width": 520,
+                          "layout": "vertical",
+                          "gap": 12,
                           "children": [
                             {
+                              "type": "frame",
+                              "id": "nnqNy",
+                              "name": "Marco de la imagen",
+                              "width": 520,
+                              "height": 520,
+                              "cornerRadius": 12,
+                              "layout": "none",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "AJBuM",
+                                  "x": -57.77777777777777,
+                                  "y": -358.2222222222222,
+                                  "name": "Facilitador y grupo",
+                                  "width": 866.6666666666666,
+                                  "height": 1155.5555555555554,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "images/habilitadores/facilitador-taller.webp",
+                                    "mode": "cover"
+                                  }
+                                }
+                              ]
+                            },
+                            {
                               "type": "text",
-                              "id": "C2Ag4S",
-                              "name": "Prueba texto",
+                              "id": "Sfcmz",
+                              "name": "Rótulo PROPUESTO (sin aprobar)",
                               "width": "fill_container",
-                              "fill": "#FFFFFF",
+                              "fill": "#CBD5E1",
                               "fontFamily": "$font-sans",
-                              "fontSize": 28,
-                              "fontWeight": "600",
-                              "lineHeight": 1.35,
-                              "content": "Trabajamos desde 2018 y tenemos más de 50 flujos de datos funcionando en producción.",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.5,
+                              "content": "Ilustración basada en un taller real.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -86600,6 +86650,56 @@
                               "textGrowth": "fixed-width"
                             }
                           ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Flp3s",
+                      "name": "Imagen y rótulo",
+                      "width": 342,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "AYCOs",
+                          "name": "Marco de la imagen",
+                          "width": 342,
+                          "height": 342,
+                          "cornerRadius": 12,
+                          "layout": "none",
+                          "clip": true,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jwxB4",
+                              "x": -38,
+                              "y": -235.6,
+                              "name": "Facilitador y grupo",
+                              "width": 570,
+                              "height": 760,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/habilitadores/facilitador-taller.webp",
+                                "mode": "cover"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "e3bA8",
+                          "name": "Rótulo PROPUESTO (sin aprobar)",
+                          "width": "fill_container",
+                          "fill": "#CBD5E1",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Ilustración basada en un taller real.",
+                          "textGrowth": "fixed-width"
                         }
                       ]
                     }
