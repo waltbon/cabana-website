@@ -1999,6 +1999,63 @@
       "ctaSecondary": "Conocer la solución",
       "imageAlt": "Ilustración de un camino del caso de uso en producción, operado por su equipo, al caso de inversión presentado ante la junta."
     },
+    "video": {
+      "title": "AI First Move, explicado en <k>60 segundos</k>",
+      "body": "El problema que atiende, las 10 semanas de trabajo, un ejemplo y lo que recibe. Todo se lee en pantalla.",
+      "name": "AI First Move, explicado en 60 segundos",
+      "transcript": [
+        {
+          "title": "AI First Move",
+          "lines": [
+            "El primer caso de IA en producción, construido a la medida",
+            "Para empresas que ya eligieron el caso"
+          ]
+        },
+        {
+          "title": "1. El problema",
+          "lines": [
+            "Su empresa ya eligió su primer caso de IA.",
+            "Llevarlo a la operación diaria exige más que un modelo."
+          ]
+        },
+        {
+          "title": "2. Las 10 semanas",
+          "lines": [
+            "Semana 1: Se revisa con datos reales si el caso es viable.",
+            "Semanas 2 a 6: Se acuerda el alcance y se construye la solución.",
+            "Semana 7: La solución entra en uso y su equipo aprende a operarla.",
+            "Semanas 8 a 10: Se define la siguiente inversión, con los resultados del primer caso."
+          ]
+        },
+        {
+          "title": "3. Un ejemplo",
+          "lines": [
+            "Ejemplo ilustrativo. No corresponde a un cliente.",
+            "Una empresa de ingeniería y construcción guarda miles de documentos en PDF.",
+            "Una ingeniera pregunta cómo se resolvieron las filtraciones en obras anteriores.",
+            "La respuesta llega con el documento y la página de origen. Informe de obra 1, página 14",
+            "Ella revisa los informes y decide."
+          ]
+        },
+        {
+          "title": "4. Lo que recibe",
+          "lines": [
+            "Una solución de IA en uso. Con los datos de su empresa",
+            "Un equipo capaz de operarla. El equipo de su propia empresa",
+            "Un caso de inversión para la siguiente etapa. Listo para presentarlo"
+          ]
+        },
+        {
+          "title": "5. Su próximo paso",
+          "lines": [
+            "Llevemos a producción el caso que ya eligió",
+            "Un experto le dice si puede empezar ya o qué falta preparar.",
+            "Hablar con un experto",
+            "cabanadata.com/ai-first-move"
+          ]
+        }
+      ]
+    },
     "moment": {
       "eyebrow": "El problema",
       "title": "Llevar un caso de IA a la operación exige <k>más que un modelo</k>",
@@ -4062,6 +4119,14 @@
       "button": "Hablar con un experto"
     }
   },
+  "serviceVideo": {
+    "eyebrow": "En video",
+    "play": "Ver el video · 60 segundos",
+    "replay": "Ver de nuevo",
+    "rotate": "Gire el teléfono para verlo más grande.",
+    "transcript": "Leer el contenido del video",
+    "cta": "Hablar con un experto"
+  },
   "datosConRumbo": {
     "meta": {
       "title": "Datos con rumbo: taller privado de datos | Cabana Data",
@@ -4086,6 +4151,65 @@
     "board": {
       "label": "Ejemplo ilustrativo. No corresponde a un cliente.",
       "alt": "Lámina del taller Datos con rumbo con un ejemplo: tarjetas del equipo, el camino del dato y la decisión escrita."
+    },
+    "video": {
+      "title": "El taller, explicado en <k>60 segundos</k>",
+      "body": "Qué situaciones atiende, cómo trabaja su equipo, un ejemplo y lo que recibe. Todo se lee en pantalla.",
+      "name": "Datos con rumbo: el taller, explicado en 60 segundos",
+      "transcript": [
+        {
+          "title": "Datos con rumbo",
+          "lines": [
+            "Modernizar, reestructurar o empezar: defina su próximo paso",
+            "Taller privado de 4 horas para su empresa"
+          ]
+        },
+        {
+          "title": "1. Su situación",
+          "lines": [
+            "Modernizar: Lo que tienen ya limita lo que quieren hacer.",
+            "Reestructurar: Hay muchos reportes y las cifras no coinciden.",
+            "Empezar: La información vive en Excel y en sistemas separados."
+          ]
+        },
+        {
+          "title": "2. El taller",
+          "lines": [
+            "Su equipo trabaja 4 horas sobre una pregunta importante del negocio.",
+            "Todos ven el mismo camino del dato.",
+            "Identifican qué aprovechar y qué falta.",
+            "Comparan tres caminos y deciden en la misma sesión."
+          ]
+        },
+        {
+          "title": "3. Un ejemplo",
+          "lines": [
+            "Ejemplo ilustrativo. No corresponde a un cliente.",
+            "Una distribuidora quiere saber qué productos dejan más margen por sucursal.",
+            "Hoy lo responde con tres archivos de Excel, unidos a mano.",
+            "El trabajo se repite y depende de una persona.",
+            "Su decisión: avanzar por partes, empezando por margen.",
+            "Responsable: Finanzas · Fecha: fin de mes"
+          ]
+        },
+        {
+          "title": "4. Lo que recibe",
+          "lines": [
+            "El mapa de su caso. En limpio, para compartirlo con su equipo",
+            "Dos páginas para la dirección. En 3 días hábiles",
+            "Una llamada de cierre. 30 minutos para revisar el resultado"
+          ]
+        },
+        {
+          "title": "5. Su próximo paso",
+          "lines": [
+            "Defina su próximo paso",
+            "Cuéntenos su caso. La llamada no tiene costo.",
+            "Hablar con un experto",
+            "cabanadata.com/datos-con-rumbo"
+          ]
+        }
+      ]
     },
     "moment": {
       "eyebrow": "El momento",

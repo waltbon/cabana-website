@@ -67,6 +67,8 @@ Banner (`components/consent/cookie-banner.tsx`, copy en `contacto.cookies.*`). G
 
 Fuera del formulario: `guia_descarga`, al descargar una guía en PDF, con `guia` (qué guía, `ruta-datos-ia` o `ai-first-move`) y `seccion` (`portada`, `guia`, `cierre`, `barra` o `footer`). Una descarga no crea un lead.
 
+También fuera del formulario: `video_inicio`, cada vez que se reproduce un video desde su portada, y `video_fin`, al llegar al final. Las dos llevan `video` (qué video, `ai-first-move` o `datos-con-rumbo`).
+
 ## Pendientes
 
 Límite de envíos por IP: el de `lib/contact/rate-limit.ts` es de memoria y en Vercel casi no actúa. Si aparece spam, agregar una regla de rate limit en Vercel Firewall sobre `/api/contact`.

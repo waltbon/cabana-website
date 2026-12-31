@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { CTASection } from "@/components/capacidades/cta-section";
 import { localePath } from "@/components/capacidades/config";
 import { GuideSection } from "@/components/service-guide/guide-section";
+import { VideoSection } from "@/components/service-video/video-section";
 import { breadcrumbList, faqPage } from "@/components/seo/page-schemas";
 import { DATOS_CON_RUMBO_PATH as PATH, DATOS_CON_RUMBO_VISIBLE } from "@/lib/datos-con-rumbo";
 import { siteConfig } from "@/site.config";
@@ -92,6 +93,7 @@ export default async function DatosConRumboPage({ params }: Props) {
         />
       ))}
       <HeroSection />
+      <VideoSection video="datos-con-rumbo" />
       <MomentSection />
       <ProcessSection />
       <DeliverablesSection />
