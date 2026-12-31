@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
 import { GuideSection } from "@/components/service-guide/guide-section";
 import { StickyCTA } from "@/components/service-guide/sticky-cta";
+import { VideoSection } from "@/components/service-video/video-section";
 import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
 import { SolutionSection } from "./_components/solution-section";
@@ -121,6 +122,7 @@ export default async function AIFirstMovePage({
       <div id="portada">
         <HeroSection />
       </div>
+      <VideoSection video="ai-first-move" hasStickyCta />
       <MomentSection />
       <SolutionSection />
       <DeliverablesSection />

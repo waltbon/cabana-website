@@ -6,6 +6,7 @@ import { MomentSection } from "./_components/moment-section";
 import { SolutionSection } from "./_components/solution-section";
 import { ExampleSection } from "./_components/example-section";
 import { GuideSection } from "@/components/service-guide/guide-section";
+import { VideoSection } from "@/components/service-video/video-section";
 import { StickyCTA } from "@/components/service-guide/sticky-cta";
 import { DeliverablesSection } from "./_components/deliverables-section";
 import { ProcessSection } from "./_components/process-section";
@@ -143,6 +144,7 @@ export default async function RutaDatosIaPage({
       <div id="portada">
         <HeroSection />
       </div>
+      <VideoSection video="ruta-datos-ia" hasStickyCta />
       <MomentSection />
       <SolutionSection />
       <DeliverablesSection />
