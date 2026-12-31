@@ -1,6 +1,6 @@
 # Guía de comunicación y tono · cabanadata.com
 
-Oct 25, 2026 · @Walter Bonilla · v3.7 (31 dic 2026)
+Oct 25, 2026 · @Walter Bonilla · v3.8 (31 dic 2026)
 
 > Copia en el repo de [Google Doc 6M-01.1](https://docs.google.com/document/d/1I97S453nfS7VO4w5l811bz9SDxSLqpwoNFpjtLWgHOw/edit), sincronizada el 2026-12-31. Si cambia, manda el Google Doc: se actualiza primero allá y después aquí.
 
@@ -161,7 +161,7 @@ SEO y visibilidad en LLMs
 - El término principal va en el título, el primer párrafo y un subtítulo, escrito como lo diría el comprador.
 - Los datos clave (plazo y entregables) se escriben como hechos explícitos y verificables, no implícitos en un diseño.
 - Las FAQ responden las objeciones reales del brief con respuestas de 2 o 3 frases.
-- El término principal de Inicio se define con la investigación SEO de cabana-website (candidatos: "modernización de datos", "ingeniería de datos Costa Rica"); pendiente. Las tecnologías concretas son términos de búsqueda válidos: se trabajan en páginas por tecnología o por área, no como lista de siglas en el Inicio.
+- El término principal de Inicio es "modernización de datos". "Ingeniería de datos Costa Rica" es el término del área Modernización de datos. Las tecnologías concretas son términos de búsqueda válidos: se trabajan en páginas por tecnología o por área, no como lista de siglas en el Inicio.
 
 Dosis de IA
 
@@ -278,3 +278,5 @@ v3.5 · 24 dic 2026 · La idea central y el subtítulo de Inicio terminan en "si
 v3.6 · 25 dic 2026 · Títulos y textos más formales, sin cambiar el tono: cada título dice un hecho o nombra el contenido. Salen las preguntas en títulos, las frases en boca del cliente, las contraposiciones de anuncio y las expresiones coloquiales. El título de equipo pasa a "Un solo equipo, de la primera llamada a la entrega". Por qué: el sitio debe sonar a una empresa profesional, no a una página de campaña. Decisiones MKT-067 a MKT-070 de Walter (cabana-marketing/abm/DECISIONS.md).
 
 v3.7 · 31 dic 2026 · Entra el taller privado Datos con rumbo como entrada opcional, junto a Ruta de Datos e IA y AI First Move. Ajustados: propósito y alcance, idea central, nombres, glosario y checklist. Por qué: su página está publicada desde el 2026-12-30 y la guía no lo nombraba. Decisiones MKT-093 a MKT-097 de Walter (cabana-marketing/abm/DECISIONS-historial.md).
+
+v3.8 · 31 dic 2026 · El término principal de Inicio deja de estar pendiente: es "modernización de datos". Ajustado: SEO y visibilidad en LLMs. Por qué: Walter lo decidió el 2026-12-20 y ya está publicado (Q24 y C22, cabana-website/docs/seo/DECISIONS.md).
