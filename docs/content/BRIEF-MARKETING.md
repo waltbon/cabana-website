@@ -16,6 +16,6 @@ Decisión de Walter, 2026-12-20 (Q25 en `docs/seo/DECISIONS.md`): se usa el Doc,
 
 ## Secciones que más se citan (v3.0)
 
-§1.3 precio (no se publica) · §1.4 la marca · §2 a quién le hablamos · §3.4 y §4.5 lo que Ruta IA y AI First Move NO pueden decir · §4.4 la IA propone, una persona decide · §5 áreas de impacto · §6 estructura del sitio · §7 captación de leads · §8 plan digital · §10 lo que nunca sale en material público · §11 glosario.
+§1.3 precio (no se publica) · §1.4 la marca · §2 a quién le hablamos · §3.4 y §4.5 lo que Ruta IA y AI First Move NO pueden decir · §4.4 la IA propone, una persona decide · §4 bis taller Datos con rumbo (desde v3.4) · §5 áreas de impacto · §6 estructura del sitio · §7 captación de leads · §8 plan digital · §10 lo que nunca sale en material público · §11 glosario.
 
 Si el Doc cambia la numeración, actualizar esta lista y las referencias en `.claude/agents/`.

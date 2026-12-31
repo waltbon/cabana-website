@@ -1,14 +1,14 @@
 # Guía de comunicación y tono · cabanadata.com
 
-Oct 25, 2026 · @Walter Bonilla · v3.6 (25 dic 2026)
+Oct 25, 2026 · @Walter Bonilla · v3.7 (31 dic 2026)
 
-> Copia en el repo de [Google Doc 6M-01.1](https://docs.google.com/document/d/1I97S453nfS7VO4w5l811bz9SDxSLqpwoNFpjtLWgHOw/edit), sincronizada el 2026-12-25. Si cambia, manda el Google Doc: se actualiza primero allá y después aquí.
+> Copia en el repo de [Google Doc 6M-01.1](https://docs.google.com/document/d/1I97S453nfS7VO4w5l811bz9SDxSLqpwoNFpjtLWgHOw/edit), sincronizada el 2026-12-31. Si cambia, manda el Google Doc: se actualiza primero allá y después aquí.
 
 ## Propósito y alcance
 
 Esta guía define cómo suena cabanadata.com en todas sus páginas, para que cualquier persona que escriba copy, anuncios o artículos produzca un texto coherente. Aplica al sitio en español, a la pauta y al contenido orgánico de LinkedIn.
 
-- Qué manda sobre qué: las decisiones de marketing (cabana-marketing/abm/DECISIONS.md) y el mensaje base definen la posición de marca; las fichas de servicio (Ruta de Datos e IA, AI First Move) y el brief de Marketing definen el contenido de la oferta. Esta guía define la forma. Si hay conflicto de contenido de la oferta, mandan las fichas.
+- Qué manda sobre qué: las decisiones de marketing (cabana-marketing/abm/DECISIONS.md) y el mensaje base definen la posición de marca; las fichas de servicio (Ruta de Datos e IA, AI First Move y el taller Datos con rumbo) y el brief de Marketing definen el contenido de la oferta. Esta guía define la forma. Si hay conflicto de contenido de la oferta, mandan las fichas.
 - Qué no cubre: identidad visual (la define la guía de marca y el sistema de diseño) ni la versión en inglés, que se trabajará aparte.
 - Ante una duda de contenido: se pregunta a dirección antes de publicar.
 
@@ -33,6 +33,7 @@ El caso de inversión para la junta no es la idea de marca. Es un argumento dent
 | Inicio | Modernización de datos y tecnología a la medida; las dos entradas; un solo equipo, de la primera llamada a la entrega | Caso ancla con cifras, equipo real y casos |
 | Ruta de Datos e IA | Saber qué soportan hoy sus datos y dónde invertir primero | Entrevistas a su gente y revisión directa de sus sistemas |
 | AI First Move | Poner la IA a trabajar pronto, sin esperar a terminar de modernizar | Un caso en producción y números de su operación |
+| Datos con rumbo | Que su equipo acuerde el próximo paso con sus datos en un taller privado de 4 horas | El mapa de su caso y una decisión escrita, con responsable y fecha |
 | Cómo trabajamos | Cómo sucede una modernización real: talleres, construir con su equipo, equipo capaz | El método de ingeniería |
 | Lo que hacemos | Impacto en la empresa: qué cambia antes y después, en cinco áreas agrupadas bajo las dos puertas | Método, especificación y casos con cifras |
 | Casos | Confianza demostrada | Resultados medibles |
@@ -117,6 +118,7 @@ El lector ya decidió
 Nombres e idioma
 
 - Servicios: Ruta de Datos e IA y AI First Move, siempre escritos así, sin traducir ni abreviar. Ruta IA se retiró el 2026-12-23: no se ofrece ni se nombra en piezas nuevas.
+- Taller: Datos con rumbo, siempre escrito así. Es un taller privado y una entrada opcional; no es requisito ni paso previo de ningún servicio. En Inicio aparece en el bloque Habilitadores.
 - Áreas de impacto (Lo que hacemos): Modernización de datos, Conocimiento empresarial disponible, Ciencia de datos y machine learning, Automatización con agentes de IA, Productos digitales con IA integrada, con su nombre en español. Reemplazan a las capacidades Data Consulting, Data Engineering, Digital Product y Custom AI Agents, que dejan de aparecer en texto público.
 - Todo lo demás en español. Si un término técnico tiene equivalente claro, se usa el español ("canalización" no; "integración de datos" sí). Si no lo tiene, se explica la primera vez.
 - Nunca se publican códigos internos (DHC, DUC, RIA, RDD, RDI, AIF, WBS, matrices).
@@ -197,6 +199,7 @@ La regla más importante: Ruta de Datos e IA entrega un resultado por pregunta d
 | Método basado en DAMA-DMBOK | Metodología probada | Ruta de Datos e IA |
 | Una recomendación para su caso | Un primer diagnóstico | La llamada con un experto, en todo el sitio |
 | Usted ya decidió avanzar; definamos el camino | No sabe por dónde empezar, no tiene claro, está perdido | Todo el sitio |
+| Taller privado, entrada opcional | Capacitación, curso, requisito, paso previo | Datos con rumbo |
 
 "Sponsor" se usa internamente; en el sitio se escribe "quien decide" o "la dirección".
 
@@ -241,7 +244,7 @@ Todo texto (página, anuncio o artículo) pasa esta revisión antes de salir.
 - ☐ La primera frase habla del negocio; el oficio técnico se explica en lenguaje claro
 - ☐ Las frases clave se entienden solas
 - ☐ La página responde una sola intención de búsqueda y enlaza a su servicio
-- ☐ El contenido coincide con las fichas vigentes de Ruta de Datos e IA y AI First Move
+- ☐ El contenido coincide con las fichas vigentes de Ruta de Datos e IA y AI First Move. Lo que se dice del taller Datos con rumbo coincide con su ficha
 - ☐ "IA" aparece solo donde es el tema y nunca como adjetivo de relleno
 - ☐ La IA no aparece como "el siguiente paso", "después" ni como condición de tener los datos listos
 - ☐ Las páginas de Lo que hacemos hablan del impacto en la empresa, no de casos de uso
@@ -273,3 +276,5 @@ v3.4 · 24 dic 2026 · Entra en la idea central la frase que resume el tono: "Cu
 v3.5 · 24 dic 2026 · La idea central y el subtítulo de Inicio terminan en "sin detener su operación": sale "con la IA trabajando desde el inicio donde ya aporta valor", porque no dice quién usa la IA ni para qué. En Inicio la IA aparece en la sección de los dos servicios con nombre propio. Sale del glosario "los mismos expertos de principio a fin", que no se promete. Decisión MKT-064 de Walter (cabana-marketing/abm/DECISIONS.md).
 
 v3.6 · 25 dic 2026 · Títulos y textos más formales, sin cambiar el tono: cada título dice un hecho o nombra el contenido. Salen las preguntas en títulos, las frases en boca del cliente, las contraposiciones de anuncio y las expresiones coloquiales. El título de equipo pasa a "Un solo equipo, de la primera llamada a la entrega". Por qué: el sitio debe sonar a una empresa profesional, no a una página de campaña. Decisiones MKT-067 a MKT-070 de Walter (cabana-marketing/abm/DECISIONS.md).
+
+v3.7 · 31 dic 2026 · Entra el taller privado Datos con rumbo como entrada opcional, junto a Ruta de Datos e IA y AI First Move. Ajustados: propósito y alcance, idea central, nombres, glosario y checklist. Por qué: su página está publicada desde el 2026-12-30 y la guía no lo nombraba. Decisiones MKT-093 a MKT-097 de Walter (cabana-marketing/abm/DECISIONS-historial.md).
