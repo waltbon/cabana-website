@@ -19,7 +19,7 @@
 
   "spanishOnly": {
     "$comment": "Claves de messages/es.json que todavía no tienen versión en inglés por decisión registrada (SEO-024) o porque acompañan un video que solo existe en español: el lint no las reporta como traducción faltante.",
-    "keys": ["datosConRumbo", "serviceVideo", "aiFirstMove.video", "inicio.enablers", "contacto.paso1.interes.options.4"]
+    "keys": ["datosConRumbo", "serviceVideo", "aiFirstMove.video", "rutaDatosIa.video", "inicio.enablers", "contacto.paso1.interes.options.4"]
   },
 
   "terms": [

@@ -1753,6 +1753,65 @@
       "ctaSecondary": "Ver un ejemplo",
       "imageAlt": "Ilustración de un camino que va de la revisión de los datos a un plan con las prioridades de inversión."
     },
+    "video": {
+      "title": "Ruta de Datos e IA, explicada en <k>60 segundos</k>",
+      "body": "El problema que atiende, cómo revisamos sus datos, un ejemplo y lo que recibe. Todo se lee en pantalla.",
+      "name": "Ruta de Datos e IA, explicada en 60 segundos",
+      "transcript": [
+        {
+          "title": "Ruta de Datos e IA",
+          "lines": [
+            "Sepa qué soportan hoy sus datos y dónde invertir primero",
+            "1 semana de preparación y 3 de trabajo"
+          ]
+        },
+        {
+          "title": "1. El problema",
+          "lines": [
+            "Su empresa tiene planes para sus datos y para la IA.",
+            "Falta saber si sus datos los soportan."
+          ]
+        },
+        {
+          "title": "2. La revisión",
+          "lines": [
+            "Revisamos seis dimensiones de sus datos, en sus propios sistemas.",
+            "Datos e IA se revisan juntos, sobre la misma evidencia.",
+            "Al terminar, la dirección sabe qué se puede usar ya y qué corregir primero."
+          ]
+        },
+        {
+          "title": "3. Un ejemplo",
+          "lines": [
+            "Ejemplo ilustrativo. No corresponde a un cliente.",
+            "Una distribuidora quiere saber qué puede hacer con sus datos.",
+            "¿Qué productos dejan más margen por sucursal? Sus datos la soportan hoy",
+            "Predecir la demanda por producto: Requiere correcciones",
+            "Predecir qué clientes dejarán de comprar: No conviene ahora",
+            "¿Cuánto cuesta cada entrega? Falta evidencia",
+            "Puede empezar por el margen y ya sabe qué corregir primero: los códigos de producto."
+          ]
+        },
+        {
+          "title": "4. Lo que recibe",
+          "lines": [
+            "Reporte ejecutivo: El estado de sus datos",
+            "Un resultado por cada pregunta y oportunidad de IA",
+            "Ruta de inversión: Qué corregir primero",
+            "Arquitectura sugerida: Qué hace falta y en qué orden"
+          ]
+        },
+        {
+          "title": "5. Su próximo paso",
+          "lines": [
+            "Cuéntenos qué necesita lograr",
+            "Un experto escucha su caso y le da una recomendación, sin costo.",
+            "Hablar con un experto",
+            "cabanadata.com/ruta-de-datos-e-ia"
+          ]
+        }
+      ]
+    },
     "moment": {
       "eyebrow": "El problema",
       "title": "Falta saber <k>si sus datos soportan</k> lo que su empresa quiere hacer",

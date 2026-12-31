@@ -22,6 +22,13 @@ type Video = {
  * review `<messages>`: it repeats the duration and all the text on screen.
  */
 const videos = {
+  "ruta-datos-ia": {
+    src: "https://media.cabanadata.com/guias/ruta-de-datos-e-ia-60s.mp4",
+    messages: "rutaDatosIa.video",
+    poster: "/ruta-ai/video-portada.webp",
+    duration: "PT60S",
+    uploadDate: "2026-12-30T22:43:17-06:00",
+  },
   "ai-first-move": {
     src: "https://media.cabanadata.com/guias/ai-first-move-60s.mp4",
     messages: "aiFirstMove.video",
