@@ -1,10 +1,12 @@
 import { trazoTags } from "@/components/ui/trazo";
 import { ArrowRight } from "lucide-react";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { localizedHref } from "@/lib/localized-paths";
 import { Link } from "@/i18n/navigation";
 import { FeatureItem } from "@/components/feature-item";
 
 export async function MethodSection() {
+  const locale = await getLocale();
   const t = await getTranslations("loQueHacemos.method");
   const items = t.raw("items") as string[];
 
@@ -14,7 +16,7 @@ export async function MethodSection() {
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <h2 className="text-foreground">{t.rich("title", trazoTags)}</h2>
           <Link
-            href="/como-trabajamos"
+            href={localizedHref("/como-trabajamos", locale)}
             className="group hidden items-center gap-1.5 font-semibold text-primary md:flex"
           >
             {t("link")}
@@ -32,7 +34,7 @@ export async function MethodSection() {
           ))}
         </div>
         <Link
-          href="/como-trabajamos"
+          href={localizedHref("/como-trabajamos", locale)}
           className="flex items-center gap-1.5 font-semibold text-primary md:hidden"
         >
           {t("link")}

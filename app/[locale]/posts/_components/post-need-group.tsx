@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
-import { Link } from "@/i18n/navigation";
+// Posts exist only in Spanish: a link without locale prefix avoids the /en redirect.
+import Link from "next/link";
 import type { Post } from "@/types/blog/post";
 
 /** Articles that answer one reader need: heading on the left, text rows on the right. */
