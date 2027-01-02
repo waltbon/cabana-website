@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/site.config";
 import { localePath } from "./config";
+import { openGraphBase } from "@/lib/share-image";
 
 export async function capabilitiesMetadata(
   locale: string,
@@ -27,7 +28,7 @@ export async function capabilitiesMetadata(
         "x-default": localePath("es", path),
       },
     },
-    openGraph: { title: ogTitle, description: ogDescription, url },
-    twitter: { title: ogTitle, description: ogDescription },
+    openGraph: { title: ogTitle, description: ogDescription, url, ...openGraphBase(locale) },
+    twitter: { card: "summary_large_image", title: ogTitle, description: ogDescription },
   };
 }

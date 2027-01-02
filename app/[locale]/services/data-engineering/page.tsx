@@ -29,6 +29,7 @@ import { ContactCTASection } from "../_components/contact-cta-section";
 import { FAQSection } from "../_components/faq-section";
 import { ServiceSchema } from "@/components/seo/service-schema";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
+import { openGraphBase } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -44,6 +45,7 @@ export async function generateMetadata({
       canonical: locale === "es" ? "/services/data-engineering" : `/${locale}/services/data-engineering`,
     },
     openGraph: {
+      ...openGraphBase(locale),
       url: locale === "es" ? `${siteConfig.site_domain}/services/data-engineering` : `${siteConfig.site_domain}/${locale}/services/data-engineering`,
     },
   };

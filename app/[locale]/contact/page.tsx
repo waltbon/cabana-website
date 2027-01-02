@@ -9,6 +9,7 @@ import { siteConfig } from "@/site.config";
 import { ContactForm, type ContactFormCopy } from "./_components/contact-form";
 import { DirectorInvite } from "./_components/director-invite";
 import { TrustBlock } from "./_components/trust-block";
+import { openGraphBase } from "@/lib/share-image";
 
 type Params = Promise<{ locale: string }>;
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
@@ -29,6 +30,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     },
     robots: { index: true, follow: true },
     openGraph: {
+      ...openGraphBase(locale),
       title: t("ogTitle"),
       description: t("ogDescription"),
       url: `${siteConfig.site_domain}${path}`,

@@ -16,6 +16,7 @@ import { HeroSection } from "./_components/hero-section";
 import { MomentSection } from "./_components/moment-section";
 import { NotForSection } from "./_components/not-for-section";
 import { ProcessSection } from "./_components/process-section";
+import { shareImages } from "@/lib/share-image";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -28,9 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   if (!isAvailable(locale)) notFound();
   const t = await getTranslations({ locale, namespace: "datosConRumbo.meta" });
-  const images = [
-    { url: "/opengraph-image.jpeg", width: 1200, height: 630, alt: siteConfig.site_name },
-  ];
+  const images = shareImages(locale);
 
   return {
     // The copy's title already ends in "| Cabana Data"; skip the layout template
