@@ -48,24 +48,25 @@ node scripts/seo-lint.mjs --live https://cabanadata.com --json > "$RUN/lint.json
 ```bash
 END=$(date -v-3d +%F); START=$(date -v-9d +%F)
 PEND=$(date -v-10d +%F); PSTART=$(date -v-16d +%F)
-for dims in query page; do
-  $PY "$SEO/scripts/gsc_query.py" --property sc-domain:cabanadata.com --start-date $START --end-date $END --dimensions $dims --json > "$RUN/gsc-$dims.json"
-  $PY "$SEO/scripts/gsc_query.py" --property sc-domain:cabanadata.com --start-date $PSTART --end-date $PEND --dimensions $dims --json > "$RUN/gsc-$dims-prev.json"
+for dims in query page query,page; do
+  name=gsc-${dims/,/-}
+  $PY "$SEO/scripts/gsc_query.py" --property sc-domain:cabanadata.com --start-date $START --end-date $END --dimensions $dims --json > "$RUN/$name.json"
+  $PY "$SEO/scripts/gsc_query.py" --property sc-domain:cabanadata.com --start-date $PSTART --end-date $PEND --dimensions $dims --json > "$RUN/$name-prev.json"
 done
 ```
 
 **Drift** de las páginas objetivo contra su última baseline. Usa siempre `scripts/seo-drift.py`, no `drift_compare.py` directo: el plugin envía `Accept-Language: en-US` fijo y, desde Q21, el sitio redirige esas peticiones a `/en/...`. El script manda `es` o `en` según la URL (B-056) y avisa en stderr si una URL redirigió:
 
 ```bash
-for p in / /en /ruta-de-datos-e-ia /en/ruta-de-datos-e-ia /ai-first-move /en/ai-first-move /lo-que-hacemos /en/lo-que-hacemos /lo-que-hacemos/modernizacion-de-datos /lo-que-hacemos/automatizacion-con-agentes-de-ia /lo-que-hacemos/conocimiento-empresarial /lo-que-hacemos/ciencia-de-datos-y-machine-learning /lo-que-hacemos/productos-digitales /como-trabajamos /en/how-we-work; do
+for p in / /en /ruta-de-datos-e-ia /en/ruta-de-datos-e-ia /ai-first-move /en/ai-first-move /lo-que-hacemos /en/lo-que-hacemos /lo-que-hacemos/modernizacion-de-datos /lo-que-hacemos/automatizacion-con-agentes-de-ia /lo-que-hacemos/conocimiento-empresarial /lo-que-hacemos/ciencia-de-datos-y-machine-learning /lo-que-hacemos/productos-digitales /como-trabajamos /en/how-we-work /datos-con-rumbo; do
   SEO="$SEO" $PY scripts/seo-drift.py compare "https://cabanadata.com$p" --skip-cwv
 done > "$RUN/drift.txt" 2>&1
 ```
 
-**URL Inspection** de las páginas objetivo de STRATEGY §3 que existen hoy. Cuando se publique una ruta pendiente de §3 (`/casos`, slugs propios en inglés), agrégala a esta lista y a la de drift. Son 15 consultas; las URLs `/en/lo-que-hacemos/*` se agregan cuando se resuelva B-008; la cuota es de 2000 por día y propiedad.
+**URL Inspection** de las páginas objetivo de STRATEGY §3 que existen hoy. Cuando se publique una ruta pendiente de §3 (`/casos`, slugs propios en inglés), agrégala a esta lista y a la de drift. Son 16 consultas; las URLs `/en/lo-que-hacemos/*` se agregan cuando se resuelva B-008; la cuota es de 2000 por día y propiedad.
 
 ```bash
-printf 'https://cabanadata.com%s\n' / /en /ruta-de-datos-e-ia /en/ruta-de-datos-e-ia /ai-first-move /en/ai-first-move /lo-que-hacemos /en/lo-que-hacemos /lo-que-hacemos/modernizacion-de-datos /lo-que-hacemos/automatizacion-con-agentes-de-ia /lo-que-hacemos/conocimiento-empresarial /lo-que-hacemos/ciencia-de-datos-y-machine-learning /lo-que-hacemos/productos-digitales /como-trabajamos /en/how-we-work > "$RUN/inspect-urls.txt"
+printf 'https://cabanadata.com%s\n' / /en /ruta-de-datos-e-ia /en/ruta-de-datos-e-ia /ai-first-move /en/ai-first-move /lo-que-hacemos /en/lo-que-hacemos /lo-que-hacemos/modernizacion-de-datos /lo-que-hacemos/automatizacion-con-agentes-de-ia /lo-que-hacemos/conocimiento-empresarial /lo-que-hacemos/ciencia-de-datos-y-machine-learning /lo-que-hacemos/productos-digitales /como-trabajamos /en/how-we-work /datos-con-rumbo > "$RUN/inspect-urls.txt"
 $PY "$SEO/scripts/gsc_inspect.py" --batch "$RUN/inspect-urls.txt" --site-url sc-domain:cabanadata.com --json > "$RUN/gsc-inspect.json"
 ```
 
@@ -73,7 +74,7 @@ El script termina con código 0 aunque fallen las consultas: revisa `summary.err
 
 ## 2 · Interpretar
 
-1. **GSC y no-marca:** no calcules a mano. Corre `node scripts/gsc-summary.mjs "$RUN"` (con `--json > "$RUN/gsc-summary.json"` si quieres guardarlo). Da, para las dos ventanas, clics e impresiones del sitio (de `gsc-page.json`), la posición media ponderada por impresiones de las consultas visibles (la API devuelve `totals.position = 0`) y el desglose marca / no-marca (no-marca excluye `cabana`, `ruta ia`, `ruta ai`, `ai first move`). En `metrics.csv`, `gsc_avg_position_7d` es la posición de consultas visibles. Si el script dice "sin datos", la métrica queda vacía.
+1. **GSC y no-marca:** no calcules a mano. Corre `node scripts/gsc-summary.mjs "$RUN"` (con `--json > "$RUN/gsc-summary.json"` si quieres guardarlo). Da, para las dos ventanas, clics e impresiones del sitio (de `gsc-page.json`), la posición media ponderada por impresiones de las consultas visibles (la API devuelve `totals.position = 0`) y el desglose marca / no-marca (no-marca excluye `cabana`, `ruta ia`, `ruta ai`, `ruta de datos`, `ai first move`, `datos con rumbo`). En `metrics.csv`, `gsc_avg_position_7d` es la posición de consultas visibles. Si el script dice "sin datos", la métrica queda vacía.
 2. **Drift con contexto:** cruza cada hallazgo de drift con los merges desde la última corrida (`git log --merges --since=<fecha de la corrida anterior> --oneline` y los PR que citan `B-0xx`).
    - Si el cambio vino de un PR intencional, es **esperado**. Al final de la corrida, captura una baseline nueva de esa URL: `SEO="$SEO" $PY scripts/seo-drift.py baseline <url> --skip-cwv`.
    - Si no hay PR que lo explique, es una **regresión**: va al reporte y al backlog como P0.
@@ -83,7 +84,8 @@ El script termina con código 0 aunque fallen las consultas: revisa `summary.err
    - Es **regresión** (P0) una página objetivo que pasa de indexada a no indexada, o que tiene `robots_txt_state` distinto de `ALLOWED`, `indexing_state` distinto de `INDEXING_ALLOWED` o `page_fetch_state` distinto de `SUCCESSFUL`.
    - Si `canonical.match` es `false`, Google eligió otra canónica: anota `google_canonical` y crúzalo con hreflang y redirects.
    - Las que siguen sin indexar (`NEUTRAL` o `FAIL`, p. ej. "Discovered - currently not indexed", "Crawled - currently not indexed") se reportan con `coverage_state` y `last_crawl_time`.
-5. **Oportunidades GSC:** consultas no-marca con posición 4–20 e impresiones crecientes, y páginas con impresiones pero CTR 0. Cruza cada una con la página objetivo de STRATEGY §3; si la consulta cae en la página equivocada, anótalo como canibalización.
+5. **Consultas repartidas:** `gsc-summary.mjs` lista, en las dos ventanas, las consultas que Google reparte entre dos o más URL del sitio. Repórtalas y vigila en especial Inicio ↔ `/lo-que-hacemos/modernizacion-de-datos` (Q24).
+6. **Oportunidades GSC:** consultas no-marca con posición 4–20 e impresiones crecientes, y páginas con impresiones pero CTR 0. Cruza cada una con la página objetivo de STRATEGY §3; si la consulta cae en la página equivocada, anótalo como canibalización.
 
 ## 3 · Escribir
 
