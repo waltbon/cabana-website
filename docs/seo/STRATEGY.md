@@ -36,7 +36,7 @@ El ciclo avanza por etapas. Una etapa se da por cumplida cuando todas sus metas 
 | **Negocio** | Leads orgánicos calificados / mes | ClickUp (formulario de contacto) | sin medir | definir con dirección |
 | | Prospectos fuera del envase | ClickUp | sin medir | ≤ 20 % |
 
-"No-marca" excluye consultas que contienen: `cabana`, `ruta ia`, `ruta ai`, `ruta de datos`, `ai first move`.
+"No-marca" excluye consultas que contienen: `cabana`, `ruta ia`, `ruta ai`, `ruta de datos`, `ai first move`, `datos con rumbo`.
 
 ## 3 · Página → intención
 
@@ -47,6 +47,7 @@ Cada página responde una sola intención por idioma (GUIA-TONO, "SEO y visibili
 | Inicio | `/` | modernización de datos (Q24; copy Inicio v3) | `/en` | data modernization (Q24) |
 | Ruta de Datos e IA (reemplaza a Ruta IA, D-014) | `/ruta-de-datos-e-ia` | por definir con la investigación de términos; "diagnóstico de IA" sigue fuera del mapa (C27) | `/en/ruta-de-datos-e-ia` (slug provisional, SEO-019; propuesta `/en/ai-opportunity-assessment` en Q2) | AI opportunity assessment |
 | AI First Move | `/ai-first-move` | primer caso de IA en producción; secundario: IA con supervisión humana (D-011) | `/en/ai-first-move` | first AI use case in production; secondary: human-in-the-loop AI implementation |
+| Datos con rumbo (taller) | `/datos-con-rumbo` | taller de estrategia de datos para empresas (hipótesis sin volumen medido, SEO-023) | — (solo español, SEO-024) | — |
 | Cómo trabajamos | `/como-trabajamos` (B-012) | cómo trabajamos con IA (copy web v2, Q17; reemplaza D-011 y Q14). Por revisar con el copy v3 (C23) | `/en/how-we-work` (provisional) | how we work, consulting methodology |
 | Lo que hacemos | `/lo-que-hacemos` (hub) + 5 áreas (reemplaza `/capacidades`, 301) | hub: soluciones de IA y datos para empresas; áreas: modernización de datos (pasa a "ingeniería de datos Costa Rica" con el copy v3, C22), conocimiento empresarial, ciencia de datos y machine learning, automatización con agentes de IA, productos digitales con IA integrada | `/en/lo-que-hacemos` (slug provisional, B-008) | AI and data solutions for businesses |
 | Casos | `/casos` (pendiente) | casos de éxito de IA (por revisar con el copy v3, C23) | `/en/case-studies` | AI consulting case studies |

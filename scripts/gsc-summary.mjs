@@ -10,6 +10,8 @@
 //   gsc-page.json        optional: site clicks and impressions (the query
 //                        dimension hides anonymized queries, so its totals
 //                        are lower than the real ones)
+//   gsc-query-page.json  optional: queries split across two or more URLs
+//                        of the site (possible cannibalization)
 //   gsc-*-prev.json      optional: same figures for the previous window
 //
 // Non-brand excludes queries containing the terms in docs/seo/STRATEGY.md §2.
@@ -24,7 +26,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 // docs/seo/STRATEGY.md §2: "No-marca" excluye consultas que contienen...
-const BRAND_TERMS = ["cabana", "ruta ia", "ruta ai", "ruta de datos", "ai first move"];
+const BRAND_TERMS = ["cabana", "ruta ia", "ruta ai", "ruta de datos", "ai first move", "datos con rumbo"];
 
 const args = process.argv.slice(2);
 const asJson = args.includes("--json");
@@ -79,9 +81,39 @@ function aggregate(rows) {
   };
 }
 
+// Queries for which Google showed two or more URLs. http/https and a trailing
+// slash count as the same URL; a query string does not (/posts?category=x).
+function splitQueries(rows) {
+  const byQuery = new Map();
+  for (const r of rows) {
+    const query = r.query ?? r.keys?.[0];
+    const page = r.page ?? r.keys?.[1];
+    if (!query || !page) continue;
+    const { pathname, search } = new URL(page);
+    const url = (pathname.replace(/\/+$/, "") || "/") + search;
+    const urls = byQuery.get(query) ?? new Map();
+    byQuery.set(query, urls.set(url, [...(urls.get(url) ?? []), r]));
+  }
+  return [...byQuery]
+    .filter(([, urls]) => urls.size > 1)
+    .map(([query, urls]) => ({
+      query,
+      urls: [...urls]
+        .map(([url, r]) => {
+          const { clicks, impressions, position } = aggregate(r);
+          return { url, clicks, impressions, position };
+        })
+        .sort((a, b) => b.impressions - a.impressions),
+    }))
+    .sort((a, b) => sum(b.urls) - sum(a.urls));
+}
+
+const sum = (urls) => urls.reduce((n, u) => n + u.impressions, 0);
+
 function summarize(suffix) {
   const q = load(`gsc-query${suffix}`);
   const p = load(`gsc-page${suffix}`);
+  const qp = load(`gsc-query-page${suffix}`);
   if (q.error) return { error: q.error };
 
   const rows = q.data.rows ?? [];
@@ -101,6 +133,7 @@ function summarize(suffix) {
     totals_source: site.source,
     ...(p.error && { page_error: p.error }),
     visible,
+    ...(qp.error ? { split_error: qp.error } : { split: splitQueries(qp.data.rows ?? []) }),
     brand: aggregate(rows.filter((r) => isBrand(queryText(r)))),
     nonbrand: aggregate(rows.filter((r) => !isBrand(queryText(r)))),
   };
@@ -139,5 +172,17 @@ if (asJson) {
   console.log(line("Clics marca", (w) => w.brand.clicks));
   console.log(line("Impresiones marca", (w) => w.brand.impressions));
   console.log(line("Posición marca", (w) => w.brand.position));
+  for (const [label, w] of [["actual", current], ["anterior", previous]]) {
+    if (!w || w.error) continue;
+    console.log(`\nConsultas repartidas entre dos o más URL (ventana ${label}):`);
+    if (w.split_error) console.log(`  sin datos (${w.split_error})`);
+    else if (!w.split.length) console.log("  ninguna");
+    else
+      for (const { query, urls } of w.split) {
+        console.log(`  ${query}`);
+        for (const u of urls)
+          console.log(`    ${u.url}  ${u.impressions} imp., ${u.clicks} clics, pos. ${u.position}`);
+      }
+  }
   if (current.page_error) console.log(`\nAviso: ${current.page_error}; clics e impresiones salen de las consultas visibles.`);
 }

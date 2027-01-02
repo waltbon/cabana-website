@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { Link } from "@/i18n/navigation";
+// Posts exist only in Spanish: a link without locale prefix avoids the /en redirect.
+import Link from "next/link";
 
 import { Badge } from "@/components/ui/badge";
 import { Post } from "@/types/blog/post";

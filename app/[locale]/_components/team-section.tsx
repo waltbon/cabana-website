@@ -1,7 +1,8 @@
 import { trazoTags } from "@/components/ui/trazo";
 import Image from "next/image";
 import { ArrowRight, CircleCheck, MapPin } from "lucide-react";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { localizedHref } from "@/lib/localized-paths";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/i18n/navigation";
 
@@ -13,6 +14,7 @@ type Member = { name: string };
  * members share one card. Names only: roles live in /como-trabajamos.
  */
 export async function TeamSection() {
+  const locale = await getLocale();
   const [t, tTeam] = await Promise.all([
     getTranslations("inicio.team"),
     getTranslations("comoTrabajamos.team"),
@@ -30,7 +32,7 @@ export async function TeamSection() {
         </div>
         <p className="text-lg text-muted-foreground">{t("body")}</p>
         <Link
-          href="/como-trabajamos#equipo"
+          href={`${localizedHref("/como-trabajamos", locale)}#equipo`}
           className="order-last inline-flex items-center gap-2 self-start justify-self-start rounded-sm font-semibold text-primary hover:underline focus-visible:ring-2 focus-visible:ring-ring lg:order-none"
         >
           {t("link")}

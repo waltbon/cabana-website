@@ -1,5 +1,6 @@
 import { trazoTags } from "@/components/ui/trazo";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { localizedHref } from "@/lib/localized-paths";
 import {
   ArrowRight,
   Blocks,
@@ -19,6 +20,7 @@ const STEP_ICONS: LucideIcon[] = [MessagesSquare, Blocks, GraduationCap];
  * top, three steps below with a progress bar that fills step by step.
  */
 export async function MethodSection() {
+  const locale = await getLocale();
   const t = await getTranslations("inicio.method");
   const steps = t.raw("steps") as Step[];
 
@@ -31,7 +33,7 @@ export async function MethodSection() {
             <p className="text-lg text-slate-300">{t("intro")}</p>
           </div>
           <Link
-            href="/como-trabajamos"
+            href={localizedHref("/como-trabajamos", locale)}
             className="inline-flex shrink-0 items-center gap-2 self-start rounded-sm font-semibold text-cabana-green hover:underline focus-visible:ring-2 focus-visible:ring-ring md:self-auto"
           >
             {t("link")}
