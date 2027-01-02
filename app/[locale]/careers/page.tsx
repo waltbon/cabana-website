@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { HeroSection, JobsListSection } from "./_components";
 import { CTASection } from "@/components/capacidades/cta-section";
 import { siteConfig } from "@/site.config";
-import { shareImages } from "@/lib/share-image";
+import { openGraphBase } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -25,7 +25,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      images: shareImages(locale),
+      ...openGraphBase(locale),
       url: `${siteConfig.site_domain}/careers`,
     },
   };

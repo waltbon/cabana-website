@@ -11,7 +11,7 @@ import { DeliverablesSection } from "./_components/deliverables-section";
 import { ProcessSection } from "./_components/process-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
 import { FinalCTASection } from "./_components/final-cta-section";
-import { shareImages } from "@/lib/share-image";
+import { openGraphBase } from "@/lib/share-image";
 
 const PATH = "/ai-first-move";
 
@@ -41,7 +41,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      images: shareImages(locale),
+      ...openGraphBase(locale),
       title: t("ogTitle"),
       description: t("ogDescription"),
       url,

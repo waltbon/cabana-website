@@ -11,7 +11,7 @@ import { PersonasSection } from "./_components/personas-section";
 import { CTASection } from "./_components/cta-section";
 import { ServiceSchema } from "@/components/seo/service-schema";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
-import { shareImages } from "@/lib/share-image";
+import { openGraphBase } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -27,7 +27,7 @@ export async function generateMetadata({
       canonical: locale === "es" ? "/services/ai-readiness-assessment" : `/${locale}/services/ai-readiness-assessment`,
     },
     openGraph: {
-      images: shareImages(locale),
+      ...openGraphBase(locale),
       url: locale === "es" ? `${siteConfig.site_domain}/services/ai-readiness-assessment` : `${siteConfig.site_domain}/${locale}/services/ai-readiness-assessment`,
     },
   };

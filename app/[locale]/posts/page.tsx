@@ -12,7 +12,7 @@ import { PostsHeader } from "./_components/posts-header";
 import { CategoryChips } from "./_components/category-chips";
 import { FeaturedPost } from "./_components/featured-post";
 import { PostNeedGroup } from "./_components/post-need-group";
-import { shareImages } from "@/lib/share-image";
+import { openGraphBase } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -37,7 +37,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      images: shareImages(locale),
+      ...openGraphBase(locale),
       url: locale === "es" ? `${siteConfig.site_domain}/posts` : `${siteConfig.site_domain}/${locale}/posts`,
     },
   };

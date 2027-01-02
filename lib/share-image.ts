@@ -11,3 +11,13 @@ export function shareImages(locale: string) {
     { url: `/og/share-${lang}.png`, width: 1200, height: 630, alt: siteConfig.site_name },
   ];
 }
+
+/** Common Open Graph fields; spread first in every page's `openGraph`. */
+export function openGraphBase(locale: string) {
+  return {
+    type: "website" as const,
+    siteName: siteConfig.site_name,
+    locale: locale === "en" ? "en_US" : "es_CR",
+    images: shareImages(locale),
+  };
+}
