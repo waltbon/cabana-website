@@ -28,6 +28,7 @@ import { ContactCTASection } from "../_components/contact-cta-section";
 import { FAQSection } from "../_components/faq-section";
 import { ServiceSchema } from "@/components/seo/service-schema";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
+import { shareImages } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -48,6 +49,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      images: shareImages(locale),
       url: locale === "es" ? `${siteConfig.site_domain}/services/data-health-check` : `${siteConfig.site_domain}/${locale}/services/data-health-check`,
     },
   };

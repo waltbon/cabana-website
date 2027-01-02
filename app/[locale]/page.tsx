@@ -15,6 +15,7 @@ import { EnablersSection } from "./_components/enablers-section";
 import { CasesSection } from "./_components/cases-section";
 import { TechSection } from "./_components/tech-section";
 import { FitSection } from "./_components/fit-section";
+import { shareImages } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -37,8 +38,8 @@ export async function generateMetadata({
         "x-default": localePath("es"),
       },
     },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url },
-    twitter: { title: t("ogTitle"), description: t("ogDescription") },
+    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url, images: shareImages(locale) },
+    twitter: { card: "summary_large_image", title: t("ogTitle"), description: t("ogDescription") },
   };
 }
 

@@ -16,6 +16,7 @@ import {
   ContinuitySection,
   NotDoSection,
 } from "./_components";
+import { shareImages } from "@/lib/share-image";
 
 // Spanish path; the English route (/en/how-we-work) re-exports this page (D-009)
 const PATH = "/como-trabajamos";
@@ -45,8 +46,8 @@ export async function generateMetadata({
         "x-default": pagePath("es"),
       },
     },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url },
-    twitter: { title: t("ogTitle"), description: t("ogDescription") },
+    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url, images: shareImages(locale) },
+    twitter: { card: "summary_large_image", title: t("ogTitle"), description: t("ogDescription") },
   };
 }
 

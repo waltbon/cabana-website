@@ -10,6 +10,7 @@ import {
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { ServiceWhySection } from "./_components/service-why-section";
 import { ServiceGetReadySection } from "./_components/service-get-ready-section";
+import { shareImages } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -25,6 +26,7 @@ export async function generateMetadata({
       canonical: locale === "es" ? "/services" : `/${locale}/services`,
     },
     openGraph: {
+      images: shareImages(locale),
       url: locale === "es" ? `${siteConfig.site_domain}/services` : `${siteConfig.site_domain}/${locale}/services`,
     },
   };

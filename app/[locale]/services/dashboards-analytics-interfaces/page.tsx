@@ -26,6 +26,7 @@ import { ContactCTASection } from "../_components/contact-cta-section";
 import { FAQSection } from "../_components/faq-section";
 import { ServiceSchema } from "@/components/seo/service-schema";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
+import { shareImages } from "@/lib/share-image";
 
 export async function generateMetadata({
   params,
@@ -41,6 +42,7 @@ export async function generateMetadata({
       canonical: locale === "es" ? "/services/dashboards-analytics-interfaces" : `/${locale}/services/dashboards-analytics-interfaces`,
     },
     openGraph: {
+      images: shareImages(locale),
       url: locale === "es" ? `${siteConfig.site_domain}/services/dashboards-analytics-interfaces` : `${siteConfig.site_domain}/${locale}/services/dashboards-analytics-interfaces`,
     },
   };

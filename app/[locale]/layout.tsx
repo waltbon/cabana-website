@@ -17,6 +17,7 @@ import { LazyMotionProvider } from "@/components/animations/lazy-motion-provider
 import { pickMessages, sharedClientNamespaces } from "@/lib/client-messages";
 
 import type { Metadata } from "next";
+import { shareImages } from "@/lib/share-image";
 
 const font = Reddit_Sans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -75,7 +76,7 @@ export async function generateMetadata({
       locale: locale === "es" ? "es_ES" : "en_US",
       url: locale === "es" ? siteConfig.site_domain : `${siteConfig.site_domain}/${locale}`,
       siteName: siteConfig.site_name,
-      images: [{ url: "/opengraph-image.jpeg", width: 1200, height: 630, alt: siteConfig.site_name }],
+      images: shareImages(locale),
     },
     twitter: {
       card: "summary_large_image",

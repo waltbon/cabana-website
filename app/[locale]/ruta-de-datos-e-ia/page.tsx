@@ -15,6 +15,7 @@ import { EvidenceSection } from "./_components/evidence-section";
 import { NotForSection } from "./_components/not-for-section";
 import { FaqSection, type FaqItem } from "./_components/faq-section";
 import { FinalCTASection } from "./_components/final-cta-section";
+import { shareImages } from "@/lib/share-image";
 
 const PATH = "/ruta-de-datos-e-ia";
 const ORGANIZATION_ID = `${siteConfig.site_domain}/#organization`;
@@ -30,9 +31,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "rutaDatosIa.meta" });
-  const images = [
-    { url: "/opengraph-image.jpeg", width: 1200, height: 630, alt: siteConfig.site_name },
-  ];
+  const images = shareImages(locale);
 
   return {
     // The copy's title already ends in "| Cabana Data"; skip the layout template

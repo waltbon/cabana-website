@@ -14,6 +14,7 @@ import { MetricsSection } from "./_components/metrics-section";
 import { ProfileSection } from "./_components/profile-section";
 import { QuoteSection } from "./_components/quote-section";
 import { SituationSection } from "./_components/situation-section";
+import { shareImages } from "@/lib/share-image";
 
 const PATH = "/casos-de-exito/london-media";
 
@@ -32,9 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "casoLondon.meta" });
   const title = t("title");
   const description = t("description");
-  const images = [
-    { url: "/opengraph-image.jpeg", width: 1200, height: 630, alt: siteConfig.site_name },
-  ];
+  const images = shareImages(locale);
 
   return {
     // The title already ends in "| Cabana Data"; skip the layout template
